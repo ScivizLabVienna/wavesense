@@ -2,6 +2,12 @@
 
 Research prototype for real-time, non-wearable dual-frequency RF motion reconstruction: distributed 24 GHz S3KM1110 radar debug spectra and 2.4 GHz ESP32-S3 software-defined receivers. No Wi-Fi CSI dependency.
 
+## Current reconstruction — synthetic baseline
+
+![Numerical 10 m room voxel evidence visualization](assets/room10m-reconstruction.svg)
+
+**Not measured hardware data.** Five simulated 24 GHz radars, no SDR fusion. The image shows the 500 highest-scoring cells on a 35 cm grid, not a 35 cm measurement resolution. Colors encode heuristic evidence, not calibrated probabilities. Vertical columns and false clusters are retained; reference markers identify true person/furniture centers, not reconstructed geometry. The top view uses the maximum score over height. [Source data](experiments/room10m-cloud.json).
+
 ## Research question
 Does calibrated SDR-derived motion evidence improve 3D localization, velocity estimation and uncertainty over low-cost FMCW radar alone, on held-out recordings? The intended output is a persistent probabilistic dynamic field rendered in TouchDesigner. Dense geometry must be labeled as inferred, not measured.
 
@@ -12,8 +18,10 @@ Simulation and protocol design only; no physical sensor measurements, trained ne
 The initial synthetic experiment uses Node.js (no dependencies):
 ```sh
 node experiments/observability.mjs
+node experiments/room10m.mjs
+node experiments/threshold-diagnostic.mjs
 ```
-See docs/research.md for sources, assumptions, and test plan. See experiments/results.json for initial synthetic results.
+See [research plan](docs/research.md), [single-target results](experiments/results.json), [multi-target results](experiments/room10m-results.json), and [threshold diagnostic](experiments/threshold-results.json).
 
 ## Architecture
 1. Timestamped 24 GHz range-Doppler power frames and receive-only SDR I/Q captures, with calibration metadata and dropped-frame counters.
