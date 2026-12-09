@@ -1,0 +1,389 @@
+[
+  {
+    "seed": 93261,
+    "mode": "raw",
+    "matched": 110,
+    "fp": 210,
+    "recall": 0.9166666666666666,
+    "precision": 0.34375,
+    "f1": 0.5,
+    "scenarios": [
+      {
+        "scenario": "separated",
+        "method": "range_doppler",
+        "matched": 30,
+        "missed": 0,
+        "false_peaks": 50,
+        "matched_mean_error_m": 0.613
+      },
+      {
+        "scenario": "crossing",
+        "method": "range_doppler",
+        "matched": 29,
+        "missed": 1,
+        "false_peaks": 51,
+        "matched_mean_error_m": 0.581
+      },
+      {
+        "scenario": "dropout",
+        "method": "range_doppler",
+        "matched": 30,
+        "missed": 0,
+        "false_peaks": 50,
+        "matched_mean_error_m": 0.64
+      },
+      {
+        "scenario": "one_stationary",
+        "method": "range_doppler",
+        "matched": 21,
+        "missed": 9,
+        "false_peaks": 59,
+        "matched_mean_error_m": 0.684
+      }
+    ]
+  },
+  {
+    "seed": 93261,
+    "mode": "column",
+    "matched": 96,
+    "fp": 47,
+    "recall": 0.8,
+    "precision": 0.6713286713286714,
+    "f1": 0.7300380228136882,
+    "scenarios": [
+      {
+        "scenario": "separated",
+        "method": "range_doppler",
+        "matched": 25,
+        "missed": 5,
+        "false_peaks": 14,
+        "matched_mean_error_m": 0.468
+      },
+      {
+        "scenario": "crossing",
+        "method": "range_doppler",
+        "matched": 26,
+        "missed": 4,
+        "false_peaks": 8,
+        "matched_mean_error_m": 0.397
+      },
+      {
+        "scenario": "dropout",
+        "method": "range_doppler",
+        "matched": 27,
+        "missed": 3,
+        "false_peaks": 20,
+        "matched_mean_error_m": 0.544
+      },
+      {
+        "scenario": "one_stationary",
+        "method": "range_doppler",
+        "matched": 18,
+        "missed": 12,
+        "false_peaks": 5,
+        "matched_mean_error_m": 0.413
+      }
+    ]
+  },
+  {
+    "seed": 93261,
+    "mode": "temporal",
+    "matched": 77,
+    "fp": 22,
+    "recall": 0.6416666666666667,
+    "precision": 0.7777777777777778,
+    "f1": 0.7031963470319634,
+    "scenarios": [
+      {
+        "scenario": "separated",
+        "method": "range_doppler",
+        "matched": 19,
+        "missed": 11,
+        "false_peaks": 9,
+        "matched_mean_error_m": 0.46
+      },
+      {
+        "scenario": "crossing",
+        "method": "range_doppler",
+        "matched": 20,
+        "missed": 10,
+        "false_peaks": 4,
+        "matched_mean_error_m": 0.398
+      },
+      {
+        "scenario": "dropout",
+        "method": "range_doppler",
+        "matched": 24,
+        "missed": 6,
+        "false_peaks": 7,
+        "matched_mean_error_m": 0.529
+      },
+      {
+        "scenario": "one_stationary",
+        "method": "range_doppler",
+        "matched": 14,
+        "missed": 16,
+        "false_peaks": 2,
+        "matched_mean_error_m": 0.41
+      }
+    ]
+  },
+  {
+    "seed": 20261209,
+    "mode": "raw",
+    "matched": 108,
+    "fp": 212,
+    "recall": 0.9,
+    "precision": 0.3375,
+    "f1": 0.4909090909090909,
+    "scenarios": [
+      {
+        "scenario": "separated",
+        "method": "range_doppler",
+        "matched": 30,
+        "missed": 0,
+        "false_peaks": 50,
+        "matched_mean_error_m": 0.629
+      },
+      {
+        "scenario": "crossing",
+        "method": "range_doppler",
+        "matched": 29,
+        "missed": 1,
+        "false_peaks": 51,
+        "matched_mean_error_m": 0.607
+      },
+      {
+        "scenario": "dropout",
+        "method": "range_doppler",
+        "matched": 29,
+        "missed": 1,
+        "false_peaks": 51,
+        "matched_mean_error_m": 0.679
+      },
+      {
+        "scenario": "one_stationary",
+        "method": "range_doppler",
+        "matched": 20,
+        "missed": 10,
+        "false_peaks": 60,
+        "matched_mean_error_m": 0.707
+      }
+    ]
+  },
+  {
+    "seed": 20261209,
+    "mode": "column",
+    "matched": 94,
+    "fp": 40,
+    "recall": 0.7833333333333333,
+    "precision": 0.7014925373134329,
+    "f1": 0.7401574803149606,
+    "scenarios": [
+      {
+        "scenario": "separated",
+        "method": "range_doppler",
+        "matched": 26,
+        "missed": 4,
+        "false_peaks": 11,
+        "matched_mean_error_m": 0.474
+      },
+      {
+        "scenario": "crossing",
+        "method": "range_doppler",
+        "matched": 26,
+        "missed": 4,
+        "false_peaks": 5,
+        "matched_mean_error_m": 0.394
+      },
+      {
+        "scenario": "dropout",
+        "method": "range_doppler",
+        "matched": 28,
+        "missed": 2,
+        "false_peaks": 15,
+        "matched_mean_error_m": 0.517
+      },
+      {
+        "scenario": "one_stationary",
+        "method": "range_doppler",
+        "matched": 14,
+        "missed": 16,
+        "false_peaks": 9,
+        "matched_mean_error_m": 0.411
+      }
+    ]
+  },
+  {
+    "seed": 20261209,
+    "mode": "temporal",
+    "matched": 71,
+    "fp": 19,
+    "recall": 0.5916666666666667,
+    "precision": 0.7888888888888889,
+    "f1": 0.6761904761904762,
+    "scenarios": [
+      {
+        "scenario": "separated",
+        "method": "range_doppler",
+        "matched": 20,
+        "missed": 10,
+        "false_peaks": 5,
+        "matched_mean_error_m": 0.479
+      },
+      {
+        "scenario": "crossing",
+        "method": "range_doppler",
+        "matched": 19,
+        "missed": 11,
+        "false_peaks": 1,
+        "matched_mean_error_m": 0.391
+      },
+      {
+        "scenario": "dropout",
+        "method": "range_doppler",
+        "matched": 22,
+        "missed": 8,
+        "false_peaks": 7,
+        "matched_mean_error_m": 0.498
+      },
+      {
+        "scenario": "one_stationary",
+        "method": "range_doppler",
+        "matched": 10,
+        "missed": 20,
+        "false_peaks": 6,
+        "matched_mean_error_m": 0.44
+      }
+    ]
+  },
+  {
+    "seed": 172903,
+    "mode": "raw",
+    "matched": 110,
+    "fp": 210,
+    "recall": 0.9166666666666666,
+    "precision": 0.34375,
+    "f1": 0.5,
+    "scenarios": [
+      {
+        "scenario": "separated",
+        "method": "range_doppler",
+        "matched": 30,
+        "missed": 0,
+        "false_peaks": 50,
+        "matched_mean_error_m": 0.635
+      },
+      {
+        "scenario": "crossing",
+        "method": "range_doppler",
+        "matched": 30,
+        "missed": 0,
+        "false_peaks": 50,
+        "matched_mean_error_m": 0.61
+      },
+      {
+        "scenario": "dropout",
+        "method": "range_doppler",
+        "matched": 30,
+        "missed": 0,
+        "false_peaks": 50,
+        "matched_mean_error_m": 0.706
+      },
+      {
+        "scenario": "one_stationary",
+        "method": "range_doppler",
+        "matched": 20,
+        "missed": 10,
+        "false_peaks": 60,
+        "matched_mean_error_m": 0.493
+      }
+    ]
+  },
+  {
+    "seed": 172903,
+    "mode": "column",
+    "matched": 95,
+    "fp": 40,
+    "recall": 0.7916666666666666,
+    "precision": 0.7037037037037037,
+    "f1": 0.7450980392156863,
+    "scenarios": [
+      {
+        "scenario": "separated",
+        "method": "range_doppler",
+        "matched": 28,
+        "missed": 2,
+        "false_peaks": 10,
+        "matched_mean_error_m": 0.466
+      },
+      {
+        "scenario": "crossing",
+        "method": "range_doppler",
+        "matched": 25,
+        "missed": 5,
+        "false_peaks": 5,
+        "matched_mean_error_m": 0.405
+      },
+      {
+        "scenario": "dropout",
+        "method": "range_doppler",
+        "matched": 26,
+        "missed": 4,
+        "false_peaks": 21,
+        "matched_mean_error_m": 0.498
+      },
+      {
+        "scenario": "one_stationary",
+        "method": "range_doppler",
+        "matched": 16,
+        "missed": 14,
+        "false_peaks": 4,
+        "matched_mean_error_m": 0.441
+      }
+    ]
+  },
+  {
+    "seed": 172903,
+    "mode": "temporal",
+    "matched": 74,
+    "fp": 20,
+    "recall": 0.6166666666666667,
+    "precision": 0.7872340425531915,
+    "f1": 0.6915887850467289,
+    "scenarios": [
+      {
+        "scenario": "separated",
+        "method": "range_doppler",
+        "matched": 22,
+        "missed": 8,
+        "false_peaks": 5,
+        "matched_mean_error_m": 0.472
+      },
+      {
+        "scenario": "crossing",
+        "method": "range_doppler",
+        "matched": 20,
+        "missed": 10,
+        "false_peaks": 0,
+        "matched_mean_error_m": 0.387
+      },
+      {
+        "scenario": "dropout",
+        "method": "range_doppler",
+        "matched": 20,
+        "missed": 10,
+        "false_peaks": 11,
+        "matched_mean_error_m": 0.444
+      },
+      {
+        "scenario": "one_stationary",
+        "method": "range_doppler",
+        "matched": 12,
+        "missed": 18,
+        "false_peaks": 4,
+        "matched_mean_error_m": 0.441
+      }
+    ]
+  }
+]
