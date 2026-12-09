@@ -1,0 +1,27 @@
+# Wavesense
+
+Research prototype for real-time, non-wearable dual-frequency RF motion reconstruction: distributed 24 GHz S3KM1110 radar debug spectra and 2.4 GHz ESP32-S3 software-defined receivers. No Wi-Fi CSI dependency.
+
+## Research question
+Does calibrated SDR-derived motion evidence improve 3D localization, velocity estimation and uncertainty over low-cost FMCW radar alone, on held-out recordings? The intended output is a persistent probabilistic dynamic field rendered in TouchDesigner. Dense geometry must be labeled as inferred, not measured.
+
+## Status (2026-12-09)
+Simulation and protocol design only; no physical sensor measurements, trained neural network or validated real-time performance yet.
+
+## Reproduce
+The initial synthetic experiment uses Node.js (no dependencies):
+```sh
+node experiments/observability.mjs
+```
+See docs/research.md for sources, assumptions, and test plan. See experiments/results.json for initial synthetic results.
+
+## Architecture
+1. Timestamped 24 GHz range-Doppler power frames and receive-only SDR I/Q captures, with calibration metadata and dropped-frame counters.
+2. Sensor-specific forward models and uncertainty-weighted backprojection.
+3. Causal tracking / state-space temporal fusion; add learned residuals only if they improve a classical baseline.
+4. Sparse dynamic occupancy, velocity and Gaussian primitives with per-modality provenance.
+5. Local streaming to TouchDesigner; render rate is not measurement rate.
+
+## Safety and reproducibility
+ESP SDR upstream is experimental and warns against radiative tests. Do not enable its transmit path. Use receive-only experiments or shielded conducted bench tests, with authorized signals and applicable local RF rules. Record only consenting participants; keep raw recordings out of this public repository. No third-party firmware copied here; upstream licensing applies to any later integration. No license selected for original code yet.
+
