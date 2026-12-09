@@ -20,6 +20,9 @@ The initial synthetic experiment uses Node.js (no dependencies):
 node experiments/observability.mjs
 node experiments/room10m.mjs
 node experiments/threshold-diagnostic.mjs
+node experiments/temporal-diagnostic.mjs
+node experiments/sdr-reference.mjs
+node experiments/render-room10m.mjs
 ```
 See [research plan](docs/research.md), [single-target results](experiments/results.json), [multi-target results](experiments/room10m-results.json), and [threshold diagnostic](experiments/threshold-results.json).
 
