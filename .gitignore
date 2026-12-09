@@ -1,0 +1,10 @@
+data/
+recordings/
+*.iq
+*.raw
+*.pcap
+*.npy
+*.npz
+.env
+node_modules/
+__pycache__/
