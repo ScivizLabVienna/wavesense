@@ -1,0 +1,54 @@
+{
+  "seed": 20261209,
+  "trials": 160,
+  "grid_spacing_m": 0.15,
+  "grid_points": 4693,
+  "range_gate_m": 0.7,
+  "range_noise_std_m": 0.12,
+  "mirror_max_difference_m": 0,
+  "notes": "Synthetic single isotropic target, correct association, no Doppler, beam pattern, clutter or multipath. Gaussian approximation to quantized ranges. SDR observations are hypothetical calibrated bistatic excess path lengths, not established ESP SDR capability. Same trials and standardized SDR noise for all cases.",
+  "results": [
+    {
+      "case": "four_coplanar",
+      "median_3d_m": 0.507,
+      "p90_3d_m": 0.857,
+      "rmse_3d_m": 0.58,
+      "vertical_mae_m": 0.449
+    },
+    {
+      "case": "five_coplanar",
+      "median_3d_m": 0.508,
+      "p90_3d_m": 0.85,
+      "rmse_3d_m": 0.573,
+      "vertical_mae_m": 0.449
+    },
+    {
+      "case": "five_elevated",
+      "median_3d_m": 0.299,
+      "p90_3d_m": 0.561,
+      "rmse_3d_m": 0.379,
+      "vertical_mae_m": 0.234
+    },
+    {
+      "case": "five_elevated_oracle_sdr_0.5",
+      "median_3d_m": 0.224,
+      "p90_3d_m": 0.384,
+      "rmse_3d_m": 0.264,
+      "vertical_mae_m": 0.134
+    },
+    {
+      "case": "five_elevated_oracle_sdr_1.5",
+      "median_3d_m": 0.291,
+      "p90_3d_m": 0.487,
+      "rmse_3d_m": 0.347,
+      "vertical_mae_m": 0.208
+    },
+    {
+      "case": "five_elevated_oracle_sdr_3",
+      "median_3d_m": 0.305,
+      "p90_3d_m": 0.553,
+      "rmse_3d_m": 0.37,
+      "vertical_mae_m": 0.227
+    }
+  ]
+}
