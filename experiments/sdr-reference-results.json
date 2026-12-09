@@ -1,0 +1,73 @@
+{
+  "seed": 98172,
+  "fs_hz": 16000,
+  "duration_s": 1,
+  "true_doppler_hz": 37,
+  "shared_cfo_hz": 317,
+  "cases": [
+    {
+      "noise_std": 0.02,
+      "unshared_cfo_hz": 0,
+      "estimated_hz": 37.004,
+      "error_vs_true_hz": 0.004,
+      "lag_coherence": 0.995
+    },
+    {
+      "noise_std": 0.02,
+      "unshared_cfo_hz": 5,
+      "estimated_hz": 42.002,
+      "error_vs_true_hz": 5.002,
+      "lag_coherence": 0.995
+    },
+    {
+      "noise_std": 0.02,
+      "unshared_cfo_hz": 50,
+      "estimated_hz": 87,
+      "error_vs_true_hz": 50,
+      "lag_coherence": 0.995
+    },
+    {
+      "noise_std": 0.15,
+      "unshared_cfo_hz": 0,
+      "estimated_hz": 37.29,
+      "error_vs_true_hz": 0.29,
+      "lag_coherence": 0.756
+    },
+    {
+      "noise_std": 0.15,
+      "unshared_cfo_hz": 5,
+      "estimated_hz": 42.017,
+      "error_vs_true_hz": 5.017,
+      "lag_coherence": 0.76
+    },
+    {
+      "noise_std": 0.15,
+      "unshared_cfo_hz": 50,
+      "estimated_hz": 86.503,
+      "error_vs_true_hz": 49.503,
+      "lag_coherence": 0.758
+    },
+    {
+      "noise_std": 0.4,
+      "unshared_cfo_hz": 0,
+      "estimated_hz": 34.264,
+      "error_vs_true_hz": -2.736,
+      "lag_coherence": 0.239
+    },
+    {
+      "noise_std": 0.4,
+      "unshared_cfo_hz": 5,
+      "estimated_hz": 43.015,
+      "error_vs_true_hz": 6.015,
+      "lag_coherence": 0.221
+    },
+    {
+      "noise_std": 0.4,
+      "unshared_cfo_hz": 50,
+      "estimated_hz": 88.762,
+      "error_vs_true_hz": 51.762,
+      "lag_coherence": 0.225
+    }
+  ],
+  "notes": "Illustrative DSP unit test on already-separated complex reference and echo, not a radio simulation. Residual differential CFO is indistinguishable from Doppler. Single-antenna ESP receivers do not automatically provide these two streams. No SDR fusion enabled."
+}
