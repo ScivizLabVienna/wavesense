@@ -34,3 +34,23 @@ Seed 61210, 125 kS/s, 100 windows each, artificial 7 kHz complex tone with bound
 
 ## Next increment
 Implement version-pinned RX-only block adapter for one actual upstream mode and tests for header byte order, malformed counts, explicit gap/reset/overrange flags. Then test receiver clock fits and real-power feature confounding from gain and illumination variation. To enable SDR fusion, need consented recordings from authorized signals with calibrated gains and surveyed geometry; establish whether any receiver features improve held-out radar-only tracking. No bistatic path or cross-node phase constraint is currently justified.
+
+## Iteration 2 — pinned ordinary CS16 receive-block decoder (2026-12-10)
+
+Upstream `cyber-murmel/zsdr` (formerly esp-sdr-zephyr), pinned to [25f7c167bd8878c2453559e6fe7dffbefbfb4339](https://github.com/cyber-murmel/zsdr/commit/25f7c167bd8878c2453559e6fe7dffbefbfb4339). Inspected [wire protocol header](https://github.com/cyber-murmel/zsdr/blob/25f7c167bd8878c2453559e6fe7dffbefbfb4339/include/zsdr/zsdr_proto.h) (blob be2cad59edd1b75a5c44fbe17231503075523d8a) and [host reader](https://github.com/cyber-murmel/zsdr/blob/25f7c167bd8878c2453559e6fe7dffbefbfb4339/apps/osmosdr/tools/zsdr_usb.c) (blob d192281bc7288c1f804f462a2b6dfa081136771b); confirmed both blobs at the pinned commit. The protocol is fixed-size 4096-byte bulk-IN blocks with a 16-byte little-endian header: magic EBLK, uint16 flags, uint16 complex-pair count, uint64 first sample index. Ordinary CS16 blocks contain at most 1020 complex pairs. Only ordinary receive mode is supported by this adapter; test, burst, 4-bit, 8-bit, channel and trigger/segment modes are rejected. No hardware control commands are implemented.
+
+**Critical ingestion issue:** the upstream host reader's ordinary RX file output inserts zero samples for forward index gaps. Such files alone cannot distinguish lost samples from genuine zero-valued observations. Preserve raw block headers before the upstream flattening step or provide an equivalent independently verified gap sidecar. A zero-filled .cs16 file is not valid input for continuity-sensitive sensing by itself.
+
+The new host-only adapter emits normalized CS16LE blocks compatible with the iteration-1 feature interface, plus gap counts, gap/overflow flags and explicit ambiguous-boundary metadata. Callers must partition feature windows on segmentBoundary, retune, gain/rate change, device restart and any unverified clock reset; do not concatenate these segments. Positive index jumps are explicit missing samples; an unflagged jump is separately counted. A flag with no quantifiable gap is treated as an ambiguous boundary. First-block pre-capture loss is unknown. Backward/overlapping indices, unknown modes, bad headers and truncated blocks close the decoder; reopen only with a known aligned capture and fresh session identity. It intentionally does not scan for magic inside I/Q payloads. There is no checksum verification, so plausible corrupted headers/payloads cannot always be detected. Host USB acquisition, receive-only firmware enforcement, physical sample-rate verification and session management remain to be implemented.
+
+Reproduce from repository root:
+
+```sh
+node research/sdr-sensing/zsdr-cs16-decoder.mjs
+```
+
+The exact decoder and test functions were executed in a JavaScript runtime: 312 assertions passed across 14 input chunk sizes (including single-byte fragmentation); five synthetic blocks contain 1047 observed samples and 10 known missing samples, plus an ambiguous boundary. Tests include signed I/Q endian order, padding exclusion, index precision above 2^53, invalid mode/size rejection, overlap/reset and truncation. No actual USB input or Node CLI test was performed during this iteration. Results: [zsdr-cs16-decoder-results.json](zsdr-cs16-decoder-results.json).
+
+At 250 kS/s with full 1020-pair blocks, each node requires approximately 1.004 MB/s application-level framed data, or 5.020 MB/s for five. These are arithmetic lower-bound estimates for full blocks, excluding USB overhead and short/padded blocks; not measured sustained rates. The header has no separate absolute timestamp or clipping flag. Sample index gives the local nominal sample timeline, not a shared clock, and payload clipping detection requires calibrated scale. Record actual read-arrival monotonic times separately.
+
+Next: calibrate sample-index-to-host-time mapping with bounded transport latency and independent drift; test biased/asymmetric buffering and unobservable timing offsets. No radar-SDR geometric fusion until clock and actual RF observations are validated.
