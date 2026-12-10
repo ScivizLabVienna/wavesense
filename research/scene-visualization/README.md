@@ -39,3 +39,66 @@ Primary implementation references checked:
 ## Next increment
 
 Implement a replay sender with explicit latest-only backpressure and a tested receiver adapter, then exercise loopback fragmentation, reconnect, empty versus unknown support, stale-frame handling and actual TouchDesigner cook time. Compare optional display-kernel approximation against exact voxel support; keep separate from detection accuracy. No modifications to main.
+
+
+## Increment 2 — bounded local replay and instancing adapter (2026-12-10)
+
+The earlier push-stream proposal has been replaced for this prototype by a **single-client, pull-based TCP replay**. The client sends the fixed ASCII request `NEXT\n`, then receives exactly one complete v1 scene line. No next request until the prior reply has been consumed. The server computes the current synthetic publication sequence on demand from its monotonic clock (default 10 Hz), rather than generating a backlog. This repeats the same stored 500-voxel radar-only fixture; sequence advances are replay ticks, not acquisitions or moving-person evidence. Source fixture blob SHA: `7616ec27b85c8f5e34aa94b3acbbf8057332ead0`. No truth geometry or raw RF content is sent.
+
+The server deliberately binds only IPv4 loopback, serves one client at a time, and has bounded line length (100,000 bytes), one-second request timeout, 0.75-second normal reply/read timeout. The cooperating client keeps one immutable latest scene plus a single in-flight response; OS socket buffers still exist. It drops intermediate replay ticks intentionally, rejects sequence rollback, does not refresh receipt age for duplicates, and starts a new local connection epoch on reconnect. A stale snapshot is retained in memory but disabled for instancing. Unknown at startup, stale on disconnect/timeout, and fresh empty exported support are different states. None implies an empty physical room. The default 300 ms staleness limit concerns time since **local receipt of a new replay sequence**, not acquisition age or a guarantee of transport latency. Do not mix with live acquisition until its clock and provenance schema is implemented. No exposure to untrusted networks; protocol is neither authenticated nor hardened against hostile clients.
+
+### Reproduce
+
+From repository root, Python 3.10+ and NumPy (adapter only):
+
+```sh
+python research/scene-visualization/scene_replay.py test
+python research/scene-visualization/td_adapter.py
+python research/scene-visualization/scene_replay.py serve --port 8765 --hz 10
+```
+
+Local test execution in Python 3.13.5 against the actual committed fixture passed. The repository code blobs were checked against the tested local files. All 500 scores and transformed cell positions survived the TCP round trip. In a 360 ms consumer pause, two intermediate sequence ticks were skipped rather than queued (exact count may vary by scheduling). Separate checks covered split writes, no unsolicited bytes, duplicate sequence handling, receipt staleness, reconnect with a new epoch, real background receiver, empty support, malformed provenance/mask, boolean sequence, rollback, oversize line and partial-response deadline. Split writes do not guarantee distinct TCP reads; the prior JS fixture also explicitly tests arbitrary chunk boundaries. Manual reconnect and worker lifecycle were tested, not a long-duration automatic reconnect soak.
+
+| Loopback measurement | Value |
+|---|---:|
+| Fixture (sequence zero) | 3,215 bytes |
+| Requests after 20 warmups | 200 |
+| Median round trip | 0.5235 ms |
+| 95th percentile round trip | 0.6607 ms |
+
+This unpaced localhost benchmark includes server serialization, TCP request/response, Python JSON validation, decode and latest-state logic. It permits duplicate replay sequences and is **not** a fresh-frame throughput, remote LAN, sensor, GPU, end-to-end or TouchDesigner cook benchmark. See [replay-results.json](replay-results.json). No random seed beyond the existing simulation fixture.
+
+### TouchDesigner wiring (proposed; adapter tested outside TouchDesigner)
+
+Use `scene_replay.py` and `td_adapter.py` in the same importable directory on the TouchDesigner machine. This supersedes the earlier TCP/IP DAT push-stream suggestion for now: the standard-library Python receiver worker owns the socket and never calls TD operators. From a project startup/explicit start action on the main thread (not per cook), create a `Latest` and start the worker once:
+
+```python
+import threading
+from scene_replay import Latest, receive_worker
+latest = Latest(stale_after=.3)
+stop = threading.Event()
+worker = threading.Thread(target=receive_worker,
+                          args=(stop, latest, ('127.0.0.1', 8765), .1),
+                          daemon=True)
+worker.start()
+```
+
+Retain these objects for the lifetime of the component; signal `stop.set()` on teardown and join before restarting or unloading the module. Never create a worker per frame. In the Script CHOP callback DAT, retrieve the retained latest object (for example via parent component storage set by the startup action):
+
+```python
+from td_adapter import instance_channels
+
+def onCook(scriptOp):
+    latest = scriptOp.parent().fetch('wavesense_latest')
+    view = latest.view()
+    scriptOp.copyNumpyArray(instance_channels(view), baseName='v')
+```
+
+Store `latest` with `component.store('wavesense_latest', latest)` on the Script CHOP's parent, and configure the graph to cook the Script CHOP continuously while the display is active. Verify the callback in the installed TD version. Use a unit cube SOP centered at the origin, Geometry COMP instancing with Instance OP(s) Length, Default Instance OP = Script CHOP, translate channels v1–v3, scale v4–v6, score v7 (color/opacity by heuristic evidence only), Active v8. The adapter returns 8 x N contiguous float32 values, x/z/−y coordinates, and clips cube extents to the nominal 10 x 10 x 2.8 m room (display centers near room edges may shift; original samples are unchanged). For unknown/stale/empty support it returns one disabled dummy sample so no geometry is rendered. Show a separate status overlay from `view['status']`, `view['receipt_age_s']`, and the point count when fresh; explicitly label "SYNTHETIC REPLAY — NOT SENSOR DATA". A zero instance count or inactive sample is not a negative occupancy observation.
+
+The NumPy test passed on all 500 candidates, including score preservation, exact boundary clipping at the corner, and inactive states. No TouchDesigner executable was available, so .toe construction, callback wiring, GPU instancing and cook timing are **not tested**. Derivative's current docs describe Script CHOP float32 channel arrays and Geometry COMP active-channel instancing:
+- https://docs.derivative.ca/ScriptCHOP_Class
+- https://docs.derivative.ca/Geometry_COMP
+- https://docs.derivative.ca/TCP/IP_DAT (earlier alternative; TCP read boundaries are not packet boundaries).
+
+Next: run this graph on the dedicated display PC; record render/cook time separately from loopback transport, verify reconnect under long soak, and design a new explicitly provenance-aware live packet (acquisition time/clock uncertainty, sensor evidence and inferred tracking states) rather than silently promoting synthetic v1 to live.
