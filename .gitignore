@@ -8,3 +8,11 @@ recordings/
 .env
 node_modules/
 __pycache__/
+
+# Hardware-validation build products and local observations
+integration/hardware-validation/firmware/.pio/
+integration/hardware-validation/firmware/*.bin
+integration/hardware-validation/firmware/*.elf
+integration/hardware-validation/firmware/*.map
+integration/hardware-validation/**/capture*.bin
+integration/hardware-validation/**/capture*.json
