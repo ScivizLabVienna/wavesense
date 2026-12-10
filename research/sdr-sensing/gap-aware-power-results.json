@@ -1,0 +1,34 @@
+{
+  "seed": 61210,
+  "fs_hz": 125000,
+  "window_ms": 20,
+  "coverage_gate": 0.8,
+  "synthetic_only": true,
+  "summary": [
+    {
+      "modulated": false,
+      "total_windows": 100,
+      "valid_windows": 80,
+      "empty_windows": 10,
+      "observed_fraction": 0.8399999999999997,
+      "valid_power_cv": 0.0006085383716763809,
+      "zero_filled_power_cv": 0.36574236828484213,
+      "valid_power_rmse": 0.00007473876419937381,
+      "zero_filled_power_rmse": 0.04245567546367692,
+      "static_expected_power": 0.12256666666666666
+    },
+    {
+      "modulated": true,
+      "total_windows": 100,
+      "valid_windows": 80,
+      "empty_windows": 10,
+      "observed_fraction": 0.8399999999999997,
+      "valid_power_cv": 0.2619233888513169,
+      "zero_filled_power_cv": 0.4718888566280071,
+      "valid_power_rmse": 0.00098676035575325,
+      "zero_filled_power_rmse": 0.03360579582757228,
+      "static_expected_power": null
+    }
+  ],
+  "tests": "all assertions passed"
+}
