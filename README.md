@@ -2,6 +2,8 @@
 
 Research prototype for real-time, non-wearable dual-frequency RF motion reconstruction: distributed 24 GHz S3KM1110 radar debug spectra and 2.4 GHz ESP32-S3 software-defined receivers. No Wi-Fi CSI dependency.
 
+> **Continuing the research with physical hardware?** Start with the [complete agent handover prompt](HANDOVER.md), including all five research branches, live acquisition and calibration, validation gates, and TouchDesigner integration.
+
 ## Current reconstruction — synthetic baseline
 
 ![Numerical 10 m room voxel evidence visualization](assets/room10m-reconstruction.svg)
