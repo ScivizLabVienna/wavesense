@@ -1,0 +1,111 @@
+{
+  "synthetic_only": true,
+  "seed": 6121019,
+  "windows_per_condition": 40,
+  "assertions": 1100,
+  "rows": [
+    {
+      "kind": "clean",
+      "windows": 40,
+      "accepted": 40,
+      "conditional_truth_covered": 40,
+      "zero_lower": 0,
+      "mean_complete_tiles": 8,
+      "reasons": {
+        "conditional_band_ratio_interval": 40
+      }
+    },
+    {
+      "kind": "clustered",
+      "windows": 40,
+      "accepted": 40,
+      "conditional_truth_covered": 40,
+      "zero_lower": 0,
+      "mean_complete_tiles": 7,
+      "reasons": {
+        "conditional_band_ratio_interval": 40
+      }
+    },
+    {
+      "kind": "scattered",
+      "windows": 40,
+      "accepted": 0,
+      "conditional_truth_covered": 0,
+      "zero_lower": 0,
+      "mean_complete_tiles": 0,
+      "reasons": {
+        "insufficient_complete": 40
+      }
+    },
+    {
+      "kind": "bursty",
+      "windows": 40,
+      "accepted": 40,
+      "conditional_truth_covered": 40,
+      "zero_lower": 0,
+      "mean_complete_tiles": 8,
+      "reasons": {
+        "conditional_band_ratio_interval": 40
+      }
+    },
+    {
+      "kind": "deep_fade",
+      "windows": 40,
+      "accepted": 40,
+      "conditional_truth_covered": 40,
+      "zero_lower": 40,
+      "mean_complete_tiles": 8,
+      "reasons": {
+        "conditional_band_ratio_interval": 40
+      }
+    },
+    {
+      "kind": "absent",
+      "windows": 40,
+      "accepted": 0,
+      "conditional_truth_covered": 0,
+      "zero_lower": 0,
+      "mean_complete_tiles": 8,
+      "reasons": {
+        "insufficient_reference": 40
+      }
+    },
+    {
+      "kind": "adjacent",
+      "windows": 40,
+      "accepted": 0,
+      "conditional_truth_covered": 0,
+      "zero_lower": 0,
+      "mean_complete_tiles": 8,
+      "reasons": {
+        "insufficient_reference": 40
+      }
+    },
+    {
+      "kind": "cochannel",
+      "windows": 40,
+      "accepted": 40,
+      "conditional_truth_covered": 40,
+      "zero_lower": 0,
+      "mean_complete_tiles": 8,
+      "reasons": {
+        "conditional_band_ratio_interval": 40
+      }
+    },
+    {
+      "kind": "clip",
+      "windows": 40,
+      "accepted": 0,
+      "conditional_truth_covered": 0,
+      "zero_lower": 0,
+      "mean_complete_tiles": 8,
+      "reasons": {
+        "numeric_clip": 40
+      }
+    }
+  ],
+  "nominal_rate_hz": 125000,
+  "window_samples": 2048,
+  "tile_samples": 256,
+  "notes": "Raw synthetic CS16 EBLK replay, conditional reference band ratio only. No acquisition, motion, RF control, hardware or throughput."
+}
