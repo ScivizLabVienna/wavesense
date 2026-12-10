@@ -1,0 +1,85 @@
+{
+  "syntheticOnly": true,
+  "seed": 6121022,
+  "rawRateHz": 16000000,
+  "D1": 8,
+  "L1": 32,
+  "D2": 8,
+  "L2": 144,
+  "D": 64,
+  "L": 1176,
+  "N": 8192,
+  "capturesPerCase": 80,
+  "totalCaptures": 640,
+  "totalRawWords": 5242880,
+  "relativePowerErrorThreshold": 0.08,
+  "assertions": 53057,
+  "rows": [
+    {
+      "kind": "stable",
+      "total": 8800,
+      "endpointAccepted": 8800,
+      "endpointWrong": 0,
+      "fullAccepted": 8800,
+      "fullWrong": 0,
+      "maxStableError": 0.05352984450660336
+    },
+    {
+      "kind": "step",
+      "total": 8800,
+      "endpointAccepted": 7331,
+      "endpointWrong": 0,
+      "fullAccepted": 7331,
+      "fullWrong": 0
+    },
+    {
+      "kind": "hidden_excursion",
+      "total": 8800,
+      "endpointAccepted": 7681,
+      "endpointWrong": 909,
+      "fullAccepted": 6772,
+      "fullWrong": 0
+    },
+    {
+      "kind": "unknown_code",
+      "total": 8800,
+      "endpointAccepted": 7681,
+      "endpointWrong": 0,
+      "fullAccepted": 6772,
+      "fullWrong": 0
+    },
+    {
+      "kind": "gap",
+      "total": 8800,
+      "endpointAccepted": 8240,
+      "endpointWrong": 1397,
+      "fullAccepted": 6772,
+      "fullWrong": 0
+    },
+    {
+      "kind": "raw_clip",
+      "total": 8800,
+      "endpointAccepted": 8800,
+      "endpointWrong": 1918,
+      "fullAccepted": 6772,
+      "fullWrong": 0
+    },
+    {
+      "kind": "false_metadata",
+      "total": 8800,
+      "endpointAccepted": 8800,
+      "endpointWrong": 1841,
+      "fullAccepted": 8800,
+      "fullWrong": 1841
+    },
+    {
+      "kind": "unverified",
+      "total": 8800,
+      "endpointAccepted": 0,
+      "endpointWrong": 0,
+      "fullAccepted": 0,
+      "fullWrong": 0
+    }
+  ],
+  "notes": "Illustrative rectangular cascade with upstream nominal support dimensions at decimation 64, not upstream coefficients or exact device indexing. Hypothetical gain codes and certificate; no RF or actual metadata validation."
+}
