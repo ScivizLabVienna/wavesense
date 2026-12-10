@@ -1,0 +1,37 @@
+# Literature transfer audit 12 — stationary return absorption (2026-12-10)
+
+Read main README, all three docs, room10m, threshold and temporal diagnostic code, room10m-results; enumerated existing audit branch and inspected recent correlated-miss, stationary ambiguity, session conformal and original transfer notes. Starting branch head 3902486043462f303138b4488878dd07da5f2763. Main baseline explicitly downweights zero Doppler, which is not appropriate as the only view for newly stationary objects. No hardware capture or protocol re-verification in this increment; 16x20, ~0.7 m gates and zero-bin location remain provisional. 3DPS citation remains quarantined.
+
+## Primary sources inspected
+- Chen et al., [Adaptive Range–Doppler Representation Enhancement with Lightweight Dual-View Detection for FMCW Radar Under Simulated Compound Interference](https://doi.org/10.3390/electronics15214950), 26 Oct 2026. Publisher methods and results: simulated 256x128 RD log-power maps, ~0.0976 m range bins, 15x15 local median/MAD preprocessing, central Doppler weighting and raw/enhanced late fusion. Author-reported mean F1 0.8347 raw, 0.8268 enhanced only, 0.8470 dual view across two simulation datasets; equal-capacity raw/raw control has very similar F1. Author-reported 224.16 ms CPU preprocessing versus 4.24 ms CPU network forward; neither is Wavesense throughput. Code/data on request, no public runnable release verified. Transfer raw-plus-processed representation and equal-capacity ablation; a 15x15 neighborhood covers most of our hypothetical 16x20 tensor and is not directly transferable.
+- Fard et al., [Lightweight FMCW radar framework for human activity recognition under limited data conditions](https://doi.org/10.1038/s41598-026-44815-8), 22 Mar 2026. Publisher methods describe weighted background accumulation and subtraction. Uses RD, range–azimuth and range–elevation and bidirectional LSTM, not causal range-only occupancy. Author-reported seven-activity F1 83.24% on leave-one-person-out with all three views; not stationary occupancy or localization. Data on request, no runnable code verified. Transfer baseline subtraction idea only; avoid treating loss of stationary returns as desirable in this project.
+- [Segmentation-based detector for mm-wave radar human detection](https://doi.org/10.23919/EuRAD69232.2026.11747369), EuRAD 7–9 Oct 2026, IEEE record added 3 Nov. Primary abstract verifies indoor multipath experiment with angle spectrum, Doppler spectrum, and Doppler peak values in range–azimuth representation. Numerical metrics and code unverified; cannot assume angular input. No compatible production model established.
+
+## Executable diagnostic
+From repo root:
+```sh
+node research/literature-audit/clutter-absorption-audit.mjs > /tmp/clutter-absorption-results.json
+diff -u research/literature-audit/clutter-absorption-results.json /tmp/clutter-absorption-results.json
+```
+Seed 2026121014; source and results in this directory. Two runs of identical JS function matched exactly; 14,529 assertions per run (finite gain estimates, count conservation and paired equal predicted traces). Node CLI not independently executed. 48 distinct synthetic geometry/background seeds, five paired conditions per seed = 240 sequences, 14,400 test frames, 1,152,000 projected bin observations (plus 7,680 calibration frames). Two assumed layouts, 24 random two-scatterer scenes each. No full RD simulation: 16 scalar projected zero-Doppler power features per receiver; five receivers. One hard range bin per visible point, no antenna response beyond range cutoff, no range leakage, coherent scattering, phase, or actual multipath. Baseline independent per bin uniform 0.5–1.5, Gaussian noise SD .035 arbitrary power units; target amplitude .32–.57 per point. Calibration average of 32 frames; test t=10..49 with late t=35..49. Drift is a deliberately ideal receiver-wide gain increasing to approximately 1.55, varying slightly across receivers. Cases share random seed and noise; contaminated-reference case has target echo already in all calibration frames. Persistent-clutter case is deliberately identical in observations to stationary-target case, but labeled nuisance instead. Not an empirical claim that real objects have identical echoes. No labels used in inference.
+
+Methods: frozen reference, causal EMA alpha .12 (score before update), EMA with abs(residual)<.18 update gate, receiver-wise median current/reference ratio across 16 bins with frozen baseline. Positive residual threshold .18 fixed by design; not tuned against physical data. Median correction assumes sparse affected bins and common multiplicative gain. Recall = target-affected positive bins found / all target-affected bins; false positive rate = positive reports / non-target bins across full sequence. These are not object precision/recall, geometry metrics or independent bin trials.
+
+| Condition/metric | Frozen | EMA | Gated EMA | Median gain + frozen |
+|---|---:|---:|---:|---:|
+| Stationary late recall | 100% | 0% | 100% | 100% |
+| Gain drift late recall | 100% | 27.1% | 100% | 100% |
+| Gain drift bin false positive rate | 74.8% | 4.2% | 25.3% | 0% |
+| Empty gain drift bin false positive rate | 75.8% | 4.4% | 24.2% | 0% |
+| Contaminated reference late recall | 0% | 0% | 0% | 0% |
+| Persistent clutter bin false positive rate | 7.6% | 1.5% | 7.6% | 7.6% |
+
+All 48 paired stationary-target and persistent-clutter prediction traces identical for each method, as expected from identical inputs. EMA absorbs stationary evidence; freezing protects it at expense of persistent false returns. Correction is intentionally well matched to the simulated nuisance and should not be assumed robust to real clutter or dense occupancy. No method can recover an already-subtracted unchanged target from the residual alone.
+
+## Ranked next hypotheses and falsification gates
+1. Keep raw immutable power, versioned separately recorded empty reference and signed residuals; do not overwrite raw evidence with MTI. Test stationary reflector introduced after baseline vs reflector already present; hold for > several background time constants then remove. If raw stationary returns absent in actual firmware, mark stationary reconstruction unsupported. Preserve negative residual as a change cue, not negative occupancy.
+2. Test reference stability and robust gain correction on held-out empty recordings across time/temperature, then two or more occupied scenes and independent layouts. Include common gain, additive drift, range-dependent response and dense affected bins. Accept correction only if paired false detections improve at matched stationary recall and independently measured target amplitude is not erased; compare with uncorrected raw. Current perfect results are synthetic only.
+3. Treat persistent changed scattering as evidence of change, not automatic person or object classification. Explicitly expose reference age, baseline contamination status (unknown unless independently checked), and competing hypotheses in TouchDesigner. Test shuffled references and changed furniture as negative controls. Report object metrics separately from bin metrics with session-level intervals.
+4. Defer neural enhancement until calibrated dual views and classical comparison exist. No SDR geometric fusion, experimental transmission, raw recordings or personal data published.
+
+Research decision: recommend preserving separate immutable and adaptive evidence streams, not selecting production detector. No other branch changes.
