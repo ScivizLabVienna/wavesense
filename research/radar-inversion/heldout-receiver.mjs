@@ -328,6 +328,12 @@ function suite(){
  if(rows.length!==672)throw Error('row count '+rows.length);
  for(const v of metrics.filter(v=>v.regime==='all'))if(v.tp+v.fn!==48||v.stat_total!==24||v.frames!==24)throw Error('count invariant');
  for(const r of rows)if(r.weights.some(x=>!(x>0&&x<=1)))throw Error('invalid weights');
- return {source_blob:'b043b9322f3d986a6e966b55b4f348cd45589814',seed_formula:'196531+173*regime_index+47*replicate',unit_tests:testWeights()+testConsistency(),notes:'Synthetic only. Each fold excludes held-out live receiver from all fitting. Output gate uses full-input candidate matched to fold candidates within .75 m; >=60% eligible folds with positive heldout reduction >=4, at least two eligible. Thresholds illustrative, not probabilities. Separate fold predictions tested against heldout tensor using independent empty calibration. Two nominal sensor layouts. No truth in inference.',metrics,rows};
+ const fold_summary={};
+ for(const r of rows.filter(x=>x.method==="pursuit_10"&&x.radius===1.25)){
+  const s=fold_summary[r.condition]??={n:0,improve:0,initial:0,final:0,no_atoms:0,candidates:0,unknown:0};
+  for(const f of r.folds){s.n++;s.improve+=f.final<f.initial-1e-9?1:0;s.initial+=f.initial;s.final+=f.final;s.no_atoms+=f.n===0?1:0;}
+  s.candidates+=r.candidates.length;s.unknown+=r.candidates.filter(q=>q.eligible<2).length;
+ }
+ return {source_blob:'b043b9322f3d986a6e966b55b4f348cd45589814',seed_formula:'196531+173*regime_index+47*replicate',unit_tests:testWeights()+testConsistency(),notes:'Synthetic only. Each fold excludes held-out live receiver from all fitting. Output gate uses full-input candidate matched to fold candidates within .75 m; >=60% eligible folds with positive heldout reduction >=4, at least two eligible. Thresholds illustrative, not probabilities. Separate fold predictions tested against heldout tensor using independent empty calibration. Two nominal sensor layouts. No truth in inference.',metrics,rows,fold_summary};
 }
 console.log(JSON.stringify(suite(),null,2));
