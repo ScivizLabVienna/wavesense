@@ -1,0 +1,5206 @@
+{
+  "scope": "synthetic only; injected age metadata; recomputed candidates are not calibrated positions or probabilities",
+  "source_blob": "e593aebc6a5dc6c43706bbbe85ce9c852f98cc65",
+  "seeds": [
+    917201,
+    917239,
+    917283,
+    917327,
+    917369,
+    917413,
+    917459,
+    917503
+  ],
+  "masks": [
+    31,
+    30,
+    29,
+    25,
+    7,
+    3,
+    0,
+    31
+  ],
+  "checks": 318,
+  "frames": 64,
+  "partial_frames": 32,
+  "partial_frames_with_candidates": 25,
+  "metrics": {
+    "all/ignore_age_reference:0.75": {
+      "frames": 64,
+      "truth": 96,
+      "tp": 93,
+      "fp": 22,
+      "fn": 3,
+      "empty_fp": 8,
+      "matched_error_sum": 38.26062409388883,
+      "precision": 0.808695652173913,
+      "recall": 0.96875,
+      "f1": 0.8815165876777251,
+      "matched_mean_error_m": 0.41140456014934224
+    },
+    "all/withhold:0.75": {
+      "frames": 64,
+      "truth": 96,
+      "tp": 23,
+      "fp": 6,
+      "fn": 73,
+      "empty_fp": 2,
+      "matched_error_sum": 9.487548487768375,
+      "precision": 0.7931034482758621,
+      "recall": 0.23958333333333334,
+      "f1": 0.368,
+      "matched_mean_error_m": 0.4125021081638424
+    },
+    "all/recompute:0.75": {
+      "frames": 64,
+      "truth": 96,
+      "tp": 66,
+      "fp": 14,
+      "fn": 30,
+      "empty_fp": 3,
+      "matched_error_sum": 27.998798507449578,
+      "precision": 0.825,
+      "recall": 0.6875,
+      "f1": 0.75,
+      "matched_mean_error_m": 0.4242242198098421
+    },
+    "all/ignore_age_reference:1.25": {
+      "frames": 64,
+      "truth": 96,
+      "tp": 96,
+      "fp": 19,
+      "fn": 0,
+      "empty_fp": 8,
+      "matched_error_sum": 40.993362239731034,
+      "precision": 0.8347826086956521,
+      "recall": 1,
+      "f1": 0.909952606635071,
+      "matched_mean_error_m": 0.42701418999719826
+    },
+    "all/withhold:1.25": {
+      "frames": 64,
+      "truth": 96,
+      "tp": 24,
+      "fp": 5,
+      "fn": 72,
+      "empty_fp": 2,
+      "matched_error_sum": 10.604792873150794,
+      "precision": 0.8275862068965517,
+      "recall": 0.25,
+      "f1": 0.384,
+      "matched_mean_error_m": 0.4418663697146164
+    },
+    "all/recompute:1.25": {
+      "frames": 64,
+      "truth": 96,
+      "tp": 72,
+      "fp": 8,
+      "fn": 24,
+      "empty_fp": 3,
+      "matched_error_sum": 33.41593642586088,
+      "precision": 0.9,
+      "recall": 0.75,
+      "f1": 0.8181818181818182,
+      "matched_mean_error_m": 0.4641102281369566
+    },
+    "moving/ignore_age_reference:0.75": {
+      "frames": 16,
+      "truth": 32,
+      "tp": 32,
+      "fp": 4,
+      "fn": 0,
+      "empty_fp": 0,
+      "matched_error_sum": 8.757525195499408,
+      "precision": 0.8888888888888888,
+      "recall": 1,
+      "f1": 0.9411764705882353,
+      "matched_mean_error_m": 0.2736726623593565
+    },
+    "moving/withhold:0.75": {
+      "frames": 16,
+      "truth": 32,
+      "tp": 8,
+      "fp": 1,
+      "fn": 24,
+      "empty_fp": 0,
+      "matched_error_sum": 2.2688615632355584,
+      "precision": 0.8888888888888888,
+      "recall": 0.25,
+      "f1": 0.3902439024390244,
+      "matched_mean_error_m": 0.2836076954044448
+    },
+    "moving/recompute:0.75": {
+      "frames": 16,
+      "truth": 32,
+      "tp": 22,
+      "fp": 5,
+      "fn": 10,
+      "empty_fp": 0,
+      "matched_error_sum": 6.638302587842925,
+      "precision": 0.8148148148148148,
+      "recall": 0.6875,
+      "f1": 0.7457627118644068,
+      "matched_mean_error_m": 0.301741026720133
+    },
+    "moving/ignore_age_reference:1.25": {
+      "frames": 16,
+      "truth": 32,
+      "tp": 32,
+      "fp": 4,
+      "fn": 0,
+      "empty_fp": 0,
+      "matched_error_sum": 8.757525195499408,
+      "precision": 0.8888888888888888,
+      "recall": 1,
+      "f1": 0.9411764705882353,
+      "matched_mean_error_m": 0.2736726623593565
+    },
+    "moving/withhold:1.25": {
+      "frames": 16,
+      "truth": 32,
+      "tp": 8,
+      "fp": 1,
+      "fn": 24,
+      "empty_fp": 0,
+      "matched_error_sum": 2.2688615632355584,
+      "precision": 0.8888888888888888,
+      "recall": 0.25,
+      "f1": 0.3902439024390244,
+      "matched_mean_error_m": 0.2836076954044448
+    },
+    "moving/recompute:1.25": {
+      "frames": 16,
+      "truth": 32,
+      "tp": 24,
+      "fp": 3,
+      "fn": 8,
+      "empty_fp": 0,
+      "matched_error_sum": 8.25221757687361,
+      "precision": 0.8888888888888888,
+      "recall": 0.75,
+      "f1": 0.8135593220338984,
+      "matched_mean_error_m": 0.3438423990364004
+    },
+    "fresh_5/ignore_age_reference:0.75": {
+      "frames": 16,
+      "truth": 24,
+      "tp": 23,
+      "fp": 6,
+      "fn": 1,
+      "empty_fp": 2,
+      "matched_error_sum": 9.487548487768375,
+      "precision": 0.7931034482758621,
+      "recall": 0.9583333333333334,
+      "f1": 0.8679245283018868,
+      "matched_mean_error_m": 0.4125021081638424
+    },
+    "fresh_5/withhold:0.75": {
+      "frames": 16,
+      "truth": 24,
+      "tp": 23,
+      "fp": 6,
+      "fn": 1,
+      "empty_fp": 2,
+      "matched_error_sum": 9.487548487768375,
+      "precision": 0.7931034482758621,
+      "recall": 0.9583333333333334,
+      "f1": 0.8679245283018868,
+      "matched_mean_error_m": 0.4125021081638424
+    },
+    "fresh_5/recompute:0.75": {
+      "frames": 16,
+      "truth": 24,
+      "tp": 23,
+      "fp": 6,
+      "fn": 1,
+      "empty_fp": 2,
+      "matched_error_sum": 9.487548487768375,
+      "precision": 0.7931034482758621,
+      "recall": 0.9583333333333334,
+      "f1": 0.8679245283018868,
+      "matched_mean_error_m": 0.4125021081638424
+    },
+    "fresh_5/ignore_age_reference:1.25": {
+      "frames": 16,
+      "truth": 24,
+      "tp": 24,
+      "fp": 5,
+      "fn": 0,
+      "empty_fp": 2,
+      "matched_error_sum": 10.604792873150794,
+      "precision": 0.8275862068965517,
+      "recall": 1,
+      "f1": 0.9056603773584906,
+      "matched_mean_error_m": 0.4418663697146164
+    },
+    "fresh_5/withhold:1.25": {
+      "frames": 16,
+      "truth": 24,
+      "tp": 24,
+      "fp": 5,
+      "fn": 0,
+      "empty_fp": 2,
+      "matched_error_sum": 10.604792873150794,
+      "precision": 0.8275862068965517,
+      "recall": 1,
+      "f1": 0.9056603773584906,
+      "matched_mean_error_m": 0.4418663697146164
+    },
+    "fresh_5/recompute:1.25": {
+      "frames": 16,
+      "truth": 24,
+      "tp": 24,
+      "fp": 5,
+      "fn": 0,
+      "empty_fp": 2,
+      "matched_error_sum": 10.604792873150794,
+      "precision": 0.8275862068965517,
+      "recall": 1,
+      "f1": 0.9056603773584906,
+      "matched_mean_error_m": 0.4418663697146164
+    },
+    "fresh_4/ignore_age_reference:0.75": {
+      "frames": 16,
+      "truth": 24,
+      "tp": 24,
+      "fp": 4,
+      "fn": 0,
+      "empty_fp": 1,
+      "matched_error_sum": 9.101113118471522,
+      "precision": 0.8571428571428571,
+      "recall": 1,
+      "f1": 0.9230769230769231,
+      "matched_mean_error_m": 0.3792130466029801
+    },
+    "fresh_4/withhold:0.75": {
+      "frames": 16,
+      "truth": 24,
+      "tp": 0,
+      "fp": 0,
+      "fn": 24,
+      "empty_fp": 0,
+      "matched_error_sum": 0,
+      "precision": null,
+      "recall": 0,
+      "f1": 0,
+      "matched_mean_error_m": null
+    },
+    "fresh_4/recompute:0.75": {
+      "frames": 16,
+      "truth": 24,
+      "tp": 23,
+      "fp": 2,
+      "fn": 1,
+      "empty_fp": 0,
+      "matched_error_sum": 9.407991721808157,
+      "precision": 0.92,
+      "recall": 0.9583333333333334,
+      "f1": 0.9387755102040817,
+      "matched_mean_error_m": 0.4090431183394851
+    },
+    "fresh_4/ignore_age_reference:1.25": {
+      "frames": 16,
+      "truth": 24,
+      "tp": 24,
+      "fp": 4,
+      "fn": 0,
+      "empty_fp": 1,
+      "matched_error_sum": 9.101113118471522,
+      "precision": 0.8571428571428571,
+      "recall": 1,
+      "f1": 0.9230769230769231,
+      "matched_mean_error_m": 0.3792130466029801
+    },
+    "fresh_4/withhold:1.25": {
+      "frames": 16,
+      "truth": 24,
+      "tp": 0,
+      "fp": 0,
+      "fn": 24,
+      "empty_fp": 0,
+      "matched_error_sum": 0,
+      "precision": null,
+      "recall": 0,
+      "f1": 0,
+      "matched_mean_error_m": null
+    },
+    "fresh_4/recompute:1.25": {
+      "frames": 16,
+      "truth": 24,
+      "tp": 24,
+      "fp": 1,
+      "fn": 0,
+      "empty_fp": 0,
+      "matched_error_sum": 10.26737836395118,
+      "precision": 0.96,
+      "recall": 1,
+      "f1": 0.9795918367346939,
+      "matched_mean_error_m": 0.42780743183129916
+    },
+    "fresh_3/ignore_age_reference:0.75": {
+      "frames": 16,
+      "truth": 24,
+      "tp": 24,
+      "fp": 4,
+      "fn": 0,
+      "empty_fp": 1,
+      "matched_error_sum": 10.272742694053687,
+      "precision": 0.8571428571428571,
+      "recall": 1,
+      "f1": 0.9230769230769231,
+      "matched_mean_error_m": 0.42803094558557025
+    },
+    "fresh_3/withhold:0.75": {
+      "frames": 16,
+      "truth": 24,
+      "tp": 0,
+      "fp": 0,
+      "fn": 24,
+      "empty_fp": 0,
+      "matched_error_sum": 0,
+      "precision": null,
+      "recall": 0,
+      "f1": 0,
+      "matched_mean_error_m": null
+    },
+    "fresh_3/recompute:0.75": {
+      "frames": 16,
+      "truth": 24,
+      "tp": 20,
+      "fp": 6,
+      "fn": 4,
+      "empty_fp": 1,
+      "matched_error_sum": 9.10325829787305,
+      "precision": 0.7692307692307693,
+      "recall": 0.8333333333333334,
+      "f1": 0.8,
+      "matched_mean_error_m": 0.45516291489365246
+    },
+    "fresh_3/ignore_age_reference:1.25": {
+      "frames": 16,
+      "truth": 24,
+      "tp": 24,
+      "fp": 4,
+      "fn": 0,
+      "empty_fp": 1,
+      "matched_error_sum": 10.272742694053687,
+      "precision": 0.8571428571428571,
+      "recall": 1,
+      "f1": 0.9230769230769231,
+      "matched_mean_error_m": 0.42803094558557025
+    },
+    "fresh_3/withhold:1.25": {
+      "frames": 16,
+      "truth": 24,
+      "tp": 0,
+      "fp": 0,
+      "fn": 24,
+      "empty_fp": 0,
+      "matched_error_sum": 0,
+      "precision": null,
+      "recall": 0,
+      "f1": 0,
+      "matched_mean_error_m": null
+    },
+    "fresh_3/recompute:1.25": {
+      "frames": 16,
+      "truth": 24,
+      "tp": 24,
+      "fp": 2,
+      "fn": 0,
+      "empty_fp": 1,
+      "matched_error_sum": 12.543765188758908,
+      "precision": 0.9230769230769231,
+      "recall": 1,
+      "f1": 0.96,
+      "matched_mean_error_m": 0.5226568828649545
+    },
+    "fresh_2/ignore_age_reference:0.75": {
+      "frames": 8,
+      "truth": 12,
+      "tp": 11,
+      "fp": 4,
+      "fn": 1,
+      "empty_fp": 2,
+      "matched_error_sum": 4.817897160647599,
+      "precision": 0.7333333333333333,
+      "recall": 0.9166666666666666,
+      "f1": 0.8148148148148148,
+      "matched_mean_error_m": 0.4379906509679635
+    },
+    "fresh_2/withhold:0.75": {
+      "frames": 8,
+      "truth": 12,
+      "tp": 0,
+      "fp": 0,
+      "fn": 12,
+      "empty_fp": 0,
+      "matched_error_sum": 0,
+      "precision": null,
+      "recall": 0,
+      "f1": 0,
+      "matched_mean_error_m": null
+    },
+    "fresh_2/recompute:0.75": {
+      "frames": 8,
+      "truth": 12,
+      "tp": 0,
+      "fp": 0,
+      "fn": 12,
+      "empty_fp": 0,
+      "matched_error_sum": 0,
+      "precision": null,
+      "recall": 0,
+      "f1": 0,
+      "matched_mean_error_m": null
+    },
+    "fresh_2/ignore_age_reference:1.25": {
+      "frames": 8,
+      "truth": 12,
+      "tp": 12,
+      "fp": 3,
+      "fn": 0,
+      "empty_fp": 2,
+      "matched_error_sum": 5.5760913472216735,
+      "precision": 0.8,
+      "recall": 1,
+      "f1": 0.8888888888888888,
+      "matched_mean_error_m": 0.46467427893513946
+    },
+    "fresh_2/withhold:1.25": {
+      "frames": 8,
+      "truth": 12,
+      "tp": 0,
+      "fp": 0,
+      "fn": 12,
+      "empty_fp": 0,
+      "matched_error_sum": 0,
+      "precision": null,
+      "recall": 0,
+      "f1": 0,
+      "matched_mean_error_m": null
+    },
+    "fresh_2/recompute:1.25": {
+      "frames": 8,
+      "truth": 12,
+      "tp": 0,
+      "fp": 0,
+      "fn": 12,
+      "empty_fp": 0,
+      "matched_error_sum": 0,
+      "precision": null,
+      "recall": 0,
+      "f1": 0,
+      "matched_mean_error_m": null
+    },
+    "fresh_0/ignore_age_reference:0.75": {
+      "frames": 8,
+      "truth": 12,
+      "tp": 11,
+      "fp": 4,
+      "fn": 1,
+      "empty_fp": 2,
+      "matched_error_sum": 4.581322632947653,
+      "precision": 0.7333333333333333,
+      "recall": 0.9166666666666666,
+      "f1": 0.8148148148148148,
+      "matched_mean_error_m": 0.4164838757225139
+    },
+    "fresh_0/withhold:0.75": {
+      "frames": 8,
+      "truth": 12,
+      "tp": 0,
+      "fp": 0,
+      "fn": 12,
+      "empty_fp": 0,
+      "matched_error_sum": 0,
+      "precision": null,
+      "recall": 0,
+      "f1": 0,
+      "matched_mean_error_m": null
+    },
+    "fresh_0/recompute:0.75": {
+      "frames": 8,
+      "truth": 12,
+      "tp": 0,
+      "fp": 0,
+      "fn": 12,
+      "empty_fp": 0,
+      "matched_error_sum": 0,
+      "precision": null,
+      "recall": 0,
+      "f1": 0,
+      "matched_mean_error_m": null
+    },
+    "fresh_0/ignore_age_reference:1.25": {
+      "frames": 8,
+      "truth": 12,
+      "tp": 12,
+      "fp": 3,
+      "fn": 0,
+      "empty_fp": 2,
+      "matched_error_sum": 5.438622206833366,
+      "precision": 0.8,
+      "recall": 1,
+      "f1": 0.8888888888888888,
+      "matched_mean_error_m": 0.45321851723611384
+    },
+    "fresh_0/withhold:1.25": {
+      "frames": 8,
+      "truth": 12,
+      "tp": 0,
+      "fp": 0,
+      "fn": 12,
+      "empty_fp": 0,
+      "matched_error_sum": 0,
+      "precision": null,
+      "recall": 0,
+      "f1": 0,
+      "matched_mean_error_m": null
+    },
+    "fresh_0/recompute:1.25": {
+      "frames": 8,
+      "truth": 12,
+      "tp": 0,
+      "fp": 0,
+      "fn": 12,
+      "empty_fp": 0,
+      "matched_error_sum": 0,
+      "precision": null,
+      "recall": 0,
+      "f1": 0,
+      "matched_mean_error_m": null
+    },
+    "crossing/ignore_age_reference:0.75": {
+      "frames": 16,
+      "truth": 32,
+      "tp": 29,
+      "fp": 10,
+      "fn": 3,
+      "empty_fp": 0,
+      "matched_error_sum": 13.943212547040584,
+      "precision": 0.7435897435897436,
+      "recall": 0.90625,
+      "f1": 0.8169014084507042,
+      "matched_mean_error_m": 0.48080043265657185
+    },
+    "crossing/withhold:0.75": {
+      "frames": 16,
+      "truth": 32,
+      "tp": 7,
+      "fp": 3,
+      "fn": 25,
+      "empty_fp": 0,
+      "matched_error_sum": 3.324177232866309,
+      "precision": 0.7,
+      "recall": 0.21875,
+      "f1": 0.3333333333333333,
+      "matched_mean_error_m": 0.47488246183804417
+    },
+    "crossing/recompute:0.75": {
+      "frames": 16,
+      "truth": 32,
+      "tp": 21,
+      "fp": 5,
+      "fn": 11,
+      "empty_fp": 0,
+      "matched_error_sum": 10.047837524560332,
+      "precision": 0.8076923076923077,
+      "recall": 0.65625,
+      "f1": 0.7241379310344828,
+      "matched_mean_error_m": 0.478468453550492
+    },
+    "crossing/ignore_age_reference:1.25": {
+      "frames": 16,
+      "truth": 32,
+      "tp": 32,
+      "fp": 7,
+      "fn": 0,
+      "empty_fp": 0,
+      "matched_error_sum": 16.67595069288279,
+      "precision": 0.8205128205128205,
+      "recall": 1,
+      "f1": 0.9014084507042254,
+      "matched_mean_error_m": 0.5211234591525872
+    },
+    "crossing/withhold:1.25": {
+      "frames": 16,
+      "truth": 32,
+      "tp": 8,
+      "fp": 2,
+      "fn": 24,
+      "empty_fp": 0,
+      "matched_error_sum": 4.441421618248727,
+      "precision": 0.8,
+      "recall": 0.25,
+      "f1": 0.38095238095238093,
+      "matched_mean_error_m": 0.5551777022810909
+    },
+    "crossing/recompute:1.25": {
+      "frames": 16,
+      "truth": 32,
+      "tp": 24,
+      "fp": 2,
+      "fn": 8,
+      "empty_fp": 0,
+      "matched_error_sum": 12.89943134075692,
+      "precision": 0.9230769230769231,
+      "recall": 0.75,
+      "f1": 0.8275862068965517,
+      "matched_mean_error_m": 0.5374763058648716
+    },
+    "stationary/ignore_age_reference:0.75": {
+      "frames": 16,
+      "truth": 32,
+      "tp": 32,
+      "fp": 0,
+      "fn": 0,
+      "empty_fp": 0,
+      "matched_error_sum": 15.559886351348844,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "matched_mean_error_m": 0.48624644847965137
+    },
+    "stationary/withhold:0.75": {
+      "frames": 16,
+      "truth": 32,
+      "tp": 8,
+      "fp": 0,
+      "fn": 24,
+      "empty_fp": 0,
+      "matched_error_sum": 3.894509691666508,
+      "precision": 1,
+      "recall": 0.25,
+      "f1": 0.4,
+      "matched_mean_error_m": 0.4868137114583135
+    },
+    "stationary/recompute:0.75": {
+      "frames": 16,
+      "truth": 32,
+      "tp": 23,
+      "fp": 1,
+      "fn": 9,
+      "empty_fp": 0,
+      "matched_error_sum": 11.312658395046324,
+      "precision": 0.9583333333333334,
+      "recall": 0.71875,
+      "f1": 0.8214285714285714,
+      "matched_mean_error_m": 0.491854712828101
+    },
+    "stationary/ignore_age_reference:1.25": {
+      "frames": 16,
+      "truth": 32,
+      "tp": 32,
+      "fp": 0,
+      "fn": 0,
+      "empty_fp": 0,
+      "matched_error_sum": 15.559886351348844,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "matched_mean_error_m": 0.48624644847965137
+    },
+    "stationary/withhold:1.25": {
+      "frames": 16,
+      "truth": 32,
+      "tp": 8,
+      "fp": 0,
+      "fn": 24,
+      "empty_fp": 0,
+      "matched_error_sum": 3.894509691666508,
+      "precision": 1,
+      "recall": 0.25,
+      "f1": 0.4,
+      "matched_mean_error_m": 0.4868137114583135
+    },
+    "stationary/recompute:1.25": {
+      "frames": 16,
+      "truth": 32,
+      "tp": 24,
+      "fp": 0,
+      "fn": 8,
+      "empty_fp": 0,
+      "matched_error_sum": 12.26428750823035,
+      "precision": 1,
+      "recall": 0.75,
+      "f1": 0.8571428571428571,
+      "matched_mean_error_m": 0.5110119795095979
+    },
+    "changed_empty/ignore_age_reference:0.75": {
+      "frames": 16,
+      "truth": 0,
+      "tp": 0,
+      "fp": 8,
+      "fn": 0,
+      "empty_fp": 8,
+      "matched_error_sum": 0,
+      "precision": 0,
+      "recall": null,
+      "f1": 0,
+      "matched_mean_error_m": null
+    },
+    "changed_empty/withhold:0.75": {
+      "frames": 16,
+      "truth": 0,
+      "tp": 0,
+      "fp": 2,
+      "fn": 0,
+      "empty_fp": 2,
+      "matched_error_sum": 0,
+      "precision": 0,
+      "recall": null,
+      "f1": 0,
+      "matched_mean_error_m": null
+    },
+    "changed_empty/recompute:0.75": {
+      "frames": 16,
+      "truth": 0,
+      "tp": 0,
+      "fp": 3,
+      "fn": 0,
+      "empty_fp": 3,
+      "matched_error_sum": 0,
+      "precision": 0,
+      "recall": null,
+      "f1": 0,
+      "matched_mean_error_m": null
+    },
+    "changed_empty/ignore_age_reference:1.25": {
+      "frames": 16,
+      "truth": 0,
+      "tp": 0,
+      "fp": 8,
+      "fn": 0,
+      "empty_fp": 8,
+      "matched_error_sum": 0,
+      "precision": 0,
+      "recall": null,
+      "f1": 0,
+      "matched_mean_error_m": null
+    },
+    "changed_empty/withhold:1.25": {
+      "frames": 16,
+      "truth": 0,
+      "tp": 0,
+      "fp": 2,
+      "fn": 0,
+      "empty_fp": 2,
+      "matched_error_sum": 0,
+      "precision": 0,
+      "recall": null,
+      "f1": 0,
+      "matched_mean_error_m": null
+    },
+    "changed_empty/recompute:1.25": {
+      "frames": 16,
+      "truth": 0,
+      "tp": 0,
+      "fp": 3,
+      "fn": 0,
+      "empty_fp": 3,
+      "matched_error_sum": 0,
+      "precision": 0,
+      "recall": null,
+      "f1": 0,
+      "matched_mean_error_m": null
+    }
+  },
+  "scene_frames": [
+    {
+      "seed": 917201,
+      "regime": "moving",
+      "seq": 0,
+      "simulation_time_us": 1000000,
+      "available_mask": 31,
+      "fresh_mask": 31,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "inferred_candidates",
+      "evidence": [
+        {
+          "id": "917201:0:0",
+          "sensor": 0,
+          "oldest_us": 950000,
+          "newest_us": 975000
+        },
+        {
+          "id": "917201:0:1",
+          "sensor": 1,
+          "oldest_us": 950000,
+          "newest_us": 975000
+        },
+        {
+          "id": "917201:0:2",
+          "sensor": 2,
+          "oldest_us": 950000,
+          "newest_us": 975000
+        },
+        {
+          "id": "917201:0:3",
+          "sensor": 3,
+          "oldest_us": 950000,
+          "newest_us": 975000
+        },
+        {
+          "id": "917201:0:4",
+          "sensor": 4,
+          "oldest_us": 950000,
+          "newest_us": 975000
+        }
+      ],
+      "full_reference_count": 2,
+      "withheld_count": 2,
+      "candidates": [
+        {
+          "p": [
+            2.625,
+            3.325,
+            1.435539511996377
+          ],
+          "pursuit_score": 36.529669966940666,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 31,
+          "evidence_ids": [
+            "917201:0:0",
+            "917201:0:1",
+            "917201:0:2",
+            "917201:0:3",
+            "917201:0:4"
+          ]
+        },
+        {
+          "p": [
+            5.424999999999999,
+            5.074999999999999,
+            1.4021505147340243
+          ],
+          "pursuit_score": 27.600641830605007,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 31,
+          "evidence_ids": [
+            "917201:0:0",
+            "917201:0:1",
+            "917201:0:2",
+            "917201:0:3",
+            "917201:0:4"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 917201,
+      "regime": "moving",
+      "seq": 1,
+      "simulation_time_us": 1250000,
+      "available_mask": 31,
+      "fresh_mask": 30,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "inferred_candidates",
+      "evidence": [
+        {
+          "id": "917201:1:0",
+          "sensor": 0,
+          "oldest_us": 900000,
+          "newest_us": 925000
+        },
+        {
+          "id": "917201:1:1",
+          "sensor": 1,
+          "oldest_us": 1200000,
+          "newest_us": 1225000
+        },
+        {
+          "id": "917201:1:2",
+          "sensor": 2,
+          "oldest_us": 1200000,
+          "newest_us": 1225000
+        },
+        {
+          "id": "917201:1:3",
+          "sensor": 3,
+          "oldest_us": 1200000,
+          "newest_us": 1225000
+        },
+        {
+          "id": "917201:1:4",
+          "sensor": 4,
+          "oldest_us": 1200000,
+          "newest_us": 1225000
+        }
+      ],
+      "full_reference_count": 3,
+      "withheld_count": 0,
+      "candidates": [
+        {
+          "p": [
+            3.6750000000000003,
+            3.6750000000000003,
+            1.4168230914980846
+          ],
+          "pursuit_score": 26.992313530336126,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 30,
+          "evidence_ids": [
+            "917201:1:1",
+            "917201:1:2",
+            "917201:1:3",
+            "917201:1:4"
+          ]
+        },
+        {
+          "p": [
+            5.074999999999999,
+            5.074999999999999,
+            1.4160090762307997
+          ],
+          "pursuit_score": 24.954466922306462,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 30,
+          "evidence_ids": [
+            "917201:1:1",
+            "917201:1:2",
+            "917201:1:3",
+            "917201:1:4"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 917201,
+      "regime": "moving",
+      "seq": 2,
+      "simulation_time_us": 1500000,
+      "available_mask": 31,
+      "fresh_mask": 29,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "inferred_candidates",
+      "evidence": [
+        {
+          "id": "917201:2:0",
+          "sensor": 0,
+          "oldest_us": 1450000,
+          "newest_us": 1475000
+        },
+        {
+          "id": "917201:2:1",
+          "sensor": 1,
+          "oldest_us": 1150000,
+          "newest_us": 1175000
+        },
+        {
+          "id": "917201:2:2",
+          "sensor": 2,
+          "oldest_us": 1450000,
+          "newest_us": 1475000
+        },
+        {
+          "id": "917201:2:3",
+          "sensor": 3,
+          "oldest_us": 1450000,
+          "newest_us": 1475000
+        },
+        {
+          "id": "917201:2:4",
+          "sensor": 4,
+          "oldest_us": 1450000,
+          "newest_us": 1475000
+        }
+      ],
+      "full_reference_count": 3,
+      "withheld_count": 0,
+      "candidates": [
+        {
+          "p": [
+            3.325,
+            3.325,
+            1.4143850219470429
+          ],
+          "pursuit_score": 36.2840184347016,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 29,
+          "evidence_ids": [
+            "917201:2:0",
+            "917201:2:2",
+            "917201:2:3",
+            "917201:2:4"
+          ]
+        },
+        {
+          "p": [
+            5.074999999999999,
+            5.074999999999999,
+            1.4166127238342932
+          ],
+          "pursuit_score": 25.428198902733623,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 29,
+          "evidence_ids": [
+            "917201:2:0",
+            "917201:2:2",
+            "917201:2:3",
+            "917201:2:4"
+          ]
+        },
+        {
+          "p": [
+            1.2249999999999999,
+            4.025,
+            1.9488531161858418
+          ],
+          "pursuit_score": 11.726704083156855,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 29,
+          "evidence_ids": [
+            "917201:2:0",
+            "917201:2:2",
+            "917201:2:3",
+            "917201:2:4"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 917201,
+      "regime": "moving",
+      "seq": 3,
+      "simulation_time_us": 1750000,
+      "available_mask": 31,
+      "fresh_mask": 25,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "inferred_candidates",
+      "evidence": [
+        {
+          "id": "917201:3:0",
+          "sensor": 0,
+          "oldest_us": 1700000,
+          "newest_us": 1725000
+        },
+        {
+          "id": "917201:3:1",
+          "sensor": 1,
+          "oldest_us": 1400000,
+          "newest_us": 1425000
+        },
+        {
+          "id": "917201:3:2",
+          "sensor": 2,
+          "oldest_us": 1400000,
+          "newest_us": 1425000
+        },
+        {
+          "id": "917201:3:3",
+          "sensor": 3,
+          "oldest_us": 1700000,
+          "newest_us": 1725000
+        },
+        {
+          "id": "917201:3:4",
+          "sensor": 4,
+          "oldest_us": 1700000,
+          "newest_us": 1725000
+        }
+      ],
+      "full_reference_count": 3,
+      "withheld_count": 0,
+      "candidates": [
+        {
+          "p": [
+            3.6750000000000003,
+            3.325,
+            1.401372553364594
+          ],
+          "pursuit_score": 38.11537719156279,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 25,
+          "evidence_ids": [
+            "917201:3:0",
+            "917201:3:3",
+            "917201:3:4"
+          ]
+        },
+        {
+          "p": [
+            4.725,
+            5.074999999999999,
+            1.412078723481802
+          ],
+          "pursuit_score": 21.84858535743992,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 25,
+          "evidence_ids": [
+            "917201:3:0",
+            "917201:3:3",
+            "917201:3:4"
+          ]
+        },
+        {
+          "p": [
+            4.375,
+            1.5749999999999997,
+            0.3421841842618919
+          ],
+          "pursuit_score": 14.00167267731717,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 25,
+          "evidence_ids": [
+            "917201:3:0",
+            "917201:3:3",
+            "917201:3:4"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 917201,
+      "regime": "moving",
+      "seq": 4,
+      "simulation_time_us": 2000000,
+      "available_mask": 31,
+      "fresh_mask": 7,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "inferred_candidates",
+      "evidence": [
+        {
+          "id": "917201:4:0",
+          "sensor": 0,
+          "oldest_us": 1950000,
+          "newest_us": 1975000
+        },
+        {
+          "id": "917201:4:1",
+          "sensor": 1,
+          "oldest_us": 1950000,
+          "newest_us": 1975000
+        },
+        {
+          "id": "917201:4:2",
+          "sensor": 2,
+          "oldest_us": 1950000,
+          "newest_us": 1975000
+        },
+        {
+          "id": "917201:4:3",
+          "sensor": 3,
+          "oldest_us": 1650000,
+          "newest_us": 1675000
+        },
+        {
+          "id": "917201:4:4",
+          "sensor": 4,
+          "oldest_us": 1650000,
+          "newest_us": 1675000
+        }
+      ],
+      "full_reference_count": 2,
+      "withheld_count": 0,
+      "candidates": [
+        {
+          "p": [
+            3.325,
+            3.325,
+            1.404056333493785
+          ],
+          "pursuit_score": 22.843149741366908,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 7,
+          "evidence_ids": [
+            "917201:4:0",
+            "917201:4:1",
+            "917201:4:2"
+          ]
+        },
+        {
+          "p": [
+            5.074999999999999,
+            4.725,
+            1.536120197988634
+          ],
+          "pursuit_score": 16.04631299666174,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 7,
+          "evidence_ids": [
+            "917201:4:0",
+            "917201:4:1",
+            "917201:4:2"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 917201,
+      "regime": "moving",
+      "seq": 5,
+      "simulation_time_us": 2250000,
+      "available_mask": 31,
+      "fresh_mask": 3,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "unavailable_insufficient_fresh_nodes",
+      "evidence": [
+        {
+          "id": "917201:5:0",
+          "sensor": 0,
+          "oldest_us": 2200000,
+          "newest_us": 2225000
+        },
+        {
+          "id": "917201:5:1",
+          "sensor": 1,
+          "oldest_us": 2200000,
+          "newest_us": 2225000
+        },
+        {
+          "id": "917201:5:2",
+          "sensor": 2,
+          "oldest_us": 1900000,
+          "newest_us": 1925000
+        },
+        {
+          "id": "917201:5:3",
+          "sensor": 3,
+          "oldest_us": 1900000,
+          "newest_us": 1925000
+        },
+        {
+          "id": "917201:5:4",
+          "sensor": 4,
+          "oldest_us": 1900000,
+          "newest_us": 1925000
+        }
+      ],
+      "full_reference_count": 2,
+      "withheld_count": 0,
+      "candidates": []
+    },
+    {
+      "seed": 917201,
+      "regime": "moving",
+      "seq": 6,
+      "simulation_time_us": 2500000,
+      "available_mask": 31,
+      "fresh_mask": 0,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "unavailable_insufficient_fresh_nodes",
+      "evidence": [
+        {
+          "id": "917201:6:0",
+          "sensor": 0,
+          "oldest_us": 2150000,
+          "newest_us": 2175000
+        },
+        {
+          "id": "917201:6:1",
+          "sensor": 1,
+          "oldest_us": 2150000,
+          "newest_us": 2175000
+        },
+        {
+          "id": "917201:6:2",
+          "sensor": 2,
+          "oldest_us": 2150000,
+          "newest_us": 2175000
+        },
+        {
+          "id": "917201:6:3",
+          "sensor": 3,
+          "oldest_us": 2150000,
+          "newest_us": 2175000
+        },
+        {
+          "id": "917201:6:4",
+          "sensor": 4,
+          "oldest_us": 2150000,
+          "newest_us": 2175000
+        }
+      ],
+      "full_reference_count": 2,
+      "withheld_count": 0,
+      "candidates": []
+    },
+    {
+      "seed": 917201,
+      "regime": "moving",
+      "seq": 7,
+      "simulation_time_us": 2750000,
+      "available_mask": 31,
+      "fresh_mask": 31,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "inferred_candidates",
+      "evidence": [
+        {
+          "id": "917201:7:0",
+          "sensor": 0,
+          "oldest_us": 2700000,
+          "newest_us": 2725000
+        },
+        {
+          "id": "917201:7:1",
+          "sensor": 1,
+          "oldest_us": 2700000,
+          "newest_us": 2725000
+        },
+        {
+          "id": "917201:7:2",
+          "sensor": 2,
+          "oldest_us": 2700000,
+          "newest_us": 2725000
+        },
+        {
+          "id": "917201:7:3",
+          "sensor": 3,
+          "oldest_us": 2700000,
+          "newest_us": 2725000
+        },
+        {
+          "id": "917201:7:4",
+          "sensor": 4,
+          "oldest_us": 2700000,
+          "newest_us": 2725000
+        }
+      ],
+      "full_reference_count": 3,
+      "withheld_count": 3,
+      "candidates": [
+        {
+          "p": [
+            4.375,
+            2.975,
+            1.373924763881702
+          ],
+          "pursuit_score": 45.36141652210484,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 31,
+          "evidence_ids": [
+            "917201:7:0",
+            "917201:7:1",
+            "917201:7:2",
+            "917201:7:3",
+            "917201:7:4"
+          ]
+        },
+        {
+          "p": [
+            3.6750000000000003,
+            5.424999999999999,
+            1.4195156494909542
+          ],
+          "pursuit_score": 28.78734665875643,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 31,
+          "evidence_ids": [
+            "917201:7:0",
+            "917201:7:1",
+            "917201:7:2",
+            "917201:7:3",
+            "917201:7:4"
+          ]
+        },
+        {
+          "p": [
+            6.124999999999998,
+            1.9249999999999998,
+            0.5138858524011425
+          ],
+          "pursuit_score": 10.013947427875598,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 31,
+          "evidence_ids": [
+            "917201:7:0",
+            "917201:7:1",
+            "917201:7:2",
+            "917201:7:3",
+            "917201:7:4"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 917239,
+      "regime": "crossing",
+      "seq": 0,
+      "simulation_time_us": 1000000,
+      "available_mask": 31,
+      "fresh_mask": 31,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "inferred_candidates",
+      "evidence": [
+        {
+          "id": "917239:0:0",
+          "sensor": 0,
+          "oldest_us": 950000,
+          "newest_us": 975000
+        },
+        {
+          "id": "917239:0:1",
+          "sensor": 1,
+          "oldest_us": 950000,
+          "newest_us": 975000
+        },
+        {
+          "id": "917239:0:2",
+          "sensor": 2,
+          "oldest_us": 950000,
+          "newest_us": 975000
+        },
+        {
+          "id": "917239:0:3",
+          "sensor": 3,
+          "oldest_us": 950000,
+          "newest_us": 975000
+        },
+        {
+          "id": "917239:0:4",
+          "sensor": 4,
+          "oldest_us": 950000,
+          "newest_us": 975000
+        }
+      ],
+      "full_reference_count": 2,
+      "withheld_count": 2,
+      "candidates": [
+        {
+          "p": [
+            2.975,
+            3.6750000000000003,
+            1.2025901061801145
+          ],
+          "pursuit_score": 40.579643360217815,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 31,
+          "evidence_ids": [
+            "917239:0:0",
+            "917239:0:1",
+            "917239:0:2",
+            "917239:0:3",
+            "917239:0:4"
+          ]
+        },
+        {
+          "p": [
+            5.424999999999999,
+            4.725,
+            1.4185980624440335
+          ],
+          "pursuit_score": 25.588922239601327,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 31,
+          "evidence_ids": [
+            "917239:0:0",
+            "917239:0:1",
+            "917239:0:2",
+            "917239:0:3",
+            "917239:0:4"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 917239,
+      "regime": "crossing",
+      "seq": 1,
+      "simulation_time_us": 1250000,
+      "available_mask": 31,
+      "fresh_mask": 30,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "inferred_candidates",
+      "evidence": [
+        {
+          "id": "917239:1:0",
+          "sensor": 0,
+          "oldest_us": 900000,
+          "newest_us": 925000
+        },
+        {
+          "id": "917239:1:1",
+          "sensor": 1,
+          "oldest_us": 1200000,
+          "newest_us": 1225000
+        },
+        {
+          "id": "917239:1:2",
+          "sensor": 2,
+          "oldest_us": 1200000,
+          "newest_us": 1225000
+        },
+        {
+          "id": "917239:1:3",
+          "sensor": 3,
+          "oldest_us": 1200000,
+          "newest_us": 1225000
+        },
+        {
+          "id": "917239:1:4",
+          "sensor": 4,
+          "oldest_us": 1200000,
+          "newest_us": 1225000
+        }
+      ],
+      "full_reference_count": 2,
+      "withheld_count": 0,
+      "candidates": [
+        {
+          "p": [
+            5.424999999999999,
+            4.375,
+            1.4090535174173406
+          ],
+          "pursuit_score": 39.04817378100341,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 30,
+          "evidence_ids": [
+            "917239:1:1",
+            "917239:1:2",
+            "917239:1:3",
+            "917239:1:4"
+          ]
+        },
+        {
+          "p": [
+            2.625,
+            3.6750000000000003,
+            1.3899911011352297
+          ],
+          "pursuit_score": 19.164191266762593,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 30,
+          "evidence_ids": [
+            "917239:1:1",
+            "917239:1:2",
+            "917239:1:3",
+            "917239:1:4"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 917239,
+      "regime": "crossing",
+      "seq": 2,
+      "simulation_time_us": 1500000,
+      "available_mask": 31,
+      "fresh_mask": 29,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "inferred_candidates",
+      "evidence": [
+        {
+          "id": "917239:2:0",
+          "sensor": 0,
+          "oldest_us": 1450000,
+          "newest_us": 1475000
+        },
+        {
+          "id": "917239:2:1",
+          "sensor": 1,
+          "oldest_us": 1150000,
+          "newest_us": 1175000
+        },
+        {
+          "id": "917239:2:2",
+          "sensor": 2,
+          "oldest_us": 1450000,
+          "newest_us": 1475000
+        },
+        {
+          "id": "917239:2:3",
+          "sensor": 3,
+          "oldest_us": 1450000,
+          "newest_us": 1475000
+        },
+        {
+          "id": "917239:2:4",
+          "sensor": 4,
+          "oldest_us": 1450000,
+          "newest_us": 1475000
+        }
+      ],
+      "full_reference_count": 2,
+      "withheld_count": 0,
+      "candidates": [
+        {
+          "p": [
+            3.6750000000000003,
+            3.6750000000000003,
+            0.685400429941566
+          ],
+          "pursuit_score": 45.89102645510978,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 29,
+          "evidence_ids": [
+            "917239:2:0",
+            "917239:2:2",
+            "917239:2:3",
+            "917239:2:4"
+          ]
+        },
+        {
+          "p": [
+            5.074999999999999,
+            4.375,
+            1.3925082141113816
+          ],
+          "pursuit_score": 20.404910877888334,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 29,
+          "evidence_ids": [
+            "917239:2:0",
+            "917239:2:2",
+            "917239:2:3",
+            "917239:2:4"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 917239,
+      "regime": "crossing",
+      "seq": 3,
+      "simulation_time_us": 1750000,
+      "available_mask": 31,
+      "fresh_mask": 25,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "inferred_candidates",
+      "evidence": [
+        {
+          "id": "917239:3:0",
+          "sensor": 0,
+          "oldest_us": 1700000,
+          "newest_us": 1725000
+        },
+        {
+          "id": "917239:3:1",
+          "sensor": 1,
+          "oldest_us": 1400000,
+          "newest_us": 1425000
+        },
+        {
+          "id": "917239:3:2",
+          "sensor": 2,
+          "oldest_us": 1400000,
+          "newest_us": 1425000
+        },
+        {
+          "id": "917239:3:3",
+          "sensor": 3,
+          "oldest_us": 1700000,
+          "newest_us": 1725000
+        },
+        {
+          "id": "917239:3:4",
+          "sensor": 4,
+          "oldest_us": 1700000,
+          "newest_us": 1725000
+        }
+      ],
+      "full_reference_count": 2,
+      "withheld_count": 0,
+      "candidates": [
+        {
+          "p": [
+            3.6750000000000003,
+            3.6750000000000003,
+            0.516065328733583
+          ],
+          "pursuit_score": 42.426825556783676,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 25,
+          "evidence_ids": [
+            "917239:3:0",
+            "917239:3:3",
+            "917239:3:4"
+          ]
+        },
+        {
+          "p": [
+            4.725,
+            4.725,
+            1.4297588129688745
+          ],
+          "pursuit_score": 19.139815255451804,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 25,
+          "evidence_ids": [
+            "917239:3:0",
+            "917239:3:3",
+            "917239:3:4"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 917239,
+      "regime": "crossing",
+      "seq": 4,
+      "simulation_time_us": 2000000,
+      "available_mask": 31,
+      "fresh_mask": 7,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "inferred_candidates",
+      "evidence": [
+        {
+          "id": "917239:4:0",
+          "sensor": 0,
+          "oldest_us": 1950000,
+          "newest_us": 1975000
+        },
+        {
+          "id": "917239:4:1",
+          "sensor": 1,
+          "oldest_us": 1950000,
+          "newest_us": 1975000
+        },
+        {
+          "id": "917239:4:2",
+          "sensor": 2,
+          "oldest_us": 1950000,
+          "newest_us": 1975000
+        },
+        {
+          "id": "917239:4:3",
+          "sensor": 3,
+          "oldest_us": 1650000,
+          "newest_us": 1675000
+        },
+        {
+          "id": "917239:4:4",
+          "sensor": 4,
+          "oldest_us": 1650000,
+          "newest_us": 1675000
+        }
+      ],
+      "full_reference_count": 2,
+      "withheld_count": 0,
+      "candidates": [
+        {
+          "p": [
+            3.6750000000000003,
+            3.6750000000000003,
+            1.395444112564334
+          ],
+          "pursuit_score": 21.78293983059045,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 7,
+          "evidence_ids": [
+            "917239:4:0",
+            "917239:4:1",
+            "917239:4:2"
+          ]
+        },
+        {
+          "p": [
+            5.074999999999999,
+            4.375,
+            1.3942018424815708
+          ],
+          "pursuit_score": 19.882248485845526,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 7,
+          "evidence_ids": [
+            "917239:4:0",
+            "917239:4:1",
+            "917239:4:2"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 917239,
+      "regime": "crossing",
+      "seq": 5,
+      "simulation_time_us": 2250000,
+      "available_mask": 31,
+      "fresh_mask": 3,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "unavailable_insufficient_fresh_nodes",
+      "evidence": [
+        {
+          "id": "917239:5:0",
+          "sensor": 0,
+          "oldest_us": 2200000,
+          "newest_us": 2225000
+        },
+        {
+          "id": "917239:5:1",
+          "sensor": 1,
+          "oldest_us": 2200000,
+          "newest_us": 2225000
+        },
+        {
+          "id": "917239:5:2",
+          "sensor": 2,
+          "oldest_us": 1900000,
+          "newest_us": 1925000
+        },
+        {
+          "id": "917239:5:3",
+          "sensor": 3,
+          "oldest_us": 1900000,
+          "newest_us": 1925000
+        },
+        {
+          "id": "917239:5:4",
+          "sensor": 4,
+          "oldest_us": 1900000,
+          "newest_us": 1925000
+        }
+      ],
+      "full_reference_count": 2,
+      "withheld_count": 0,
+      "candidates": []
+    },
+    {
+      "seed": 917239,
+      "regime": "crossing",
+      "seq": 6,
+      "simulation_time_us": 2500000,
+      "available_mask": 31,
+      "fresh_mask": 0,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "unavailable_insufficient_fresh_nodes",
+      "evidence": [
+        {
+          "id": "917239:6:0",
+          "sensor": 0,
+          "oldest_us": 2150000,
+          "newest_us": 2175000
+        },
+        {
+          "id": "917239:6:1",
+          "sensor": 1,
+          "oldest_us": 2150000,
+          "newest_us": 2175000
+        },
+        {
+          "id": "917239:6:2",
+          "sensor": 2,
+          "oldest_us": 2150000,
+          "newest_us": 2175000
+        },
+        {
+          "id": "917239:6:3",
+          "sensor": 3,
+          "oldest_us": 2150000,
+          "newest_us": 2175000
+        },
+        {
+          "id": "917239:6:4",
+          "sensor": 4,
+          "oldest_us": 2150000,
+          "newest_us": 2175000
+        }
+      ],
+      "full_reference_count": 2,
+      "withheld_count": 0,
+      "candidates": []
+    },
+    {
+      "seed": 917239,
+      "regime": "crossing",
+      "seq": 7,
+      "simulation_time_us": 2750000,
+      "available_mask": 31,
+      "fresh_mask": 31,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "inferred_candidates",
+      "evidence": [
+        {
+          "id": "917239:7:0",
+          "sensor": 0,
+          "oldest_us": 2700000,
+          "newest_us": 2725000
+        },
+        {
+          "id": "917239:7:1",
+          "sensor": 1,
+          "oldest_us": 2700000,
+          "newest_us": 2725000
+        },
+        {
+          "id": "917239:7:2",
+          "sensor": 2,
+          "oldest_us": 2700000,
+          "newest_us": 2725000
+        },
+        {
+          "id": "917239:7:3",
+          "sensor": 3,
+          "oldest_us": 2700000,
+          "newest_us": 2725000
+        },
+        {
+          "id": "917239:7:4",
+          "sensor": 4,
+          "oldest_us": 2700000,
+          "newest_us": 2725000
+        }
+      ],
+      "full_reference_count": 2,
+      "withheld_count": 2,
+      "candidates": [
+        {
+          "p": [
+            4.025,
+            3.6750000000000003,
+            1.3651203556933054
+          ],
+          "pursuit_score": 40.607736342301806,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 31,
+          "evidence_ids": [
+            "917239:7:0",
+            "917239:7:1",
+            "917239:7:2",
+            "917239:7:3",
+            "917239:7:4"
+          ]
+        },
+        {
+          "p": [
+            4.375,
+            5.074999999999999,
+            1.431194754112738
+          ],
+          "pursuit_score": 20.872040491063263,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 31,
+          "evidence_ids": [
+            "917239:7:0",
+            "917239:7:1",
+            "917239:7:2",
+            "917239:7:3",
+            "917239:7:4"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 917283,
+      "regime": "stationary",
+      "seq": 0,
+      "simulation_time_us": 1000000,
+      "available_mask": 31,
+      "fresh_mask": 31,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "inferred_candidates",
+      "evidence": [
+        {
+          "id": "917283:0:0",
+          "sensor": 0,
+          "oldest_us": 950000,
+          "newest_us": 975000
+        },
+        {
+          "id": "917283:0:1",
+          "sensor": 1,
+          "oldest_us": 950000,
+          "newest_us": 975000
+        },
+        {
+          "id": "917283:0:2",
+          "sensor": 2,
+          "oldest_us": 950000,
+          "newest_us": 975000
+        },
+        {
+          "id": "917283:0:3",
+          "sensor": 3,
+          "oldest_us": 950000,
+          "newest_us": 975000
+        },
+        {
+          "id": "917283:0:4",
+          "sensor": 4,
+          "oldest_us": 950000,
+          "newest_us": 975000
+        }
+      ],
+      "full_reference_count": 2,
+      "withheld_count": 2,
+      "candidates": [
+        {
+          "p": [
+            3.325,
+            3.6750000000000003,
+            1.3939288735105622
+          ],
+          "pursuit_score": 43.80074531811368,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 31,
+          "evidence_ids": [
+            "917283:0:0",
+            "917283:0:1",
+            "917283:0:2",
+            "917283:0:3",
+            "917283:0:4"
+          ]
+        },
+        {
+          "p": [
+            5.424999999999999,
+            5.774999999999999,
+            1.4139268428810794
+          ],
+          "pursuit_score": 25.92421138625226,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 31,
+          "evidence_ids": [
+            "917283:0:0",
+            "917283:0:1",
+            "917283:0:2",
+            "917283:0:3",
+            "917283:0:4"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 917283,
+      "regime": "stationary",
+      "seq": 1,
+      "simulation_time_us": 1250000,
+      "available_mask": 31,
+      "fresh_mask": 30,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "inferred_candidates",
+      "evidence": [
+        {
+          "id": "917283:1:0",
+          "sensor": 0,
+          "oldest_us": 900000,
+          "newest_us": 925000
+        },
+        {
+          "id": "917283:1:1",
+          "sensor": 1,
+          "oldest_us": 1200000,
+          "newest_us": 1225000
+        },
+        {
+          "id": "917283:1:2",
+          "sensor": 2,
+          "oldest_us": 1200000,
+          "newest_us": 1225000
+        },
+        {
+          "id": "917283:1:3",
+          "sensor": 3,
+          "oldest_us": 1200000,
+          "newest_us": 1225000
+        },
+        {
+          "id": "917283:1:4",
+          "sensor": 4,
+          "oldest_us": 1200000,
+          "newest_us": 1225000
+        }
+      ],
+      "full_reference_count": 2,
+      "withheld_count": 0,
+      "candidates": [
+        {
+          "p": [
+            3.325,
+            3.6750000000000003,
+            1.3862645417020185
+          ],
+          "pursuit_score": 35.99925777129806,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 30,
+          "evidence_ids": [
+            "917283:1:1",
+            "917283:1:2",
+            "917283:1:3",
+            "917283:1:4"
+          ]
+        },
+        {
+          "p": [
+            5.424999999999999,
+            5.424999999999999,
+            1.3921096596421105
+          ],
+          "pursuit_score": 22.991322480417583,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 30,
+          "evidence_ids": [
+            "917283:1:1",
+            "917283:1:2",
+            "917283:1:3",
+            "917283:1:4"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 917283,
+      "regime": "stationary",
+      "seq": 2,
+      "simulation_time_us": 1500000,
+      "available_mask": 31,
+      "fresh_mask": 29,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "inferred_candidates",
+      "evidence": [
+        {
+          "id": "917283:2:0",
+          "sensor": 0,
+          "oldest_us": 1450000,
+          "newest_us": 1475000
+        },
+        {
+          "id": "917283:2:1",
+          "sensor": 1,
+          "oldest_us": 1150000,
+          "newest_us": 1175000
+        },
+        {
+          "id": "917283:2:2",
+          "sensor": 2,
+          "oldest_us": 1450000,
+          "newest_us": 1475000
+        },
+        {
+          "id": "917283:2:3",
+          "sensor": 3,
+          "oldest_us": 1450000,
+          "newest_us": 1475000
+        },
+        {
+          "id": "917283:2:4",
+          "sensor": 4,
+          "oldest_us": 1450000,
+          "newest_us": 1475000
+        }
+      ],
+      "full_reference_count": 2,
+      "withheld_count": 0,
+      "candidates": [
+        {
+          "p": [
+            3.325,
+            3.6750000000000003,
+            1.3862391058715926
+          ],
+          "pursuit_score": 37.78051639904838,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 29,
+          "evidence_ids": [
+            "917283:2:0",
+            "917283:2:2",
+            "917283:2:3",
+            "917283:2:4"
+          ]
+        },
+        {
+          "p": [
+            5.424999999999999,
+            5.774999999999999,
+            1.4131378318030832
+          ],
+          "pursuit_score": 25.400451301646683,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 29,
+          "evidence_ids": [
+            "917283:2:0",
+            "917283:2:2",
+            "917283:2:3",
+            "917283:2:4"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 917283,
+      "regime": "stationary",
+      "seq": 3,
+      "simulation_time_us": 1750000,
+      "available_mask": 31,
+      "fresh_mask": 25,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "inferred_candidates",
+      "evidence": [
+        {
+          "id": "917283:3:0",
+          "sensor": 0,
+          "oldest_us": 1700000,
+          "newest_us": 1725000
+        },
+        {
+          "id": "917283:3:1",
+          "sensor": 1,
+          "oldest_us": 1400000,
+          "newest_us": 1425000
+        },
+        {
+          "id": "917283:3:2",
+          "sensor": 2,
+          "oldest_us": 1400000,
+          "newest_us": 1425000
+        },
+        {
+          "id": "917283:3:3",
+          "sensor": 3,
+          "oldest_us": 1700000,
+          "newest_us": 1725000
+        },
+        {
+          "id": "917283:3:4",
+          "sensor": 4,
+          "oldest_us": 1700000,
+          "newest_us": 1725000
+        }
+      ],
+      "full_reference_count": 2,
+      "withheld_count": 0,
+      "candidates": [
+        {
+          "p": [
+            3.325,
+            3.6750000000000003,
+            1.3747940974333435
+          ],
+          "pursuit_score": 37.06170687747492,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 25,
+          "evidence_ids": [
+            "917283:3:0",
+            "917283:3:3",
+            "917283:3:4"
+          ]
+        },
+        {
+          "p": [
+            5.424999999999999,
+            5.424999999999999,
+            1.024346560074245
+          ],
+          "pursuit_score": 19.527230999880985,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 25,
+          "evidence_ids": [
+            "917283:3:0",
+            "917283:3:3",
+            "917283:3:4"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 917283,
+      "regime": "stationary",
+      "seq": 4,
+      "simulation_time_us": 2000000,
+      "available_mask": 31,
+      "fresh_mask": 7,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "inferred_candidates",
+      "evidence": [
+        {
+          "id": "917283:4:0",
+          "sensor": 0,
+          "oldest_us": 1950000,
+          "newest_us": 1975000
+        },
+        {
+          "id": "917283:4:1",
+          "sensor": 1,
+          "oldest_us": 1950000,
+          "newest_us": 1975000
+        },
+        {
+          "id": "917283:4:2",
+          "sensor": 2,
+          "oldest_us": 1950000,
+          "newest_us": 1975000
+        },
+        {
+          "id": "917283:4:3",
+          "sensor": 3,
+          "oldest_us": 1650000,
+          "newest_us": 1675000
+        },
+        {
+          "id": "917283:4:4",
+          "sensor": 4,
+          "oldest_us": 1650000,
+          "newest_us": 1675000
+        }
+      ],
+      "full_reference_count": 2,
+      "withheld_count": 0,
+      "candidates": [
+        {
+          "p": [
+            3.6750000000000003,
+            2.975,
+            1.4099460300304705
+          ],
+          "pursuit_score": 30.922155624630257,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 7,
+          "evidence_ids": [
+            "917283:4:0",
+            "917283:4:1",
+            "917283:4:2"
+          ]
+        },
+        {
+          "p": [
+            5.074999999999999,
+            6.124999999999998,
+            1.3996950418188014
+          ],
+          "pursuit_score": 18.505085685462028,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 7,
+          "evidence_ids": [
+            "917283:4:0",
+            "917283:4:1",
+            "917283:4:2"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 917283,
+      "regime": "stationary",
+      "seq": 5,
+      "simulation_time_us": 2250000,
+      "available_mask": 31,
+      "fresh_mask": 3,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "unavailable_insufficient_fresh_nodes",
+      "evidence": [
+        {
+          "id": "917283:5:0",
+          "sensor": 0,
+          "oldest_us": 2200000,
+          "newest_us": 2225000
+        },
+        {
+          "id": "917283:5:1",
+          "sensor": 1,
+          "oldest_us": 2200000,
+          "newest_us": 2225000
+        },
+        {
+          "id": "917283:5:2",
+          "sensor": 2,
+          "oldest_us": 1900000,
+          "newest_us": 1925000
+        },
+        {
+          "id": "917283:5:3",
+          "sensor": 3,
+          "oldest_us": 1900000,
+          "newest_us": 1925000
+        },
+        {
+          "id": "917283:5:4",
+          "sensor": 4,
+          "oldest_us": 1900000,
+          "newest_us": 1925000
+        }
+      ],
+      "full_reference_count": 2,
+      "withheld_count": 0,
+      "candidates": []
+    },
+    {
+      "seed": 917283,
+      "regime": "stationary",
+      "seq": 6,
+      "simulation_time_us": 2500000,
+      "available_mask": 31,
+      "fresh_mask": 0,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "unavailable_insufficient_fresh_nodes",
+      "evidence": [
+        {
+          "id": "917283:6:0",
+          "sensor": 0,
+          "oldest_us": 2150000,
+          "newest_us": 2175000
+        },
+        {
+          "id": "917283:6:1",
+          "sensor": 1,
+          "oldest_us": 2150000,
+          "newest_us": 2175000
+        },
+        {
+          "id": "917283:6:2",
+          "sensor": 2,
+          "oldest_us": 2150000,
+          "newest_us": 2175000
+        },
+        {
+          "id": "917283:6:3",
+          "sensor": 3,
+          "oldest_us": 2150000,
+          "newest_us": 2175000
+        },
+        {
+          "id": "917283:6:4",
+          "sensor": 4,
+          "oldest_us": 2150000,
+          "newest_us": 2175000
+        }
+      ],
+      "full_reference_count": 2,
+      "withheld_count": 0,
+      "candidates": []
+    },
+    {
+      "seed": 917283,
+      "regime": "stationary",
+      "seq": 7,
+      "simulation_time_us": 2750000,
+      "available_mask": 31,
+      "fresh_mask": 31,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "inferred_candidates",
+      "evidence": [
+        {
+          "id": "917283:7:0",
+          "sensor": 0,
+          "oldest_us": 2700000,
+          "newest_us": 2725000
+        },
+        {
+          "id": "917283:7:1",
+          "sensor": 1,
+          "oldest_us": 2700000,
+          "newest_us": 2725000
+        },
+        {
+          "id": "917283:7:2",
+          "sensor": 2,
+          "oldest_us": 2700000,
+          "newest_us": 2725000
+        },
+        {
+          "id": "917283:7:3",
+          "sensor": 3,
+          "oldest_us": 2700000,
+          "newest_us": 2725000
+        },
+        {
+          "id": "917283:7:4",
+          "sensor": 4,
+          "oldest_us": 2700000,
+          "newest_us": 2725000
+        }
+      ],
+      "full_reference_count": 2,
+      "withheld_count": 2,
+      "candidates": [
+        {
+          "p": [
+            3.325,
+            3.6750000000000003,
+            1.3921708258699537
+          ],
+          "pursuit_score": 42.1359949305027,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 31,
+          "evidence_ids": [
+            "917283:7:0",
+            "917283:7:1",
+            "917283:7:2",
+            "917283:7:3",
+            "917283:7:4"
+          ]
+        },
+        {
+          "p": [
+            5.424999999999999,
+            5.774999999999999,
+            1.4141288786126078
+          ],
+          "pursuit_score": 25.47825161463538,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 31,
+          "evidence_ids": [
+            "917283:7:0",
+            "917283:7:1",
+            "917283:7:2",
+            "917283:7:3",
+            "917283:7:4"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 917327,
+      "regime": "changed_empty",
+      "seq": 0,
+      "simulation_time_us": 1000000,
+      "available_mask": 31,
+      "fresh_mask": 31,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "valid_reconstruction_no_candidates",
+      "evidence": [
+        {
+          "id": "917327:0:0",
+          "sensor": 0,
+          "oldest_us": 950000,
+          "newest_us": 975000
+        },
+        {
+          "id": "917327:0:1",
+          "sensor": 1,
+          "oldest_us": 950000,
+          "newest_us": 975000
+        },
+        {
+          "id": "917327:0:2",
+          "sensor": 2,
+          "oldest_us": 950000,
+          "newest_us": 975000
+        },
+        {
+          "id": "917327:0:3",
+          "sensor": 3,
+          "oldest_us": 950000,
+          "newest_us": 975000
+        },
+        {
+          "id": "917327:0:4",
+          "sensor": 4,
+          "oldest_us": 950000,
+          "newest_us": 975000
+        }
+      ],
+      "full_reference_count": 0,
+      "withheld_count": 0,
+      "candidates": []
+    },
+    {
+      "seed": 917327,
+      "regime": "changed_empty",
+      "seq": 1,
+      "simulation_time_us": 1250000,
+      "available_mask": 31,
+      "fresh_mask": 30,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "valid_reconstruction_no_candidates",
+      "evidence": [
+        {
+          "id": "917327:1:0",
+          "sensor": 0,
+          "oldest_us": 900000,
+          "newest_us": 925000
+        },
+        {
+          "id": "917327:1:1",
+          "sensor": 1,
+          "oldest_us": 1200000,
+          "newest_us": 1225000
+        },
+        {
+          "id": "917327:1:2",
+          "sensor": 2,
+          "oldest_us": 1200000,
+          "newest_us": 1225000
+        },
+        {
+          "id": "917327:1:3",
+          "sensor": 3,
+          "oldest_us": 1200000,
+          "newest_us": 1225000
+        },
+        {
+          "id": "917327:1:4",
+          "sensor": 4,
+          "oldest_us": 1200000,
+          "newest_us": 1225000
+        }
+      ],
+      "full_reference_count": 0,
+      "withheld_count": 0,
+      "candidates": []
+    },
+    {
+      "seed": 917327,
+      "regime": "changed_empty",
+      "seq": 2,
+      "simulation_time_us": 1500000,
+      "available_mask": 31,
+      "fresh_mask": 29,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "valid_reconstruction_no_candidates",
+      "evidence": [
+        {
+          "id": "917327:2:0",
+          "sensor": 0,
+          "oldest_us": 1450000,
+          "newest_us": 1475000
+        },
+        {
+          "id": "917327:2:1",
+          "sensor": 1,
+          "oldest_us": 1150000,
+          "newest_us": 1175000
+        },
+        {
+          "id": "917327:2:2",
+          "sensor": 2,
+          "oldest_us": 1450000,
+          "newest_us": 1475000
+        },
+        {
+          "id": "917327:2:3",
+          "sensor": 3,
+          "oldest_us": 1450000,
+          "newest_us": 1475000
+        },
+        {
+          "id": "917327:2:4",
+          "sensor": 4,
+          "oldest_us": 1450000,
+          "newest_us": 1475000
+        }
+      ],
+      "full_reference_count": 1,
+      "withheld_count": 0,
+      "candidates": []
+    },
+    {
+      "seed": 917327,
+      "regime": "changed_empty",
+      "seq": 3,
+      "simulation_time_us": 1750000,
+      "available_mask": 31,
+      "fresh_mask": 25,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "valid_reconstruction_no_candidates",
+      "evidence": [
+        {
+          "id": "917327:3:0",
+          "sensor": 0,
+          "oldest_us": 1700000,
+          "newest_us": 1725000
+        },
+        {
+          "id": "917327:3:1",
+          "sensor": 1,
+          "oldest_us": 1400000,
+          "newest_us": 1425000
+        },
+        {
+          "id": "917327:3:2",
+          "sensor": 2,
+          "oldest_us": 1400000,
+          "newest_us": 1425000
+        },
+        {
+          "id": "917327:3:3",
+          "sensor": 3,
+          "oldest_us": 1700000,
+          "newest_us": 1725000
+        },
+        {
+          "id": "917327:3:4",
+          "sensor": 4,
+          "oldest_us": 1700000,
+          "newest_us": 1725000
+        }
+      ],
+      "full_reference_count": 0,
+      "withheld_count": 0,
+      "candidates": []
+    },
+    {
+      "seed": 917327,
+      "regime": "changed_empty",
+      "seq": 4,
+      "simulation_time_us": 2000000,
+      "available_mask": 31,
+      "fresh_mask": 7,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "inferred_candidates",
+      "evidence": [
+        {
+          "id": "917327:4:0",
+          "sensor": 0,
+          "oldest_us": 1950000,
+          "newest_us": 1975000
+        },
+        {
+          "id": "917327:4:1",
+          "sensor": 1,
+          "oldest_us": 1950000,
+          "newest_us": 1975000
+        },
+        {
+          "id": "917327:4:2",
+          "sensor": 2,
+          "oldest_us": 1950000,
+          "newest_us": 1975000
+        },
+        {
+          "id": "917327:4:3",
+          "sensor": 3,
+          "oldest_us": 1650000,
+          "newest_us": 1675000
+        },
+        {
+          "id": "917327:4:4",
+          "sensor": 4,
+          "oldest_us": 1650000,
+          "newest_us": 1675000
+        }
+      ],
+      "full_reference_count": 1,
+      "withheld_count": 0,
+      "candidates": [
+        {
+          "p": [
+            8.224999999999996,
+            1.9249999999999998,
+            2.625
+          ],
+          "pursuit_score": 36.85435511081405,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 7,
+          "evidence_ids": [
+            "917327:4:0",
+            "917327:4:1",
+            "917327:4:2"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 917327,
+      "regime": "changed_empty",
+      "seq": 5,
+      "simulation_time_us": 2250000,
+      "available_mask": 31,
+      "fresh_mask": 3,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "unavailable_insufficient_fresh_nodes",
+      "evidence": [
+        {
+          "id": "917327:5:0",
+          "sensor": 0,
+          "oldest_us": 2200000,
+          "newest_us": 2225000
+        },
+        {
+          "id": "917327:5:1",
+          "sensor": 1,
+          "oldest_us": 2200000,
+          "newest_us": 2225000
+        },
+        {
+          "id": "917327:5:2",
+          "sensor": 2,
+          "oldest_us": 1900000,
+          "newest_us": 1925000
+        },
+        {
+          "id": "917327:5:3",
+          "sensor": 3,
+          "oldest_us": 1900000,
+          "newest_us": 1925000
+        },
+        {
+          "id": "917327:5:4",
+          "sensor": 4,
+          "oldest_us": 1900000,
+          "newest_us": 1925000
+        }
+      ],
+      "full_reference_count": 0,
+      "withheld_count": 0,
+      "candidates": []
+    },
+    {
+      "seed": 917327,
+      "regime": "changed_empty",
+      "seq": 6,
+      "simulation_time_us": 2500000,
+      "available_mask": 31,
+      "fresh_mask": 0,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "unavailable_insufficient_fresh_nodes",
+      "evidence": [
+        {
+          "id": "917327:6:0",
+          "sensor": 0,
+          "oldest_us": 2150000,
+          "newest_us": 2175000
+        },
+        {
+          "id": "917327:6:1",
+          "sensor": 1,
+          "oldest_us": 2150000,
+          "newest_us": 2175000
+        },
+        {
+          "id": "917327:6:2",
+          "sensor": 2,
+          "oldest_us": 2150000,
+          "newest_us": 2175000
+        },
+        {
+          "id": "917327:6:3",
+          "sensor": 3,
+          "oldest_us": 2150000,
+          "newest_us": 2175000
+        },
+        {
+          "id": "917327:6:4",
+          "sensor": 4,
+          "oldest_us": 2150000,
+          "newest_us": 2175000
+        }
+      ],
+      "full_reference_count": 1,
+      "withheld_count": 0,
+      "candidates": []
+    },
+    {
+      "seed": 917327,
+      "regime": "changed_empty",
+      "seq": 7,
+      "simulation_time_us": 2750000,
+      "available_mask": 31,
+      "fresh_mask": 31,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "inferred_candidates",
+      "evidence": [
+        {
+          "id": "917327:7:0",
+          "sensor": 0,
+          "oldest_us": 2700000,
+          "newest_us": 2725000
+        },
+        {
+          "id": "917327:7:1",
+          "sensor": 1,
+          "oldest_us": 2700000,
+          "newest_us": 2725000
+        },
+        {
+          "id": "917327:7:2",
+          "sensor": 2,
+          "oldest_us": 2700000,
+          "newest_us": 2725000
+        },
+        {
+          "id": "917327:7:3",
+          "sensor": 3,
+          "oldest_us": 2700000,
+          "newest_us": 2725000
+        },
+        {
+          "id": "917327:7:4",
+          "sensor": 4,
+          "oldest_us": 2700000,
+          "newest_us": 2725000
+        }
+      ],
+      "full_reference_count": 1,
+      "withheld_count": 1,
+      "candidates": [
+        {
+          "p": [
+            7.8749999999999964,
+            1.2249999999999999,
+            2.625
+          ],
+          "pursuit_score": 22.36067775035494,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 31,
+          "evidence_ids": [
+            "917327:7:0",
+            "917327:7:1",
+            "917327:7:2",
+            "917327:7:3",
+            "917327:7:4"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 917369,
+      "regime": "moving",
+      "seq": 0,
+      "simulation_time_us": 1000000,
+      "available_mask": 31,
+      "fresh_mask": 31,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "inferred_candidates",
+      "evidence": [
+        {
+          "id": "917369:0:0",
+          "sensor": 0,
+          "oldest_us": 950000,
+          "newest_us": 975000
+        },
+        {
+          "id": "917369:0:1",
+          "sensor": 1,
+          "oldest_us": 950000,
+          "newest_us": 975000
+        },
+        {
+          "id": "917369:0:2",
+          "sensor": 2,
+          "oldest_us": 950000,
+          "newest_us": 975000
+        },
+        {
+          "id": "917369:0:3",
+          "sensor": 3,
+          "oldest_us": 950000,
+          "newest_us": 975000
+        },
+        {
+          "id": "917369:0:4",
+          "sensor": 4,
+          "oldest_us": 950000,
+          "newest_us": 975000
+        }
+      ],
+      "full_reference_count": 2,
+      "withheld_count": 2,
+      "candidates": [
+        {
+          "p": [
+            3.325,
+            3.325,
+            1.3654878992564927
+          ],
+          "pursuit_score": 30.185482199163243,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 31,
+          "evidence_ids": [
+            "917369:0:0",
+            "917369:0:1",
+            "917369:0:2",
+            "917369:0:3",
+            "917369:0:4"
+          ]
+        },
+        {
+          "p": [
+            5.774999999999999,
+            5.774999999999999,
+            1.4083250246768806
+          ],
+          "pursuit_score": 24.6482348922988,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 31,
+          "evidence_ids": [
+            "917369:0:0",
+            "917369:0:1",
+            "917369:0:2",
+            "917369:0:3",
+            "917369:0:4"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 917369,
+      "regime": "moving",
+      "seq": 1,
+      "simulation_time_us": 1250000,
+      "available_mask": 31,
+      "fresh_mask": 30,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "inferred_candidates",
+      "evidence": [
+        {
+          "id": "917369:1:0",
+          "sensor": 0,
+          "oldest_us": 900000,
+          "newest_us": 925000
+        },
+        {
+          "id": "917369:1:1",
+          "sensor": 1,
+          "oldest_us": 1200000,
+          "newest_us": 1225000
+        },
+        {
+          "id": "917369:1:2",
+          "sensor": 2,
+          "oldest_us": 1200000,
+          "newest_us": 1225000
+        },
+        {
+          "id": "917369:1:3",
+          "sensor": 3,
+          "oldest_us": 1200000,
+          "newest_us": 1225000
+        },
+        {
+          "id": "917369:1:4",
+          "sensor": 4,
+          "oldest_us": 1200000,
+          "newest_us": 1225000
+        }
+      ],
+      "full_reference_count": 2,
+      "withheld_count": 0,
+      "candidates": [
+        {
+          "p": [
+            2.975,
+            3.6750000000000003,
+            1.3887359951862068
+          ],
+          "pursuit_score": 24.97126428053911,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 30,
+          "evidence_ids": [
+            "917369:1:1",
+            "917369:1:2",
+            "917369:1:3",
+            "917369:1:4"
+          ]
+        },
+        {
+          "p": [
+            5.424999999999999,
+            5.774999999999999,
+            1.39645619623617
+          ],
+          "pursuit_score": 22.62991520841595,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 30,
+          "evidence_ids": [
+            "917369:1:1",
+            "917369:1:2",
+            "917369:1:3",
+            "917369:1:4"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 917369,
+      "regime": "moving",
+      "seq": 2,
+      "simulation_time_us": 1500000,
+      "available_mask": 31,
+      "fresh_mask": 29,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "inferred_candidates",
+      "evidence": [
+        {
+          "id": "917369:2:0",
+          "sensor": 0,
+          "oldest_us": 1450000,
+          "newest_us": 1475000
+        },
+        {
+          "id": "917369:2:1",
+          "sensor": 1,
+          "oldest_us": 1150000,
+          "newest_us": 1175000
+        },
+        {
+          "id": "917369:2:2",
+          "sensor": 2,
+          "oldest_us": 1450000,
+          "newest_us": 1475000
+        },
+        {
+          "id": "917369:2:3",
+          "sensor": 3,
+          "oldest_us": 1450000,
+          "newest_us": 1475000
+        },
+        {
+          "id": "917369:2:4",
+          "sensor": 4,
+          "oldest_us": 1450000,
+          "newest_us": 1475000
+        }
+      ],
+      "full_reference_count": 2,
+      "withheld_count": 0,
+      "candidates": [
+        {
+          "p": [
+            3.6750000000000003,
+            3.6750000000000003,
+            1.3721313599339369
+          ],
+          "pursuit_score": 30.55600741042773,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 29,
+          "evidence_ids": [
+            "917369:2:0",
+            "917369:2:2",
+            "917369:2:3",
+            "917369:2:4"
+          ]
+        },
+        {
+          "p": [
+            5.424999999999999,
+            5.774999999999999,
+            1.4032986043678977
+          ],
+          "pursuit_score": 22.925514791935594,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 29,
+          "evidence_ids": [
+            "917369:2:0",
+            "917369:2:2",
+            "917369:2:3",
+            "917369:2:4"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 917369,
+      "regime": "moving",
+      "seq": 3,
+      "simulation_time_us": 1750000,
+      "available_mask": 31,
+      "fresh_mask": 25,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "inferred_candidates",
+      "evidence": [
+        {
+          "id": "917369:3:0",
+          "sensor": 0,
+          "oldest_us": 1700000,
+          "newest_us": 1725000
+        },
+        {
+          "id": "917369:3:1",
+          "sensor": 1,
+          "oldest_us": 1400000,
+          "newest_us": 1425000
+        },
+        {
+          "id": "917369:3:2",
+          "sensor": 2,
+          "oldest_us": 1400000,
+          "newest_us": 1425000
+        },
+        {
+          "id": "917369:3:3",
+          "sensor": 3,
+          "oldest_us": 1700000,
+          "newest_us": 1725000
+        },
+        {
+          "id": "917369:3:4",
+          "sensor": 4,
+          "oldest_us": 1700000,
+          "newest_us": 1725000
+        }
+      ],
+      "full_reference_count": 2,
+      "withheld_count": 0,
+      "candidates": [
+        {
+          "p": [
+            4.025,
+            3.325,
+            1.0290168908836168
+          ],
+          "pursuit_score": 33.38082863633793,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 25,
+          "evidence_ids": [
+            "917369:3:0",
+            "917369:3:3",
+            "917369:3:4"
+          ]
+        },
+        {
+          "p": [
+            5.074999999999999,
+            5.774999999999999,
+            1.4041559427361494
+          ],
+          "pursuit_score": 18.32947835822416,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 25,
+          "evidence_ids": [
+            "917369:3:0",
+            "917369:3:3",
+            "917369:3:4"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 917369,
+      "regime": "moving",
+      "seq": 4,
+      "simulation_time_us": 2000000,
+      "available_mask": 31,
+      "fresh_mask": 7,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "inferred_candidates",
+      "evidence": [
+        {
+          "id": "917369:4:0",
+          "sensor": 0,
+          "oldest_us": 1950000,
+          "newest_us": 1975000
+        },
+        {
+          "id": "917369:4:1",
+          "sensor": 1,
+          "oldest_us": 1950000,
+          "newest_us": 1975000
+        },
+        {
+          "id": "917369:4:2",
+          "sensor": 2,
+          "oldest_us": 1950000,
+          "newest_us": 1975000
+        },
+        {
+          "id": "917369:4:3",
+          "sensor": 3,
+          "oldest_us": 1650000,
+          "newest_us": 1675000
+        },
+        {
+          "id": "917369:4:4",
+          "sensor": 4,
+          "oldest_us": 1650000,
+          "newest_us": 1675000
+        }
+      ],
+      "full_reference_count": 2,
+      "withheld_count": 0,
+      "candidates": [
+        {
+          "p": [
+            4.025,
+            3.325,
+            1.4128224579744038
+          ],
+          "pursuit_score": 17.399556599054808,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 7,
+          "evidence_ids": [
+            "917369:4:0",
+            "917369:4:1",
+            "917369:4:2"
+          ]
+        },
+        {
+          "p": [
+            5.074999999999999,
+            5.424999999999999,
+            1.3974419558807638
+          ],
+          "pursuit_score": 13.691176949561777,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 7,
+          "evidence_ids": [
+            "917369:4:0",
+            "917369:4:1",
+            "917369:4:2"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 917369,
+      "regime": "moving",
+      "seq": 5,
+      "simulation_time_us": 2250000,
+      "available_mask": 31,
+      "fresh_mask": 3,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "unavailable_insufficient_fresh_nodes",
+      "evidence": [
+        {
+          "id": "917369:5:0",
+          "sensor": 0,
+          "oldest_us": 2200000,
+          "newest_us": 2225000
+        },
+        {
+          "id": "917369:5:1",
+          "sensor": 1,
+          "oldest_us": 2200000,
+          "newest_us": 2225000
+        },
+        {
+          "id": "917369:5:2",
+          "sensor": 2,
+          "oldest_us": 1900000,
+          "newest_us": 1925000
+        },
+        {
+          "id": "917369:5:3",
+          "sensor": 3,
+          "oldest_us": 1900000,
+          "newest_us": 1925000
+        },
+        {
+          "id": "917369:5:4",
+          "sensor": 4,
+          "oldest_us": 1900000,
+          "newest_us": 1925000
+        }
+      ],
+      "full_reference_count": 2,
+      "withheld_count": 0,
+      "candidates": []
+    },
+    {
+      "seed": 917369,
+      "regime": "moving",
+      "seq": 6,
+      "simulation_time_us": 2500000,
+      "available_mask": 31,
+      "fresh_mask": 0,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "unavailable_insufficient_fresh_nodes",
+      "evidence": [
+        {
+          "id": "917369:6:0",
+          "sensor": 0,
+          "oldest_us": 2150000,
+          "newest_us": 2175000
+        },
+        {
+          "id": "917369:6:1",
+          "sensor": 1,
+          "oldest_us": 2150000,
+          "newest_us": 2175000
+        },
+        {
+          "id": "917369:6:2",
+          "sensor": 2,
+          "oldest_us": 2150000,
+          "newest_us": 2175000
+        },
+        {
+          "id": "917369:6:3",
+          "sensor": 3,
+          "oldest_us": 2150000,
+          "newest_us": 2175000
+        },
+        {
+          "id": "917369:6:4",
+          "sensor": 4,
+          "oldest_us": 2150000,
+          "newest_us": 2175000
+        }
+      ],
+      "full_reference_count": 2,
+      "withheld_count": 0,
+      "candidates": []
+    },
+    {
+      "seed": 917369,
+      "regime": "moving",
+      "seq": 7,
+      "simulation_time_us": 2750000,
+      "available_mask": 31,
+      "fresh_mask": 31,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "inferred_candidates",
+      "evidence": [
+        {
+          "id": "917369:7:0",
+          "sensor": 0,
+          "oldest_us": 2700000,
+          "newest_us": 2725000
+        },
+        {
+          "id": "917369:7:1",
+          "sensor": 1,
+          "oldest_us": 2700000,
+          "newest_us": 2725000
+        },
+        {
+          "id": "917369:7:2",
+          "sensor": 2,
+          "oldest_us": 2700000,
+          "newest_us": 2725000
+        },
+        {
+          "id": "917369:7:3",
+          "sensor": 3,
+          "oldest_us": 2700000,
+          "newest_us": 2725000
+        },
+        {
+          "id": "917369:7:4",
+          "sensor": 4,
+          "oldest_us": 2700000,
+          "newest_us": 2725000
+        }
+      ],
+      "full_reference_count": 2,
+      "withheld_count": 2,
+      "candidates": [
+        {
+          "p": [
+            4.375,
+            3.6750000000000003,
+            1.3986880031027629
+          ],
+          "pursuit_score": 36.66616320726882,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 31,
+          "evidence_ids": [
+            "917369:7:0",
+            "917369:7:1",
+            "917369:7:2",
+            "917369:7:3",
+            "917369:7:4"
+          ]
+        },
+        {
+          "p": [
+            4.375,
+            5.774999999999999,
+            1.4007273091764525
+          ],
+          "pursuit_score": 24.56085956655447,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 31,
+          "evidence_ids": [
+            "917369:7:0",
+            "917369:7:1",
+            "917369:7:2",
+            "917369:7:3",
+            "917369:7:4"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 917413,
+      "regime": "crossing",
+      "seq": 0,
+      "simulation_time_us": 1000000,
+      "available_mask": 31,
+      "fresh_mask": 31,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "inferred_candidates",
+      "evidence": [
+        {
+          "id": "917413:0:0",
+          "sensor": 0,
+          "oldest_us": 950000,
+          "newest_us": 975000
+        },
+        {
+          "id": "917413:0:1",
+          "sensor": 1,
+          "oldest_us": 950000,
+          "newest_us": 975000
+        },
+        {
+          "id": "917413:0:2",
+          "sensor": 2,
+          "oldest_us": 950000,
+          "newest_us": 975000
+        },
+        {
+          "id": "917413:0:3",
+          "sensor": 3,
+          "oldest_us": 950000,
+          "newest_us": 975000
+        },
+        {
+          "id": "917413:0:4",
+          "sensor": 4,
+          "oldest_us": 950000,
+          "newest_us": 975000
+        }
+      ],
+      "full_reference_count": 3,
+      "withheld_count": 3,
+      "candidates": [
+        {
+          "p": [
+            6.124999999999998,
+            4.375,
+            1.7700660093832856
+          ],
+          "pursuit_score": 46.01312966993305,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 31,
+          "evidence_ids": [
+            "917413:0:0",
+            "917413:0:1",
+            "917413:0:2",
+            "917413:0:3",
+            "917413:0:4"
+          ]
+        },
+        {
+          "p": [
+            3.6750000000000003,
+            3.6750000000000003,
+            1.3822424519818526
+          ],
+          "pursuit_score": 23.339641525716335,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 31,
+          "evidence_ids": [
+            "917413:0:0",
+            "917413:0:1",
+            "917413:0:2",
+            "917413:0:3",
+            "917413:0:4"
+          ]
+        },
+        {
+          "p": [
+            2.275,
+            4.025,
+            1.760706388936614
+          ],
+          "pursuit_score": 13.44078887247754,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 31,
+          "evidence_ids": [
+            "917413:0:0",
+            "917413:0:1",
+            "917413:0:2",
+            "917413:0:3",
+            "917413:0:4"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 917413,
+      "regime": "crossing",
+      "seq": 1,
+      "simulation_time_us": 1250000,
+      "available_mask": 31,
+      "fresh_mask": 30,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "inferred_candidates",
+      "evidence": [
+        {
+          "id": "917413:1:0",
+          "sensor": 0,
+          "oldest_us": 900000,
+          "newest_us": 925000
+        },
+        {
+          "id": "917413:1:1",
+          "sensor": 1,
+          "oldest_us": 1200000,
+          "newest_us": 1225000
+        },
+        {
+          "id": "917413:1:2",
+          "sensor": 2,
+          "oldest_us": 1200000,
+          "newest_us": 1225000
+        },
+        {
+          "id": "917413:1:3",
+          "sensor": 3,
+          "oldest_us": 1200000,
+          "newest_us": 1225000
+        },
+        {
+          "id": "917413:1:4",
+          "sensor": 4,
+          "oldest_us": 1200000,
+          "newest_us": 1225000
+        }
+      ],
+      "full_reference_count": 2,
+      "withheld_count": 0,
+      "candidates": [
+        {
+          "p": [
+            6.124999999999998,
+            4.025,
+            1.4207870995636687
+          ],
+          "pursuit_score": 51.890763443707705,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 30,
+          "evidence_ids": [
+            "917413:1:1",
+            "917413:1:2",
+            "917413:1:3",
+            "917413:1:4"
+          ]
+        },
+        {
+          "p": [
+            3.6750000000000003,
+            3.6750000000000003,
+            1.3767079703994245
+          ],
+          "pursuit_score": 17.929708592029957,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 30,
+          "evidence_ids": [
+            "917413:1:1",
+            "917413:1:2",
+            "917413:1:3",
+            "917413:1:4"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 917413,
+      "regime": "crossing",
+      "seq": 2,
+      "simulation_time_us": 1500000,
+      "available_mask": 31,
+      "fresh_mask": 29,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "inferred_candidates",
+      "evidence": [
+        {
+          "id": "917413:2:0",
+          "sensor": 0,
+          "oldest_us": 1450000,
+          "newest_us": 1475000
+        },
+        {
+          "id": "917413:2:1",
+          "sensor": 1,
+          "oldest_us": 1150000,
+          "newest_us": 1175000
+        },
+        {
+          "id": "917413:2:2",
+          "sensor": 2,
+          "oldest_us": 1450000,
+          "newest_us": 1475000
+        },
+        {
+          "id": "917413:2:3",
+          "sensor": 3,
+          "oldest_us": 1450000,
+          "newest_us": 1475000
+        },
+        {
+          "id": "917413:2:4",
+          "sensor": 4,
+          "oldest_us": 1450000,
+          "newest_us": 1475000
+        }
+      ],
+      "full_reference_count": 3,
+      "withheld_count": 0,
+      "candidates": [
+        {
+          "p": [
+            5.774999999999999,
+            4.025,
+            1.3960376730101332
+          ],
+          "pursuit_score": 53.26979151354736,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 29,
+          "evidence_ids": [
+            "917413:2:0",
+            "917413:2:2",
+            "917413:2:3",
+            "917413:2:4"
+          ]
+        },
+        {
+          "p": [
+            3.325,
+            3.6750000000000003,
+            1.4084230245995768
+          ],
+          "pursuit_score": 19.594614879546526,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 29,
+          "evidence_ids": [
+            "917413:2:0",
+            "917413:2:2",
+            "917413:2:3",
+            "917413:2:4"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 917413,
+      "regime": "crossing",
+      "seq": 3,
+      "simulation_time_us": 1750000,
+      "available_mask": 31,
+      "fresh_mask": 25,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "inferred_candidates",
+      "evidence": [
+        {
+          "id": "917413:3:0",
+          "sensor": 0,
+          "oldest_us": 1700000,
+          "newest_us": 1725000
+        },
+        {
+          "id": "917413:3:1",
+          "sensor": 1,
+          "oldest_us": 1400000,
+          "newest_us": 1425000
+        },
+        {
+          "id": "917413:3:2",
+          "sensor": 2,
+          "oldest_us": 1400000,
+          "newest_us": 1425000
+        },
+        {
+          "id": "917413:3:3",
+          "sensor": 3,
+          "oldest_us": 1700000,
+          "newest_us": 1725000
+        },
+        {
+          "id": "917413:3:4",
+          "sensor": 4,
+          "oldest_us": 1700000,
+          "newest_us": 1725000
+        }
+      ],
+      "full_reference_count": 3,
+      "withheld_count": 0,
+      "candidates": [
+        {
+          "p": [
+            5.424999999999999,
+            4.025,
+            1.397000572913979
+          ],
+          "pursuit_score": 52.93821108177461,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 25,
+          "evidence_ids": [
+            "917413:3:0",
+            "917413:3:3",
+            "917413:3:4"
+          ]
+        },
+        {
+          "p": [
+            3.325,
+            3.6750000000000003,
+            1.7177200538022899
+          ],
+          "pursuit_score": 18.549100368174336,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 25,
+          "evidence_ids": [
+            "917413:3:0",
+            "917413:3:3",
+            "917413:3:4"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 917413,
+      "regime": "crossing",
+      "seq": 4,
+      "simulation_time_us": 2000000,
+      "available_mask": 31,
+      "fresh_mask": 7,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "inferred_candidates",
+      "evidence": [
+        {
+          "id": "917413:4:0",
+          "sensor": 0,
+          "oldest_us": 1950000,
+          "newest_us": 1975000
+        },
+        {
+          "id": "917413:4:1",
+          "sensor": 1,
+          "oldest_us": 1950000,
+          "newest_us": 1975000
+        },
+        {
+          "id": "917413:4:2",
+          "sensor": 2,
+          "oldest_us": 1950000,
+          "newest_us": 1975000
+        },
+        {
+          "id": "917413:4:3",
+          "sensor": 3,
+          "oldest_us": 1650000,
+          "newest_us": 1675000
+        },
+        {
+          "id": "917413:4:4",
+          "sensor": 4,
+          "oldest_us": 1650000,
+          "newest_us": 1675000
+        }
+      ],
+      "full_reference_count": 3,
+      "withheld_count": 0,
+      "candidates": [
+        {
+          "p": [
+            4.375,
+            3.325,
+            1.4052104338158957
+          ],
+          "pursuit_score": 23.629372608379267,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 7,
+          "evidence_ids": [
+            "917413:4:0",
+            "917413:4:1",
+            "917413:4:2"
+          ]
+        },
+        {
+          "p": [
+            4.725,
+            4.725,
+            1.3937741730005284
+          ],
+          "pursuit_score": 16.077697446034332,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 7,
+          "evidence_ids": [
+            "917413:4:0",
+            "917413:4:1",
+            "917413:4:2"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 917413,
+      "regime": "crossing",
+      "seq": 5,
+      "simulation_time_us": 2250000,
+      "available_mask": 31,
+      "fresh_mask": 3,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "unavailable_insufficient_fresh_nodes",
+      "evidence": [
+        {
+          "id": "917413:5:0",
+          "sensor": 0,
+          "oldest_us": 2200000,
+          "newest_us": 2225000
+        },
+        {
+          "id": "917413:5:1",
+          "sensor": 1,
+          "oldest_us": 2200000,
+          "newest_us": 2225000
+        },
+        {
+          "id": "917413:5:2",
+          "sensor": 2,
+          "oldest_us": 1900000,
+          "newest_us": 1925000
+        },
+        {
+          "id": "917413:5:3",
+          "sensor": 3,
+          "oldest_us": 1900000,
+          "newest_us": 1925000
+        },
+        {
+          "id": "917413:5:4",
+          "sensor": 4,
+          "oldest_us": 1900000,
+          "newest_us": 1925000
+        }
+      ],
+      "full_reference_count": 3,
+      "withheld_count": 0,
+      "candidates": []
+    },
+    {
+      "seed": 917413,
+      "regime": "crossing",
+      "seq": 6,
+      "simulation_time_us": 2500000,
+      "available_mask": 31,
+      "fresh_mask": 0,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "unavailable_insufficient_fresh_nodes",
+      "evidence": [
+        {
+          "id": "917413:6:0",
+          "sensor": 0,
+          "oldest_us": 2150000,
+          "newest_us": 2175000
+        },
+        {
+          "id": "917413:6:1",
+          "sensor": 1,
+          "oldest_us": 2150000,
+          "newest_us": 2175000
+        },
+        {
+          "id": "917413:6:2",
+          "sensor": 2,
+          "oldest_us": 2150000,
+          "newest_us": 2175000
+        },
+        {
+          "id": "917413:6:3",
+          "sensor": 3,
+          "oldest_us": 2150000,
+          "newest_us": 2175000
+        },
+        {
+          "id": "917413:6:4",
+          "sensor": 4,
+          "oldest_us": 2150000,
+          "newest_us": 2175000
+        }
+      ],
+      "full_reference_count": 3,
+      "withheld_count": 0,
+      "candidates": []
+    },
+    {
+      "seed": 917413,
+      "regime": "crossing",
+      "seq": 7,
+      "simulation_time_us": 2750000,
+      "available_mask": 31,
+      "fresh_mask": 31,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "inferred_candidates",
+      "evidence": [
+        {
+          "id": "917413:7:0",
+          "sensor": 0,
+          "oldest_us": 2700000,
+          "newest_us": 2725000
+        },
+        {
+          "id": "917413:7:1",
+          "sensor": 1,
+          "oldest_us": 2700000,
+          "newest_us": 2725000
+        },
+        {
+          "id": "917413:7:2",
+          "sensor": 2,
+          "oldest_us": 2700000,
+          "newest_us": 2725000
+        },
+        {
+          "id": "917413:7:3",
+          "sensor": 3,
+          "oldest_us": 2700000,
+          "newest_us": 2725000
+        },
+        {
+          "id": "917413:7:4",
+          "sensor": 4,
+          "oldest_us": 2700000,
+          "newest_us": 2725000
+        }
+      ],
+      "full_reference_count": 3,
+      "withheld_count": 3,
+      "candidates": [
+        {
+          "p": [
+            4.725,
+            4.025,
+            1.4112077985862608
+          ],
+          "pursuit_score": 55.06828114487019,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 31,
+          "evidence_ids": [
+            "917413:7:0",
+            "917413:7:1",
+            "917413:7:2",
+            "917413:7:3",
+            "917413:7:4"
+          ]
+        },
+        {
+          "p": [
+            4.725,
+            2.625,
+            0.33913688682700843
+          ],
+          "pursuit_score": 15.150384555889147,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 31,
+          "evidence_ids": [
+            "917413:7:0",
+            "917413:7:1",
+            "917413:7:2",
+            "917413:7:3",
+            "917413:7:4"
+          ]
+        },
+        {
+          "p": [
+            3.325,
+            4.725,
+            2.1193738915246727
+          ],
+          "pursuit_score": 11.189208694674072,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 31,
+          "evidence_ids": [
+            "917413:7:0",
+            "917413:7:1",
+            "917413:7:2",
+            "917413:7:3",
+            "917413:7:4"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 917459,
+      "regime": "stationary",
+      "seq": 0,
+      "simulation_time_us": 1000000,
+      "available_mask": 31,
+      "fresh_mask": 31,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "inferred_candidates",
+      "evidence": [
+        {
+          "id": "917459:0:0",
+          "sensor": 0,
+          "oldest_us": 950000,
+          "newest_us": 975000
+        },
+        {
+          "id": "917459:0:1",
+          "sensor": 1,
+          "oldest_us": 950000,
+          "newest_us": 975000
+        },
+        {
+          "id": "917459:0:2",
+          "sensor": 2,
+          "oldest_us": 950000,
+          "newest_us": 975000
+        },
+        {
+          "id": "917459:0:3",
+          "sensor": 3,
+          "oldest_us": 950000,
+          "newest_us": 975000
+        },
+        {
+          "id": "917459:0:4",
+          "sensor": 4,
+          "oldest_us": 950000,
+          "newest_us": 975000
+        }
+      ],
+      "full_reference_count": 2,
+      "withheld_count": 2,
+      "candidates": [
+        {
+          "p": [
+            3.325,
+            3.6750000000000003,
+            1.3935842243508807
+          ],
+          "pursuit_score": 45.93312372137298,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 31,
+          "evidence_ids": [
+            "917459:0:0",
+            "917459:0:1",
+            "917459:0:2",
+            "917459:0:3",
+            "917459:0:4"
+          ]
+        },
+        {
+          "p": [
+            5.424999999999999,
+            5.774999999999999,
+            1.4115957748534176
+          ],
+          "pursuit_score": 24.41705119941981,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 31,
+          "evidence_ids": [
+            "917459:0:0",
+            "917459:0:1",
+            "917459:0:2",
+            "917459:0:3",
+            "917459:0:4"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 917459,
+      "regime": "stationary",
+      "seq": 1,
+      "simulation_time_us": 1250000,
+      "available_mask": 31,
+      "fresh_mask": 30,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "inferred_candidates",
+      "evidence": [
+        {
+          "id": "917459:1:0",
+          "sensor": 0,
+          "oldest_us": 900000,
+          "newest_us": 925000
+        },
+        {
+          "id": "917459:1:1",
+          "sensor": 1,
+          "oldest_us": 1200000,
+          "newest_us": 1225000
+        },
+        {
+          "id": "917459:1:2",
+          "sensor": 2,
+          "oldest_us": 1200000,
+          "newest_us": 1225000
+        },
+        {
+          "id": "917459:1:3",
+          "sensor": 3,
+          "oldest_us": 1200000,
+          "newest_us": 1225000
+        },
+        {
+          "id": "917459:1:4",
+          "sensor": 4,
+          "oldest_us": 1200000,
+          "newest_us": 1225000
+        }
+      ],
+      "full_reference_count": 2,
+      "withheld_count": 0,
+      "candidates": [
+        {
+          "p": [
+            3.325,
+            3.6750000000000003,
+            1.3897396876769403
+          ],
+          "pursuit_score": 36.1196003489013,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 30,
+          "evidence_ids": [
+            "917459:1:1",
+            "917459:1:2",
+            "917459:1:3",
+            "917459:1:4"
+          ]
+        },
+        {
+          "p": [
+            5.424999999999999,
+            5.774999999999999,
+            1.4100300264610441
+          ],
+          "pursuit_score": 24.497038508044124,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 30,
+          "evidence_ids": [
+            "917459:1:1",
+            "917459:1:2",
+            "917459:1:3",
+            "917459:1:4"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 917459,
+      "regime": "stationary",
+      "seq": 2,
+      "simulation_time_us": 1500000,
+      "available_mask": 31,
+      "fresh_mask": 29,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "inferred_candidates",
+      "evidence": [
+        {
+          "id": "917459:2:0",
+          "sensor": 0,
+          "oldest_us": 1450000,
+          "newest_us": 1475000
+        },
+        {
+          "id": "917459:2:1",
+          "sensor": 1,
+          "oldest_us": 1150000,
+          "newest_us": 1175000
+        },
+        {
+          "id": "917459:2:2",
+          "sensor": 2,
+          "oldest_us": 1450000,
+          "newest_us": 1475000
+        },
+        {
+          "id": "917459:2:3",
+          "sensor": 3,
+          "oldest_us": 1450000,
+          "newest_us": 1475000
+        },
+        {
+          "id": "917459:2:4",
+          "sensor": 4,
+          "oldest_us": 1450000,
+          "newest_us": 1475000
+        }
+      ],
+      "full_reference_count": 2,
+      "withheld_count": 0,
+      "candidates": [
+        {
+          "p": [
+            3.325,
+            3.6750000000000003,
+            1.38373405118881
+          ],
+          "pursuit_score": 37.14953386791223,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 29,
+          "evidence_ids": [
+            "917459:2:0",
+            "917459:2:2",
+            "917459:2:3",
+            "917459:2:4"
+          ]
+        },
+        {
+          "p": [
+            5.424999999999999,
+            5.424999999999999,
+            1.3899429666366816
+          ],
+          "pursuit_score": 24.21328125590179,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 29,
+          "evidence_ids": [
+            "917459:2:0",
+            "917459:2:2",
+            "917459:2:3",
+            "917459:2:4"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 917459,
+      "regime": "stationary",
+      "seq": 3,
+      "simulation_time_us": 1750000,
+      "available_mask": 31,
+      "fresh_mask": 25,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "inferred_candidates",
+      "evidence": [
+        {
+          "id": "917459:3:0",
+          "sensor": 0,
+          "oldest_us": 1700000,
+          "newest_us": 1725000
+        },
+        {
+          "id": "917459:3:1",
+          "sensor": 1,
+          "oldest_us": 1400000,
+          "newest_us": 1425000
+        },
+        {
+          "id": "917459:3:2",
+          "sensor": 2,
+          "oldest_us": 1400000,
+          "newest_us": 1425000
+        },
+        {
+          "id": "917459:3:3",
+          "sensor": 3,
+          "oldest_us": 1700000,
+          "newest_us": 1725000
+        },
+        {
+          "id": "917459:3:4",
+          "sensor": 4,
+          "oldest_us": 1700000,
+          "newest_us": 1725000
+        }
+      ],
+      "full_reference_count": 2,
+      "withheld_count": 0,
+      "candidates": [
+        {
+          "p": [
+            2.625,
+            3.6750000000000003,
+            1.4177454712891733
+          ],
+          "pursuit_score": 37.53308151466383,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 25,
+          "evidence_ids": [
+            "917459:3:0",
+            "917459:3:3",
+            "917459:3:4"
+          ]
+        },
+        {
+          "p": [
+            5.424999999999999,
+            5.424999999999999,
+            1.0626044793675045
+          ],
+          "pursuit_score": 18.82792320782439,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 25,
+          "evidence_ids": [
+            "917459:3:0",
+            "917459:3:3",
+            "917459:3:4"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 917459,
+      "regime": "stationary",
+      "seq": 4,
+      "simulation_time_us": 2000000,
+      "available_mask": 31,
+      "fresh_mask": 7,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "inferred_candidates",
+      "evidence": [
+        {
+          "id": "917459:4:0",
+          "sensor": 0,
+          "oldest_us": 1950000,
+          "newest_us": 1975000
+        },
+        {
+          "id": "917459:4:1",
+          "sensor": 1,
+          "oldest_us": 1950000,
+          "newest_us": 1975000
+        },
+        {
+          "id": "917459:4:2",
+          "sensor": 2,
+          "oldest_us": 1950000,
+          "newest_us": 1975000
+        },
+        {
+          "id": "917459:4:3",
+          "sensor": 3,
+          "oldest_us": 1650000,
+          "newest_us": 1675000
+        },
+        {
+          "id": "917459:4:4",
+          "sensor": 4,
+          "oldest_us": 1650000,
+          "newest_us": 1675000
+        }
+      ],
+      "full_reference_count": 2,
+      "withheld_count": 0,
+      "candidates": [
+        {
+          "p": [
+            3.325,
+            3.325,
+            1.3999270311486114
+          ],
+          "pursuit_score": 28.623977071009804,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 7,
+          "evidence_ids": [
+            "917459:4:0",
+            "917459:4:1",
+            "917459:4:2"
+          ]
+        },
+        {
+          "p": [
+            5.424999999999999,
+            5.774999999999999,
+            1.4056314487663077
+          ],
+          "pursuit_score": 16.693057279103126,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 7,
+          "evidence_ids": [
+            "917459:4:0",
+            "917459:4:1",
+            "917459:4:2"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 917459,
+      "regime": "stationary",
+      "seq": 5,
+      "simulation_time_us": 2250000,
+      "available_mask": 31,
+      "fresh_mask": 3,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "unavailable_insufficient_fresh_nodes",
+      "evidence": [
+        {
+          "id": "917459:5:0",
+          "sensor": 0,
+          "oldest_us": 2200000,
+          "newest_us": 2225000
+        },
+        {
+          "id": "917459:5:1",
+          "sensor": 1,
+          "oldest_us": 2200000,
+          "newest_us": 2225000
+        },
+        {
+          "id": "917459:5:2",
+          "sensor": 2,
+          "oldest_us": 1900000,
+          "newest_us": 1925000
+        },
+        {
+          "id": "917459:5:3",
+          "sensor": 3,
+          "oldest_us": 1900000,
+          "newest_us": 1925000
+        },
+        {
+          "id": "917459:5:4",
+          "sensor": 4,
+          "oldest_us": 1900000,
+          "newest_us": 1925000
+        }
+      ],
+      "full_reference_count": 2,
+      "withheld_count": 0,
+      "candidates": []
+    },
+    {
+      "seed": 917459,
+      "regime": "stationary",
+      "seq": 6,
+      "simulation_time_us": 2500000,
+      "available_mask": 31,
+      "fresh_mask": 0,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "unavailable_insufficient_fresh_nodes",
+      "evidence": [
+        {
+          "id": "917459:6:0",
+          "sensor": 0,
+          "oldest_us": 2150000,
+          "newest_us": 2175000
+        },
+        {
+          "id": "917459:6:1",
+          "sensor": 1,
+          "oldest_us": 2150000,
+          "newest_us": 2175000
+        },
+        {
+          "id": "917459:6:2",
+          "sensor": 2,
+          "oldest_us": 2150000,
+          "newest_us": 2175000
+        },
+        {
+          "id": "917459:6:3",
+          "sensor": 3,
+          "oldest_us": 2150000,
+          "newest_us": 2175000
+        },
+        {
+          "id": "917459:6:4",
+          "sensor": 4,
+          "oldest_us": 2150000,
+          "newest_us": 2175000
+        }
+      ],
+      "full_reference_count": 2,
+      "withheld_count": 0,
+      "candidates": []
+    },
+    {
+      "seed": 917459,
+      "regime": "stationary",
+      "seq": 7,
+      "simulation_time_us": 2750000,
+      "available_mask": 31,
+      "fresh_mask": 31,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "inferred_candidates",
+      "evidence": [
+        {
+          "id": "917459:7:0",
+          "sensor": 0,
+          "oldest_us": 2700000,
+          "newest_us": 2725000
+        },
+        {
+          "id": "917459:7:1",
+          "sensor": 1,
+          "oldest_us": 2700000,
+          "newest_us": 2725000
+        },
+        {
+          "id": "917459:7:2",
+          "sensor": 2,
+          "oldest_us": 2700000,
+          "newest_us": 2725000
+        },
+        {
+          "id": "917459:7:3",
+          "sensor": 3,
+          "oldest_us": 2700000,
+          "newest_us": 2725000
+        },
+        {
+          "id": "917459:7:4",
+          "sensor": 4,
+          "oldest_us": 2700000,
+          "newest_us": 2725000
+        }
+      ],
+      "full_reference_count": 2,
+      "withheld_count": 2,
+      "candidates": [
+        {
+          "p": [
+            3.325,
+            3.6750000000000003,
+            1.3878668941157264
+          ],
+          "pursuit_score": 41.40784960970334,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 31,
+          "evidence_ids": [
+            "917459:7:0",
+            "917459:7:1",
+            "917459:7:2",
+            "917459:7:3",
+            "917459:7:4"
+          ]
+        },
+        {
+          "p": [
+            5.424999999999999,
+            5.774999999999999,
+            1.4096570542895546
+          ],
+          "pursuit_score": 25.10337885552344,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 31,
+          "evidence_ids": [
+            "917459:7:0",
+            "917459:7:1",
+            "917459:7:2",
+            "917459:7:3",
+            "917459:7:4"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 917503,
+      "regime": "changed_empty",
+      "seq": 0,
+      "simulation_time_us": 1000000,
+      "available_mask": 31,
+      "fresh_mask": 31,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "valid_reconstruction_no_candidates",
+      "evidence": [
+        {
+          "id": "917503:0:0",
+          "sensor": 0,
+          "oldest_us": 950000,
+          "newest_us": 975000
+        },
+        {
+          "id": "917503:0:1",
+          "sensor": 1,
+          "oldest_us": 950000,
+          "newest_us": 975000
+        },
+        {
+          "id": "917503:0:2",
+          "sensor": 2,
+          "oldest_us": 950000,
+          "newest_us": 975000
+        },
+        {
+          "id": "917503:0:3",
+          "sensor": 3,
+          "oldest_us": 950000,
+          "newest_us": 975000
+        },
+        {
+          "id": "917503:0:4",
+          "sensor": 4,
+          "oldest_us": 950000,
+          "newest_us": 975000
+        }
+      ],
+      "full_reference_count": 0,
+      "withheld_count": 0,
+      "candidates": []
+    },
+    {
+      "seed": 917503,
+      "regime": "changed_empty",
+      "seq": 1,
+      "simulation_time_us": 1250000,
+      "available_mask": 31,
+      "fresh_mask": 30,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "valid_reconstruction_no_candidates",
+      "evidence": [
+        {
+          "id": "917503:1:0",
+          "sensor": 0,
+          "oldest_us": 900000,
+          "newest_us": 925000
+        },
+        {
+          "id": "917503:1:1",
+          "sensor": 1,
+          "oldest_us": 1200000,
+          "newest_us": 1225000
+        },
+        {
+          "id": "917503:1:2",
+          "sensor": 2,
+          "oldest_us": 1200000,
+          "newest_us": 1225000
+        },
+        {
+          "id": "917503:1:3",
+          "sensor": 3,
+          "oldest_us": 1200000,
+          "newest_us": 1225000
+        },
+        {
+          "id": "917503:1:4",
+          "sensor": 4,
+          "oldest_us": 1200000,
+          "newest_us": 1225000
+        }
+      ],
+      "full_reference_count": 0,
+      "withheld_count": 0,
+      "candidates": []
+    },
+    {
+      "seed": 917503,
+      "regime": "changed_empty",
+      "seq": 2,
+      "simulation_time_us": 1500000,
+      "available_mask": 31,
+      "fresh_mask": 29,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "valid_reconstruction_no_candidates",
+      "evidence": [
+        {
+          "id": "917503:2:0",
+          "sensor": 0,
+          "oldest_us": 1450000,
+          "newest_us": 1475000
+        },
+        {
+          "id": "917503:2:1",
+          "sensor": 1,
+          "oldest_us": 1150000,
+          "newest_us": 1175000
+        },
+        {
+          "id": "917503:2:2",
+          "sensor": 2,
+          "oldest_us": 1450000,
+          "newest_us": 1475000
+        },
+        {
+          "id": "917503:2:3",
+          "sensor": 3,
+          "oldest_us": 1450000,
+          "newest_us": 1475000
+        },
+        {
+          "id": "917503:2:4",
+          "sensor": 4,
+          "oldest_us": 1450000,
+          "newest_us": 1475000
+        }
+      ],
+      "full_reference_count": 0,
+      "withheld_count": 0,
+      "candidates": []
+    },
+    {
+      "seed": 917503,
+      "regime": "changed_empty",
+      "seq": 3,
+      "simulation_time_us": 1750000,
+      "available_mask": 31,
+      "fresh_mask": 25,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "valid_reconstruction_no_candidates",
+      "evidence": [
+        {
+          "id": "917503:3:0",
+          "sensor": 0,
+          "oldest_us": 1700000,
+          "newest_us": 1725000
+        },
+        {
+          "id": "917503:3:1",
+          "sensor": 1,
+          "oldest_us": 1400000,
+          "newest_us": 1425000
+        },
+        {
+          "id": "917503:3:2",
+          "sensor": 2,
+          "oldest_us": 1400000,
+          "newest_us": 1425000
+        },
+        {
+          "id": "917503:3:3",
+          "sensor": 3,
+          "oldest_us": 1700000,
+          "newest_us": 1725000
+        },
+        {
+          "id": "917503:3:4",
+          "sensor": 4,
+          "oldest_us": 1700000,
+          "newest_us": 1725000
+        }
+      ],
+      "full_reference_count": 0,
+      "withheld_count": 0,
+      "candidates": []
+    },
+    {
+      "seed": 917503,
+      "regime": "changed_empty",
+      "seq": 4,
+      "simulation_time_us": 2000000,
+      "available_mask": 31,
+      "fresh_mask": 7,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "valid_reconstruction_no_candidates",
+      "evidence": [
+        {
+          "id": "917503:4:0",
+          "sensor": 0,
+          "oldest_us": 1950000,
+          "newest_us": 1975000
+        },
+        {
+          "id": "917503:4:1",
+          "sensor": 1,
+          "oldest_us": 1950000,
+          "newest_us": 1975000
+        },
+        {
+          "id": "917503:4:2",
+          "sensor": 2,
+          "oldest_us": 1950000,
+          "newest_us": 1975000
+        },
+        {
+          "id": "917503:4:3",
+          "sensor": 3,
+          "oldest_us": 1650000,
+          "newest_us": 1675000
+        },
+        {
+          "id": "917503:4:4",
+          "sensor": 4,
+          "oldest_us": 1650000,
+          "newest_us": 1675000
+        }
+      ],
+      "full_reference_count": 0,
+      "withheld_count": 0,
+      "candidates": []
+    },
+    {
+      "seed": 917503,
+      "regime": "changed_empty",
+      "seq": 5,
+      "simulation_time_us": 2250000,
+      "available_mask": 31,
+      "fresh_mask": 3,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "unavailable_insufficient_fresh_nodes",
+      "evidence": [
+        {
+          "id": "917503:5:0",
+          "sensor": 0,
+          "oldest_us": 2200000,
+          "newest_us": 2225000
+        },
+        {
+          "id": "917503:5:1",
+          "sensor": 1,
+          "oldest_us": 2200000,
+          "newest_us": 2225000
+        },
+        {
+          "id": "917503:5:2",
+          "sensor": 2,
+          "oldest_us": 1900000,
+          "newest_us": 1925000
+        },
+        {
+          "id": "917503:5:3",
+          "sensor": 3,
+          "oldest_us": 1900000,
+          "newest_us": 1925000
+        },
+        {
+          "id": "917503:5:4",
+          "sensor": 4,
+          "oldest_us": 1900000,
+          "newest_us": 1925000
+        }
+      ],
+      "full_reference_count": 2,
+      "withheld_count": 0,
+      "candidates": []
+    },
+    {
+      "seed": 917503,
+      "regime": "changed_empty",
+      "seq": 6,
+      "simulation_time_us": 2500000,
+      "available_mask": 31,
+      "fresh_mask": 0,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "unavailable_insufficient_fresh_nodes",
+      "evidence": [
+        {
+          "id": "917503:6:0",
+          "sensor": 0,
+          "oldest_us": 2150000,
+          "newest_us": 2175000
+        },
+        {
+          "id": "917503:6:1",
+          "sensor": 1,
+          "oldest_us": 2150000,
+          "newest_us": 2175000
+        },
+        {
+          "id": "917503:6:2",
+          "sensor": 2,
+          "oldest_us": 2150000,
+          "newest_us": 2175000
+        },
+        {
+          "id": "917503:6:3",
+          "sensor": 3,
+          "oldest_us": 2150000,
+          "newest_us": 2175000
+        },
+        {
+          "id": "917503:6:4",
+          "sensor": 4,
+          "oldest_us": 2150000,
+          "newest_us": 2175000
+        }
+      ],
+      "full_reference_count": 1,
+      "withheld_count": 0,
+      "candidates": []
+    },
+    {
+      "seed": 917503,
+      "regime": "changed_empty",
+      "seq": 7,
+      "simulation_time_us": 2750000,
+      "available_mask": 31,
+      "fresh_mask": 31,
+      "source": "synthetic_radar_inference",
+      "acquisition_ns": null,
+      "calibration_id": null,
+      "sdr": "not_used",
+      "status": "inferred_candidates",
+      "evidence": [
+        {
+          "id": "917503:7:0",
+          "sensor": 0,
+          "oldest_us": 2700000,
+          "newest_us": 2725000
+        },
+        {
+          "id": "917503:7:1",
+          "sensor": 1,
+          "oldest_us": 2700000,
+          "newest_us": 2725000
+        },
+        {
+          "id": "917503:7:2",
+          "sensor": 2,
+          "oldest_us": 2700000,
+          "newest_us": 2725000
+        },
+        {
+          "id": "917503:7:3",
+          "sensor": 3,
+          "oldest_us": 2700000,
+          "newest_us": 2725000
+        },
+        {
+          "id": "917503:7:4",
+          "sensor": 4,
+          "oldest_us": 2700000,
+          "newest_us": 2725000
+        }
+      ],
+      "full_reference_count": 1,
+      "withheld_count": 1,
+      "candidates": [
+        {
+          "p": [
+            8.574999999999996,
+            1.9249999999999998,
+            1.3975574427137436
+          ],
+          "pursuit_score": 49.95152878505971,
+          "kind": "synthetic_inferred_candidate",
+          "possible_input_mask": 31,
+          "evidence_ids": [
+            "917503:7:0",
+            "917503:7:1",
+            "917503:7:2",
+            "917503:7:3",
+            "917503:7:4"
+          ]
+        }
+      ]
+    }
+  ]
+}
