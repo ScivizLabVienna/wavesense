@@ -20,7 +20,7 @@ function experiment(source,fixture){
  const {makeRoom}=new Function(code+"\nreturn {makeRoom};")();
  const room=makeRoom(561577),u=room.rand;
  const cx=4.5+u(),cy=3+u(),speed=.65+.35*u(),offset=.45+.3*u(),x3=2+5*u(),y3=7+.8*u(),heights=[.85+.45*u(),.85+.45*u(),.85+.45*u()];
- const rows=[],ablation=[], selectedFrames=new Set([0,6,10,14]);let time=0;
+ const rows=[],ablation=[], selectedFrames=new Set([0,2,6,10,14]);let time=0;
  const calc=maps=>room.pursuit(maps,room.bg,room.reconstruct(maps,true,room.bg).scored,10);
  for(let f=0;f<16;f++){
   if(f)time+=.15+.1*u();
@@ -57,7 +57,7 @@ function experiment(source,fixture){
  const notTouched=ablation.filter(r=>!r.atom_touched);
  const changed=ablation.filter(r=>!r.within_0_75m);
  const negativeRemoved=ablation.filter(r=>r.direct_delta< -1e-10);
- return {scope:"synthetic only; signed selected-atom residual energy reduction, not sensor independence or calibrated probability",seed:561577,source_blob:"e593aebc6a5dc6c43706bbbe85ce9c852f98cc65",fixture_blob:"8a03bd6b014538c235569bf6def768bba82a9123",checks,frames:16,candidates:rows.length,negative_sensor_terms:negative,candidates_with_negative_term:rows.filter(r=>r.atom_delta_energy.some(x=>x< -1e-10)).length,candidates_with_touched_subset:rows.filter(r=>r.atom_touched_mask!==r.available_mask).length,ablation_summary:{frames:[0,6,10,14],comparisons:ablation.length,omission_runs:16,without_nearby_candidate:changed.length,untouched_omissions:notTouched.length,untouched_without_nearby_candidate:notTouched.filter(r=>!r.within_0_75m).length,negative_term_omissions:negativeRemoved.length,negative_term_without_nearby_candidate:negativeRemoved.filter(r=>!r.within_0_75m).length,tolerance_m:.75},rows,ablation};
+ return {scope:"synthetic only; signed selected-atom residual energy reduction, not sensor independence or calibrated probability",seed:561577,source_blob:"e593aebc6a5dc6c43706bbbe85ce9c852f98cc65",fixture_blob:"8a03bd6b014538c235569bf6def768bba82a9123",checks,frames:16,candidates:rows.length,negative_sensor_terms:negative,candidates_with_negative_term:rows.filter(r=>r.atom_delta_energy.some(x=>x< -1e-10)).length,candidates_with_touched_subset:rows.filter(r=>r.atom_touched_mask!==r.available_mask).length,ablation_summary:{frames:[...selectedFrames],comparisons:ablation.length,omission_runs:new Set(ablation.map(r=>r.seq+':'+r.omitted_sensor)).size,without_nearby_candidate:changed.length,untouched_omissions:notTouched.length,untouched_without_nearby_candidate:notTouched.filter(r=>!r.within_0_75m).length,negative_term_omissions:negativeRemoved.length,negative_term_without_nearby_candidate:negativeRemoved.filter(r=>!r.within_0_75m).length,tolerance_m:.75},rows,ablation};
 }
 
 import {readFileSync} from 'node:fs';
