@@ -1,0 +1,380 @@
+{
+  "seed": 2026121015,
+  "checks": 26753,
+  "shape": [
+    16,
+    20
+  ],
+  "window_frames": [
+    1,
+    4,
+    16
+  ],
+  "baseline_frames": 32,
+  "noise_component_sd": 0.1,
+  "wavelength_m": 0.012491352416666667,
+  "monostatic_half_cycle_displacement_m": 0.003122838104166667,
+  "calibration_maps": 480,
+  "test_receiver_windows": 4000,
+  "test_layouts": [
+    {
+      "layout": 1,
+      "thresholds": [
+        {
+          "p": 6.392462245374467,
+          "s": 6.392462245374467
+        },
+        {
+          "p": 5.161442373863152,
+          "s": 5.161442373863152
+        },
+        {
+          "p": 4.473463100683725,
+          "s": 4.473463100683725
+        }
+      ],
+      "metrics": {
+        "empty": [
+          {
+            "maps": 400,
+            "target_bins": 0,
+            "positive_hits": 0,
+            "signed_hits": 0,
+            "positive_false_maps": 35,
+            "signed_false_maps": 35,
+            "negative_target_residuals": 0,
+            "relative_mean_bias": null
+          },
+          {
+            "maps": 400,
+            "target_bins": 0,
+            "positive_hits": 0,
+            "signed_hits": 0,
+            "positive_false_maps": 27,
+            "signed_false_maps": 27,
+            "negative_target_residuals": 0,
+            "relative_mean_bias": null
+          },
+          {
+            "maps": 400,
+            "target_bins": 0,
+            "positive_hits": 0,
+            "signed_hits": 0,
+            "positive_false_maps": 25,
+            "signed_false_maps": 25,
+            "negative_target_residuals": 0,
+            "relative_mean_bias": null
+          }
+        ],
+        "additive_control": [
+          {
+            "maps": 400,
+            "target_bins": 400,
+            "positive_hits": 0,
+            "signed_hits": 0,
+            "positive_false_maps": 25,
+            "signed_false_maps": 25,
+            "negative_target_residuals": 19,
+            "relative_mean_bias": 0.011569208735457016
+          },
+          {
+            "maps": 400,
+            "target_bins": 400,
+            "positive_hits": 116,
+            "signed_hits": 116,
+            "positive_false_maps": 20,
+            "signed_false_maps": 20,
+            "negative_target_residuals": 1,
+            "relative_mean_bias": 0.014594343162658695
+          },
+          {
+            "maps": 400,
+            "target_bins": 400,
+            "positive_hits": 328,
+            "signed_hits": 328,
+            "positive_false_maps": 27,
+            "signed_false_maps": 27,
+            "negative_target_residuals": 0,
+            "relative_mean_bias": 0.00952263200216514
+          }
+        ],
+        "locked_phase": [
+          {
+            "maps": 400,
+            "target_bins": 400,
+            "positive_hits": 92,
+            "signed_hits": 92,
+            "positive_false_maps": 24,
+            "signed_false_maps": 24,
+            "negative_target_residuals": 157,
+            "relative_mean_bias": -0.08593032284636465
+          },
+          {
+            "maps": 400,
+            "target_bins": 400,
+            "positive_hits": 193,
+            "signed_hits": 281,
+            "positive_false_maps": 26,
+            "signed_false_maps": 26,
+            "negative_target_residuals": 154,
+            "relative_mean_bias": -0.059583879679548896
+          },
+          {
+            "maps": 400,
+            "target_bins": 400,
+            "positive_hits": 218,
+            "signed_hits": 346,
+            "positive_false_maps": 34,
+            "signed_false_maps": 34,
+            "negative_target_residuals": 155,
+            "relative_mean_bias": -0.05422403970447881
+          }
+        ],
+        "independent_phase": [
+          {
+            "maps": 400,
+            "target_bins": 400,
+            "positive_hits": 99,
+            "signed_hits": 99,
+            "positive_false_maps": 25,
+            "signed_false_maps": 25,
+            "negative_target_residuals": 168,
+            "relative_mean_bias": -0.015637160253038566
+          },
+          {
+            "maps": 400,
+            "target_bins": 400,
+            "positive_hits": 145,
+            "signed_hits": 149,
+            "positive_false_maps": 21,
+            "signed_false_maps": 21,
+            "negative_target_residuals": 84,
+            "relative_mean_bias": -0.04093417780439093
+          },
+          {
+            "maps": 400,
+            "target_bins": 400,
+            "positive_hits": 281,
+            "signed_hits": 282,
+            "positive_false_maps": 32,
+            "signed_false_maps": 32,
+            "negative_target_residuals": 21,
+            "relative_mean_bias": -0.026026162537362573
+          }
+        ],
+        "clutter_removal": [
+          {
+            "maps": 400,
+            "target_bins": 0,
+            "positive_hits": 0,
+            "signed_hits": 0,
+            "positive_false_maps": 30,
+            "signed_false_maps": 30,
+            "negative_target_residuals": 0,
+            "relative_mean_bias": null
+          },
+          {
+            "maps": 400,
+            "target_bins": 0,
+            "positive_hits": 0,
+            "signed_hits": 0,
+            "positive_false_maps": 21,
+            "signed_false_maps": 376,
+            "negative_target_residuals": 0,
+            "relative_mean_bias": null
+          },
+          {
+            "maps": 400,
+            "target_bins": 0,
+            "positive_hits": 0,
+            "signed_hits": 0,
+            "positive_false_maps": 29,
+            "signed_false_maps": 400,
+            "negative_target_residuals": 0,
+            "relative_mean_bias": null
+          }
+        ]
+      }
+    },
+    {
+      "layout": 2,
+      "thresholds": [
+        {
+          "p": 6.133165136771396,
+          "s": 6.133165136771396
+        },
+        {
+          "p": 4.982767653960518,
+          "s": 4.982767653960518
+        },
+        {
+          "p": 4.518708123474044,
+          "s": 4.518708123474044
+        }
+      ],
+      "metrics": {
+        "empty": [
+          {
+            "maps": 400,
+            "target_bins": 0,
+            "positive_hits": 0,
+            "signed_hits": 0,
+            "positive_false_maps": 26,
+            "signed_false_maps": 26,
+            "negative_target_residuals": 0,
+            "relative_mean_bias": null
+          },
+          {
+            "maps": 400,
+            "target_bins": 0,
+            "positive_hits": 0,
+            "signed_hits": 0,
+            "positive_false_maps": 32,
+            "signed_false_maps": 32,
+            "negative_target_residuals": 0,
+            "relative_mean_bias": null
+          },
+          {
+            "maps": 400,
+            "target_bins": 0,
+            "positive_hits": 0,
+            "signed_hits": 0,
+            "positive_false_maps": 20,
+            "signed_false_maps": 20,
+            "negative_target_residuals": 0,
+            "relative_mean_bias": null
+          }
+        ],
+        "additive_control": [
+          {
+            "maps": 400,
+            "target_bins": 400,
+            "positive_hits": 0,
+            "signed_hits": 0,
+            "positive_false_maps": 33,
+            "signed_false_maps": 33,
+            "negative_target_residuals": 22,
+            "relative_mean_bias": -0.017923970695010404
+          },
+          {
+            "maps": 400,
+            "target_bins": 400,
+            "positive_hits": 128,
+            "signed_hits": 128,
+            "positive_false_maps": 22,
+            "signed_false_maps": 22,
+            "negative_target_residuals": 1,
+            "relative_mean_bias": -0.015543719707612374
+          },
+          {
+            "maps": 400,
+            "target_bins": 400,
+            "positive_hits": 317,
+            "signed_hits": 317,
+            "positive_false_maps": 26,
+            "signed_false_maps": 26,
+            "negative_target_residuals": 0,
+            "relative_mean_bias": -0.008481578120128307
+          }
+        ],
+        "locked_phase": [
+          {
+            "maps": 400,
+            "target_bins": 400,
+            "positive_hits": 91,
+            "signed_hits": 91,
+            "positive_false_maps": 29,
+            "signed_false_maps": 29,
+            "negative_target_residuals": 165,
+            "relative_mean_bias": -0.1057357619611462
+          },
+          {
+            "maps": 400,
+            "target_bins": 400,
+            "positive_hits": 188,
+            "signed_hits": 283,
+            "positive_false_maps": 30,
+            "signed_false_maps": 30,
+            "negative_target_residuals": 166,
+            "relative_mean_bias": -0.06904865199813712
+          },
+          {
+            "maps": 400,
+            "target_bins": 400,
+            "positive_hits": 208,
+            "signed_hits": 341,
+            "positive_false_maps": 27,
+            "signed_false_maps": 27,
+            "negative_target_residuals": 165,
+            "relative_mean_bias": -0.07986155369413284
+          }
+        ],
+        "independent_phase": [
+          {
+            "maps": 400,
+            "target_bins": 400,
+            "positive_hits": 91,
+            "signed_hits": 91,
+            "positive_false_maps": 35,
+            "signed_false_maps": 35,
+            "negative_target_residuals": 165,
+            "relative_mean_bias": -0.0910631603750935
+          },
+          {
+            "maps": 400,
+            "target_bins": 400,
+            "positive_hits": 156,
+            "signed_hits": 159,
+            "positive_false_maps": 34,
+            "signed_false_maps": 34,
+            "negative_target_residuals": 85,
+            "relative_mean_bias": -0.005792401891911274
+          },
+          {
+            "maps": 400,
+            "target_bins": 400,
+            "positive_hits": 284,
+            "signed_hits": 285,
+            "positive_false_maps": 17,
+            "signed_false_maps": 17,
+            "negative_target_residuals": 24,
+            "relative_mean_bias": -0.03075738993056136
+          }
+        ],
+        "clutter_removal": [
+          {
+            "maps": 400,
+            "target_bins": 0,
+            "positive_hits": 0,
+            "signed_hits": 0,
+            "positive_false_maps": 29,
+            "signed_false_maps": 29,
+            "negative_target_residuals": 0,
+            "relative_mean_bias": null
+          },
+          {
+            "maps": 400,
+            "target_bins": 0,
+            "positive_hits": 0,
+            "signed_hits": 0,
+            "positive_false_maps": 40,
+            "signed_false_maps": 375,
+            "negative_target_residuals": 0,
+            "relative_mean_bias": null
+          },
+          {
+            "maps": 400,
+            "target_bins": 0,
+            "positive_hits": 0,
+            "signed_hits": 0,
+            "positive_false_maps": 19,
+            "signed_false_maps": 400,
+            "negative_target_residuals": 0,
+            "relative_mean_bias": null
+          }
+        ]
+      }
+    }
+  ],
+  "notes": "Synthetic independent receiver-local complex hard-bin fixture; no raw IQ or phase observations for inference, no object localization, calibrated hardware or latency. False maps contain at least one threshold exceedance outside true bin (or anywhere for empty/clutter removal)."
+}
