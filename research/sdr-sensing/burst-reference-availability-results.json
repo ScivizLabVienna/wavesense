@@ -1,0 +1,250 @@
+{
+  "seed": 6121017,
+  "windows_per_condition": 200,
+  "tiles_per_window": 64,
+  "conditions": 9,
+  "assertions": 12,
+  "thresholds": {
+    "floor": 0.002,
+    "signal_on": 0.08,
+    "reference_on": 0.012,
+    "min_complete": 16,
+    "minJoint": 8,
+    "minOverlap": 0.7,
+    "diagnostic_abs_change_db": 2
+  },
+  "notes": "Synthetic feature-level powers only, one receiver per window, hypothetical known floor and baseline. No actual source identity, bandwidth, real samples, motion labels, geometry or fusion. Conditional ratio is not calibrated motion evidence. Abstentions are not negative observations.",
+  "results": [
+    {
+      "case": "continuous",
+      "statuses": {
+        "conditional_ratio": 200
+      },
+      "mean_joint_tiles": 60.03,
+      "naive": {
+        "accepted": 200,
+        "quiet_accepted": 100,
+        "active_accepted": 100,
+        "median_abs_error_db": 0.0674,
+        "quiet_abs_change_ge_2db": 0,
+        "active_abs_change_ge_2db": 100,
+        "active_unavailable": 0
+      },
+      "paired": {
+        "accepted": 200,
+        "quiet_accepted": 100,
+        "active_accepted": 100,
+        "median_abs_error_db": 0.0017,
+        "quiet_abs_change_ge_2db": 0,
+        "active_abs_change_ge_2db": 100,
+        "active_unavailable": 0
+      }
+    },
+    {
+      "case": "matched_bursts",
+      "statuses": {
+        "conditional_ratio": 199,
+        "insufficient_joint_tiles": 1
+      },
+      "mean_joint_tiles": 18.44,
+      "naive": {
+        "accepted": 200,
+        "quiet_accepted": 100,
+        "active_accepted": 100,
+        "median_abs_error_db": 0.214,
+        "quiet_abs_change_ge_2db": 0,
+        "active_abs_change_ge_2db": 100,
+        "active_unavailable": 0
+      },
+      "paired": {
+        "accepted": 199,
+        "quiet_accepted": 99,
+        "active_accepted": 100,
+        "median_abs_error_db": 0.0034,
+        "quiet_abs_change_ge_2db": 0,
+        "active_abs_change_ge_2db": 100,
+        "active_unavailable": 0
+      }
+    },
+    {
+      "case": "independent_bursts",
+      "statuses": {
+        "insufficient_joint_tiles": 176,
+        "occupancy_mismatch": 24
+      },
+      "mean_joint_tiles": 5.17,
+      "naive": {
+        "accepted": 200,
+        "quiet_accepted": 100,
+        "active_accepted": 100,
+        "median_abs_error_db": 1.0132,
+        "quiet_abs_change_ge_2db": 15,
+        "active_abs_change_ge_2db": 81,
+        "active_unavailable": 0
+      },
+      "paired": {
+        "accepted": 0,
+        "quiet_accepted": 0,
+        "active_accepted": 0,
+        "median_abs_error_db": null,
+        "quiet_abs_change_ge_2db": 0,
+        "active_abs_change_ge_2db": 0,
+        "active_unavailable": 100
+      }
+    },
+    {
+      "case": "disjoint_bursts",
+      "statuses": {
+        "insufficient_joint_tiles": 200
+      },
+      "mean_joint_tiles": 0,
+      "naive": {
+        "accepted": 200,
+        "quiet_accepted": 100,
+        "active_accepted": 100,
+        "median_abs_error_db": 1.0205,
+        "quiet_abs_change_ge_2db": 17,
+        "active_abs_change_ge_2db": 82,
+        "active_unavailable": 0
+      },
+      "paired": {
+        "accepted": 0,
+        "quiet_accepted": 0,
+        "active_accepted": 0,
+        "median_abs_error_db": null,
+        "quiet_abs_change_ge_2db": 0,
+        "active_abs_change_ge_2db": 0,
+        "active_unavailable": 100
+      }
+    },
+    {
+      "case": "reference_absent",
+      "statuses": {
+        "reference_not_observed": 200
+      },
+      "mean_joint_tiles": 0,
+      "naive": {
+        "accepted": 200,
+        "quiet_accepted": 100,
+        "active_accepted": 100,
+        "median_abs_error_db": 12.2661,
+        "quiet_abs_change_ge_2db": 100,
+        "active_abs_change_ge_2db": 100,
+        "active_unavailable": 0
+      },
+      "paired": {
+        "accepted": 0,
+        "quiet_accepted": 0,
+        "active_accepted": 0,
+        "median_abs_error_db": null,
+        "quiet_abs_change_ge_2db": 0,
+        "active_abs_change_ge_2db": 0,
+        "active_unavailable": 100
+      }
+    },
+    {
+      "case": "cochannel_proxy",
+      "statuses": {
+        "conditional_ratio": 200
+      },
+      "mean_joint_tiles": 18.19,
+      "naive": {
+        "accepted": 200,
+        "quiet_accepted": 100,
+        "active_accepted": 100,
+        "median_abs_error_db": 3.1006,
+        "quiet_abs_change_ge_2db": 100,
+        "active_abs_change_ge_2db": 100,
+        "active_unavailable": 0
+      },
+      "paired": {
+        "accepted": 200,
+        "quiet_accepted": 100,
+        "active_accepted": 100,
+        "median_abs_error_db": 3.0102,
+        "quiet_abs_change_ge_2db": 100,
+        "active_abs_change_ge_2db": 100,
+        "active_unavailable": 0
+      }
+    },
+    {
+      "case": "bursty_power_mismatch",
+      "statuses": {
+        "conditional_ratio": 199,
+        "insufficient_joint_tiles": 1
+      },
+      "mean_joint_tiles": 17.92,
+      "naive": {
+        "accepted": 200,
+        "quiet_accepted": 100,
+        "active_accepted": 100,
+        "median_abs_error_db": 2.7549,
+        "quiet_abs_change_ge_2db": 100,
+        "active_abs_change_ge_2db": 0,
+        "active_unavailable": 0
+      },
+      "paired": {
+        "accepted": 199,
+        "quiet_accepted": 100,
+        "active_accepted": 99,
+        "median_abs_error_db": 3.0004,
+        "quiet_abs_change_ge_2db": 100,
+        "active_abs_change_ge_2db": 0,
+        "active_unavailable": 1
+      }
+    },
+    {
+      "case": "deep_fade",
+      "statuses": {
+        "conditional_ratio": 100,
+        "signal_not_observed": 100
+      },
+      "mean_joint_tiles": 9.33,
+      "naive": {
+        "accepted": 200,
+        "quiet_accepted": 100,
+        "active_accepted": 100,
+        "median_abs_error_db": 0.4922,
+        "quiet_abs_change_ge_2db": 0,
+        "active_abs_change_ge_2db": 100,
+        "active_unavailable": 0
+      },
+      "paired": {
+        "accepted": 100,
+        "quiet_accepted": 100,
+        "active_accepted": 0,
+        "median_abs_error_db": 0.0026,
+        "quiet_abs_change_ge_2db": 0,
+        "active_abs_change_ge_2db": 0,
+        "active_unavailable": 100
+      }
+    },
+    {
+      "case": "selective_loss",
+      "statuses": {
+        "insufficient_joint_tiles": 188,
+        "conditional_ratio": 9,
+        "reference_not_observed": 3
+      },
+      "mean_joint_tiles": 3.94,
+      "naive": {
+        "accepted": 200,
+        "quiet_accepted": 100,
+        "active_accepted": 100,
+        "median_abs_error_db": 0.7363,
+        "quiet_abs_change_ge_2db": 8,
+        "active_abs_change_ge_2db": 100,
+        "active_unavailable": 0
+      },
+      "paired": {
+        "accepted": 9,
+        "quiet_accepted": 2,
+        "active_accepted": 7,
+        "median_abs_error_db": 0.004,
+        "quiet_abs_change_ge_2db": 0,
+        "active_abs_change_ge_2db": 7,
+        "active_unavailable": 93
+      }
+    }
+  ]
+}
