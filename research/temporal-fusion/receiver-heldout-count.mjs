@@ -31,7 +31,7 @@ console.log(JSON.stringify((function experiment(){
   // Search every second atom, fitting both amplitudes by two-variable NNLS.
   for(let k=0;k<dict.length;k++){
    if(k===j||norms[k]<=0||suppress&&dist(p.p,dict[k].p)<=1.3)continue;
-   const q=dict[k],c= cors[k]-train.reduce((s,i)=>s+dot(q.a,res,i),0),det=norms[j]*norms[k]-c*c;
+   const q=dict[k],c= (cors[k]-train.reduce((s,i)=>s+dot(q.a,res,i),0))/a,det=norms[j]*norms[k]-c*c;
    if(det<=1e-8*norms[j]*norms[k])continue;
    const x=(cors[j]*norms[k]-cors[k]*c)/det,y=(cors[k]*norms[j]-cors[j]*c)/det;
    if(x<.15||y<.15)continue;
@@ -41,6 +41,10 @@ console.log(JSON.stringify((function experiment(){
   function heldGain(atoms){const pred=zeros();for(const [q,x] of atoms)add(pred,q.a,x);let g=0;for(let b=0;b<B;b++)g+=2*Y[hold][b]*pred[hold][b]-pred[hold][b]**2;return g}
   const h1=heldGain([[p,a]]),two=kbest<0?null:[[p,aa],[dict[kbest],bb]],h2=two?heldGain(two):h1;
   ok(best>=0&&best2>=0&&Number.isFinite(h1)&&Number.isFinite(h2),"fit invariant");
+  if(two){const rr=Y.map(x=>Float64Array.from(x));for(const [q,x] of two)add(rr,q.a,-x);
+   const actual=train.reduce((z,i)=>z+Y[i].reduce((z,x,j)=>z+x*x-rr[i][j]*rr[i][j],0),0);
+   ok(Math.abs(actual-best-best2)<1e-8*Math.max(1,actual),"two-atom SSE identity");
+  }
   return {one:[[p,a]],two,trainGain:[best,best2],heldGain:[h1,h2-h1]};
  }
  function choose(f,validated){const g=validated?f.heldGain:f.trainGain; if(!f.one||g[0]/sigma**2<threshold)return [];return f.two&&g[1]/sigma**2>=threshold?f.two:f.one}
@@ -67,6 +71,8 @@ console.log(JSON.stringify((function experiment(){
  const d=dicts[0],Y=zeros(),known=d.find(q=>q.a.every(a=>a.n>0));ok(!!known,"visible atom");add(Y,known.a,1);
  const f=fit(d,Y,[0,1,2,3],4,false);ok(f.one[0][0]===known&&Math.abs(f.one[0][1]-1)<1e-9,"exact single recovery");ok(choose(f,true).length===1,"exact single selected");Y[4].fill(42);
  const g=fit(d,Y,[0,1,2,3],4,false);ok(g.one[0][0]===f.one[0][0]&&g.one[0][1]===f.one[0][1]&&g.trainGain.every((x,i)=>x===f.trainGain[i]),"holdout leakage");
+ const Z=zeros();const known2=d.find(q=>q.a.every(a=>a.n>0)&&dist(q.p,known.p)>4);ok(!!known2,"second visible atom");add(Z,known.a,.65);add(Z,known2.a,.45);
+ const f2=fit([known,known2],Z,[0,1,2,3],4,false);ok(f2.two!==null&&f2.trainGain[1]>0&&f2.two.every(([q,x])=>Math.abs(x-(q===known?.65:.45))<1e-8),"two-atom coefficients with nonunit first amplitude");
  const names=["suppressed_train","unsuppressed_train","suppressed_holdout","unsuppressed_holdout"],tot=Object.fromEntries(names.map(n=>[n,metrics()])),scenes=[];
  for(let l=0;l<2;l++)for(let mi=0;mi<modes.length;mi++){
   const mode=modes[mi],seed=1602301+1009*l+37*mi,random=rng(seed),offset=(random.u()-.5)*.8,scene=Object.fromEntries(names.map(n=>[n,metrics()]));
