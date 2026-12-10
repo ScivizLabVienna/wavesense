@@ -1,0 +1,3188 @@
+{
+  "source_commit": "aa7e6fbca7fef81f7df0ab999d69e2d07e6448fe",
+  "source_blob": "210af632192d820cc696a9e51afbb7ce85a2df0d",
+  "dependency_blobs": {
+    "shifted-contamination.mjs": "b6aa8a6fad46717dfb79e4b13dd878bf0584d0d1",
+    "block-contamination.mjs": "ab99a2d914b5782f6d2e9c0144d7672b6015cddf"
+  },
+  "execution": "Exact committed experiment function executed in JS runtime; Node wrapper not executed. Full suite once; fixture twice before commit.",
+  "unit_assertions": 26,
+  "fixture": {
+    "seed": 26121106,
+    "frames_per_regime": 120,
+    "bins_per_frame": 320,
+    "results": {
+      "iid": {
+        "nll_per_bin": {
+          "iid": 1.8043218889241996,
+          "multi": 1.8086537467942132,
+          "signed": 1.9883759776547598,
+          "hybrid": 1.8108198317334627
+        },
+        "frames_beating_multi": {
+          "iid": 120,
+          "multi": 0,
+          "signed": 0,
+          "hybrid": 0
+        },
+        "mean_lag": {
+          "signed_doppler": -0.00035112852232160353,
+          "signed_range": 0.004486150396699539,
+          "squared_doppler": -0.0006620747617248841,
+          "squared_range": -0.004861537129131005
+        }
+      },
+      "unsigned_tile": {
+        "nll_per_bin": {
+          "iid": 1.780333978755089,
+          "multi": 1.6627848066313007,
+          "signed": 1.6730393940169515,
+          "hybrid": 1.6640939263739298
+        },
+        "frames_beating_multi": {
+          "iid": 0,
+          "multi": 0,
+          "signed": 17,
+          "hybrid": 17
+        },
+        "mean_lag": {
+          "signed_doppler": -0.0014249485369221661,
+          "signed_range": 0.005128690830826681,
+          "squared_doppler": 0.18788562127424394,
+          "squared_range": 0.20104577497855639
+        }
+      },
+      "signed_row": {
+        "nll_per_bin": {
+          "iid": 1.82147293122993,
+          "multi": 1.7919583983510798,
+          "signed": 1.6043700801347602,
+          "hybrid": 1.6062446588034336
+        },
+        "frames_beating_multi": {
+          "iid": 41,
+          "multi": 0,
+          "signed": 114,
+          "hybrid": 114
+        },
+        "mean_lag": {
+          "signed_doppler": 0.40058860174934013,
+          "signed_range": -0.009521441799705465,
+          "squared_doppler": 0.4079282060448493,
+          "squared_range": -0.03170466746536773
+        }
+      },
+      "signed_col": {
+        "nll_per_bin": {
+          "iid": 1.8089371538908086,
+          "multi": 1.78536491192763,
+          "signed": 1.6135039301596206,
+          "hybrid": 1.6155177170737267
+        },
+        "frames_beating_multi": {
+          "iid": 42,
+          "multi": 0,
+          "signed": 117,
+          "hybrid": 117
+        },
+        "mean_lag": {
+          "signed_doppler": -0.0017722562449912689,
+          "signed_range": 0.3751076655962719,
+          "squared_doppler": -0.025244994726420566,
+          "squared_range": 0.3983844127893972
+        }
+      },
+      "alternating_row": {
+        "nll_per_bin": {
+          "iid": 1.7946710453340882,
+          "multi": 1.767092796195349,
+          "signed": 1.5960693832806392,
+          "hybrid": 1.5977818430621462
+        },
+        "frames_beating_multi": {
+          "iid": 35,
+          "multi": 0,
+          "signed": 111,
+          "hybrid": 111
+        },
+        "mean_lag": {
+          "signed_doppler": -0.3388396034130575,
+          "signed_range": -0.002593727965759099,
+          "squared_doppler": 0.3607447949093984,
+          "squared_range": -0.01534813387269377
+        }
+      },
+      "signed_tile": {
+        "nll_per_bin": {
+          "iid": 1.8040378942100495,
+          "multi": 1.6749535687352761,
+          "signed": 1.6220039145936151,
+          "hybrid": 1.6240666293157315
+        },
+        "frames_beating_multi": {
+          "iid": 0,
+          "multi": 0,
+          "signed": 119,
+          "hybrid": 119
+        },
+        "mean_lag": {
+          "signed_doppler": 0.292045321887124,
+          "signed_range": 0.2982471666866448,
+          "squared_doppler": 0.31568631535443537,
+          "squared_range": 0.29889679311151074
+        }
+      },
+      "local_sign_break": {
+        "nll_per_bin": {
+          "iid": 1.8036954425944112,
+          "multi": 1.7737800139143518,
+          "signed": 1.670451913288852,
+          "hybrid": 1.6722827441575683
+        },
+        "frames_beating_multi": {
+          "iid": 41,
+          "multi": 0,
+          "signed": 113,
+          "hybrid": 113
+        },
+        "mean_lag": {
+          "signed_doppler": 0.31791385605008116,
+          "signed_range": 0.005348185204399153,
+          "squared_doppler": 0.3954211177750594,
+          "squared_range": -0.023723771162934386
+        }
+      },
+      "weak_signed_row": {
+        "nll_per_bin": {
+          "iid": 1.8143747088451474,
+          "multi": 1.7917524424997169,
+          "signed": 1.6674810557542472,
+          "hybrid": 1.6693033280725338
+        },
+        "frames_beating_multi": {
+          "iid": 54,
+          "multi": 0,
+          "signed": 113,
+          "hybrid": 113
+        },
+        "mean_lag": {
+          "signed_doppler": 0.07718555569266496,
+          "signed_range": 0.009915008941685309,
+          "squared_doppler": 0.2586093863484372,
+          "squared_range": -0.01936658038291175
+        }
+      }
+    }
+  },
+  "scene_suite": {
+    "seed_formula": "26121201+139*layout",
+    "scene_frames": 6,
+    "folds": 30,
+    "scores": {
+      "nominal|signed_iid_p5": {
+        "n": 3200,
+        "nll": -4540.766789352832,
+        "covered": 3084,
+        "width": 836.8550360947492,
+        "nll_per_bin": -1.4189896216727602,
+        "coverage": 0.96375,
+        "mean_width": 0.2615171987796091
+      },
+      "nominal|signed_multi_p5": {
+        "n": 3200,
+        "nll": -4620.379037522606,
+        "covered": 3084,
+        "width": 836.8550360947492,
+        "nll_per_bin": -1.4438684492258145,
+        "coverage": 0.96375,
+        "mean_width": 0.2615171987796091
+      },
+      "nominal|signed_signed_p5": {
+        "n": 3200,
+        "nll": -4602.507679261468,
+        "covered": 3084,
+        "width": 836.8550360947492,
+        "nll_per_bin": -1.4382836497692089,
+        "coverage": 0.96375,
+        "mean_width": 0.2615171987796091
+      },
+      "nominal|signed_hybrid_p5": {
+        "n": 3200,
+        "nll": -4620.240123469415,
+        "covered": 3084,
+        "width": 836.8550360947492,
+        "nll_per_bin": -1.4438250385841922,
+        "coverage": 0.96375,
+        "mean_width": 0.2615171987796091
+      },
+      "nominal|signed_iid_p15": {
+        "n": 3200,
+        "nll": -4442.848203087941,
+        "covered": 3149,
+        "width": 1272.558870082513,
+        "nll_per_bin": -1.3883900634649817,
+        "coverage": 0.9840625,
+        "mean_width": 0.39767464690078536
+      },
+      "nominal|signed_multi_p15": {
+        "n": 3200,
+        "nll": -4587.549254435755,
+        "covered": 3149,
+        "width": 1272.558870082513,
+        "nll_per_bin": -1.4336091420111734,
+        "coverage": 0.9840625,
+        "mean_width": 0.39767464690078536
+      },
+      "nominal|signed_signed_p15": {
+        "n": 3200,
+        "nll": -4591.785537346697,
+        "covered": 3149,
+        "width": 1272.558870082513,
+        "nll_per_bin": -1.4349329804208428,
+        "coverage": 0.9840625,
+        "mean_width": 0.39767464690078536
+      },
+      "nominal|signed_hybrid_p15": {
+        "n": 3200,
+        "nll": -4593.071353056075,
+        "covered": 3149,
+        "width": 1272.558870082513,
+        "nll_per_bin": -1.4353347978300235,
+        "coverage": 0.9840625,
+        "mean_width": 0.39767464690078536
+      },
+      "noise_shift|signed_iid_p5": {
+        "n": 3200,
+        "nll": -1855.5935103828751,
+        "covered": 2819,
+        "width": 1427.4529201383548,
+        "nll_per_bin": -0.5798729719946485,
+        "coverage": 0.8809375,
+        "mean_width": 0.44607903754323586
+      },
+      "noise_shift|signed_multi_p5": {
+        "n": 3200,
+        "nll": -2416.8351289217076,
+        "covered": 2819,
+        "width": 1427.4529201383548,
+        "nll_per_bin": -0.7552609777880336,
+        "coverage": 0.8809375,
+        "mean_width": 0.44607903754323586
+      },
+      "noise_shift|signed_signed_p5": {
+        "n": 3200,
+        "nll": -2283.187880521199,
+        "covered": 2819,
+        "width": 1427.4529201383548,
+        "nll_per_bin": -0.7134962126628747,
+        "coverage": 0.8809375,
+        "mean_width": 0.44607903754323586
+      },
+      "noise_shift|signed_hybrid_p5": {
+        "n": 3200,
+        "nll": -2412.710707884841,
+        "covered": 2819,
+        "width": 1427.4529201383548,
+        "nll_per_bin": -0.7539720962140128,
+        "coverage": 0.8809375,
+        "mean_width": 0.44607903754323586
+      },
+      "noise_shift|signed_iid_p15": {
+        "n": 3200,
+        "nll": -2023.6820041199805,
+        "covered": 2995,
+        "width": 2165.0092072344964,
+        "nll_per_bin": -0.6324006262874939,
+        "coverage": 0.9359375,
+        "mean_width": 0.6765653772607801
+      },
+      "noise_shift|signed_multi_p15": {
+        "n": 3200,
+        "nll": -2412.1555898280662,
+        "covered": 2995,
+        "width": 2165.0092072344964,
+        "nll_per_bin": -0.7537986218212707,
+        "coverage": 0.9359375,
+        "mean_width": 0.6765653772607801
+      },
+      "noise_shift|signed_signed_p15": {
+        "n": 3200,
+        "nll": -2345.2181294128522,
+        "covered": 2995,
+        "width": 2165.0092072344964,
+        "nll_per_bin": -0.7328806654415163,
+        "coverage": 0.9359375,
+        "mean_width": 0.6765653772607801
+      },
+      "noise_shift|signed_hybrid_p15": {
+        "n": 3200,
+        "nll": -2408.5736700561156,
+        "covered": 2995,
+        "width": 2165.0092072344964,
+        "nll_per_bin": -0.7526792718925361,
+        "coverage": 0.9359375,
+        "mean_width": 0.6765653772607801
+      },
+      "aspect_shift|signed_iid_p5": {
+        "n": 3200,
+        "nll": -1827.2983864262185,
+        "covered": 2807,
+        "width": 1385.9802481858194,
+        "nll_per_bin": -0.5710307457581932,
+        "coverage": 0.8771875,
+        "mean_width": 0.4331188275580686
+      },
+      "aspect_shift|signed_multi_p5": {
+        "n": 3200,
+        "nll": -2398.0992373568342,
+        "covered": 2807,
+        "width": 1385.9802481858194,
+        "nll_per_bin": -0.7494060116740107,
+        "coverage": 0.8771875,
+        "mean_width": 0.4331188275580686
+      },
+      "aspect_shift|signed_signed_p5": {
+        "n": 3200,
+        "nll": -2276.0860848634757,
+        "covered": 2807,
+        "width": 1385.9802481858194,
+        "nll_per_bin": -0.7112769015198361,
+        "coverage": 0.8771875,
+        "mean_width": 0.4331188275580686
+      },
+      "aspect_shift|signed_hybrid_p5": {
+        "n": 3200,
+        "nll": -2398.1135424205822,
+        "covered": 2807,
+        "width": 1385.9802481858194,
+        "nll_per_bin": -0.7494104820064319,
+        "coverage": 0.8771875,
+        "mean_width": 0.4331188275580686
+      },
+      "aspect_shift|signed_iid_p15": {
+        "n": 3200,
+        "nll": -2001.0012389440826,
+        "covered": 2991,
+        "width": 2127.243823672748,
+        "nll_per_bin": -0.6253128871700259,
+        "coverage": 0.9346875,
+        "mean_width": 0.6647636948977338
+      },
+      "aspect_shift|signed_multi_p15": {
+        "n": 3200,
+        "nll": -2388.50983357424,
+        "covered": 2991,
+        "width": 2127.243823672748,
+        "nll_per_bin": -0.74640932299195,
+        "coverage": 0.9346875,
+        "mean_width": 0.6647636948977338
+      },
+      "aspect_shift|signed_signed_p15": {
+        "n": 3200,
+        "nll": -2337.330430145843,
+        "covered": 2991,
+        "width": 2127.243823672748,
+        "nll_per_bin": -0.7304157594205759,
+        "coverage": 0.9346875,
+        "mean_width": 0.6647636948977338
+      },
+      "aspect_shift|signed_hybrid_p15": {
+        "n": 3200,
+        "nll": -2390.4808256137503,
+        "covered": 2991,
+        "width": 2127.243823672748,
+        "nll_per_bin": -0.747025258004297,
+        "coverage": 0.9346875,
+        "mean_width": 0.6647636948977338
+      }
+    },
+    "detection": {
+      "nominal|raw|0.75": {
+        "tp": 2,
+        "fp": 14,
+        "fn": 4,
+        "stat_tp": 1,
+        "stat_total": 2,
+        "f1": 0.18181818181818182
+      },
+      "nominal|raw|1.25": {
+        "tp": 2,
+        "fp": 14,
+        "fn": 4,
+        "stat_tp": 1,
+        "stat_total": 2,
+        "f1": 0.18181818181818182
+      },
+      "nominal|column_notch|0.75": {
+        "tp": 0,
+        "fp": 3,
+        "fn": 6,
+        "stat_tp": 0,
+        "stat_total": 2,
+        "f1": 0
+      },
+      "nominal|column_notch|1.25": {
+        "tp": 1,
+        "fp": 2,
+        "fn": 5,
+        "stat_tp": 0,
+        "stat_total": 2,
+        "f1": 0.2222222222222222
+      },
+      "nominal|background_no_notch|0.75": {
+        "tp": 2,
+        "fp": 3,
+        "fn": 4,
+        "stat_tp": 2,
+        "stat_total": 2,
+        "f1": 0.36363636363636365
+      },
+      "nominal|background_no_notch|1.25": {
+        "tp": 3,
+        "fp": 2,
+        "fn": 3,
+        "stat_tp": 2,
+        "stat_total": 2,
+        "f1": 0.5454545454545454
+      },
+      "nominal|pursuit_10|0.75": {
+        "tp": 5,
+        "fp": 3,
+        "fn": 1,
+        "stat_tp": 2,
+        "stat_total": 2,
+        "f1": 0.7142857142857143
+      },
+      "nominal|pursuit_10|1.25": {
+        "tp": 6,
+        "fp": 2,
+        "fn": 0,
+        "stat_tp": 2,
+        "stat_total": 2,
+        "f1": 0.8571428571428571
+      },
+      "nominal|consistency_3|0.75": {
+        "tp": 5,
+        "fp": 1,
+        "fn": 1,
+        "stat_tp": 2,
+        "stat_total": 2,
+        "f1": 0.8333333333333334
+      },
+      "nominal|consistency_3|1.25": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "stat_tp": 2,
+        "stat_total": 2,
+        "f1": 1
+      },
+      "nominal|loo_gate|0.75": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 2,
+        "stat_tp": 2,
+        "stat_total": 2,
+        "f1": 0.8
+      },
+      "nominal|loo_gate|1.25": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 2,
+        "stat_tp": 2,
+        "stat_total": 2,
+        "f1": 0.8
+      },
+      "nominal|scalar_gate|0.75": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 2,
+        "stat_tp": 2,
+        "stat_total": 2,
+        "f1": 0.8
+      },
+      "nominal|scalar_gate|1.25": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 2,
+        "stat_tp": 2,
+        "stat_total": 2,
+        "f1": 0.8
+      },
+      "nominal|angular_gate|0.75": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 2,
+        "stat_tp": 2,
+        "stat_total": 2,
+        "f1": 0.8
+      },
+      "nominal|angular_gate|1.25": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 2,
+        "stat_tp": 2,
+        "stat_total": 2,
+        "f1": 0.8
+      },
+      "noise_shift|raw|0.75": {
+        "tp": 1,
+        "fp": 15,
+        "fn": 5,
+        "stat_tp": 0,
+        "stat_total": 2,
+        "f1": 0.09090909090909091
+      },
+      "noise_shift|raw|1.25": {
+        "tp": 2,
+        "fp": 14,
+        "fn": 4,
+        "stat_tp": 1,
+        "stat_total": 2,
+        "f1": 0.18181818181818182
+      },
+      "noise_shift|column_notch|0.75": {
+        "tp": 2,
+        "fp": 14,
+        "fn": 4,
+        "stat_tp": 1,
+        "stat_total": 2,
+        "f1": 0.18181818181818182
+      },
+      "noise_shift|column_notch|1.25": {
+        "tp": 3,
+        "fp": 13,
+        "fn": 3,
+        "stat_tp": 1,
+        "stat_total": 2,
+        "f1": 0.2727272727272727
+      },
+      "noise_shift|background_no_notch|0.75": {
+        "tp": 4,
+        "fp": 12,
+        "fn": 2,
+        "stat_tp": 1,
+        "stat_total": 2,
+        "f1": 0.36363636363636365
+      },
+      "noise_shift|background_no_notch|1.25": {
+        "tp": 5,
+        "fp": 11,
+        "fn": 1,
+        "stat_tp": 2,
+        "stat_total": 2,
+        "f1": 0.45454545454545453
+      },
+      "noise_shift|pursuit_10|0.75": {
+        "tp": 5,
+        "fp": 6,
+        "fn": 1,
+        "stat_tp": 1,
+        "stat_total": 2,
+        "f1": 0.5882352941176471
+      },
+      "noise_shift|pursuit_10|1.25": {
+        "tp": 6,
+        "fp": 5,
+        "fn": 0,
+        "stat_tp": 2,
+        "stat_total": 2,
+        "f1": 0.7058823529411765
+      },
+      "noise_shift|consistency_3|0.75": {
+        "tp": 5,
+        "fp": 3,
+        "fn": 1,
+        "stat_tp": 1,
+        "stat_total": 2,
+        "f1": 0.7142857142857143
+      },
+      "noise_shift|consistency_3|1.25": {
+        "tp": 6,
+        "fp": 2,
+        "fn": 0,
+        "stat_tp": 2,
+        "stat_total": 2,
+        "f1": 0.8571428571428571
+      },
+      "noise_shift|loo_gate|0.75": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 3,
+        "stat_tp": 1,
+        "stat_total": 2,
+        "f1": 0.6666666666666666
+      },
+      "noise_shift|loo_gate|1.25": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 3,
+        "stat_tp": 1,
+        "stat_total": 2,
+        "f1": 0.6666666666666666
+      },
+      "noise_shift|scalar_gate|0.75": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 3,
+        "stat_tp": 1,
+        "stat_total": 2,
+        "f1": 0.6666666666666666
+      },
+      "noise_shift|scalar_gate|1.25": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 3,
+        "stat_tp": 1,
+        "stat_total": 2,
+        "f1": 0.6666666666666666
+      },
+      "noise_shift|angular_gate|0.75": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 4,
+        "stat_tp": 1,
+        "stat_total": 2,
+        "f1": 0.5
+      },
+      "noise_shift|angular_gate|1.25": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 4,
+        "stat_tp": 1,
+        "stat_total": 2,
+        "f1": 0.5
+      },
+      "aspect_shift|raw|0.75": {
+        "tp": 2,
+        "fp": 14,
+        "fn": 4,
+        "stat_tp": 1,
+        "stat_total": 2,
+        "f1": 0.18181818181818182
+      },
+      "aspect_shift|raw|1.25": {
+        "tp": 4,
+        "fp": 12,
+        "fn": 2,
+        "stat_tp": 1,
+        "stat_total": 2,
+        "f1": 0.36363636363636365
+      },
+      "aspect_shift|column_notch|0.75": {
+        "tp": 4,
+        "fp": 12,
+        "fn": 2,
+        "stat_tp": 1,
+        "stat_total": 2,
+        "f1": 0.36363636363636365
+      },
+      "aspect_shift|column_notch|1.25": {
+        "tp": 4,
+        "fp": 12,
+        "fn": 2,
+        "stat_tp": 1,
+        "stat_total": 2,
+        "f1": 0.36363636363636365
+      },
+      "aspect_shift|background_no_notch|0.75": {
+        "tp": 2,
+        "fp": 12,
+        "fn": 4,
+        "stat_tp": 1,
+        "stat_total": 2,
+        "f1": 0.2
+      },
+      "aspect_shift|background_no_notch|1.25": {
+        "tp": 4,
+        "fp": 10,
+        "fn": 2,
+        "stat_tp": 2,
+        "stat_total": 2,
+        "f1": 0.4
+      },
+      "aspect_shift|pursuit_10|0.75": {
+        "tp": 5,
+        "fp": 7,
+        "fn": 1,
+        "stat_tp": 1,
+        "stat_total": 2,
+        "f1": 0.5555555555555556
+      },
+      "aspect_shift|pursuit_10|1.25": {
+        "tp": 6,
+        "fp": 6,
+        "fn": 0,
+        "stat_tp": 2,
+        "stat_total": 2,
+        "f1": 0.6666666666666666
+      },
+      "aspect_shift|consistency_3|0.75": {
+        "tp": 5,
+        "fp": 5,
+        "fn": 1,
+        "stat_tp": 1,
+        "stat_total": 2,
+        "f1": 0.625
+      },
+      "aspect_shift|consistency_3|1.25": {
+        "tp": 6,
+        "fp": 4,
+        "fn": 0,
+        "stat_tp": 2,
+        "stat_total": 2,
+        "f1": 0.75
+      },
+      "aspect_shift|loo_gate|0.75": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 4,
+        "stat_tp": 0,
+        "stat_total": 2,
+        "f1": 0.5
+      },
+      "aspect_shift|loo_gate|1.25": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 4,
+        "stat_tp": 0,
+        "stat_total": 2,
+        "f1": 0.5
+      },
+      "aspect_shift|scalar_gate|0.75": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 4,
+        "stat_tp": 0,
+        "stat_total": 2,
+        "f1": 0.5
+      },
+      "aspect_shift|scalar_gate|1.25": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 4,
+        "stat_tp": 0,
+        "stat_total": 2,
+        "f1": 0.5
+      },
+      "aspect_shift|angular_gate|0.75": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 4,
+        "stat_tp": 0,
+        "stat_total": 2,
+        "f1": 0.5
+      },
+      "aspect_shift|angular_gate|1.25": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 4,
+        "stat_tp": 0,
+        "stat_total": 2,
+        "f1": 0.5
+      }
+    },
+    "foldRows": [
+      {
+        "condition": "nominal",
+        "seed": 26121201,
+        "layout": 0,
+        "receiver": 0,
+        "uncertainty": {
+          "signed_iid_p5": {
+            "nll": -429.81836869970095,
+            "n": 320,
+            "covered": 307,
+            "width": 93.32245214744744,
+            "active": 27,
+            "activeCovered": 26,
+            "activeWidth": 31.950302990597766
+          },
+          "signed_multi_p5": {
+            "nll": -445.19280160123316,
+            "n": 320,
+            "covered": 307,
+            "width": 93.32245214744744,
+            "active": 27,
+            "activeCovered": 26,
+            "activeWidth": 31.950302990597766
+          },
+          "signed_signed_p5": {
+            "nll": -439.47393436424863,
+            "n": 320,
+            "covered": 307,
+            "width": 93.32245214744744,
+            "active": 27,
+            "activeCovered": 26,
+            "activeWidth": 31.950302990597766
+          },
+          "signed_hybrid_p5": {
+            "nll": -444.502932470136,
+            "n": 320,
+            "covered": 307,
+            "width": 93.32245214744744,
+            "active": 27,
+            "activeCovered": 26,
+            "activeWidth": 31.950302990597766
+          },
+          "signed_iid_p15": {
+            "nll": -422.09661574197867,
+            "n": 320,
+            "covered": 315,
+            "width": 135.86792340539768,
+            "active": 27,
+            "activeCovered": 26,
+            "activeWidth": 32.78505294106164
+          },
+          "signed_multi_p15": {
+            "nll": -440.0047880583028,
+            "n": 320,
+            "covered": 315,
+            "width": 135.86792340539768,
+            "active": 27,
+            "activeCovered": 26,
+            "activeWidth": 32.78505294106164
+          },
+          "signed_signed_p15": {
+            "nll": -439.73089255141576,
+            "n": 320,
+            "covered": 315,
+            "width": 135.86792340539768,
+            "active": 27,
+            "activeCovered": 26,
+            "activeWidth": 32.78505294106164
+          },
+          "signed_hybrid_p15": {
+            "nll": -439.87718848268634,
+            "n": 320,
+            "covered": 315,
+            "width": 135.86792340539768,
+            "active": 27,
+            "activeCovered": 26,
+            "activeWidth": 32.78505294106164
+          }
+        }
+      },
+      {
+        "condition": "nominal",
+        "seed": 26121201,
+        "layout": 0,
+        "receiver": 1,
+        "uncertainty": {
+          "signed_iid_p5": {
+            "nll": -452.3894664390999,
+            "n": 320,
+            "covered": 306,
+            "width": 76.66278277067207,
+            "active": 24,
+            "activeCovered": 23,
+            "activeWidth": 14.383730428473365
+          },
+          "signed_multi_p5": {
+            "nll": -464.1387267731314,
+            "n": 320,
+            "covered": 306,
+            "width": 76.66278277067207,
+            "active": 24,
+            "activeCovered": 23,
+            "activeWidth": 14.383730428473365
+          },
+          "signed_signed_p5": {
+            "nll": -466.7218240599947,
+            "n": 320,
+            "covered": 306,
+            "width": 76.66278277067207,
+            "active": 24,
+            "activeCovered": 23,
+            "activeWidth": 14.383730428473365
+          },
+          "signed_hybrid_p5": {
+            "nll": -466.10149943669734,
+            "n": 320,
+            "covered": 306,
+            "width": 76.66278277067207,
+            "active": 24,
+            "activeCovered": 23,
+            "activeWidth": 14.383730428473365
+          },
+          "signed_iid_p15": {
+            "nll": -445.7155981945745,
+            "n": 320,
+            "covered": 315,
+            "width": 119.79067833474062,
+            "active": 24,
+            "activeCovered": 23,
+            "activeWidth": 15.58423595436965
+          },
+          "signed_multi_p15": {
+            "nll": -461.7282070519339,
+            "n": 320,
+            "covered": 315,
+            "width": 119.79067833474062,
+            "active": 24,
+            "activeCovered": 23,
+            "activeWidth": 15.58423595436965
+          },
+          "signed_signed_p15": {
+            "nll": -464.77454462236386,
+            "n": 320,
+            "covered": 315,
+            "width": 119.79067833474062,
+            "active": 24,
+            "activeCovered": 23,
+            "activeWidth": 15.58423595436965
+          },
+          "signed_hybrid_p15": {
+            "nll": -464.12783502284344,
+            "n": 320,
+            "covered": 315,
+            "width": 119.79067833474062,
+            "active": 24,
+            "activeCovered": 23,
+            "activeWidth": 15.58423595436965
+          }
+        }
+      },
+      {
+        "condition": "nominal",
+        "seed": 26121201,
+        "layout": 0,
+        "receiver": 2,
+        "uncertainty": {
+          "signed_iid_p5": {
+            "nll": -490.5491532754278,
+            "n": 320,
+            "covered": 315,
+            "width": 75.81829554668373,
+            "active": 25,
+            "activeCovered": 25,
+            "activeWidth": 12.535888623201366
+          },
+          "signed_multi_p5": {
+            "nll": -497.6142679868224,
+            "n": 320,
+            "covered": 315,
+            "width": 75.81829554668373,
+            "active": 25,
+            "activeCovered": 25,
+            "activeWidth": 12.535888623201366
+          },
+          "signed_signed_p5": {
+            "nll": -493.7784083592746,
+            "n": 320,
+            "covered": 315,
+            "width": 75.81829554668373,
+            "active": 25,
+            "activeCovered": 25,
+            "activeWidth": 12.535888623201366
+          },
+          "signed_hybrid_p5": {
+            "nll": -496.94247397334397,
+            "n": 320,
+            "covered": 315,
+            "width": 75.81829554668373,
+            "active": 25,
+            "activeCovered": 25,
+            "activeWidth": 12.535888623201366
+          },
+          "signed_iid_p15": {
+            "nll": -476.33435883468735,
+            "n": 320,
+            "covered": 317,
+            "width": 120.55233242279985,
+            "active": 25,
+            "activeCovered": 25,
+            "activeWidth": 13.951230753497306
+          },
+          "signed_multi_p15": {
+            "nll": -492.0145305861358,
+            "n": 320,
+            "covered": 317,
+            "width": 120.55233242279985,
+            "active": 25,
+            "activeCovered": 25,
+            "activeWidth": 13.951230753497306
+          },
+          "signed_signed_p15": {
+            "nll": -492.12556959037573,
+            "n": 320,
+            "covered": 317,
+            "width": 120.55233242279985,
+            "active": 25,
+            "activeCovered": 25,
+            "activeWidth": 13.951230753497306
+          },
+          "signed_hybrid_p15": {
+            "nll": -492.0715905046902,
+            "n": 320,
+            "covered": 317,
+            "width": 120.55233242279985,
+            "active": 25,
+            "activeCovered": 25,
+            "activeWidth": 13.951230753497306
+          }
+        }
+      },
+      {
+        "condition": "nominal",
+        "seed": 26121201,
+        "layout": 0,
+        "receiver": 3,
+        "uncertainty": {
+          "signed_iid_p5": {
+            "nll": -440.4272915104594,
+            "n": 320,
+            "covered": 304,
+            "width": 74.83652649766388,
+            "active": 20,
+            "activeCovered": 19,
+            "activeWidth": 11.204053765962986
+          },
+          "signed_multi_p5": {
+            "nll": -449.3458189694868,
+            "n": 320,
+            "covered": 304,
+            "width": 74.83652649766388,
+            "active": 20,
+            "activeCovered": 19,
+            "activeWidth": 11.204053765962986
+          },
+          "signed_signed_p5": {
+            "nll": -451.4156532247736,
+            "n": 320,
+            "covered": 304,
+            "width": 74.83652649766388,
+            "active": 20,
+            "activeCovered": 19,
+            "activeWidth": 11.204053765962986
+          },
+          "signed_hybrid_p5": {
+            "nll": -450.84136112552557,
+            "n": 320,
+            "covered": 304,
+            "width": 74.83652649766388,
+            "active": 20,
+            "activeCovered": 19,
+            "activeWidth": 11.204053765962986
+          },
+          "signed_iid_p15": {
+            "nll": -434.5397379231435,
+            "n": 320,
+            "covered": 314,
+            "width": 118.73121282360104,
+            "active": 20,
+            "activeCovered": 19,
+            "activeWidth": 12.176803692099316
+          },
+          "signed_multi_p15": {
+            "nll": -447.65812034463954,
+            "n": 320,
+            "covered": 314,
+            "width": 118.73121282360104,
+            "active": 20,
+            "activeCovered": 19,
+            "activeWidth": 12.176803692099316
+          },
+          "signed_signed_p15": {
+            "nll": -450.7761021262434,
+            "n": 320,
+            "covered": 314,
+            "width": 118.73121282360104,
+            "active": 20,
+            "activeCovered": 19,
+            "activeWidth": 12.176803692099316
+          },
+          "signed_hybrid_p15": {
+            "nll": -450.12625040080803,
+            "n": 320,
+            "covered": 314,
+            "width": 118.73121282360104,
+            "active": 20,
+            "activeCovered": 19,
+            "activeWidth": 12.176803692099316
+          }
+        }
+      },
+      {
+        "condition": "nominal",
+        "seed": 26121201,
+        "layout": 0,
+        "receiver": 4,
+        "uncertainty": {
+          "signed_iid_p5": {
+            "nll": -404.9848464976127,
+            "n": 320,
+            "covered": 306,
+            "width": 99.10395441458725,
+            "active": 39,
+            "activeCovered": 35,
+            "activeWidth": 37.77017807179904
+          },
+          "signed_multi_p5": {
+            "nll": -412.39055016167515,
+            "n": 320,
+            "covered": 306,
+            "width": 99.10395441458725,
+            "active": 39,
+            "activeCovered": 35,
+            "activeWidth": 37.77017807179904
+          },
+          "signed_signed_p5": {
+            "nll": -407.9829164315559,
+            "n": 320,
+            "covered": 306,
+            "width": 99.10395441458725,
+            "active": 39,
+            "activeCovered": 35,
+            "activeWidth": 37.77017807179904
+          },
+          "signed_hybrid_p5": {
+            "nll": -411.70951332875745,
+            "n": 320,
+            "covered": 306,
+            "width": 99.10395441458725,
+            "active": 39,
+            "activeCovered": 35,
+            "activeWidth": 37.77017807179904
+          },
+          "signed_iid_p15": {
+            "nll": -397.26353827251097,
+            "n": 320,
+            "covered": 313,
+            "width": 141.2551075227333,
+            "active": 39,
+            "activeCovered": 35,
+            "activeWidth": 39.169935624655054
+          },
+          "signed_multi_p15": {
+            "nll": -411.8569617066218,
+            "n": 320,
+            "covered": 313,
+            "width": 141.2551075227333,
+            "active": 39,
+            "activeCovered": 35,
+            "activeWidth": 39.169935624655054
+          },
+          "signed_signed_p15": {
+            "nll": -407.9333881694932,
+            "n": 320,
+            "covered": 313,
+            "width": 141.2551075227333,
+            "active": 39,
+            "activeCovered": 35,
+            "activeWidth": 39.169935624655054
+          },
+          "signed_hybrid_p15": {
+            "nll": -411.1833919499545,
+            "n": 320,
+            "covered": 313,
+            "width": 141.2551075227333,
+            "active": 39,
+            "activeCovered": 35,
+            "activeWidth": 39.169935624655054
+          }
+        }
+      },
+      {
+        "condition": "nominal",
+        "seed": 26121340,
+        "layout": 1,
+        "receiver": 0,
+        "uncertainty": {
+          "signed_iid_p5": {
+            "nll": -417.42428698066965,
+            "n": 320,
+            "covered": 305,
+            "width": 77.53644004258807,
+            "active": 21,
+            "activeCovered": 20,
+            "activeWidth": 13.520049210591088
+          },
+          "signed_multi_p5": {
+            "nll": -429.74845651011975,
+            "n": 320,
+            "covered": 305,
+            "width": 77.53644004258807,
+            "active": 21,
+            "activeCovered": 20,
+            "activeWidth": 13.520049210591088
+          },
+          "signed_signed_p5": {
+            "nll": -430.8157873154708,
+            "n": 320,
+            "covered": 305,
+            "width": 77.53644004258807,
+            "active": 21,
+            "activeCovered": 20,
+            "activeWidth": 13.520049210591088
+          },
+          "signed_hybrid_p5": {
+            "nll": -430.41823479280714,
+            "n": 320,
+            "covered": 305,
+            "width": 77.53644004258807,
+            "active": 21,
+            "activeCovered": 20,
+            "activeWidth": 13.520049210591088
+          },
+          "signed_iid_p15": {
+            "nll": -411.112277719961,
+            "n": 320,
+            "covered": 311,
+            "width": 121.38372868653835,
+            "active": 21,
+            "activeCovered": 20,
+            "activeWidth": 14.464437678905327
+          },
+          "signed_multi_p15": {
+            "nll": -428.3514041728087,
+            "n": 320,
+            "covered": 311,
+            "width": 121.38372868653835,
+            "active": 21,
+            "activeCovered": 20,
+            "activeWidth": 14.464437678905327
+          },
+          "signed_signed_p15": {
+            "nll": -429.3816316456133,
+            "n": 320,
+            "covered": 311,
+            "width": 121.38372868653835,
+            "active": 21,
+            "activeCovered": 20,
+            "activeWidth": 14.464437678905327
+          },
+          "signed_hybrid_p15": {
+            "nll": -428.99370613580993,
+            "n": 320,
+            "covered": 311,
+            "width": 121.38372868653835,
+            "active": 21,
+            "activeCovered": 20,
+            "activeWidth": 14.464437678905327
+          }
+        }
+      },
+      {
+        "condition": "nominal",
+        "seed": 26121340,
+        "layout": 1,
+        "receiver": 1,
+        "uncertainty": {
+          "signed_iid_p5": {
+            "nll": -461.2145506941773,
+            "n": 320,
+            "covered": 308,
+            "width": 89.2797321891077,
+            "active": 26,
+            "activeCovered": 25,
+            "activeWidth": 26.792564235207738
+          },
+          "signed_multi_p5": {
+            "nll": -462.7165275401125,
+            "n": 320,
+            "covered": 308,
+            "width": 89.2797321891077,
+            "active": 26,
+            "activeCovered": 25,
+            "activeWidth": 26.792564235207738
+          },
+          "signed_signed_p5": {
+            "nll": -460.5016204365224,
+            "n": 320,
+            "covered": 308,
+            "width": 89.2797321891077,
+            "active": 26,
+            "activeCovered": 25,
+            "activeWidth": 26.792564235207738
+          },
+          "signed_hybrid_p5": {
+            "nll": -462.12698662663587,
+            "n": 320,
+            "covered": 308,
+            "width": 89.2797321891077,
+            "active": 26,
+            "activeCovered": 25,
+            "activeWidth": 26.792564235207738
+          },
+          "signed_iid_p15": {
+            "nll": -451.9345772922134,
+            "n": 320,
+            "covered": 314,
+            "width": 132.4636432077359,
+            "active": 26,
+            "activeCovered": 25,
+            "activeWidth": 27.699673728028692
+          },
+          "signed_multi_p15": {
+            "nll": -458.8832419597385,
+            "n": 320,
+            "covered": 314,
+            "width": 132.4636432077359,
+            "active": 26,
+            "activeCovered": 25,
+            "activeWidth": 27.699673728028692
+          },
+          "signed_signed_p15": {
+            "nll": -460.1439126935774,
+            "n": 320,
+            "covered": 314,
+            "width": 132.4636432077359,
+            "active": 26,
+            "activeCovered": 25,
+            "activeWidth": 27.699673728028692
+          },
+          "signed_hybrid_p15": {
+            "nll": -459.70032805626124,
+            "n": 320,
+            "covered": 314,
+            "width": 132.4636432077359,
+            "active": 26,
+            "activeCovered": 25,
+            "activeWidth": 27.699673728028692
+          }
+        }
+      },
+      {
+        "condition": "nominal",
+        "seed": 26121340,
+        "layout": 1,
+        "receiver": 2,
+        "uncertainty": {
+          "signed_iid_p5": {
+            "nll": -483.56316049138195,
+            "n": 320,
+            "covered": 313,
+            "width": 77.88675545327878,
+            "active": 22,
+            "activeCovered": 21,
+            "activeWidth": 13.243702707809945
+          },
+          "signed_multi_p5": {
+            "nll": -489.20793100964,
+            "n": 320,
+            "covered": 313,
+            "width": 77.88675545327878,
+            "active": 22,
+            "activeCovered": 21,
+            "activeWidth": 13.243702707809945
+          },
+          "signed_signed_p5": {
+            "nll": -486.7748799127595,
+            "n": 320,
+            "covered": 313,
+            "width": 77.88675545327878,
+            "active": 22,
+            "activeCovered": 21,
+            "activeWidth": 13.243702707809945
+          },
+          "signed_hybrid_p5": {
+            "nll": -488.5989123014408,
+            "n": 320,
+            "covered": 313,
+            "width": 77.88675545327878,
+            "active": 22,
+            "activeCovered": 21,
+            "activeWidth": 13.243702707809945
+          },
+          "signed_iid_p15": {
+            "nll": -469.12210994902796,
+            "n": 320,
+            "covered": 317,
+            "width": 123.01979829445884,
+            "active": 22,
+            "activeCovered": 21,
+            "activeWidth": 14.340124123851028
+          },
+          "signed_multi_p15": {
+            "nll": -484.8178809550853,
+            "n": 320,
+            "covered": 317,
+            "width": 123.01979829445884,
+            "active": 22,
+            "activeCovered": 21,
+            "activeWidth": 14.340124123851028
+          },
+          "signed_signed_p15": {
+            "nll": -484.8298380853603,
+            "n": 320,
+            "covered": 317,
+            "width": 123.01979829445884,
+            "active": 22,
+            "activeCovered": 21,
+            "activeWidth": 14.340124123851028
+          },
+          "signed_hybrid_p15": {
+            "nll": -484.82387739173686,
+            "n": 320,
+            "covered": 317,
+            "width": 123.01979829445884,
+            "active": 22,
+            "activeCovered": 21,
+            "activeWidth": 14.340124123851028
+          }
+        }
+      },
+      {
+        "condition": "nominal",
+        "seed": 26121340,
+        "layout": 1,
+        "receiver": 3,
+        "uncertainty": {
+          "signed_iid_p5": {
+            "nll": -498.9136334668614,
+            "n": 320,
+            "covered": 311,
+            "width": 74.91223972251184,
+            "active": 15,
+            "activeCovered": 15,
+            "activeWidth": 9.559970788409904
+          },
+          "signed_multi_p5": {
+            "nll": -502.7120314331515,
+            "n": 320,
+            "covered": 311,
+            "width": 74.91223972251184,
+            "active": 15,
+            "activeCovered": 15,
+            "activeWidth": 9.559970788409904
+          },
+          "signed_signed_p5": {
+            "nll": -501.8217142008033,
+            "n": 320,
+            "covered": 311,
+            "width": 74.91223972251184,
+            "active": 15,
+            "activeCovered": 15,
+            "activeWidth": 9.559970788409904
+          },
+          "signed_hybrid_p5": {
+            "nll": -502.36284658267203,
+            "n": 320,
+            "covered": 311,
+            "width": 74.91223972251184,
+            "active": 15,
+            "activeCovered": 15,
+            "activeWidth": 9.559970788409904
+          },
+          "signed_iid_p15": {
+            "nll": -485.1552126793188,
+            "n": 320,
+            "covered": 318,
+            "width": 119.51202227496184,
+            "active": 15,
+            "activeCovered": 15,
+            "activeWidth": 10.207209492128284
+          },
+          "signed_multi_p15": {
+            "nll": -500.5078701716356,
+            "n": 320,
+            "covered": 318,
+            "width": 119.51202227496184,
+            "active": 15,
+            "activeCovered": 15,
+            "activeWidth": 10.207209492128284
+          },
+          "signed_signed_p15": {
+            "nll": -500.30914500209644,
+            "n": 320,
+            "covered": 318,
+            "width": 119.51202227496184,
+            "active": 15,
+            "activeCovered": 15,
+            "activeWidth": 10.207209492128284
+          },
+          "signed_hybrid_p15": {
+            "nll": -500.4134359469295,
+            "n": 320,
+            "covered": 318,
+            "width": 119.51202227496184,
+            "active": 15,
+            "activeCovered": 15,
+            "activeWidth": 10.207209492128284
+          }
+        }
+      },
+      {
+        "condition": "nominal",
+        "seed": 26121340,
+        "layout": 1,
+        "receiver": 4,
+        "uncertainty": {
+          "signed_iid_p5": {
+            "nll": -461.4820312974413,
+            "n": 320,
+            "covered": 309,
+            "width": 97.49585731020852,
+            "active": 29,
+            "activeCovered": 27,
+            "activeWidth": 35.60432089710266
+          },
+          "signed_multi_p5": {
+            "nll": -467.3119255372327,
+            "n": 320,
+            "covered": 309,
+            "width": 97.49585731020852,
+            "active": 29,
+            "activeCovered": 27,
+            "activeWidth": 35.60432089710266
+          },
+          "signed_signed_p5": {
+            "nll": -463.22094095606485,
+            "n": 320,
+            "covered": 309,
+            "width": 97.49585731020852,
+            "active": 29,
+            "activeCovered": 27,
+            "activeWidth": 35.60432089710266
+          },
+          "signed_hybrid_p5": {
+            "nll": -466.63536283139894,
+            "n": 320,
+            "covered": 309,
+            "width": 97.49585731020852,
+            "active": 29,
+            "activeCovered": 27,
+            "activeWidth": 35.60432089710266
+          },
+          "signed_iid_p15": {
+            "nll": -449.5741764805243,
+            "n": 320,
+            "covered": 315,
+            "width": 139.9824231095456,
+            "active": 29,
+            "activeCovered": 27,
+            "activeWidth": 36.51179864136434
+          },
+          "signed_multi_p15": {
+            "nll": -461.72624942885375,
+            "n": 320,
+            "covered": 315,
+            "width": 139.9824231095456,
+            "active": 29,
+            "activeCovered": 27,
+            "activeWidth": 36.51179864136434
+          },
+          "signed_signed_p15": {
+            "nll": -461.780512860158,
+            "n": 320,
+            "covered": 315,
+            "width": 139.9824231095456,
+            "active": 29,
+            "activeCovered": 27,
+            "activeWidth": 36.51179864136434
+          },
+          "signed_hybrid_p15": {
+            "nll": -461.7537491643546,
+            "n": 320,
+            "covered": 315,
+            "width": 139.9824231095456,
+            "active": 29,
+            "activeCovered": 27,
+            "activeWidth": 36.51179864136434
+          }
+        }
+      },
+      {
+        "condition": "noise_shift",
+        "seed": 26121201,
+        "layout": 0,
+        "receiver": 0,
+        "uncertainty": {
+          "signed_iid_p5": {
+            "nll": -32.824798461725905,
+            "n": 320,
+            "covered": 244,
+            "width": 86.74223011697568,
+            "active": 33,
+            "activeCovered": 31,
+            "activeWidth": 26.312061460880393
+          },
+          "signed_multi_p5": {
+            "nll": -132.58436261160423,
+            "n": 320,
+            "covered": 244,
+            "width": 86.74223011697568,
+            "active": 33,
+            "activeCovered": 31,
+            "activeWidth": 26.312061460880393
+          },
+          "signed_signed_p5": {
+            "nll": -106.44320534997499,
+            "n": 320,
+            "covered": 244,
+            "width": 86.74223011697568,
+            "active": 33,
+            "activeCovered": 31,
+            "activeWidth": 26.312061460880393
+          },
+          "signed_hybrid_p5": {
+            "nll": -131.89121543104872,
+            "n": 320,
+            "covered": 244,
+            "width": 86.74223011697568,
+            "active": 33,
+            "activeCovered": 31,
+            "activeWidth": 26.312061460880393
+          },
+          "signed_iid_p15": {
+            "nll": -92.80918282324538,
+            "n": 320,
+            "covered": 282,
+            "width": 128.7791487070807,
+            "active": 33,
+            "activeCovered": 32,
+            "activeWidth": 27.655368490285838
+          },
+          "signed_multi_p15": {
+            "nll": -133.68297490544728,
+            "n": 320,
+            "covered": 282,
+            "width": 128.7791487070807,
+            "active": 33,
+            "activeCovered": 32,
+            "activeWidth": 27.655368490285838
+          },
+          "signed_signed_p15": {
+            "nll": -124.81585377262503,
+            "n": 320,
+            "covered": 282,
+            "width": 128.7791487070807,
+            "active": 33,
+            "activeCovered": 32,
+            "activeWidth": 27.655368490285838
+          },
+          "signed_hybrid_p15": {
+            "nll": -132.9899686627292,
+            "n": 320,
+            "covered": 282,
+            "width": 128.7791487070807,
+            "active": 33,
+            "activeCovered": 32,
+            "activeWidth": 27.655368490285838
+          }
+        }
+      },
+      {
+        "condition": "noise_shift",
+        "seed": 26121201,
+        "layout": 0,
+        "receiver": 1,
+        "uncertainty": {
+          "signed_iid_p5": {
+            "nll": 53.461311683155465,
+            "n": 320,
+            "covered": 222,
+            "width": 101.15175683397304,
+            "active": 41,
+            "activeCovered": 39,
+            "activeWidth": 41.81214286977361
+          },
+          "signed_multi_p5": {
+            "nll": -107.95546726859133,
+            "n": 320,
+            "covered": 222,
+            "width": 101.15175683397304,
+            "active": 41,
+            "activeCovered": 39,
+            "activeWidth": 41.81214286977361
+          },
+          "signed_signed_p5": {
+            "nll": -72.2268409404762,
+            "n": 320,
+            "covered": 222,
+            "width": 101.15175683397304,
+            "active": 41,
+            "activeCovered": 39,
+            "activeWidth": 41.81214286977361
+          },
+          "signed_hybrid_p5": {
+            "nll": -107.26232008803139,
+            "n": 320,
+            "covered": 222,
+            "width": 101.15175683397304,
+            "active": 41,
+            "activeCovered": 39,
+            "activeWidth": 41.81214286977361
+          },
+          "signed_iid_p15": {
+            "nll": -23.129984631434773,
+            "n": 320,
+            "covered": 263,
+            "width": 141.72700239880717,
+            "active": 41,
+            "activeCovered": 39,
+            "activeWidth": 43.225836519894834
+          },
+          "signed_multi_p15": {
+            "nll": -109.05407955725946,
+            "n": 320,
+            "covered": 263,
+            "width": 141.72700239880717,
+            "active": 41,
+            "activeCovered": 39,
+            "activeWidth": 43.225836519894834
+          },
+          "signed_signed_p15": {
+            "nll": -88.60055549300772,
+            "n": 320,
+            "covered": 263,
+            "width": 141.72700239880717,
+            "active": 41,
+            "activeCovered": 39,
+            "activeWidth": 43.225836519894834
+          },
+          "signed_hybrid_p15": {
+            "nll": -108.36093237800914,
+            "n": 320,
+            "covered": 263,
+            "width": 141.72700239880717,
+            "active": 41,
+            "activeCovered": 39,
+            "activeWidth": 43.225836519894834
+          }
+        }
+      },
+      {
+        "condition": "noise_shift",
+        "seed": 26121201,
+        "layout": 0,
+        "receiver": 2,
+        "uncertainty": {
+          "signed_iid_p5": {
+            "nll": -324.94802411600926,
+            "n": 320,
+            "covered": 318,
+            "width": 172.80509862752268,
+            "active": 29,
+            "activeCovered": 29,
+            "activeWidth": 21.846441466024956
+          },
+          "signed_multi_p5": {
+            "nll": -333.3057687273566,
+            "n": 320,
+            "covered": 318,
+            "width": 172.80509862752268,
+            "active": 29,
+            "activeCovered": 29,
+            "activeWidth": 21.846441466024956
+          },
+          "signed_signed_p5": {
+            "nll": -333.35057363615607,
+            "n": 320,
+            "covered": 318,
+            "width": 172.80509862752268,
+            "active": 29,
+            "activeCovered": 29,
+            "activeWidth": 21.846441466024956
+          },
+          "signed_hybrid_p5": {
+            "nll": -333.32842209575125,
+            "n": 320,
+            "covered": 318,
+            "width": 172.80509862752268,
+            "active": 29,
+            "activeCovered": 29,
+            "activeWidth": 21.846441466024956
+          },
+          "signed_iid_p15": {
+            "nll": -302.33656173192776,
+            "n": 320,
+            "covered": 320,
+            "width": 284.9235550058392,
+            "active": 29,
+            "activeCovered": 29,
+            "activeWidth": 28.626871119293092
+          },
+          "signed_multi_p15": {
+            "nll": -332.93283036217196,
+            "n": 320,
+            "covered": 320,
+            "width": 284.9235550058392,
+            "active": 29,
+            "activeCovered": 29,
+            "activeWidth": 28.626871119293092
+          },
+          "signed_signed_p15": {
+            "nll": -331.1337227132474,
+            "n": 320,
+            "covered": 320,
+            "width": 284.9235550058392,
+            "active": 29,
+            "activeCovered": 29,
+            "activeWidth": 28.626871119293092
+          },
+          "signed_hybrid_p15": {
+            "nll": -332.39278742156466,
+            "n": 320,
+            "covered": 320,
+            "width": 284.9235550058392,
+            "active": 29,
+            "activeCovered": 29,
+            "activeWidth": 28.626871119293092
+          }
+        }
+      },
+      {
+        "condition": "noise_shift",
+        "seed": 26121201,
+        "layout": 0,
+        "receiver": 3,
+        "uncertainty": {
+          "signed_iid_p5": {
+            "nll": -238.21229848838126,
+            "n": 320,
+            "covered": 316,
+            "width": 211.6020366751909,
+            "active": 27,
+            "activeCovered": 26,
+            "activeWidth": 24.792092992000512
+          },
+          "signed_multi_p5": {
+            "nll": -245.74956044648985,
+            "n": 320,
+            "covered": 316,
+            "width": 211.6020366751909,
+            "active": 27,
+            "activeCovered": 26,
+            "activeWidth": 24.792092992000512
+          },
+          "signed_signed_p5": {
+            "nll": -244.21522948888676,
+            "n": 320,
+            "covered": 316,
+            "width": 211.6020366751909,
+            "active": 27,
+            "activeCovered": 26,
+            "activeWidth": 24.792092992000512
+          },
+          "signed_hybrid_p5": {
+            "nll": -245.25165095617848,
+            "n": 320,
+            "covered": 316,
+            "width": 211.6020366751909,
+            "active": 27,
+            "activeCovered": 26,
+            "activeWidth": 24.792092992000512
+          },
+          "signed_iid_p15": {
+            "nll": -218.60873543847578,
+            "n": 320,
+            "covered": 319,
+            "width": 349.6583736276108,
+            "active": 27,
+            "activeCovered": 27,
+            "activeWidth": 32.66305231180231
+          },
+          "signed_multi_p15": {
+            "nll": -241.86127875395772,
+            "n": 320,
+            "covered": 319,
+            "width": 349.6583736276108,
+            "active": 27,
+            "activeCovered": 27,
+            "activeWidth": 32.66305231180231
+          },
+          "signed_signed_p15": {
+            "nll": -242.43216617569735,
+            "n": 320,
+            "covered": 319,
+            "width": 349.6583736276108,
+            "active": 27,
+            "activeCovered": 27,
+            "activeWidth": 32.66305231180231
+          },
+          "signed_hybrid_p15": {
+            "nll": -242.18692002779702,
+            "n": 320,
+            "covered": 319,
+            "width": 349.6583736276108,
+            "active": 27,
+            "activeCovered": 27,
+            "activeWidth": 32.66305231180231
+          }
+        }
+      },
+      {
+        "condition": "noise_shift",
+        "seed": 26121201,
+        "layout": 0,
+        "receiver": 4,
+        "uncertainty": {
+          "signed_iid_p5": {
+            "nll": -298.63223047948634,
+            "n": 320,
+            "covered": 304,
+            "width": 142.173169664739,
+            "active": 52,
+            "activeCovered": 47,
+            "activeWidth": 84.49618414749601
+          },
+          "signed_multi_p5": {
+            "nll": -317.2550103099481,
+            "n": 320,
+            "covered": 304,
+            "width": 142.173169664739,
+            "active": 52,
+            "activeCovered": 47,
+            "activeWidth": 84.49618414749601
+          },
+          "signed_signed_p5": {
+            "nll": -305.563998576323,
+            "n": 320,
+            "covered": 304,
+            "width": 142.173169664739,
+            "active": 52,
+            "activeCovered": 47,
+            "activeWidth": 84.49618414749601
+          },
+          "signed_hybrid_p5": {
+            "nll": -316.5618714980554,
+            "n": 320,
+            "covered": 304,
+            "width": 142.173169664739,
+            "active": 52,
+            "activeCovered": 47,
+            "activeWidth": 84.49618414749601
+          },
+          "signed_iid_p15": {
+            "nll": -295.177069370127,
+            "n": 320,
+            "covered": 309,
+            "width": 183.0399114440803,
+            "active": 52,
+            "activeCovered": 47,
+            "activeWidth": 86.17950213253437
+          },
+          "signed_multi_p15": {
+            "nll": -316.9495070204248,
+            "n": 320,
+            "covered": 309,
+            "width": 183.0399114440803,
+            "active": 52,
+            "activeCovered": 47,
+            "activeWidth": 86.17950213253437
+          },
+          "signed_signed_p15": {
+            "nll": -305.9874414050628,
+            "n": 320,
+            "covered": 309,
+            "width": 183.0399114440803,
+            "active": 52,
+            "activeCovered": 47,
+            "activeWidth": 86.17950213253437
+          },
+          "signed_hybrid_p15": {
+            "nll": -316.2563771871543,
+            "n": 320,
+            "covered": 309,
+            "width": 183.0399114440803,
+            "active": 52,
+            "activeCovered": 47,
+            "activeWidth": 86.17950213253437
+          }
+        }
+      },
+      {
+        "condition": "noise_shift",
+        "seed": 26121340,
+        "layout": 1,
+        "receiver": 0,
+        "uncertainty": {
+          "signed_iid_p5": {
+            "nll": -461.9293010957906,
+            "n": 320,
+            "covered": 311,
+            "width": 92.03052402797202,
+            "active": 37,
+            "activeCovered": 36,
+            "activeWidth": 30.96285707146169
+          },
+          "signed_multi_p5": {
+            "nll": -464.8379441357898,
+            "n": 320,
+            "covered": 311,
+            "width": 92.03052402797202,
+            "active": 37,
+            "activeCovered": 36,
+            "activeWidth": 30.96285707146169
+          },
+          "signed_signed_p5": {
+            "nll": -464.80097068131334,
+            "n": 320,
+            "covered": 311,
+            "width": 92.03052402797202,
+            "active": 37,
+            "activeCovered": 36,
+            "activeWidth": 30.96285707146169
+          },
+          "signed_hybrid_p5": {
+            "nll": -464.81962827836117,
+            "n": 320,
+            "covered": 311,
+            "width": 92.03052402797202,
+            "active": 37,
+            "activeCovered": 36,
+            "activeWidth": 30.96285707146169
+          },
+          "signed_iid_p15": {
+            "nll": -448.30756477120303,
+            "n": 320,
+            "covered": 319,
+            "width": 133.7688459702462,
+            "active": 37,
+            "activeCovered": 37,
+            "activeWidth": 32.40610797057521
+          },
+          "signed_multi_p15": {
+            "nll": -461.70270362442386,
+            "n": 320,
+            "covered": 319,
+            "width": 133.7688459702462,
+            "active": 37,
+            "activeCovered": 37,
+            "activeWidth": 32.40610797057521
+          },
+          "signed_signed_p15": {
+            "nll": -463.1809092496479,
+            "n": 320,
+            "covered": 319,
+            "width": 133.7688459702462,
+            "active": 37,
+            "activeCovered": 37,
+            "activeWidth": 32.40610797057521
+          },
+          "signed_hybrid_p15": {
+            "nll": -462.69318678278665,
+            "n": 320,
+            "covered": 319,
+            "width": 133.7688459702462,
+            "active": 37,
+            "activeCovered": 37,
+            "activeWidth": 32.40610797057521
+          }
+        }
+      },
+      {
+        "condition": "noise_shift",
+        "seed": 26121340,
+        "layout": 1,
+        "receiver": 1,
+        "uncertainty": {
+          "signed_iid_p5": {
+            "nll": -55.72621583653659,
+            "n": 320,
+            "covered": 238,
+            "width": 92.8818771527952,
+            "active": 28,
+            "activeCovered": 27,
+            "activeWidth": 30.72443783919134
+          },
+          "signed_multi_p5": {
+            "nll": -154.34831554558076,
+            "n": 320,
+            "covered": 238,
+            "width": 92.8818771527952,
+            "active": 28,
+            "activeCovered": 27,
+            "activeWidth": 30.72443783919134
+          },
+          "signed_signed_p5": {
+            "nll": -134.50970416856867,
+            "n": 320,
+            "covered": 238,
+            "width": 92.8818771527952,
+            "active": 28,
+            "activeCovered": 27,
+            "activeWidth": 30.72443783919134
+          },
+          "signed_hybrid_p5": {
+            "nll": -153.65516836744297,
+            "n": 320,
+            "covered": 238,
+            "width": 92.8818771527952,
+            "active": 28,
+            "activeCovered": 27,
+            "activeWidth": 30.72443783919134
+          },
+          "signed_iid_p15": {
+            "nll": -114.60256765245612,
+            "n": 320,
+            "covered": 281,
+            "width": 135.78084807459754,
+            "active": 28,
+            "activeCovered": 27,
+            "activeWidth": 31.683904006358212
+          },
+          "signed_multi_p15": {
+            "nll": -155.44692783521668,
+            "n": 320,
+            "covered": 281,
+            "width": 135.78084807459754,
+            "active": 28,
+            "activeCovered": 27,
+            "activeWidth": 31.683904006358212
+          },
+          "signed_signed_p15": {
+            "nll": -153.67328082057733,
+            "n": 320,
+            "covered": 281,
+            "width": 135.78084807459754,
+            "active": 28,
+            "activeCovered": 27,
+            "activeWidth": 31.683904006358212
+          },
+          "signed_hybrid_p15": {
+            "nll": -154.91053900012764,
+            "n": 320,
+            "covered": 281,
+            "width": 135.78084807459754,
+            "active": 28,
+            "activeCovered": 27,
+            "activeWidth": 31.683904006358212
+          }
+        }
+      },
+      {
+        "condition": "noise_shift",
+        "seed": 26121340,
+        "layout": 1,
+        "receiver": 2,
+        "uncertainty": {
+          "signed_iid_p5": {
+            "nll": 32.854202412229924,
+            "n": 320,
+            "covered": 231,
+            "width": 94.40626772510217,
+            "active": 41,
+            "activeCovered": 36,
+            "activeWidth": 32.728432530568654
+          },
+          "signed_multi_p5": {
+            "nll": -118.55475471097179,
+            "n": 320,
+            "covered": 231,
+            "width": 94.40626772510217,
+            "active": 41,
+            "activeCovered": 36,
+            "activeWidth": 32.728432530568654
+          },
+          "signed_signed_p5": {
+            "nll": -80.24406522782027,
+            "n": 320,
+            "covered": 231,
+            "width": 94.40626772510217,
+            "active": 41,
+            "activeCovered": 36,
+            "activeWidth": 32.728432530568654
+          },
+          "signed_hybrid_p5": {
+            "nll": -117.86160753041185,
+            "n": 320,
+            "covered": 231,
+            "width": 94.40626772510217,
+            "active": 41,
+            "activeCovered": 36,
+            "activeWidth": 32.728432530568654
+          },
+          "signed_iid_p15": {
+            "nll": -40.37258865673335,
+            "n": 320,
+            "covered": 265,
+            "width": 136.84343877812938,
+            "active": 41,
+            "activeCovered": 36,
+            "activeWidth": 34.616810071055816
+          },
+          "signed_multi_p15": {
+            "nll": -119.65336699964065,
+            "n": 320,
+            "covered": 265,
+            "width": 136.84343877812938,
+            "active": 41,
+            "activeCovered": 36,
+            "activeWidth": 34.616810071055816
+          },
+          "signed_signed_p15": {
+            "nll": -97.91257158948815,
+            "n": 320,
+            "covered": 265,
+            "width": 136.84343877812938,
+            "active": 41,
+            "activeCovered": 36,
+            "activeWidth": 34.616810071055816
+          },
+          "signed_hybrid_p15": {
+            "nll": -118.96021981944219,
+            "n": 320,
+            "covered": 265,
+            "width": 136.84343877812938,
+            "active": 41,
+            "activeCovered": 36,
+            "activeWidth": 34.616810071055816
+          }
+        }
+      },
+      {
+        "condition": "noise_shift",
+        "seed": 26121340,
+        "layout": 1,
+        "receiver": 3,
+        "uncertainty": {
+          "signed_iid_p5": {
+            "nll": -302.6898908611363,
+            "n": 320,
+            "covered": 318,
+            "width": 193.88927791875628,
+            "active": 38,
+            "activeCovered": 37,
+            "activeWidth": 49.53344291465142
+          },
+          "signed_multi_p5": {
+            "nll": -309.4518216505342,
+            "n": 320,
+            "covered": 318,
+            "width": 193.88927791875628,
+            "active": 38,
+            "activeCovered": 37,
+            "activeWidth": 49.53344291465142
+          },
+          "signed_signed_p5": {
+            "nll": -309.5937305971233,
+            "n": 320,
+            "covered": 318,
+            "width": 193.88927791875628,
+            "active": 38,
+            "activeCovered": 37,
+            "activeWidth": 49.53344291465142
+          },
+          "signed_hybrid_p5": {
+            "nll": -309.52529128308663,
+            "n": 320,
+            "covered": 318,
+            "width": 193.88927791875628,
+            "active": 38,
+            "activeCovered": 37,
+            "activeWidth": 49.53344291465142
+          },
+          "signed_iid_p15": {
+            "nll": -281.7338756990599,
+            "n": 320,
+            "covered": 319,
+            "width": 300.2140317303048,
+            "active": 38,
+            "activeCovered": 37,
+            "activeWidth": 56.11904907945041
+          },
+          "signed_multi_p15": {
+            "nll": -309.0989941822422,
+            "n": 320,
+            "covered": 319,
+            "width": 300.2140317303048,
+            "active": 38,
+            "activeCovered": 37,
+            "activeWidth": 56.11904907945041
+          },
+          "signed_signed_p15": {
+            "nll": -307.42082481359,
+            "n": 320,
+            "covered": 319,
+            "width": 300.2140317303048,
+            "active": 38,
+            "activeCovered": 37,
+            "activeWidth": 56.11904907945041
+          },
+          "signed_hybrid_p15": {
+            "nll": -308.57703638391075,
+            "n": 320,
+            "covered": 319,
+            "width": 300.2140317303048,
+            "active": 38,
+            "activeCovered": 37,
+            "activeWidth": 56.11904907945041
+          }
+        }
+      },
+      {
+        "condition": "noise_shift",
+        "seed": 26121340,
+        "layout": 1,
+        "receiver": 4,
+        "uncertainty": {
+          "signed_iid_p5": {
+            "nll": -226.94626513919445,
+            "n": 320,
+            "covered": 317,
+            "width": 239.77068139532767,
+            "active": 50,
+            "activeCovered": 47,
+            "activeWidth": 69.0597781004225
+          },
+          "signed_multi_p5": {
+            "nll": -232.79212351484117,
+            "n": 320,
+            "covered": 317,
+            "width": 239.77068139532767,
+            "active": 50,
+            "activeCovered": 47,
+            "activeWidth": 69.0597781004225
+          },
+          "signed_signed_p5": {
+            "nll": -232.23956185455677,
+            "n": 320,
+            "covered": 317,
+            "width": 239.77068139532767,
+            "active": 50,
+            "activeCovered": 47,
+            "activeWidth": 69.0597781004225
+          },
+          "signed_hybrid_p5": {
+            "nll": -232.5535323564731,
+            "n": 320,
+            "covered": 317,
+            "width": 239.77068139532767,
+            "active": 50,
+            "activeCovered": 47,
+            "activeWidth": 69.0597781004225
+          },
+          "signed_iid_p15": {
+            "nll": -206.6038733453176,
+            "n": 320,
+            "covered": 318,
+            "width": 370.27405149780054,
+            "active": 50,
+            "activeCovered": 48,
+            "activeWidth": 80.71079843887424
+          },
+          "signed_multi_p15": {
+            "nll": -231.77292658728175,
+            "n": 320,
+            "covered": 318,
+            "width": 370.27405149780054,
+            "active": 50,
+            "activeCovered": 48,
+            "activeWidth": 80.71079843887424
+          },
+          "signed_signed_p15": {
+            "nll": -230.0608033799087,
+            "n": 320,
+            "covered": 318,
+            "width": 370.27405149780054,
+            "active": 50,
+            "activeCovered": 48,
+            "activeWidth": 80.71079843887424
+          },
+          "signed_hybrid_p15": {
+            "nll": -231.24570239259413,
+            "n": 320,
+            "covered": 318,
+            "width": 370.27405149780054,
+            "active": 50,
+            "activeCovered": 48,
+            "activeWidth": 80.71079843887424
+          }
+        }
+      },
+      {
+        "condition": "aspect_shift",
+        "seed": 26121201,
+        "layout": 0,
+        "receiver": 0,
+        "uncertainty": {
+          "signed_iid_p5": {
+            "nll": -8.724398370415294,
+            "n": 320,
+            "covered": 244,
+            "width": 90.33784256800746,
+            "active": 38,
+            "activeCovered": 31,
+            "activeWidth": 30.77919280346054
+          },
+          "signed_multi_p5": {
+            "nll": -108.27100289881943,
+            "n": 320,
+            "covered": 244,
+            "width": 90.33784256800746,
+            "active": 38,
+            "activeCovered": 31,
+            "activeWidth": 30.77919280346054
+          },
+          "signed_signed_p5": {
+            "nll": -77.05037823105476,
+            "n": 320,
+            "covered": 244,
+            "width": 90.33784256800746,
+            "active": 38,
+            "activeCovered": 31,
+            "activeWidth": 30.77919280346054
+          },
+          "signed_hybrid_p5": {
+            "nll": -107.57785571825951,
+            "n": 320,
+            "covered": 244,
+            "width": 90.33784256800746,
+            "active": 38,
+            "activeCovered": 31,
+            "activeWidth": 30.77919280346054
+          },
+          "signed_iid_p15": {
+            "nll": -68.34447192192066,
+            "n": 320,
+            "covered": 279,
+            "width": 131.78304907926181,
+            "active": 38,
+            "activeCovered": 32,
+            "activeWidth": 32.34714036428147
+          },
+          "signed_multi_p15": {
+            "nll": -109.36961556591052,
+            "n": 320,
+            "covered": 279,
+            "width": 131.78304907926181,
+            "active": 38,
+            "activeCovered": 32,
+            "activeWidth": 32.34714036428147
+          },
+          "signed_signed_p15": {
+            "nll": -96.59931872865694,
+            "n": 320,
+            "covered": 279,
+            "width": 131.78304907926181,
+            "active": 38,
+            "activeCovered": 32,
+            "activeWidth": 32.34714036428147
+          },
+          "signed_hybrid_p15": {
+            "nll": -108.67647122935281,
+            "n": 320,
+            "covered": 279,
+            "width": 131.78304907926181,
+            "active": 38,
+            "activeCovered": 32,
+            "activeWidth": 32.34714036428147
+          }
+        }
+      },
+      {
+        "condition": "aspect_shift",
+        "seed": 26121201,
+        "layout": 0,
+        "receiver": 1,
+        "uncertainty": {
+          "signed_iid_p5": {
+            "nll": 59.73541123621204,
+            "n": 320,
+            "covered": 223,
+            "width": 118.62388570011083,
+            "active": 53,
+            "activeCovered": 50,
+            "activeWidth": 61.64113452993446
+          },
+          "signed_multi_p5": {
+            "nll": -101.62436032441512,
+            "n": 320,
+            "covered": 223,
+            "width": 118.62388570011083,
+            "active": 53,
+            "activeCovered": 50,
+            "activeWidth": 61.64113452993446
+          },
+          "signed_signed_p5": {
+            "nll": -63.17605136039979,
+            "n": 320,
+            "covered": 223,
+            "width": 118.62388570011083,
+            "active": 53,
+            "activeCovered": 50,
+            "activeWidth": 61.64113452993446
+          },
+          "signed_hybrid_p5": {
+            "nll": -100.93121314385517,
+            "n": 320,
+            "covered": 223,
+            "width": 118.62388570011083,
+            "active": 53,
+            "activeCovered": 50,
+            "activeWidth": 61.64113452993446
+          },
+          "signed_iid_p15": {
+            "nll": -13.864192265874212,
+            "n": 320,
+            "covered": 266,
+            "width": 157.72143358670056,
+            "active": 53,
+            "activeCovered": 51,
+            "activeWidth": 63.39330667221832
+          },
+          "signed_multi_p15": {
+            "nll": -102.72297261308324,
+            "n": 320,
+            "covered": 266,
+            "width": 157.72143358670056,
+            "active": 53,
+            "activeCovered": 51,
+            "activeWidth": 63.39330667221832
+          },
+          "signed_signed_p15": {
+            "nll": -79.6492247254967,
+            "n": 320,
+            "covered": 266,
+            "width": 157.72143358670056,
+            "active": 53,
+            "activeCovered": 51,
+            "activeWidth": 63.39330667221832
+          },
+          "signed_hybrid_p15": {
+            "nll": -102.02982543261862,
+            "n": 320,
+            "covered": 266,
+            "width": 157.72143358670056,
+            "active": 53,
+            "activeCovered": 51,
+            "activeWidth": 63.39330667221832
+          }
+        }
+      },
+      {
+        "condition": "aspect_shift",
+        "seed": 26121201,
+        "layout": 0,
+        "receiver": 2,
+        "uncertainty": {
+          "signed_iid_p5": {
+            "nll": -307.7606851924794,
+            "n": 320,
+            "covered": 315,
+            "width": 174.48010861800407,
+            "active": 27,
+            "activeCovered": 25,
+            "activeWidth": 22.228365003590913
+          },
+          "signed_multi_p5": {
+            "nll": -317.622455590241,
+            "n": 320,
+            "covered": 315,
+            "width": 174.48010861800407,
+            "active": 27,
+            "activeCovered": 25,
+            "activeWidth": 22.228365003590913
+          },
+          "signed_signed_p5": {
+            "nll": -313.19827225194797,
+            "n": 320,
+            "covered": 315,
+            "width": 174.48010861800407,
+            "active": 27,
+            "activeCovered": 25,
+            "activeWidth": 22.228365003590913
+          },
+          "signed_hybrid_p5": {
+            "nll": -316.94122116438837,
+            "n": 320,
+            "covered": 315,
+            "width": 174.48010861800407,
+            "active": 27,
+            "activeCovered": 25,
+            "activeWidth": 22.228365003590913
+          },
+          "signed_iid_p15": {
+            "nll": -288.24348761989836,
+            "n": 320,
+            "covered": 318,
+            "width": 286.1219112710229,
+            "active": 27,
+            "activeCovered": 26,
+            "activeWidth": 28.01399472450247
+          },
+          "signed_multi_p15": {
+            "nll": -309.28639007673974,
+            "n": 320,
+            "covered": 318,
+            "width": 286.1219112710229,
+            "active": 27,
+            "activeCovered": 26,
+            "activeWidth": 28.01399472450247
+          },
+          "signed_signed_p15": {
+            "nll": -311.8200281432479,
+            "n": 320,
+            "covered": 318,
+            "width": 286.1219112710229,
+            "active": 27,
+            "activeCovered": 26,
+            "activeWidth": 28.01399472450247
+          },
+          "signed_hybrid_p15": {
+            "nll": -311.2032582612555,
+            "n": 320,
+            "covered": 318,
+            "width": 286.1219112710229,
+            "active": 27,
+            "activeCovered": 26,
+            "activeWidth": 28.01399472450247
+          }
+        }
+      },
+      {
+        "condition": "aspect_shift",
+        "seed": 26121201,
+        "layout": 0,
+        "receiver": 3,
+        "uncertainty": {
+          "signed_iid_p5": {
+            "nll": -245.96168297770154,
+            "n": 320,
+            "covered": 318,
+            "width": 215.44446905340786,
+            "active": 37,
+            "activeCovered": 37,
+            "activeWidth": 35.02335040255891
+          },
+          "signed_multi_p5": {
+            "nll": -255.13485727098902,
+            "n": 320,
+            "covered": 318,
+            "width": 215.44446905340786,
+            "active": 37,
+            "activeCovered": 37,
+            "activeWidth": 35.02335040255891
+          },
+          "signed_signed_p5": {
+            "nll": -255.2054593436775,
+            "n": 320,
+            "covered": 318,
+            "width": 215.44446905340786,
+            "active": 37,
+            "activeCovered": 37,
+            "activeWidth": 35.02335040255891
+          },
+          "signed_hybrid_p5": {
+            "nll": -255.1707812595495,
+            "n": 320,
+            "covered": 318,
+            "width": 215.44446905340786,
+            "active": 37,
+            "activeCovered": 37,
+            "activeWidth": 35.02335040255891
+          },
+          "signed_iid_p15": {
+            "nll": -223.70895178316573,
+            "n": 320,
+            "covered": 320,
+            "width": 352.1281174151286,
+            "active": 37,
+            "activeCovered": 37,
+            "activeWidth": 45.95755424681504
+          },
+          "signed_multi_p15": {
+            "nll": -254.79216310449033,
+            "n": 320,
+            "covered": 320,
+            "width": 352.1281174151286,
+            "active": 37,
+            "activeCovered": 37,
+            "activeWidth": 45.95755424681504
+          },
+          "signed_signed_p15": {
+            "nll": -252.98382038541388,
+            "n": 320,
+            "covered": 320,
+            "width": 352.1281174151286,
+            "active": 37,
+            "activeCovered": 37,
+            "activeWidth": 45.95755424681504
+          },
+          "signed_hybrid_p15": {
+            "nll": -254.2508143386791,
+            "n": 320,
+            "covered": 320,
+            "width": 352.1281174151286,
+            "active": 37,
+            "activeCovered": 37,
+            "activeWidth": 45.95755424681504
+          }
+        }
+      },
+      {
+        "condition": "aspect_shift",
+        "seed": 26121201,
+        "layout": 0,
+        "receiver": 4,
+        "uncertainty": {
+          "signed_iid_p5": {
+            "nll": -340.8077341006225,
+            "n": 320,
+            "covered": 304,
+            "width": 117.92675456308206,
+            "active": 50,
+            "activeCovered": 43,
+            "activeWidth": 59.71335482844044
+          },
+          "signed_multi_p5": {
+            "nll": -355.11035300713866,
+            "n": 320,
+            "covered": 304,
+            "width": 117.92675456308206,
+            "active": 50,
+            "activeCovered": 43,
+            "activeWidth": 59.71335482844044
+          },
+          "signed_signed_p5": {
+            "nll": -358.48026719923485,
+            "n": 320,
+            "covered": 304,
+            "width": 117.92675456308206,
+            "active": 50,
+            "activeCovered": 43,
+            "activeWidth": 59.71335482844044
+          },
+          "signed_hybrid_p5": {
+            "nll": -357.82093440197855,
+            "n": 320,
+            "covered": 304,
+            "width": 117.92675456308206,
+            "active": 50,
+            "activeCovered": 43,
+            "activeWidth": 59.71335482844044
+          },
+          "signed_iid_p15": {
+            "nll": -334.2538071778613,
+            "n": 320,
+            "covered": 310,
+            "width": 159.02871356002095,
+            "active": 50,
+            "activeCovered": 43,
+            "activeWidth": 61.35442757783817
+          },
+          "signed_multi_p15": {
+            "nll": -354.25199210638203,
+            "n": 320,
+            "covered": 310,
+            "width": 159.02871356002095,
+            "active": 50,
+            "activeCovered": 43,
+            "activeWidth": 61.35442757783817
+          },
+          "signed_signed_p15": {
+            "nll": -357.562187737773,
+            "n": 320,
+            "covered": 310,
+            "width": 159.02871356002095,
+            "active": 50,
+            "activeCovered": 43,
+            "activeWidth": 61.35442757783817
+          },
+          "signed_hybrid_p15": {
+            "nll": -356.9048989227968,
+            "n": 320,
+            "covered": 310,
+            "width": 159.02871356002095,
+            "active": 50,
+            "activeCovered": 43,
+            "activeWidth": 61.35442757783817
+          }
+        }
+      },
+      {
+        "condition": "aspect_shift",
+        "seed": 26121340,
+        "layout": 1,
+        "receiver": 0,
+        "uncertainty": {
+          "signed_iid_p5": {
+            "nll": -424.8305335750289,
+            "n": 320,
+            "covered": 303,
+            "width": 85.27201757950188,
+            "active": 31,
+            "activeCovered": 28,
+            "activeWidth": 23.539890781469996
+          },
+          "signed_multi_p5": {
+            "nll": -439.73056630218974,
+            "n": 320,
+            "covered": 303,
+            "width": 85.27201757950188,
+            "active": 31,
+            "activeCovered": 28,
+            "activeWidth": 23.539890781469996
+          },
+          "signed_signed_p5": {
+            "nll": -441.65852093010704,
+            "n": 320,
+            "covered": 303,
+            "width": 85.27201757950188,
+            "active": 31,
+            "activeCovered": 28,
+            "activeWidth": 23.539890781469996
+          },
+          "signed_hybrid_p5": {
+            "nll": -441.1011672929115,
+            "n": 320,
+            "covered": 303,
+            "width": 85.27201757950188,
+            "active": 31,
+            "activeCovered": 28,
+            "activeWidth": 23.539890781469996
+          },
+          "signed_iid_p15": {
+            "nll": -419.3074065198898,
+            "n": 320,
+            "covered": 310,
+            "width": 128.06594779825008,
+            "active": 31,
+            "activeCovered": 28,
+            "activeWidth": 24.873165157081225
+          },
+          "signed_multi_p15": {
+            "nll": -439.24927001233374,
+            "n": 320,
+            "covered": 310,
+            "width": 128.06594779825008,
+            "active": 31,
+            "activeCovered": 28,
+            "activeWidth": 24.873165157081225
+          },
+          "signed_signed_p15": {
+            "nll": -441.22981890688897,
+            "n": 320,
+            "covered": 310,
+            "width": 128.06594779825008,
+            "active": 31,
+            "activeCovered": 28,
+            "activeWidth": 24.873165157081225
+          },
+          "signed_hybrid_p15": {
+            "nll": -440.6659383262114,
+            "n": 320,
+            "covered": 310,
+            "width": 128.06594779825008,
+            "active": 31,
+            "activeCovered": 28,
+            "activeWidth": 24.873165157081225
+          }
+        }
+      },
+      {
+        "condition": "aspect_shift",
+        "seed": 26121340,
+        "layout": 1,
+        "receiver": 1,
+        "uncertainty": {
+          "signed_iid_p5": {
+            "nll": -73.56173637899408,
+            "n": 320,
+            "covered": 244,
+            "width": 98.18408368734944,
+            "active": 28,
+            "activeCovered": 28,
+            "activeWidth": 36.011093751185086
+          },
+          "signed_multi_p5": {
+            "nll": -156.71927868489325,
+            "n": 320,
+            "covered": 244,
+            "width": 98.18408368734944,
+            "active": 28,
+            "activeCovered": 28,
+            "activeWidth": 36.011093751185086
+          },
+          "signed_signed_p5": {
+            "nll": -142.0116147175993,
+            "n": 320,
+            "covered": 244,
+            "width": 98.18408368734944,
+            "active": 28,
+            "activeCovered": 28,
+            "activeWidth": 36.011093751185086
+          },
+          "signed_hybrid_p5": {
+            "nll": -156.0261319141056,
+            "n": 320,
+            "covered": 244,
+            "width": 98.18408368734944,
+            "active": 28,
+            "activeCovered": 28,
+            "activeWidth": 36.011093751185086
+          },
+          "signed_iid_p15": {
+            "nll": -128.31323849044108,
+            "n": 320,
+            "covered": 286,
+            "width": 140.867791381863,
+            "active": 28,
+            "activeCovered": 28,
+            "activeWidth": 36.789202368584455
+          },
+          "signed_multi_p15": {
+            "nll": -157.81789098961454,
+            "n": 320,
+            "covered": 286,
+            "width": 140.867791381863,
+            "active": 28,
+            "activeCovered": 28,
+            "activeWidth": 36.789202368584455
+          },
+          "signed_signed_p15": {
+            "nll": -157.15004129145194,
+            "n": 320,
+            "covered": 286,
+            "width": 140.867791381863,
+            "active": 28,
+            "activeCovered": 28,
+            "activeWidth": 36.789202368584455
+          },
+          "signed_hybrid_p15": {
+            "nll": -157.53871271684747,
+            "n": 320,
+            "covered": 286,
+            "width": 140.867791381863,
+            "active": 28,
+            "activeCovered": 28,
+            "activeWidth": 36.789202368584455
+          }
+        }
+      },
+      {
+        "condition": "aspect_shift",
+        "seed": 26121340,
+        "layout": 1,
+        "receiver": 2,
+        "uncertainty": {
+          "signed_iid_p5": {
+            "nll": 16.58321925582618,
+            "n": 320,
+            "covered": 233,
+            "width": 89.53931974699604,
+            "active": 33,
+            "activeCovered": 29,
+            "activeWidth": 27.252526052200317
+          },
+          "signed_multi_p5": {
+            "nll": -133.68364991236086,
+            "n": 320,
+            "covered": 233,
+            "width": 89.53931974699604,
+            "active": 33,
+            "activeCovered": 29,
+            "activeWidth": 27.252526052200317
+          },
+          "signed_signed_p5": {
+            "nll": -100.42370230916623,
+            "n": 320,
+            "covered": 233,
+            "width": 89.53931974699604,
+            "active": 33,
+            "activeCovered": 29,
+            "activeWidth": 27.252526052200317
+          },
+          "signed_hybrid_p5": {
+            "nll": -132.99050273180092,
+            "n": 320,
+            "covered": 233,
+            "width": 89.53931974699604,
+            "active": 33,
+            "activeCovered": 29,
+            "activeWidth": 27.252526052200317
+          },
+          "signed_iid_p15": {
+            "nll": -56.0273248196911,
+            "n": 320,
+            "covered": 271,
+            "width": 133.28996133281493,
+            "active": 33,
+            "activeCovered": 29,
+            "activeWidth": 28.622434286138756
+          },
+          "signed_multi_p15": {
+            "nll": -134.78226220102897,
+            "n": 320,
+            "covered": 271,
+            "width": 133.28996133281493,
+            "active": 33,
+            "activeCovered": 29,
+            "activeWidth": 28.622434286138756
+          },
+          "signed_signed_p15": {
+            "nll": -117.97774663780312,
+            "n": 320,
+            "covered": 271,
+            "width": 133.28996133281493,
+            "active": 33,
+            "activeCovered": 29,
+            "activeWidth": 28.622434286138756
+          },
+          "signed_hybrid_p15": {
+            "nll": -134.0891150708065,
+            "n": 320,
+            "covered": 271,
+            "width": 133.28996133281493,
+            "active": 33,
+            "activeCovered": 29,
+            "activeWidth": 28.622434286138756
+          }
+        }
+      },
+      {
+        "condition": "aspect_shift",
+        "seed": 26121340,
+        "layout": 1,
+        "receiver": 3,
+        "uncertainty": {
+          "signed_iid_p5": {
+            "nll": -313.1597628946855,
+            "n": 320,
+            "covered": 320,
+            "width": 184.52553827803783,
+            "active": 41,
+            "activeCovered": 41,
+            "activeWidth": 41.728378314764576
+          },
+          "signed_multi_p5": {
+            "nll": -322.763731517222,
+            "n": 320,
+            "covered": 320,
+            "width": 184.52553827803783,
+            "active": 41,
+            "activeCovered": 41,
+            "activeWidth": 41.728378314764576
+          },
+          "signed_signed_p5": {
+            "nll": -322.84153134302954,
+            "n": 320,
+            "covered": 320,
+            "width": 184.52553827803783,
+            "active": 41,
+            "activeCovered": 41,
+            "activeWidth": 41.728378314764576
+          },
+          "signed_hybrid_p5": {
+            "nll": -322.8033878409994,
+            "n": 320,
+            "covered": 320,
+            "width": 184.52553827803783,
+            "active": 41,
+            "activeCovered": 41,
+            "activeWidth": 41.728378314764576
+          },
+          "signed_iid_p15": {
+            "nll": -290.3115933974665,
+            "n": 320,
+            "covered": 320,
+            "width": 290.9255275744512,
+            "active": 41,
+            "activeCovered": 41,
+            "activeWidth": 49.44004398731354
+          },
+          "signed_multi_p15": {
+            "nll": -322.4223242890612,
+            "n": 320,
+            "covered": 320,
+            "width": 290.9255275744512,
+            "active": 41,
+            "activeCovered": 41,
+            "activeWidth": 49.44004398731354
+          },
+          "signed_signed_p15": {
+            "nll": -320.62241412347817,
+            "n": 320,
+            "covered": 320,
+            "width": 290.9255275744512,
+            "active": 41,
+            "activeCovered": 41,
+            "activeWidth": 49.44004398731354
+          },
+          "signed_hybrid_p15": {
+            "nll": -321.8821674626262,
+            "n": 320,
+            "covered": 320,
+            "width": 290.9255275744512,
+            "active": 41,
+            "activeCovered": 41,
+            "activeWidth": 49.44004398731354
+          }
+        }
+      },
+      {
+        "condition": "aspect_shift",
+        "seed": 26121340,
+        "layout": 1,
+        "receiver": 4,
+        "uncertainty": {
+          "signed_iid_p5": {
+            "nll": -188.8104834283292,
+            "n": 320,
+            "covered": 303,
+            "width": 211.64622839132207,
+            "active": 33,
+            "activeCovered": 22,
+            "activeWidth": 30.21872106628388
+          },
+          "signed_multi_p5": {
+            "nll": -207.43898184856502,
+            "n": 320,
+            "covered": 303,
+            "width": 211.64622839132207,
+            "active": 33,
+            "activeCovered": 22,
+            "activeWidth": 30.21872106628388
+          },
+          "signed_signed_p5": {
+            "nll": -202.0402871772592,
+            "n": 320,
+            "covered": 303,
+            "width": 211.64622839132207,
+            "active": 33,
+            "activeCovered": 22,
+            "activeWidth": 30.21872106628388
+          },
+          "signed_hybrid_p5": {
+            "nll": -206.75034695273368,
+            "n": 320,
+            "covered": 303,
+            "width": 211.64622839132207,
+            "active": 33,
+            "activeCovered": 22,
+            "activeWidth": 30.21872106628388
+          },
+          "signed_iid_p15": {
+            "nll": -178.62676494787374,
+            "n": 320,
+            "covered": 311,
+            "width": 347.31137067323374,
+            "active": 33,
+            "activeCovered": 25,
+            "activeWidth": 39.52056384341172
+          },
+          "signed_multi_p15": {
+            "nll": -203.81495261559567,
+            "n": 320,
+            "covered": 311,
+            "width": 347.31137067323374,
+            "active": 33,
+            "activeCovered": 25,
+            "activeWidth": 39.52056384341172
+          },
+          "signed_signed_p15": {
+            "nll": -201.73582946563238,
+            "n": 320,
+            "covered": 311,
+            "width": 347.31137067323374,
+            "active": 33,
+            "activeCovered": 25,
+            "activeWidth": 39.52056384341172
+          },
+          "signed_hybrid_p15": {
+            "nll": -203.239623852556,
+            "n": 320,
+            "covered": 311,
+            "width": 347.31137067323374,
+            "active": 33,
+            "activeCovered": 25,
+            "activeWidth": 39.52056384341172
+          }
+        }
+      }
+    ]
+  }
+}
