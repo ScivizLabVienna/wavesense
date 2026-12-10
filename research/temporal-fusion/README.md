@@ -137,3 +137,36 @@ Fourteen fresh seeds, 224 render ticks (0.15 s cadence, 16 per scene), 476 truth
 ### Decision
 
 Retain the separation of render ticks and evidence updates as an explicit contract; keep buffered batching as a candidate, not deployed default. Falsify with independently perturbed poses, clock bounds, clutter, varying capture rates and long outage/exit cases. Next propagate evidence acquisition intervals and age into state covariance and test adaptive prediction visibility/expiry using held-out scenes, separating confirmed observed matches from predicted matches. Consider direct per-node likelihoods only after this baseline. No learned residual, physical calibration, SDR fusion, actual sensor data or live throughput claimed.
+
+
+## Iteration 6 — evidence-age-aware prediction visibility (2026-12-10)
+
+Reproduce from repository root: `node research/temporal-fusion/evidence-age-tracking.mjs > /tmp/evidence-age-tracking-results.json`. [Executable](evidence-age-tracking.mjs), [complete results with per-seed metrics](evidence-age-tracking-results.json). The exact committed script executed in a V8 runtime: 14 inherited, 24 buffering/prediction and 14 new expiry assertions passed (52 total), plus residual-energy, metric and packet-accounting invariants. Node CLI not independently run. Derived from buffered-event-tracking.mjs blob 330f73e4f836232a9d5e2be8034eccc04e06787e; no external code copied. Reviewed current main README, research plan, acquisition/calibration contract, experiment log and temporal-diagnostic code, and this branch's prior README/code. The primary [SORT abstract](https://arxiv.org/abs/1602.00763) (2016; DOI 10.1109/ICIP.2016.7533003) was rechecked on December 10, 2026 for classical tracking context; the output policy here is original, not a result of SORT. Vendor [Waveshare HMMD wiki](https://www.waveshare.com/wiki/HMMD_mmWave_Sensor#Debug_Mode) was inaccessible during this iteration; retain previously verified documentation (16x20 squared-amplitude words, 0.7 m gates and ~8.94 Hz UART ceiling at 115200 baud) as documentation only, not hardware observations.
+
+### Hypothesis and experiment
+
+The age since a successful tracker update understates the age of RF evidence that produced the reconstruction. Record the conservative upper age of the **most recent contributing batch** as max_i(t_fusion - estimated_capture_center_i + stated_half_interval_i) across all used inputs; at display time add elapsed time since last successful association. This is not a bound on the age of all historical state/association dependencies, and is only valid for correctly bounded acquisition intervals. It cannot repair an unknown constant clock bias. All batched candidate inputs are conservatively included; a candidate need not have used every node directly. Require known source interval in production (this standalone synthetic tracker inherits a default zero for missing sourceAge in legacy test fixtures). Prediction-only output is separately identified; observed below means observation-updated inferred track, NOT measured geometry.
+
+Compare five **output-only** views of the exact same buffered detector and internal Kalman/assignment state:
+- legacy: inherited 0.8 s fusion-age internal expiry;
+- fusion_600: withhold coasted output after 0.6 s fusion age;
+- evidence_800 / evidence_600: withhold coasted output when upper source age exceeds 0.8 / 0.6 s;
+- evidence_800_spread: additionally withhold when sqrt(sum of increases in predicted x/y position variances since last update) > 0.75 m. This is a heuristic spread-growth indicator, not calibrated posterior radius; no timestamp uncertainty is added to the filter measurement covariance. Fresh matched outputs are unaffected by all policies. The 0.8 s limit is inherited; 0.6 s and 0.75 m are selected illustrative controls, not physical thresholds.
+
+14 fresh fixed seeds (listed in code/results), two scenes per regime (empty drift, entry/exit, crossing, stop, full dropout, partial dropout/acceleration and departure during dropout), 224 render ticks at 0.15 s cadence, 476 truth instances. Wider synthetic capture period range 0.15–0.35 s, fixed sensor clock-center errors within +/-45 ms, reported +/-50 ms intervals and a longer 0.95–2.10 s capture outage. Unknown clocks and delay mixture inherited. These are assumed timing conditions, not measured firmware behavior. Departure at 1.35 s. Fixed nominal sensor geometry and forward model family, independently seeded furniture/trajectories, no oracle capture time or truth in detector/tracker. 578 generated packets, 557 arrivals, 388 single-use node inputs, 105 reconstruction batches; packet conservation checked. Compare within this iteration, not across scene banks.
+
+### Results
+
+| Policy | TP/FP/FN (1.25 m) | Precision | Recall | F1 (1.25 m) | F1 (0.75 m) | Predicted TP/FP (1.25 m) | Empty-frame FP (1.25 m) |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| legacy | 321/30/155 | 91.5% | 67.4% | 77.6% | 65.1% | 164/21 | 22 |
+| fusion_600 | 313/25/163 | 92.6% | 65.8% | 76.9% | 65.1% | 156/16 | 17 |
+| evidence_800 | 307/20/169 | 93.9% | 64.5% | 76.5% | 65.0% | 150/11 | 12 |
+| evidence_600 | 278/19/198 | 93.6% | 58.4% | 71.9% | 62.9% | 121/10 | 12 |
+| evidence_800_spread | 280/18/196 | 94.0% | 58.8% | 72.4% | 62.0% | 123/9 | 12 |
+
+All five views have identical observation-updated matches (157 TP, 9 FP at 1.25 m; 138 TP, 28 FP at 0.75 m). Compared with legacy, evidence_800 reduces prediction FP 21→11 (47.6%) while losing 14 predicted matches, reduces empty-frame FP 22→12 and preserves 58/60 stationary matches at 1.25 m. At 0.75 m it reduces prediction FP 54→38 while losing 8 predicted matches; overall F1 is virtually unchanged. In the two departure-during-outage scenes it removes all 10 false coasts without losing matches, but in the two continued-presence full-dropout scenes it loses 8 of 45 matches and removes no FP. This is not proof of departure detection. Crossing matches remain 78/96, nonstandard matched-ID changes remain 5 overall at 1.25 m. Internal IDs are identical by construction; scoring output changes can still change measured ID-switch counts. More aggressive expiry and spread gating sacrifice recall; evidence_800_spread loses 27 additional TP relative to evidence_800 to remove only 2 FP at 1.25 m. Do not select thresholds from these scenes as deployment values.
+
+### Decision
+
+Retain separate fusion age, conservative recent-batch source age, and observation-updated/predicted status in the scene contract. Use evidence-age reporting as a candidate, not an unconditional hard default; expose withheld/stale status and keep internal state distinct. No method can infer an unobserved exit through complete sensor loss. The covariance-growth gate fails to establish incremental benefit here. Next: propagate acquisition-time intervals (including correlated clock uncertainty and velocity uncertainty) into reconstruction/measurement covariance; validate coverage on new layouts and deliberate clock-bound violations, then compare adaptive visibility on held-out physical sessions. The experiment does not model all historical provenance, calibrate uncertainty, test actual hardware or SDR, or benchmark live throughput. Main, handover and all other tracks untouched.
