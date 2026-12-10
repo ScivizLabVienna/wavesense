@@ -1,0 +1,333 @@
+// Synthetic full leave-one-receiver-out reconstruction. Parent blob b043b9322f3d986a6e966b55b4f348cd45589814.
+// Run: node research/radar-inversion/heldout-receiver.mjs > /tmp/heldout-receiver.json
+// Every fold excludes its test receiver from shortlist, residual and amplitude fitting.
+// Fold prediction uses independent empty calibration on the held-out receiver, not its live tensor.
+function weightsFromCalibration(sum,sq,n){
+ if(n<2)throw Error('need repeated calibration');
+ return sum.map((a,i)=>{
+  let variance=0;
+  for(let j=0;j<a.length;j++)variance+=Math.max(0,(sq[i][j]-a[j]*a[j]/n)/(n-1));
+  variance/=a.length;
+  return Math.min(1,.05/Math.sqrt(Math.max(1e-12,variance*(1+1/n))));
+ });
+}
+function testWeights(){
+ const w=weightsFromCalibration([[0,0],[0,0]],[[.001,.001],[.04,.04]],2);
+ if(w[0]!==1||Math.abs(w[1]-.05/Math.sqrt(.06))>1e-12)throw Error('weight calculation');
+ const a=[1,2],y=[3,4],f=[1,.25];
+ const dot=a.reduce((s,x,i)=>s+x*y[i]*f[i]**2,0),norm=a.reduce((s,x,i)=>s+x*x*f[i]**2,0),alpha=dot/norm;
+ const reduction=y.reduce((s,x,i)=>s+f[i]**2*(x*x-(x-alpha*a[i])**2),0);
+ if(Math.abs(reduction-dot*dot/norm)>1e-12)throw Error('weighted reduction identity');
+ return 2;
+}
+// Compute the reduction in a held-out receiver's residual using only an amplitude
+// fitted on the other receivers. Candidate selection itself uses all receivers:
+// this is a consistency diagnostic, NOT independent validation or a p-value.
+function consistency(c,n){
+ const C=c.reduce((a,b)=>a+b,0),N=n.reduce((a,b)=>a+b,0);
+ return n.map((ns,i)=>{
+  if(ns<=1e-12||N-ns<=1e-12)return null;
+  const alpha=Math.max(0,(C-c[i])/(N-ns));
+  return (2*alpha*c[i]-alpha*alpha*ns)/(.05*.05);
+ });
+}
+function testConsistency(){
+ const near=(a,b)=>Math.abs(a-b)<1e-9;
+ const a=consistency([1,1,1,1,1],[1,1,1,1,1]);
+ if(!a.every(x=>near(x,400)))throw Error('matched receiver');
+ const b=consistency([1,1,1,1,-1],[1,1,1,1,1]);
+ if(!(b[4]<0&&b.slice(0,4).every(x=>x>0)))throw Error('contradictory receiver');
+ const d=consistency([1,1,1,0,0],[1,1,1,0,0]);
+ if(d[3]!==null||d[4]!==null||!d.slice(0,3).every(x=>near(x,400)))throw Error('missing receiver');
+ if(consistency([1,0,0,0,0],[1,0,0,0,0]).some(x=>x!==null))throw Error('single receiver');
+ return 4;
+}
+function runScene(seed,regime,condition,layout){
+const mismatch=condition!=='nominal';
+const factors=[1,1,1,3,4];
+const calNoise=Array.from({length:5},(_,i)=>mismatch?factors[(i+seed)%5]:1);
+const liveNoise=condition==='noise_shift'?calNoise.map((_,i)=>calNoise[(i+2)%5]):calNoise;
+let calibrated=false;
+let rng=seed;
+const rand=()=>{rng=(Math.imul(rng,1664525)+1013904223)>>>0;return(rng+.5)/4294967296};
+const gauss=()=>Math.sqrt(-2*Math.log(rand()))*Math.cos(2*Math.PI*rand());
+const R=16,D=20,dr=.7,dv=.2,step=.35, maxRange=10;
+const sensors=layout===0?[[0,0,1.1],[10,0,1.1],[10,10,1.1],[0,10,1.1],[5,0,2.7]]:[[0,1,1.0],[9,0,1.3],[10,9,1.05],[1,10,1.35],[10,5,2.5]];
+const aim=[5,5,1.1], norm=a=>Math.hypot(...a), sub=(a,b)=>a.map((x,i)=>x-b[i]), dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0), dist=(a,b)=>norm(sub(a,b));
+const dirs=sensors.map(s=>{let a=sub(aim,s),n=norm(a);return a.map(x=>x/n)});
+function geom(p,i){
+ const a=sub(p,sensors[i]),r=norm(a),u=a.map(x=>x/r);
+ const az=Math.atan2(a[1],a[0]), boresight=Math.atan2(dirs[i][1],dirs[i][0]);
+ const da=Math.atan2(Math.sin(az-boresight),Math.cos(az-boresight));
+ const de=Math.asin(u[2])-Math.asin(dirs[i][2]);
+ const visible=r<=maxRange&&r>.15&&Math.abs(da)<=Math.PI/3&&Math.abs(de)<=Math.PI/4;
+ return {r,u,visible,gain:visible?Math.cos(da)**2*Math.cos(de)**2:0};
+}
+// Separate simulator geometry from nominal inversion. Draw fixed per-unit perturbations
+// before the scene, using the same random draws in both conditions.
+const errors=sensors.map(s=>({p:s.map(x=>x+.24*(rand()-.5)),yaw:.14*(rand()-.5),gain:.7+.6*rand(),rshift:.35*(rand()-.5),dshift:.5*(rand()-.5)}));
+function trueGeom(p,i){
+ if(!mismatch)return {...geom(p,i),rshift:0,dshift:0};
+ const e=errors[i],a=sub(p,e.p),r=norm(a),u=a.map(x=>x/r);
+ const az=Math.atan2(a[1],a[0]),b=Math.atan2(dirs[i][1],dirs[i][0])+e.yaw;
+ const da=Math.atan2(Math.sin(az-b),Math.cos(az-b)),de=Math.asin(u[2])-Math.asin(dirs[i][2]);
+ const visible=r<=maxRange&&r>.15&&Math.abs(da)<=Math.PI/4&&Math.abs(de)<=Math.PI/4;
+ return {r,u,visible,gain:visible?e.gain*Math.cos(da)**4*Math.cos(de)**2:0,rshift:e.rshift,dshift:e.dshift};
+}
+const grid=[];
+for(let x=step/2;x<10;x+=step)for(let y=step/2;y<10;y+=step)for(let z=step/2;z<2.8;z+=step){
+ const p=[x,y,z];grid.push({p,g:sensors.map((_,i)=>geom(p,i))});
+}
+const velocities=[[0,0,0]];
+for(const speed of [.55,1.1])for(let i=0;i<8;i++)velocities.push([speed*Math.cos(i*Math.PI/4),speed*Math.sin(i*Math.PI/4),0]);
+const furniture=Array.from({length:6},()=>[1+8*rand(),1+8*rand(),.5+.8*rand()]);
+let staticPts=furniture.flatMap(p=>[[-.5,0,0],[.5,0,0],[0,-.4,0],[0,.4,0]].map(o=>p.map((x,i)=>x+o[i])));
+function simulate(truth,drop){
+ const maps=sensors.map((_,i)=>{
+ if(i===drop)return null;
+ const a=Float64Array.from({length:R*D},()=>Math.max(0,.09+.045*(calibrated?liveNoise[i]:calNoise[i])*gauss()));
+ function add(p,v,strength){
+  const g=trueGeom(p,i);if(!g.visible)return;
+  const r=g.r/dr-.5+g.rshift, speed=dot(g.u,v), d=speed/dv+(D-1)/2+g.dshift;
+  const amplitude=strength*g.gain*(5/Math.max(2,g.r))**2;
+  for(let j=Math.max(0,Math.floor(r)-2);j<=Math.min(R-1,Math.ceil(r)+2);j++)
+   for(let k=Math.max(0,Math.floor(d)-2);k<=Math.min(D-1,Math.ceil(d)+2);k++)
+    a[j*D+k]+=amplitude*Math.exp(-.5*((j-r)**2/(mismatch?.72:.55)**2+(k-d)**2/(mismatch?.95:.75)**2));
+ }
+ for(const p of staticPts)add(p,[0,0,0],.22);
+ for(const t of truth){
+  for(const [dx,dy,dz,w] of [[0,0,0,.5],[.18,0,.35,.17],[-.18,0,.35,.17],[0,.12,-.45,.16]]){
+   add([t.p[0]+dx,t.p[1]+dy,t.p[2]+dz],t.v,w);
+  }
+  // Random delayed reflection surrogate: not ray tracing.
+  if(rand()<.45)add([Math.min(9.8,t.p[0]+1.1),Math.max(.2,t.p[1]-.65),t.p[2]],t.v,.18);
+ }
+ return a;
+ });return maps;
+}
+function sample(a,r,d){
+ const j=Math.floor(r), k=Math.floor(d);
+ if(j<0||j>=R-1||k<0||k>=D-1)return 0;
+ const x=r-j,y=d-k;
+ return (1-x)*((1-y)*a[j*D+k]+y*a[j*D+k+1])+x*((1-y)*a[(j+1)*D+k]+y*a[(j+1)*D+k+1]);
+}
+function reconstruct(maps,rd,background=null,notch=!background){
+ // Scores use only observations and geometry. Suppress near-zero Doppler (static clutter).
+ const normalized=maps.map((a,s)=>a&&Float64Array.from(a,(x,i)=>{
+ const k=i%D;
+ return (background?Math.max(0,x-background[s][i]-.04):Math.max(0,x-.13))*(notch&&Math.abs(k-(D-1)/2)<1?.2:1);
+ }));
+ const ranges=normalized.map(a=>a&&Array.from({length:R},(_,j)=>Math.max(...a.slice(j*D,(j+1)*D))));
+ const scored=[];
+ for(const cell of grid){
+ const vis=cell.g.map((g,i)=>g.visible&&normalized[i]?i:-1).filter(i=>i>=0);if(vis.length<3)continue;
+ let best=0,bv=velocities[0];
+ for(const v of rd?velocities:[velocities[0]]){
+  let sum=0,support=0;
+  for(const i of vis){
+   const g=cell.g[i],r=g.r/dr-.5,j=Math.floor(r),f=r-j;
+   if(j<0||j>=R-1)continue;
+   const val=rd?sample(normalized[i],r,dot(g.u,v)/dv+(D-1)/2):(1-f)*ranges[i][j]+f*ranges[i][j+1];
+   // Approximate distance compensation, cap single-sensor dominance.
+   const w=Math.min(1,val*(Math.max(2,g.r)/5)**2/Math.max(.25,g.gain));
+   sum+=Math.sqrt(w);if(w>.10)support++;
+  }
+  const score=support>=3?sum/vis.length:0;
+  if(score>best){best=score;bv=v;}
+ }
+ if(best>.24)scored.push({p:cell.p,score:best,v:bv});
+ }
+ scored.sort((a,b)=>b.score-a.score);
+ const peaks=[];
+ for(const c of scored){if(c.score<.42||peaks.length>=8)break;if(peaks.every(p=>dist(p.p,c.p)>1.3))peaks.push(c);}
+ return {peaks,scored};
+}
+ // Fixed methods, thresholds carried over from main; background variant restores zero Doppler.
+ function columns(scored,threshold=.68){
+  const groups=new Map();
+  for(const q of scored){const key=q.p[0]+','+q.p[1];if(!groups.has(key))groups.set(key,[]);groups.get(key).push(q);}
+  const cols=[];
+  for(const a of groups.values()){
+   const high=a[0].score, keep=a.filter(q=>q.score>=high-.07), w=keep.reduce((s,q)=>s+q.score,0);
+   cols.push({p:[a[0].p[0],a[0].p[1],keep.reduce((s,q)=>s+q.score*q.p[2],0)/w],score:high});
+  }
+  cols.sort((a,b)=>b.score-a.score);const peaks=[];
+  for(const q of cols){if(q.score<threshold||peaks.length>=8)break;if(peaks.every(p=>Math.hypot(p.p[0]-q.p[0],p.p[1]-q.p[1])>1.3))peaks.push(q);}
+  return peaks;
+ }
+ function evaluate(truth,peaks,radius){
+  let best={pairs:[],err:Infinity};
+  function rec(i,used,pairs,err){
+   if(i===truth.length){if(pairs.length>best.pairs.length||(pairs.length===best.pairs.length&&err<best.err))best={pairs:[...pairs],err};return;}
+   rec(i+1,used,pairs,err);
+   for(let j=0;j<peaks.length;j++){if(used.has(j))continue;const d=dist(truth[i].p,peaks[j].p);if(d>radius)continue;used.add(j);pairs.push([i,j,d]);rec(i+1,used,pairs,err+d);pairs.pop();used.delete(j);}
+  }
+  rec(0,new Set(),[],0);
+  return {tp:best.pairs.length,fp:peaks.length-best.pairs.length,fn:truth.length-best.pairs.length,
+   stat_total:truth.filter(t=>norm(t.v)===0).length,
+   stat_tp:best.pairs.filter(([i])=>norm(truth[i].v)===0).length,
+   err:best.pairs.reduce((s,q)=>s+q[2],0),
+   zerr:best.pairs.reduce((s,[i,j])=>s+Math.abs(truth[i].p[2]-peaks[j].p[2]),0)};
+ }
+ // Greedy nonnegative matching pursuit on signed residual. Candidate locations/velocities
+ // generated by the same background backprojection, no known target count.
+ // Dictionary is deliberately a simplified point response, not the extended simulator body.
+ function pursuit(maps,bg,scored,stop,weights){
+  const residual=Float64Array.from({length:5*R*D},(_,i)=>maps[Math.floor(i/(R*D))]?(maps[Math.floor(i/(R*D))][i%(R*D)]-bg[Math.floor(i/(R*D))][i%(R*D)])*weights[Math.floor(i/(R*D))]:0);
+  const shortlist=[]; const counts=new Map();
+  for(const q of scored){
+   if(q.score<.35||shortlist.length>=1200)break;
+   const key=q.p[0]+','+q.p[1],n=counts.get(key)||0;if(n>=3)continue;
+   counts.set(key,n+1);
+   const idx=[],val=[];let n2=0,vis=0;
+   for(let i=0;i<5;i++){
+    const g=geom(q.p,i);if(!maps[i]||!g.visible)continue;vis++;
+    const r=g.r/dr-.5,d=dot(g.u,q.v)/dv+(D-1)/2;
+    const gain=g.gain*(5/Math.max(2,g.r))**2;
+    for(let j=Math.max(0,Math.floor(r)-2);j<=Math.min(R-1,Math.ceil(r)+2);j++)
+    for(let k=Math.max(0,Math.floor(d)-2);k<=Math.min(D-1,Math.ceil(d)+2);k++){
+     const w=gain*Math.exp(-.5*((j-r)**2/.68**2+(k-d)**2/.85**2));
+     if(w<.001)continue;idx.push(i*R*D+j*D+k);const aw=w*weights[i];val.push(aw);n2+=aw*aw;
+    }
+   }
+   if(vis>=3&&n2>0)shortlist.push({q,idx:Int32Array.from(idx),val:Float64Array.from(val),n2});
+  }
+  const peaks=[], energy=()=>residual.reduce((s,x)=>s+x*x,0);
+  let prev=energy();const initialEnergy=prev,active=[];
+  for(let iter=0;iter<8;iter++){
+   let best=null, gain=0, amp=0;
+   for(const a of shortlist){
+    if(peaks.some(p=>Math.hypot(p.p[0]-a.q.p[0],p.p[1]-a.q.p[1])<=1.3))continue;
+    let c=0;for(let j=0;j<a.idx.length;j++)c+=a.val[j]*residual[a.idx[j]];
+    const alpha=c/a.n2, reduction=c*c/a.n2;
+    if(alpha>=.15&&reduction>gain){best=a;gain=reduction;amp=alpha;}
+   }
+   // Nominal synthetic noise scale, not a calibrated false-alarm probability.
+   if(!best||Math.sqrt(gain)/.05<stop)break;
+   const c=Array(5).fill(0),n=Array(5).fill(0);
+   for(let j=0;j<best.idx.length;j++){const i=Math.floor(best.idx[j]/(R*D));c[i]+=best.val[j]*residual[best.idx[j]];n[i]+=best.val[j]**2;}
+   const predictive=consistency(c,n);
+   for(let j=0;j<best.idx.length;j++)residual[best.idx[j]]-=amp*best.val[j];
+   const now=energy();if(now>prev+1e-8||Math.abs(prev-now-gain)>1e-6)throw Error('residual energy identity');
+   prev=now;
+   active.push({...best,amp});
+   // Height centroid from nearby originally supported hypotheses, not a resolved height.
+   const near=scored.filter(q=>q.p[0]===best.q.p[0]&&q.p[1]===best.q.p[1]&&q.score>=best.q.score-.07);
+   const w=near.reduce((s,q)=>s+q.score,0);
+   peaks.push({p:[best.q.p[0],best.q.p[1],w?near.reduce((s,q)=>s+q.score*q.p[2],0)/w:best.q.p[2]],score:Math.sqrt(gain)/.05,predictive,support:predictive.filter(x=>x!==null&&x>=4).length});
+  }
+  // Keep original NMS and stopping rule.
+  const out=peaks;
+  out.fit={initialEnergy,finalEnergy:energy(),selected:active.length,emitted:out.length};
+  out.atoms=active.map(a=>({q:a.q,amp:a.amp}));
+  // Rebuild residual independently from selected atoms (including non-emitted weak fits).
+  const check=Float64Array.from({length:5*R*D},(_,i)=>maps[Math.floor(i/(R*D))]?(maps[Math.floor(i/(R*D))][i%(R*D)]-bg[Math.floor(i/(R*D))][i%(R*D)])*weights[Math.floor(i/(R*D))]:0);
+  for(const a of active)for(let j=0;j<a.idx.length;j++)check[a.idx[j]]-=a.amp*a.val[j];
+  if(check.some((x,i)=>Math.abs(x-residual[i])>1e-8)||active.some(a=>a.amp<0)||out.fit.finalEnergy>initialEnergy+1e-8)throw Error('residual reconstruction invariant');
+  return out;
+ }
+ // Predict held-out tensor solely from atoms selected on other receivers.
+ // Return per-atom signed reduction on held-out residual (ordering fixed by train fit).
+ function predictFold(atoms,live,background,i){
+  const residual=Float64Array.from(live,(x,k)=>x-background[k]);
+  const energy=()=>residual.reduce((s,x)=>s+x*x,0);
+  const initial=energy(), reductions=[];
+  for(const a of atoms){
+   const g=geom(a.q.p,i),prev=energy();
+   if(!g.visible){reductions.push(null);continue;}
+   const r=g.r/dr-.5,d=dot(g.u,a.q.v)/dv+(D-1)/2;
+   const gain=g.gain*(5/Math.max(2,g.r))**2;
+   for(let j=Math.max(0,Math.floor(r)-2);j<=Math.min(R-1,Math.ceil(r)+2);j++)
+    for(let k=Math.max(0,Math.floor(d)-2);k<=Math.min(D-1,Math.ceil(d)+2);k++){
+     const w=gain*Math.exp(-.5*((j-r)**2/.68**2+(k-d)**2/.85**2));
+     if(w>=.001)residual[j*D+k]-=a.amp*w;
+    }
+   reductions.push((prev-energy())/.05**2);
+  }
+  const final=energy();
+  if(Math.abs(initial-final-.05**2*reductions.reduce((s,x)=>s+(x??0),0))>1e-8)throw Error('heldout energy telescoping');
+  return {initial,final,reductions};
+ }
+ function foldFit(maps,bg,i){
+  const train=maps.map((a,j)=>j===i?null:a);
+  const shortlist=reconstruct(train,true,bg);
+  return pursuit(train,bg,shortlist.scored,10,[1,1,1,1,1]);
+ }
+ function validateFolds(maps,bg,full,check){
+  const folds=[];
+  for(let i=0;i<5;i++){
+   if(!maps[i]||maps.filter(Boolean).length<4)continue;
+   const fit=foldFit(maps,bg,i);
+   if(check){
+    const changed=maps.map((a,j)=>j===i?Float64Array.from(a,x=>x+100):a);
+    const alt=foldFit(changed,bg,i);
+    if(JSON.stringify(fit.atoms)!==JSON.stringify(alt.atoms)||JSON.stringify([...fit])!==JSON.stringify([...alt]))throw Error('heldout leakage');
+   }
+   const pred=predictFold(fit.atoms,maps[i],bg[i],i);
+   folds.push({receiver:i,peaks:[...fit],...pred});
+  }
+  const annotated=full.map(q=>{
+   let eligible=0,agree=0,predictive=0;
+   for(const f of folds){
+    if(!geom(q.p,f.receiver).visible||maps.filter((a,j)=>a&&j!==f.receiver&&geom(q.p,j).visible).length<3)continue;
+    eligible++;
+    // Associate the full-input candidate to the closest independently fit candidate.
+    // Association itself is conditional on the full-input candidate; not an independent detection.
+    let j=-1,best=.75;
+    for(let k=0;k<f.peaks.length;k++){const d=dist(q.p,f.peaks[k].p);if(d<=best){best=d;j=k;}}
+    if(j>=0){agree++;if(f.reductions[j]!==null&&f.reductions[j]>=4)predictive++;}
+   }
+   if(predictive>agree||agree>eligible)throw Error('coverage invariant');
+   return {...q,eligible,agree,fold_support:predictive};
+  });
+  return {annotated,folds:folds.map(({peaks,...f})=>({...f,n:peaks.length}))};
+ }
+ // Independent empty observations, averaged before target entry; no truth used by inference.
+ const sum=sensors.map(()=>new Float64Array(R*D)),sq=sensors.map(()=>new Float64Array(R*D));
+ for(let k=0;k<12;k++){const a=simulate([],-1);for(let i=0;i<5;i++)for(let j=0;j<R*D;j++){sum[i][j]+=a[i][j];sq[i][j]+=a[i][j]**2;}}
+ const bg=sum.map(a=>a.map(x=>x/12)),weights=weightsFromCalibration(sum,sq,12);
+ calibrated=true;
+ if(regime==='drift'||regime==='empty_drift'){
+  // Move one furniture item after calibration, preserving all other geometry.
+  staticPts=staticPts.map((p,i)=>i<4?[Math.min(9.5,p[0]+1.4),Math.max(.5,p[1]-.65),p[2]]:p);
+ }
+ const initial=[];
+ const count=regime.startsWith('empty')?0:3;
+ for(let k=0;k<count;k++){
+  let p=null;
+  for(let tries=0;tries<100;tries++){const q=[2.1+5.8*rand(),2.1+5.8*rand(),.75+.6*rand()];if(initial.every(t=>Math.hypot(t.p[0]-q[0],t.p[1]-q[1])>1.5)){p=q;break;}}
+  if(!p)throw Error('scene placement failed');
+  const angle=rand()*2*Math.PI,speed=regime==='stationary'||k===2?0:.4+.9*rand();
+  initial.push({p,v:[speed*Math.cos(angle),speed*Math.sin(angle),0]});
+ }
+ const rows=[];
+ for(let frame=0;frame<2;frame++){
+  const t=.2*frame,truth=initial.map(q=>({p:q.p.map((p,i)=>p+t*q.v[i]),v:q.v}));
+  const maps=simulate(truth,regime==='dropout'?(seed+frame)%5:-1);
+  const a=reconstruct(maps,true),b=reconstruct(maps,true,bg);
+  const p=pursuit(maps,bg,b.scored,10,[1,1,1,1,1]);
+  const cv=validateFolds(maps,bg,p,frame===0&&regime==='mixed'&&condition==='nominal'&&layout===0);
+  const gate=q=>q.eligible>=2&&q.fold_support>=Math.ceil(.6*q.eligible);
+  for(const [method,peaks] of [['raw',a.peaks],['column_notch',columns(a.scored)],['background_no_notch',columns(b.scored)],['pursuit_10',p],['consistency_3',p.filter(q=>q.support>=3)],['loo_gate',cv.annotated.filter(gate)],['loo_gate_or_unknown',cv.annotated.filter(q=>q.eligible<2||gate(q))]]){
+   if(peaks.some(q=>q.support!==undefined&&(!Number.isInteger(q.support)||q.support<0||q.support>5)))throw Error('support invariant');
+   for(const radius of [.75,1.25])rows.push({seed,layout,regime,condition,frame,method,radius,weights,...evaluate(truth,peaks,radius),...(peaks.fit?{fit:peaks.fit}:{}),...(method==='pursuit_10'?{candidate_support:peaks.map(q=>q.support),candidate_predictive:peaks.map(q=>q.predictive),folds:radius===1.25?cv.folds:undefined,candidates:radius===1.25?cv.annotated:undefined}:{})});
+  }
+ }
+ return rows;
+}
+function suite(){
+ const rows=[],regimes=['empty','empty_drift','mixed','stationary','drift','dropout'];
+ for(const condition of ['nominal','noise_shift'])for(let i=0;i<regimes.length;i++)for(let rep=0;rep<2;rep++)rows.push(...runScene(196531+173*i+47*rep,regimes[i],condition,rep));
+ const sums=new Map();
+ for(const a of rows)for(const regime of [a.regime,'all']){
+  const k=[a.condition,regime,a.method,a.radius].join('|');
+  if(!sums.has(k))sums.set(k,{condition:a.condition,regime,method:a.method,radius:a.radius,frames:0,tp:0,fp:0,fn:0,stat_total:0,stat_tp:0,err:0,zerr:0});
+  const v=sums.get(k);v.frames++;for(const x of ['tp','fp','fn','stat_total','stat_tp','err','zerr'])v[x]+=a[x];
+ }
+ const metrics=[...sums.values()].map(({err,zerr,...v})=>({...v,precision:v.tp+v.fp?v.tp/(v.tp+v.fp):null,recall:v.tp+v.fn?v.tp/(v.tp+v.fn):null,stationary_recall:v.stat_total?v.stat_tp/v.stat_total:null,f1:2*v.tp+v.fp+v.fn?2*v.tp/(2*v.tp+v.fp+v.fn):null,matched_mean_error_m:v.tp?err/v.tp:null,matched_mean_abs_z_error_m:v.tp?zerr/v.tp:null}));
+ if(rows.length!==672)throw Error('row count '+rows.length);
+ for(const v of metrics.filter(v=>v.regime==='all'))if(v.tp+v.fn!==48||v.stat_total!==24||v.frames!==24)throw Error('count invariant');
+ for(const r of rows)if(r.weights.some(x=>!(x>0&&x<=1)))throw Error('invalid weights');
+ return {source_blob:'b043b9322f3d986a6e966b55b4f348cd45589814',seed_formula:'196531+173*regime_index+47*replicate',unit_tests:testWeights()+testConsistency(),notes:'Synthetic only. Each fold excludes held-out live receiver from all fitting. Output gate uses full-input candidate matched to fold candidates within .75 m; >=60% eligible folds with positive heldout reduction >=4, at least two eligible. Thresholds illustrative, not probabilities. Separate fold predictions tested against heldout tensor using independent empty calibration. Two nominal sensor layouts. No truth in inference.',metrics,rows};
+}
+console.log(JSON.stringify(suite(),null,2));
