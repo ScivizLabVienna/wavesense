@@ -1,0 +1,158 @@
+{
+  "scope": "Exact synthetic planar support, not a posterior or live packet",
+  "fixture_seed": 61211123,
+  "checks": 507407,
+  "grid": {
+    "shape": [
+      20,
+      20
+    ],
+    "spacing_m": 0.5,
+    "center_offset_m": 0.25
+  },
+  "variant_order": [
+    "joint",
+    "radar_only",
+    "revoke_slot_0",
+    "revoke_slot_1"
+  ],
+  "totals": {
+    "frames": 105,
+    "variants": 387,
+    "absent_variants": 33,
+    "empty_present_variants": 39,
+    "ranked_points": 677,
+    "union_cells": 210,
+    "changed_full_radar": 14,
+    "common": 166,
+    "full_only": 18,
+    "radar_only": 16,
+    "radar_gate_withheld": 6,
+    "no_reference": 11,
+    "bytes": {
+      "xy": {
+        "full": 59940,
+        "payload": 9207,
+        "max": 733
+      },
+      "id": {
+        "full": 54464,
+        "payload": 3731,
+        "max": 601
+      },
+      "rank": {
+        "full": 52462,
+        "payload": 1519,
+        "max": 569
+      }
+    },
+    "smallest": {
+      "xy": 0,
+      "id": 0,
+      "rank": 105
+    },
+    "rank_smaller_than_id": 105,
+    "rank_larger_than_id": 0,
+    "rank_equal_id": 0
+  },
+  "changed_frames": [
+    {
+      "mode": "crossing",
+      "frame": 24,
+      "c": 1,
+      "j": 1,
+      "r": 1
+    },
+    {
+      "mode": "parallel",
+      "frame": 0,
+      "c": 1,
+      "j": 1,
+      "r": 1
+    },
+    {
+      "mode": "parallel",
+      "frame": 36,
+      "c": 1,
+      "j": 1,
+      "r": 1
+    },
+    {
+      "mode": "oneOverlap",
+      "frame": 12,
+      "c": 1,
+      "j": 1,
+      "r": 1
+    },
+    {
+      "mode": "oneOverlap",
+      "frame": 18,
+      "c": 1,
+      "j": 3,
+      "r": 3
+    },
+    {
+      "mode": "twoOverlap",
+      "frame": 36,
+      "c": 1,
+      "j": 1,
+      "r": 1
+    },
+    {
+      "mode": "staleStep",
+      "frame": 18,
+      "c": 0,
+      "j": 1,
+      "r": 1
+    },
+    {
+      "mode": "weakCrossing",
+      "frame": 19,
+      "c": 1,
+      "j": 1,
+      "r": 1
+    },
+    {
+      "mode": "equalRange",
+      "frame": 24,
+      "c": 0,
+      "j": 2,
+      "r": 2
+    },
+    {
+      "mode": "equalRange",
+      "frame": 30,
+      "c": 1,
+      "j": 1,
+      "r": 1
+    },
+    {
+      "mode": "gainStep",
+      "frame": 36,
+      "c": 1,
+      "j": 1,
+      "r": 1
+    },
+    {
+      "mode": "badGeometry",
+      "frame": 0,
+      "c": 1,
+      "j": 1,
+      "r": 1
+    },
+    {
+      "mode": "badGeometry",
+      "frame": 19,
+      "c": 1,
+      "j": 2,
+      "r": 1
+    },
+    {
+      "mode": "badGeometry",
+      "frame": 36,
+      "c": 2,
+      "j": 1,
+      "r": 0
+    }
+  ]
+}

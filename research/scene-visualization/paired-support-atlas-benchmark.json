@@ -1,0 +1,73 @@
+{
+  "environment": "V8 isolate; Date.now wall clock, coarse ms; no network, hardware, TD or sensor acquisition",
+  "reps": 160,
+  "frames_per_rep": 105,
+  "formats": {
+    "xy": {
+      "encode": {
+        "elapsed_ms": 120,
+        "operations": 16800,
+        "checksum": 67200
+      },
+      "serialize": {
+        "elapsed_ms": 34,
+        "operations": 16800,
+        "checksum": 9590400
+      },
+      "parse": {
+        "elapsed_ms": 50,
+        "operations": 16800,
+        "checksum": 222560
+      },
+      "decode": {
+        "elapsed_ms": 157,
+        "operations": 16800,
+        "checksum": 108320
+      }
+    },
+    "id": {
+      "encode": {
+        "elapsed_ms": 123,
+        "operations": 16800,
+        "checksum": 67200
+      },
+      "serialize": {
+        "elapsed_ms": 23,
+        "operations": 16800,
+        "checksum": 8714240
+      },
+      "parse": {
+        "elapsed_ms": 39,
+        "operations": 16800,
+        "checksum": 222560
+      },
+      "decode": {
+        "elapsed_ms": 90,
+        "operations": 16800,
+        "checksum": 108320
+      }
+    },
+    "rank": {
+      "encode": {
+        "elapsed_ms": 155,
+        "operations": 16800,
+        "checksum": 33600
+      },
+      "serialize": {
+        "elapsed_ms": 21,
+        "operations": 16800,
+        "checksum": 8393920
+      },
+      "parse": {
+        "elapsed_ms": 35,
+        "operations": 16800,
+        "checksum": 222560
+      },
+      "decode": {
+        "elapsed_ms": 159,
+        "operations": 16800,
+        "checksum": 108320
+      }
+    }
+  }
+}
