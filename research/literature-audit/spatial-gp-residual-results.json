@@ -1,0 +1,656 @@
+{
+  "seed": 2026121132,
+  "sessionsPerLayoutRegime": 8,
+  "targetsPerSession": 20,
+  "calibrationSessions": 80,
+  "tensors": 8000,
+  "iqSamples": 4096000,
+  "checks": 13480,
+  "gridCells": 361,
+  "results": {
+    "dispersed": {
+      "nominal": {
+        "validationRmse": {
+          "uncorrected": 0.2700329045852659,
+          "nn": 0.379920576748164,
+          "gp": 0.2776158577231759
+        },
+        "heldoutLatentMapRmse": {
+          "uncorrected": 0,
+          "nn": 0.2603101393146917,
+          "gp": 0.11135283208038059
+        },
+        "gpLatent95Coverage": 1,
+        "sessionPass": 0,
+        "selectedLengths": {
+          "0.75": 8
+        },
+        "accepted": 0,
+        "far": 0,
+        "exactFallbacks": 160,
+        "methods": {
+          "radar": {
+            "rmse": 1.337971116891536,
+            "worse": 0,
+            "over2": 0.05625,
+            "nearRmse": 1.337971116891536,
+            "farRmse": null
+          },
+          "uncorrected": {
+            "rmse": 1.043254276653187,
+            "worse": 0.125,
+            "over2": 0.03125,
+            "nearRmse": 1.043254276653187,
+            "farRmse": null
+          },
+          "nn": {
+            "rmse": 1.2039776965345454,
+            "worse": 0.275,
+            "over2": 0.05,
+            "nearRmse": 1.2039776965345454,
+            "farRmse": null
+          },
+          "gp": {
+            "rmse": 1.0748795936076496,
+            "worse": 0.15625,
+            "over2": 0.03125,
+            "nearRmse": 1.0748795936076496,
+            "farRmse": null
+          },
+          "gp_uncertain": {
+            "rmse": 1.3444913333184634,
+            "worse": 0.35,
+            "over2": 0.05,
+            "nearRmse": 1.3444913333184634,
+            "farRmse": null
+          },
+          "guarded": {
+            "rmse": 1.337971116891536,
+            "worse": 0,
+            "over2": 0.05625,
+            "nearRmse": 1.337971116891536,
+            "farRmse": null
+          }
+        }
+      },
+      "smooth": {
+        "validationRmse": {
+          "uncorrected": 1.0092449421261807,
+          "nn": 0.590368231055898,
+          "gp": 0.3558660079537936
+        },
+        "heldoutLatentMapRmse": {
+          "uncorrected": 0.9055892802013057,
+          "nn": 0.48841730298068226,
+          "gp": 0.22157549350873673
+        },
+        "gpLatent95Coverage": 1,
+        "sessionPass": 8,
+        "selectedLengths": {
+          "3": 8
+        },
+        "accepted": 0.7875,
+        "far": 0,
+        "exactFallbacks": 34,
+        "methods": {
+          "radar": {
+            "rmse": 1.337971116891536,
+            "worse": 0,
+            "over2": 0.05625,
+            "nearRmse": 1.337971116891536,
+            "farRmse": null
+          },
+          "uncorrected": {
+            "rmse": 1.460415516630133,
+            "worse": 0.65625,
+            "over2": 0.0875,
+            "nearRmse": 1.460415516630133,
+            "farRmse": null
+          },
+          "nn": {
+            "rmse": 1.2075167242455689,
+            "worse": 0.3375,
+            "over2": 0.04375,
+            "nearRmse": 1.2075167242455689,
+            "farRmse": null
+          },
+          "gp": {
+            "rmse": 1.1036119315393926,
+            "worse": 0.2375,
+            "over2": 0.03125,
+            "nearRmse": 1.1036119315393926,
+            "farRmse": null
+          },
+          "gp_uncertain": {
+            "rmse": 1.0411251196182323,
+            "worse": 0.125,
+            "over2": 0.0375,
+            "nearRmse": 1.0411251196182323,
+            "farRmse": null
+          },
+          "guarded": {
+            "rmse": 1.0821175720914407,
+            "worse": 0.1,
+            "over2": 0.04375,
+            "nearRmse": 1.0821175720914407,
+            "farRmse": null
+          }
+        }
+      },
+      "alias": {
+        "validationRmse": {
+          "uncorrected": 1.0092449421261807,
+          "nn": 0.590368231055898,
+          "gp": 0.3558660079537936
+        },
+        "heldoutLatentMapRmse": {
+          "uncorrected": 1.5301983250949769,
+          "nn": 1.3334557212766507,
+          "gp": 1.2610905644884565
+        },
+        "gpLatent95Coverage": 0.44375,
+        "sessionPass": 8,
+        "selectedLengths": {
+          "3": 8
+        },
+        "accepted": 0.7875,
+        "far": 0,
+        "exactFallbacks": 34,
+        "methods": {
+          "radar": {
+            "rmse": 1.337971116891536,
+            "worse": 0,
+            "over2": 0.05625,
+            "nearRmse": 1.337971116891536,
+            "farRmse": null
+          },
+          "uncorrected": {
+            "rmse": 1.5309013046586666,
+            "worse": 0.7,
+            "over2": 0.10625,
+            "nearRmse": 1.5309013046586666,
+            "farRmse": null
+          },
+          "nn": {
+            "rmse": 1.341137069413274,
+            "worse": 0.55,
+            "over2": 0.0625,
+            "nearRmse": 1.341137069413274,
+            "farRmse": null
+          },
+          "gp": {
+            "rmse": 1.2860834997217079,
+            "worse": 0.46875,
+            "over2": 0.05,
+            "nearRmse": 1.2860834997217079,
+            "farRmse": null
+          },
+          "gp_uncertain": {
+            "rmse": 1.3301573987714386,
+            "worse": 0.4625,
+            "over2": 0.0625,
+            "nearRmse": 1.3301573987714386,
+            "farRmse": null
+          },
+          "guarded": {
+            "rmse": 1.3212872495486034,
+            "worse": 0.36875,
+            "over2": 0.06875,
+            "nearRmse": 1.3212872495486034,
+            "farRmse": null
+          }
+        }
+      },
+      "hidden_drift": {
+        "validationRmse": {
+          "uncorrected": 1.0092449421261807,
+          "nn": 0.590368231055898,
+          "gp": 0.3558660079537936
+        },
+        "heldoutLatentMapRmse": {
+          "uncorrected": 0.9055892802013057,
+          "nn": 1.7577537427145,
+          "gp": 1.772768278512069
+        },
+        "gpLatent95Coverage": 0.32125,
+        "sessionPass": 8,
+        "selectedLengths": {
+          "3": 8
+        },
+        "accepted": 0.7875,
+        "far": 0,
+        "exactFallbacks": 34,
+        "methods": {
+          "radar": {
+            "rmse": 1.337971116891536,
+            "worse": 0,
+            "over2": 0.05625,
+            "nearRmse": 1.337971116891536,
+            "farRmse": null
+          },
+          "uncorrected": {
+            "rmse": 1.311762884608542,
+            "worse": 0.45625,
+            "over2": 0.05,
+            "nearRmse": 1.311762884608542,
+            "farRmse": null
+          },
+          "nn": {
+            "rmse": 1.7394587988012327,
+            "worse": 0.7125,
+            "over2": 0.18125,
+            "nearRmse": 1.7394587988012327,
+            "farRmse": null
+          },
+          "gp": {
+            "rmse": 2.009480681258434,
+            "worse": 0.8375,
+            "over2": 0.24375,
+            "nearRmse": 2.009480681258434,
+            "farRmse": null
+          },
+          "gp_uncertain": {
+            "rmse": 1.876845404538163,
+            "worse": 0.78125,
+            "over2": 0.2125,
+            "nearRmse": 1.876845404538163,
+            "farRmse": null
+          },
+          "guarded": {
+            "rmse": 1.7255279216648385,
+            "worse": 0.60625,
+            "over2": 0.1625,
+            "nearRmse": 1.7255279216648385,
+            "farRmse": null
+          }
+        }
+      },
+      "flagged_drift": {
+        "validationRmse": {
+          "uncorrected": 1.0092449421261807,
+          "nn": 0.590368231055898,
+          "gp": 0.3558660079537936
+        },
+        "heldoutLatentMapRmse": {
+          "uncorrected": 0.9055892802013057,
+          "nn": 1.7577537427145,
+          "gp": 1.772768278512069
+        },
+        "gpLatent95Coverage": 0.32125,
+        "sessionPass": 8,
+        "selectedLengths": {
+          "3": 8
+        },
+        "accepted": 0,
+        "far": 0,
+        "exactFallbacks": 160,
+        "methods": {
+          "radar": {
+            "rmse": 1.337971116891536,
+            "worse": 0,
+            "over2": 0.05625,
+            "nearRmse": 1.337971116891536,
+            "farRmse": null
+          },
+          "uncorrected": {
+            "rmse": 1.311762884608542,
+            "worse": 0.45625,
+            "over2": 0.05,
+            "nearRmse": 1.311762884608542,
+            "farRmse": null
+          },
+          "nn": {
+            "rmse": 1.7394587988012327,
+            "worse": 0.7125,
+            "over2": 0.18125,
+            "nearRmse": 1.7394587988012327,
+            "farRmse": null
+          },
+          "gp": {
+            "rmse": 2.009480681258434,
+            "worse": 0.8375,
+            "over2": 0.24375,
+            "nearRmse": 2.009480681258434,
+            "farRmse": null
+          },
+          "gp_uncertain": {
+            "rmse": 1.876845404538163,
+            "worse": 0.78125,
+            "over2": 0.2125,
+            "nearRmse": 1.876845404538163,
+            "farRmse": null
+          },
+          "guarded": {
+            "rmse": 1.337971116891536,
+            "worse": 0,
+            "over2": 0.05625,
+            "nearRmse": 1.337971116891536,
+            "farRmse": null
+          }
+        }
+      }
+    },
+    "clustered": {
+      "nominal": {
+        "validationRmse": {
+          "uncorrected": 0.2700329045852659,
+          "nn": 0.3877335903934184,
+          "gp": 0.27941780649283465
+        },
+        "heldoutLatentMapRmse": {
+          "uncorrected": 0,
+          "nn": 0.2677270805991503,
+          "gp": 0.09589809036612845
+        },
+        "gpLatent95Coverage": 1,
+        "sessionPass": 0,
+        "selectedLengths": {
+          "0.75": 8
+        },
+        "accepted": 0,
+        "far": 49,
+        "exactFallbacks": 160,
+        "methods": {
+          "radar": {
+            "rmse": 1.337971116891536,
+            "worse": 0,
+            "over2": 0.05625,
+            "nearRmse": 1.2275173798265513,
+            "farRmse": 1.5595132264398093
+          },
+          "uncorrected": {
+            "rmse": 1.043254276653187,
+            "worse": 0.125,
+            "over2": 0.03125,
+            "nearRmse": 0.9769350178172038,
+            "farRmse": 1.1797794025697472
+          },
+          "nn": {
+            "rmse": 1.1170773330575088,
+            "worse": 0.29375,
+            "over2": 0.0375,
+            "nearRmse": 1.0774639721158672,
+            "farRmse": 1.201995000166901
+          },
+          "gp": {
+            "rmse": 1.0619910750773176,
+            "worse": 0.175,
+            "over2": 0.03125,
+            "nearRmse": 1.0244227126407857,
+            "farRmse": 1.1425352824782258
+          },
+          "gp_uncertain": {
+            "rmse": 1.287286182202081,
+            "worse": 0.23125,
+            "over2": 0.05,
+            "nearRmse": 1.2379040748624064,
+            "farRmse": 1.3926907815806022
+          },
+          "guarded": {
+            "rmse": 1.337971116891536,
+            "worse": 0,
+            "over2": 0.05625,
+            "nearRmse": 1.2275173798265513,
+            "farRmse": 1.5595132264398093
+          }
+        }
+      },
+      "smooth": {
+        "validationRmse": {
+          "uncorrected": 1.0092449421261807,
+          "nn": 0.8506725999450747,
+          "gp": 0.5886799955697426
+        },
+        "heldoutLatentMapRmse": {
+          "uncorrected": 0.9055892802013057,
+          "nn": 0.8232933050431943,
+          "gp": 0.52656467644479
+        },
+        "gpLatent95Coverage": 1,
+        "sessionPass": 8,
+        "selectedLengths": {
+          "3": 8
+        },
+        "accepted": 0.5,
+        "far": 49,
+        "exactFallbacks": 80,
+        "methods": {
+          "radar": {
+            "rmse": 1.337971116891536,
+            "worse": 0,
+            "over2": 0.05625,
+            "nearRmse": 1.2275173798265513,
+            "farRmse": 1.5595132264398093
+          },
+          "uncorrected": {
+            "rmse": 1.460415516630133,
+            "worse": 0.65625,
+            "over2": 0.0875,
+            "nearRmse": 1.4426144170539177,
+            "farRmse": 1.499959329012283
+          },
+          "nn": {
+            "rmse": 1.309451303359272,
+            "worse": 0.425,
+            "over2": 0.06875,
+            "nearRmse": 1.1397988721859977,
+            "farRmse": 1.6297071946602324
+          },
+          "gp": {
+            "rmse": 1.159862895144637,
+            "worse": 0.3375,
+            "over2": 0.05,
+            "nearRmse": 1.0918416040756846,
+            "farRmse": 1.3008631504518746
+          },
+          "gp_uncertain": {
+            "rmse": 1.1232573950694553,
+            "worse": 0.1375,
+            "over2": 0.0375,
+            "nearRmse": 1.0900259697731967,
+            "farRmse": 1.1951241405243147
+          },
+          "guarded": {
+            "rmse": 1.2517499235440208,
+            "worse": 0.04375,
+            "over2": 0.05,
+            "nearRmse": 1.1331768246411082,
+            "farRmse": 1.4857589341469921
+          }
+        }
+      },
+      "alias": {
+        "validationRmse": {
+          "uncorrected": 1.0092449421261807,
+          "nn": 0.8506725999450747,
+          "gp": 0.5886799955697426
+        },
+        "heldoutLatentMapRmse": {
+          "uncorrected": 1.5301983250949769,
+          "nn": 1.4712186840683301,
+          "gp": 1.3380604309337085
+        },
+        "gpLatent95Coverage": 0.6225,
+        "sessionPass": 8,
+        "selectedLengths": {
+          "3": 8
+        },
+        "accepted": 0.5,
+        "far": 49,
+        "exactFallbacks": 80,
+        "methods": {
+          "radar": {
+            "rmse": 1.337971116891536,
+            "worse": 0,
+            "over2": 0.05625,
+            "nearRmse": 1.2275173798265513,
+            "farRmse": 1.5595132264398093
+          },
+          "uncorrected": {
+            "rmse": 1.5309013046586666,
+            "worse": 0.7,
+            "over2": 0.10625,
+            "nearRmse": 1.4879223888161957,
+            "farRmse": 1.624060556302253
+          },
+          "nn": {
+            "rmse": 1.4813790893213923,
+            "worse": 0.6125,
+            "over2": 0.09375,
+            "nearRmse": 1.336445758071918,
+            "farRmse": 1.766246768246929
+          },
+          "gp": {
+            "rmse": 1.2797379804197488,
+            "worse": 0.5,
+            "over2": 0.05625,
+            "nearRmse": 1.215258947149849,
+            "farRmse": 1.4149771722895743
+          },
+          "gp_uncertain": {
+            "rmse": 1.3676172830784534,
+            "worse": 0.4,
+            "over2": 0.09375,
+            "nearRmse": 1.4308073283129012,
+            "farRmse": 1.2123518927620218
+          },
+          "guarded": {
+            "rmse": 1.4081340682374017,
+            "worse": 0.25,
+            "over2": 0.0875,
+            "nearRmse": 1.3724711314886735,
+            "farRmse": 1.4857589341469921
+          }
+        }
+      },
+      "hidden_drift": {
+        "validationRmse": {
+          "uncorrected": 1.0092449421261807,
+          "nn": 0.8506725999450747,
+          "gp": 0.5886799955697426
+        },
+        "heldoutLatentMapRmse": {
+          "uncorrected": 0.9055892802013057,
+          "nn": 1.583222637006919,
+          "gp": 1.5827734691979356
+        },
+        "gpLatent95Coverage": 0.535,
+        "sessionPass": 8,
+        "selectedLengths": {
+          "3": 8
+        },
+        "accepted": 0.5,
+        "far": 49,
+        "exactFallbacks": 80,
+        "methods": {
+          "radar": {
+            "rmse": 1.337971116891536,
+            "worse": 0,
+            "over2": 0.05625,
+            "nearRmse": 1.2275173798265513,
+            "farRmse": 1.5595132264398093
+          },
+          "uncorrected": {
+            "rmse": 1.311762884608542,
+            "worse": 0.45625,
+            "over2": 0.05,
+            "nearRmse": 1.2498030438547791,
+            "farRmse": 1.4423100058392802
+          },
+          "nn": {
+            "rmse": 1.6543922471509491,
+            "worse": 0.69375,
+            "over2": 0.16875,
+            "nearRmse": 1.6657158311593556,
+            "farRmse": 1.628449673643508
+          },
+          "gp": {
+            "rmse": 1.8324444083508413,
+            "worse": 0.7375,
+            "over2": 0.2,
+            "nearRmse": 1.8122319483344962,
+            "farRmse": 1.8774271752216218
+          },
+          "gp_uncertain": {
+            "rmse": 1.6342951428298584,
+            "worse": 0.63125,
+            "over2": 0.15625,
+            "nearRmse": 1.7578191020235496,
+            "farRmse": 1.3121511449045935
+          },
+          "guarded": {
+            "rmse": 1.5724744409879892,
+            "worse": 0.4,
+            "over2": 0.125,
+            "nearRmse": 1.6092683075197092,
+            "farRmse": 1.4857589341469921
+          }
+        }
+      },
+      "flagged_drift": {
+        "validationRmse": {
+          "uncorrected": 1.0092449421261807,
+          "nn": 0.8506725999450747,
+          "gp": 0.5886799955697426
+        },
+        "heldoutLatentMapRmse": {
+          "uncorrected": 0.9055892802013057,
+          "nn": 1.583222637006919,
+          "gp": 1.5827734691979356
+        },
+        "gpLatent95Coverage": 0.535,
+        "sessionPass": 8,
+        "selectedLengths": {
+          "3": 8
+        },
+        "accepted": 0,
+        "far": 49,
+        "exactFallbacks": 160,
+        "methods": {
+          "radar": {
+            "rmse": 1.337971116891536,
+            "worse": 0,
+            "over2": 0.05625,
+            "nearRmse": 1.2275173798265513,
+            "farRmse": 1.5595132264398093
+          },
+          "uncorrected": {
+            "rmse": 1.311762884608542,
+            "worse": 0.45625,
+            "over2": 0.05,
+            "nearRmse": 1.2498030438547791,
+            "farRmse": 1.4423100058392802
+          },
+          "nn": {
+            "rmse": 1.6543922471509491,
+            "worse": 0.69375,
+            "over2": 0.16875,
+            "nearRmse": 1.6657158311593556,
+            "farRmse": 1.628449673643508
+          },
+          "gp": {
+            "rmse": 1.8324444083508413,
+            "worse": 0.7375,
+            "over2": 0.2,
+            "nearRmse": 1.8122319483344962,
+            "farRmse": 1.8774271752216218
+          },
+          "gp_uncertain": {
+            "rmse": 1.6342951428298584,
+            "worse": 0.63125,
+            "over2": 0.15625,
+            "nearRmse": 1.7578191020235496,
+            "farRmse": 1.3121511449045935
+          },
+          "guarded": {
+            "rmse": 1.337971116891536,
+            "worse": 0,
+            "over2": 0.05625,
+            "nearRmse": 1.2275173798265513,
+            "farRmse": 1.5595132264398093
+          }
+        }
+      }
+    }
+  }
+}

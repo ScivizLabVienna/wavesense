@@ -1,0 +1,161 @@
+{
+  "seed": 2026121126,
+  "trialsPerRegime": 160,
+  "regimes": 5,
+  "gridCells": 361,
+  "radarTensors": 4000,
+  "complexSamples": 2080768,
+  "assertions": 1040736,
+  "results": {
+    "separated": {
+      "actual": 0.1,
+      "cal": 0.1,
+      "condition": 1.25,
+      "fallbacks": 0,
+      "changed": 100,
+      "bandPowerRMSE": 0.07802755286678857,
+      "methods": {
+        "radar": {
+          "rmse": 0.936691455932703,
+          "within1m": 0.7125,
+          "over2m": 0.025
+        },
+        "bands_as_sources": {
+          "rmse": 0.5891475961844621,
+          "within1m": 0.95,
+          "over2m": 0.00625
+        },
+        "mixed_forward": {
+          "rmse": 0.531348178727485,
+          "within1m": 0.95,
+          "over2m": 0
+        },
+        "guarded": {
+          "rmse": 0.531348178727485,
+          "within1m": 0.95,
+          "over2m": 0
+        }
+      }
+    },
+    "near_singular": {
+      "actual": 0.45,
+      "cal": 0.45,
+      "condition": 10.000000000000002,
+      "fallbacks": 160,
+      "changed": 0,
+      "bandPowerRMSE": 0.07671795973318728,
+      "methods": {
+        "radar": {
+          "rmse": 0.936691455932703,
+          "within1m": 0.7125,
+          "over2m": 0.025
+        },
+        "bands_as_sources": {
+          "rmse": 1.279260038411126,
+          "within1m": 0.60625,
+          "over2m": 0.11875
+        },
+        "mixed_forward": {
+          "rmse": 0.6775354284945835,
+          "within1m": 0.875,
+          "over2m": 0.00625
+        },
+        "guarded": {
+          "rmse": 0.936691455932703,
+          "within1m": 0.7125,
+          "over2m": 0.025
+        }
+      }
+    },
+    "identical_masks": {
+      "actual": 0.5,
+      "cal": 0.5,
+      "condition": null,
+      "fallbacks": 160,
+      "changed": 0,
+      "bandPowerRMSE": 0.07668689446661231,
+      "methods": {
+        "radar": {
+          "rmse": 0.936691455932703,
+          "within1m": 0.7125,
+          "over2m": 0.025
+        },
+        "bands_as_sources": {
+          "rmse": 1.3611813861969335,
+          "within1m": 0.55625,
+          "over2m": 0.1375
+        },
+        "mixed_forward": {
+          "rmse": 0.6814565969267388,
+          "within1m": 0.875,
+          "over2m": 0.00625
+        },
+        "guarded": {
+          "rmse": 0.936691455932703,
+          "within1m": 0.7125,
+          "over2m": 0.025
+        }
+      }
+    },
+    "hidden_swap": {
+      "actual": 0.9,
+      "cal": 0.1,
+      "condition": 1.25,
+      "fallbacks": 0,
+      "changed": 155,
+      "bandPowerRMSE": 0.07784869892231228,
+      "methods": {
+        "radar": {
+          "rmse": 0.936691455932703,
+          "within1m": 0.7125,
+          "over2m": 0.025
+        },
+        "bands_as_sources": {
+          "rmse": 2.3676644352027063,
+          "within1m": 0.23125,
+          "over2m": 0.39375
+        },
+        "mixed_forward": {
+          "rmse": 2.1521666834681503,
+          "within1m": 0.29375,
+          "over2m": 0.35
+        },
+        "guarded": {
+          "rmse": 2.1521666834681503,
+          "within1m": 0.29375,
+          "over2m": 0.35
+        }
+      }
+    },
+    "declared_swap": {
+      "actual": 0.9,
+      "cal": 0.9,
+      "condition": 1.25,
+      "fallbacks": 0,
+      "changed": 110,
+      "bandPowerRMSE": 0.07784869892231228,
+      "methods": {
+        "radar": {
+          "rmse": 0.936691455932703,
+          "within1m": 0.7125,
+          "over2m": 0.025
+        },
+        "bands_as_sources": {
+          "rmse": 2.3676644352027063,
+          "within1m": 0.23125,
+          "over2m": 0.39375
+        },
+        "mixed_forward": {
+          "rmse": 0.5034608618131475,
+          "within1m": 0.9625,
+          "over2m": 0
+        },
+        "guarded": {
+          "rmse": 0.5034608618131475,
+          "within1m": 0.9625,
+          "over2m": 0
+        }
+      }
+    }
+  }
+}
