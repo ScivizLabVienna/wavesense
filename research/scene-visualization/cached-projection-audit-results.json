@@ -5,7 +5,7 @@
     "helper_blob": "41ccaa1e42f8df2e4dff1525aa7110a911e4d536",
     "inherited_seed": 93261,
     "score_stress_seed": 529173,
-    "checks": 256538,
+    "checks": 256541,
     "metrics": [
       {
         "camera": "overhead",
@@ -109,37 +109,8 @@
     [
       {
         "camera": "overhead",
-        "direct_coefficient_build_ms": 1081,
-        "cold_lazy_render_ms": 610,
-        "iterations": 300,
-        "warm_render_and_checksum_total_ms": 223,
-        "json_serialization_total_ms": 38,
-        "clock": "caller clock; includes validation/allocation/checksum for warm render; serialization excludes array conversion"
-      },
-      {
-        "camera": "cropped",
-        "direct_coefficient_build_ms": 8708,
-        "cold_lazy_render_ms": 4495,
-        "iterations": 300,
-        "warm_render_and_checksum_total_ms": 1015,
-        "json_serialization_total_ms": 84,
-        "clock": "caller clock; includes validation/allocation/checksum for warm render; serialization excludes array conversion"
-      },
-      {
-        "camera": "inside",
-        "direct_coefficient_build_ms": 6323,
-        "cold_lazy_render_ms": 3202,
-        "iterations": 300,
-        "warm_render_and_checksum_total_ms": 735,
-        "json_serialization_total_ms": 69,
-        "clock": "caller clock; includes validation/allocation/checksum for warm render; serialization excludes array conversion"
-      }
-    ],
-    [
-      {
-        "camera": "overhead",
-        "direct_coefficient_build_ms": 1113,
-        "cold_lazy_render_ms": 601,
+        "direct_coefficient_build_ms": 1089,
+        "cold_lazy_render_ms": 592,
         "iterations": 300,
         "warm_render_and_checksum_total_ms": 217,
         "json_serialization_total_ms": 22,
@@ -148,18 +119,47 @@
       {
         "camera": "cropped",
         "direct_coefficient_build_ms": 8181,
-        "cold_lazy_render_ms": 4464,
+        "cold_lazy_render_ms": 4515,
         "iterations": 300,
-        "warm_render_and_checksum_total_ms": 917,
-        "json_serialization_total_ms": 86,
+        "warm_render_and_checksum_total_ms": 904,
+        "json_serialization_total_ms": 82,
         "clock": "caller clock; includes validation/allocation/checksum for warm render; serialization excludes array conversion"
       },
       {
         "camera": "inside",
-        "direct_coefficient_build_ms": 6112,
-        "cold_lazy_render_ms": 3213,
+        "direct_coefficient_build_ms": 5869,
+        "cold_lazy_render_ms": 3088,
         "iterations": 300,
-        "warm_render_and_checksum_total_ms": 685,
+        "warm_render_and_checksum_total_ms": 682,
+        "json_serialization_total_ms": 67,
+        "clock": "caller clock; includes validation/allocation/checksum for warm render; serialization excludes array conversion"
+      }
+    ],
+    [
+      {
+        "camera": "overhead",
+        "direct_coefficient_build_ms": 1077,
+        "cold_lazy_render_ms": 599,
+        "iterations": 300,
+        "warm_render_and_checksum_total_ms": 220,
+        "json_serialization_total_ms": 22,
+        "clock": "caller clock; includes validation/allocation/checksum for warm render; serialization excludes array conversion"
+      },
+      {
+        "camera": "cropped",
+        "direct_coefficient_build_ms": 8564,
+        "cold_lazy_render_ms": 4414,
+        "iterations": 300,
+        "warm_render_and_checksum_total_ms": 911,
+        "json_serialization_total_ms": 85,
+        "clock": "caller clock; includes validation/allocation/checksum for warm render; serialization excludes array conversion"
+      },
+      {
+        "camera": "inside",
+        "direct_coefficient_build_ms": 6256,
+        "cold_lazy_render_ms": 3153,
+        "iterations": 300,
+        "warm_render_and_checksum_total_ms": 689,
         "json_serialization_total_ms": 66,
         "clock": "caller clock; includes validation/allocation/checksum for warm render; serialization excludes array conversion"
       }
