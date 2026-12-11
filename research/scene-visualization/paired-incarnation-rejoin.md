@@ -1,0 +1,36 @@
+# Bounded reference incarnation rejoin — 2026-12-11
+
+## Context
+
+Reviewed current main README, unified-sensing/acquisition-calibration/research/experiment-log docs, main radar-SDR fusion README and code, own scene README, paired-reference-display fixture/report and preceding paired-cumulative-revocation report, code and results. Reviewed issue #3, latest SDR frequency-support and temporal-fusion updates, integration draft PR #6 coordination note, hardware PR #1 and its paired fixture README at head 7ac3018f6c530c7a40ba7816f737bf7574bdbf8d. Hardware remains USB-only validation with synthetic paired transport; no verified radar UART activity or concurrent SDR RX. Vendor [HMMD protocol](https://www.waveshare.com/wiki/HMMD_mmWave_Sensor), checked 2026-12-11, documents 20 Doppler entries x 16 range gates, four bytes per squared amplitude and nominal 0.7 m gates; actual board/firmware and cadence remain unverified. No new paper claim.
+
+## Increment
+
+Permanent cumulative revocation of a reusable group slot prevents future valid use. Clearing a slot's denied bit instead allows a delayed worker incorrectly retagged with a current generation to reuse a retired dependency. Test a bounded active-incarnation authority: each fixed anonymous slot has a monotonically increasing high-water counter and an active counter (equal to high-water when active, zero otherwise). Each complete authority snapshot includes both arrays, session and generation. A scene must match generation and each declared active incarnation exactly. Retiring a slot never resets its watermark. Rejoin requires a new counter and an independently validated reference at the producer. On higher generation clear scene and sequence; lower generations cannot roll back; conflicting same-generation authority, watermark rollback or observed retired-incarnation reactivation latch a fault. Explicit new session starts empty; old session traffic ignored. Unlike growing tombstones, fixed slot count bounds the modeled authority state; there is no measured memory or transport benefit here. Production must bound slots, handle counter exhaustion/restart by explicit session negotiation, validate all message and dependency fields, and bind immutable provenance and acquisition deadlines to work items.
+
+## Reproduce
+
+From repository root: `node research/scene-visualization/paired-incarnation-rejoin.mjs`
+
+Fixture blob eb65aee72c65148c560adb4634eba3dde874323b, seed 61211123, source blob a7a283181a6793b8dfd4b9570e99cf9f3cbbd9d2. Ten same-scenario adjacent frame pairs (18 and 19; 250 ms apart) from the existing 105 synthetic paired radar tensor + SDR I/Q-derived candidate arrays. Both frames have two reference groups and nonempty fused candidates. Both slot choices pass the illustrative check that all new group acquisition-end lower bounds follow the old frame timestamp. Starts and independently validated reference incarnations are unavailable: the test injects revocation and rejoin metadata, does not discover or validate references. No new positions or vertical geometry are generated. Old worker uses old frame candidate array and original deadline, but deliberately wrong current generation and larger publication sequence; it retains truthful old incarnation dependencies. New scene uses next frame candidates; radar fallback is next frame's exact radar-only array. Rejoin assumed between old and new frames; this is a logical delivery stress test, not a radio simulation of reference switching. Synthetic lease from oldest possible dependency end minus its clock bound, with inherited assumed radar age of 50 ms; compare 300 and 600 ms TTL solely as sensitivity parameters. Neither is recommended as hardware TTL.
+
+All 720 permutations of six delivery events (revocation, rejoin control, atomic rejoin+scene, mistagged stale scene, current radar fallback, delayed old-generation scene), 20 pair/slot choices per TTL, three policies = 86,400 policy-schedules. Deliveries spaced 10 ms illustratively. Count logical candidate visibility only after receiver learns generation 2; no score for exposure before notification. Empty arrays withhold markers, not free space. Separate fault tests include omitted first control, expiry, conflict, retired identity reuse, watermark rollback and session isolation. Also 10,000 sequential revoke/rejoin cycles alternating two slots, final watermarks [5001,5001]. No additional random draws. 1,245,414 counted checks per execution; two identical core V8 runs followed by two identical runs extracted from committed source. Node v22.16.0 installed; independent CLI/hash wrapper unexecuted because git ls-remote failed DNS.
+
+## Results
+
+Each TTL/policy: 14,400 schedules and 67,200 intervals at receiver generation 2.
+
+| TTL | Policy | Schedules showing old incarnation | Invalid intervals | Valid rejoin intervals | Valid radar intervals | Withheld |
+|---|---|---:|---:|---:|---:|---:|
+| 300 ms | Slot reuse | 0 | 0 | 29400 | 2520 | 35280 |
+| 300 ms | Permanent ban | 0 | 0 | 0 | 25200 | 42000 |
+| 300 ms | Incarnation | 0 | 0 | 50400 | 4200 | 12600 |
+| 600 ms | Slot reuse | 9600 | 25200 | 29400 | 2520 | 10080 |
+| 600 ms | Permanent ban | 0 | 0 | 0 | 25200 | 42000 |
+| 600 ms | Incarnation | 0 | 0 | 50400 | 4200 | 12600 |
+
+All 20 old leases already expired at time zero with 300 ms TTL; none expired at zero with 600 ms. Even with the shorter TTL, the slot-reuse receiver accepts the expired stale scene and lets its high sequence suppress a valid lower-sequence reconstruction; this particular baseline does not reject expiry at admission. Incarnation checking delivers 54,600 valid logical intervals vs 31,920 slot reuse (+71.05%) and 25,200 permanent ban (+116.67%) in this experiment. Expiry-at-admission is an additional independent safeguard; these metrics are not a comparison to a fully hardened slot-only protocol. At 600 ms expiry alone cannot stop still-leased old identity reuse. No real-world failure frequencies, localization or throughput claims.
+
+## Decision and coordination
+
+Recommend bounded anonymous slot allocation and non-reused incarnation counters, complete active/watermark snapshots, immutable generation/dependency work items and independent acquisition expiry. Only rejoin after reference quality, source/correlation, clock, gain/config/calibration validation. A receiver cannot detect dishonest dependency metadata, an unseen retirement followed by illegal reuse of the same identity, stale or invalid evidence before notification, or wrong geometry. Authority must be trusted, monotonic and singular per session; counter allocation and full field validation are not implemented in the physical pipeline. No network, hardware or TouchDesigner execution. The 600 ms sensitivity setting is not a proposal to extend physical evidence life. Hardware/host request: expose anonymous reference incarnation changes with boot/config/gain/filter epochs and acquisition start/end uncertainty; run two successive lose/rejoin cases including omitted control and delayed work, distinguish reference rediscovery from independently validated requalification, and retain radar-only fallback. Keep physical SDR geometric constraints disabled until held-out validation. No TX, payloads, real identifiers or raw recordings; only own scene path changed.
