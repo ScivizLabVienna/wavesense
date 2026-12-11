@@ -68,13 +68,13 @@ function cacheAudit(frame,now=()=>Date.now()){
   return coeff;
  }
  function makeCache(cam){
-  const cameraKey=key(cam),build=operator(JSON.parse(JSON.stringify(cam))),rows=new Map();
+  const snapshot=JSON.parse(JSON.stringify(cam)),cameraKey=key(snapshot),build=operator(snapshot),rows=new Map();
   function render(input,requested,allowBuild=true){
    if(key(requested)!==cameraKey)throw Error("camera mismatch");
    const ids=new Set();
    for(const c of input){if(!Number.isInteger(c.id)||c.id<0||c.id>=29*29*8||!Number.isFinite(c.w)||c.w<0||c.w>1||ids.has(c.id))throw Error("invalid cell");ids.add(c.id)}
    if(!allowBuild&&input.some(c=>!rows.has(c.id)))throw Error("cache miss");
-   const image=new Float64Array(cam.N*cam.N);let visible=0,total=0,misses=0;
+   const image=new Float64Array(snapshot.N*snapshot.N);let visible=0,total=0,misses=0;
    for(const c of input){
     if(!rows.has(c.id)){rows.set(c.id,build(c.id,true));misses++}
     const row=rows.get(c.id);total+=c.w;visible+=c.w*row.visible;
@@ -92,6 +92,8 @@ function cacheAudit(frame,now=()=>Date.now()){
  const metrics=[],timings=[];
  for(const cam of cameras){
   const direct=operator(cam),cache=makeCache(cam),N=cam.N;
+  const mutable=JSON.parse(JSON.stringify(cam)), isolated=makeCache(mutable);mutable.N*=2;mutable.eye[0]+=1;
+  ck(isolated.render([],cam).image.length===N*N&&throws(()=>isolated.render([],mutable)),"camera snapshot isolation");
   let t=now();const ref=new Map(cells.map(c=>[c.id,direct(c.id,false)]));const directBuildMs=now()-t;
   function reference(input){const image=new Float64Array(N*N);let visible=0,total=0;for(const c of input){const row=ref.get(c.id);total+=c.w;visible+=c.w*row.visible;for(let j=0;j<row.idx.length;j++)image[row.idx[j]]+=c.w*row.weight[j]}return {image,visible,total}}
   ck(throws(()=>cache.render(cells,cam,false))&&cache.rows.size===0,"cold miss rejects");
