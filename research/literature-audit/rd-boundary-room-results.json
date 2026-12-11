@@ -1,0 +1,186 @@
+{
+  "geometry": {
+    "visiblePairs": 25818,
+    "nearRangePairs": 6,
+    "farRangePairs": 0,
+    "dopplerEndpointQueries": 0,
+    "affectedCells": 6,
+    "eligibleAffectedCells": 6
+  },
+  "differences": {
+    "range_only": {
+      "frames": 40,
+      "peak_frames_changed": 0,
+      "field_frames_changed": 0,
+      "changed_scored_cells": 0,
+      "max_abs_score_delta": 0
+    },
+    "range_doppler": {
+      "frames": 40,
+      "peak_frames_changed": 0,
+      "field_frames_changed": 0,
+      "changed_scored_cells": 0,
+      "max_abs_score_delta": 0
+    }
+  },
+  "seed": 93261,
+  "room_m": [
+    10,
+    10,
+    2.8
+  ],
+  "frames_per_scenario": 10,
+  "grid_points": 6728,
+  "grid_spacing_m": 0.35,
+  "range_bin_m": 0.7,
+  "assumed_velocity_bin_mps": 0.2,
+  "threshold": 0.42,
+  "matching_radius_m": 1.25,
+  "notes": "Synthetic extended scatterers, approximate beams, additive noise and simple ghost surrogate; not measured hardware. Static suppression intentionally weakens stationary targets; no temporal tracking, no SDR contribution, no calibrated Doppler mapping. Scores are heuristic, not probabilities. Matched error excludes misses.",
+  "results": [
+    {
+      "scenario": "separated",
+      "method": "range_only",
+      "policy": "legacy",
+      "matched": 23,
+      "missed": 7,
+      "false_peaks": 57,
+      "matched_mean_error_m": 0.716
+    },
+    {
+      "scenario": "separated",
+      "method": "range_only",
+      "policy": "bounded",
+      "matched": 23,
+      "missed": 7,
+      "false_peaks": 57,
+      "matched_mean_error_m": 0.716
+    },
+    {
+      "scenario": "separated",
+      "method": "range_doppler",
+      "policy": "legacy",
+      "matched": 30,
+      "missed": 0,
+      "false_peaks": 50,
+      "matched_mean_error_m": 0.613
+    },
+    {
+      "scenario": "separated",
+      "method": "range_doppler",
+      "policy": "bounded",
+      "matched": 30,
+      "missed": 0,
+      "false_peaks": 50,
+      "matched_mean_error_m": 0.613
+    },
+    {
+      "scenario": "crossing",
+      "method": "range_only",
+      "policy": "legacy",
+      "matched": 23,
+      "missed": 7,
+      "false_peaks": 57,
+      "matched_mean_error_m": 0.558
+    },
+    {
+      "scenario": "crossing",
+      "method": "range_only",
+      "policy": "bounded",
+      "matched": 23,
+      "missed": 7,
+      "false_peaks": 57,
+      "matched_mean_error_m": 0.558
+    },
+    {
+      "scenario": "crossing",
+      "method": "range_doppler",
+      "policy": "legacy",
+      "matched": 29,
+      "missed": 1,
+      "false_peaks": 51,
+      "matched_mean_error_m": 0.581
+    },
+    {
+      "scenario": "crossing",
+      "method": "range_doppler",
+      "policy": "bounded",
+      "matched": 29,
+      "missed": 1,
+      "false_peaks": 51,
+      "matched_mean_error_m": 0.581
+    },
+    {
+      "scenario": "dropout",
+      "method": "range_only",
+      "policy": "legacy",
+      "matched": 24,
+      "missed": 6,
+      "false_peaks": 56,
+      "matched_mean_error_m": 0.698
+    },
+    {
+      "scenario": "dropout",
+      "method": "range_only",
+      "policy": "bounded",
+      "matched": 24,
+      "missed": 6,
+      "false_peaks": 56,
+      "matched_mean_error_m": 0.698
+    },
+    {
+      "scenario": "dropout",
+      "method": "range_doppler",
+      "policy": "legacy",
+      "matched": 30,
+      "missed": 0,
+      "false_peaks": 50,
+      "matched_mean_error_m": 0.64
+    },
+    {
+      "scenario": "dropout",
+      "method": "range_doppler",
+      "policy": "bounded",
+      "matched": 30,
+      "missed": 0,
+      "false_peaks": 50,
+      "matched_mean_error_m": 0.64
+    },
+    {
+      "scenario": "one_stationary",
+      "method": "range_only",
+      "policy": "legacy",
+      "matched": 19,
+      "missed": 11,
+      "false_peaks": 61,
+      "matched_mean_error_m": 0.593
+    },
+    {
+      "scenario": "one_stationary",
+      "method": "range_only",
+      "policy": "bounded",
+      "matched": 19,
+      "missed": 11,
+      "false_peaks": 61,
+      "matched_mean_error_m": 0.593
+    },
+    {
+      "scenario": "one_stationary",
+      "method": "range_doppler",
+      "policy": "legacy",
+      "matched": 21,
+      "missed": 9,
+      "false_peaks": 59,
+      "matched_mean_error_m": 0.684
+    },
+    {
+      "scenario": "one_stationary",
+      "method": "range_doppler",
+      "policy": "bounded",
+      "matched": 21,
+      "missed": 9,
+      "false_peaks": 59,
+      "matched_mean_error_m": 0.684
+    }
+  ]
+}
