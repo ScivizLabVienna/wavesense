@@ -19,3 +19,7 @@ See [results](noncoherent-fusion-results.json). Always retain radar-only fallbac
 ## Increment 4 — reference-free mixed-IQ motion diagnostic
 
 [Audit](mixed-iq-motion.md) · [code](mixed-iq-motion.mjs) · [results](mixed-iq-motion-results.json). Room-motion only, not geometry. Guarded Brier .2737 vs radar .1683 on paired held-out frames; hidden gain and illumination create many false alarms. No production promotion.
+
+## Increment 5 — timestamp-aware mixed-IQ contrast
+
+[Audit](overlap-motion.md) · [code](overlap-motion.mjs) · [results](overlap-motion-results.json). Known timing improves common-burst suppression, but hidden offsets trigger 96/96 negative-window false positives; pooled guarded Brier .1904 vs nuisance-trained radar .1631. No promotion.
