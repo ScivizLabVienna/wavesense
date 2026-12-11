@@ -1,0 +1,3306 @@
+{
+  "seed": 2612112016,
+  "partitions": [
+    312,
+    312,
+    768
+  ],
+  "checks": 256312,
+  "iq": 3478752,
+  "tensors": 6768,
+  "calibration": 6768,
+  "weights": {
+    "batch": 1,
+    "bound0": 1,
+    "complete0": 1,
+    "bound60": 1,
+    "complete60": 1,
+    "bound150": 1,
+    "complete150": 1
+  },
+  "stat": {
+    "clean": {
+      "honest": 3840,
+      "hidden": 0,
+      "fail": 0,
+      "zeroMiss": 0,
+      "compactMiss": 0,
+      "width": 0,
+      "complete": 3840,
+      "tiles": 3840
+    },
+    "short_gap": {
+      "honest": 3840,
+      "hidden": 0,
+      "fail": 0,
+      "zeroMiss": 576,
+      "compactMiss": 3648,
+      "width": 1178.1254672290665,
+      "complete": 3264,
+      "tiles": 3840
+    },
+    "long_gap": {
+      "honest": 3840,
+      "hidden": 0,
+      "fail": 0,
+      "zeroMiss": 1248,
+      "compactMiss": 3648,
+      "width": 9819.020358431624,
+      "complete": 2592,
+      "tiles": 3840
+    },
+    "edge_gap": {
+      "honest": 3840,
+      "hidden": 0,
+      "fail": 0,
+      "zeroMiss": 960,
+      "compactMiss": 3840,
+      "width": 1581.4151824393257,
+      "complete": 2880,
+      "tiles": 3840
+    },
+    "duplicate": {
+      "honest": 3840,
+      "hidden": 0,
+      "fail": 0,
+      "zeroMiss": 0,
+      "compactMiss": 0,
+      "width": 0,
+      "complete": 3840,
+      "tiles": 3840
+    },
+    "reorder": {
+      "honest": 3840,
+      "hidden": 0,
+      "fail": 0,
+      "zeroMiss": 0,
+      "compactMiss": 0,
+      "width": 0,
+      "complete": 3840,
+      "tiles": 3840
+    },
+    "unknown_index": {
+      "honest": 0,
+      "hidden": 0,
+      "fail": 0,
+      "zeroMiss": 0,
+      "compactMiss": 0,
+      "width": 0,
+      "complete": 0,
+      "tiles": 0
+    },
+    "hidden_gap": {
+      "honest": 0,
+      "hidden": 3840,
+      "fail": 3168,
+      "zeroMiss": 3648,
+      "compactMiss": 3648,
+      "width": 0,
+      "complete": 3360,
+      "tiles": 3840
+    },
+    "hidden_reset": {
+      "honest": 0,
+      "hidden": 3840,
+      "fail": 2400,
+      "zeroMiss": 2400,
+      "compactMiss": 2400,
+      "width": 0,
+      "complete": 3840,
+      "tiles": 3840
+    },
+    "common_burst": {
+      "honest": 3840,
+      "hidden": 0,
+      "fail": 0,
+      "zeroMiss": 0,
+      "compactMiss": 0,
+      "width": 0,
+      "complete": 3840,
+      "tiles": 3840
+    },
+    "moving_source": {
+      "honest": 3840,
+      "hidden": 0,
+      "fail": 0,
+      "zeroMiss": 0,
+      "compactMiss": 0,
+      "width": 0,
+      "complete": 3840,
+      "tiles": 3840
+    },
+    "weak_motion": {
+      "honest": 3840,
+      "hidden": 0,
+      "fail": 0,
+      "zeroMiss": 0,
+      "compactMiss": 0,
+      "width": 0,
+      "complete": 3840,
+      "tiles": 3840
+    },
+    "dropout": {
+      "honest": 2304,
+      "hidden": 0,
+      "fail": 0,
+      "zeroMiss": 0,
+      "compactMiss": 0,
+      "width": 0,
+      "complete": 2304,
+      "tiles": 2304
+    },
+    "ood_gain_step": {
+      "honest": 1920,
+      "hidden": 0,
+      "fail": 0,
+      "zeroMiss": 0,
+      "compactMiss": 0,
+      "width": 0,
+      "complete": 1920,
+      "tiles": 1920
+    },
+    "ood_burst_edge": {
+      "honest": 1920,
+      "hidden": 0,
+      "fail": 0,
+      "zeroMiss": 0,
+      "compactMiss": 0,
+      "width": 0,
+      "complete": 1920,
+      "tiles": 1920
+    },
+    "ood_queue_storm": {
+      "honest": 1920,
+      "hidden": 0,
+      "fail": 0,
+      "zeroMiss": 0,
+      "compactMiss": 0,
+      "width": 0,
+      "complete": 1920,
+      "tiles": 1920
+    }
+  },
+  "timing": {
+    "clean": {
+      "batch": {
+        "pairs": 6720,
+        "available": 96,
+        "sessions": 96
+      },
+      "bound0": {
+        "pairs": 5754,
+        "available": 96,
+        "sessions": 96
+      },
+      "complete0": {
+        "pairs": 3367,
+        "available": 96,
+        "sessions": 96
+      },
+      "bound60": {
+        "pairs": 6489,
+        "available": 96,
+        "sessions": 96
+      },
+      "complete60": {
+        "pairs": 4872,
+        "available": 96,
+        "sessions": 96
+      },
+      "bound150": {
+        "pairs": 6656,
+        "available": 96,
+        "sessions": 96
+      },
+      "complete150": {
+        "pairs": 5946,
+        "available": 96,
+        "sessions": 96
+      }
+    },
+    "short_gap": {
+      "batch": {
+        "pairs": 6720,
+        "available": 96,
+        "sessions": 96
+      },
+      "bound0": {
+        "pairs": 5555,
+        "available": 96,
+        "sessions": 96
+      },
+      "complete0": {
+        "pairs": 1722,
+        "available": 72,
+        "sessions": 96
+      },
+      "bound60": {
+        "pairs": 6499,
+        "available": 96,
+        "sessions": 96
+      },
+      "complete60": {
+        "pairs": 2891,
+        "available": 95,
+        "sessions": 96
+      },
+      "bound150": {
+        "pairs": 6648,
+        "available": 96,
+        "sessions": 96
+      },
+      "complete150": {
+        "pairs": 3976,
+        "available": 96,
+        "sessions": 96
+      }
+    },
+    "long_gap": {
+      "batch": {
+        "pairs": 4800,
+        "available": 96,
+        "sessions": 96
+      },
+      "bound0": {
+        "pairs": 3317,
+        "available": 96,
+        "sessions": 96
+      },
+      "complete0": {
+        "pairs": 551,
+        "available": 6,
+        "sessions": 96
+      },
+      "bound60": {
+        "pairs": 4546,
+        "available": 96,
+        "sessions": 96
+      },
+      "complete60": {
+        "pairs": 1468,
+        "available": 61,
+        "sessions": 96
+      },
+      "bound150": {
+        "pairs": 4714,
+        "available": 96,
+        "sessions": 96
+      },
+      "complete150": {
+        "pairs": 2473,
+        "available": 94,
+        "sessions": 96
+      }
+    },
+    "edge_gap": {
+      "batch": {
+        "pairs": 6720,
+        "available": 96,
+        "sessions": 96
+      },
+      "bound0": {
+        "pairs": 5814,
+        "available": 96,
+        "sessions": 96
+      },
+      "complete0": {
+        "pairs": 1752,
+        "available": 77,
+        "sessions": 96
+      },
+      "bound60": {
+        "pairs": 6532,
+        "available": 96,
+        "sessions": 96
+      },
+      "complete60": {
+        "pairs": 2950,
+        "available": 96,
+        "sessions": 96
+      },
+      "bound150": {
+        "pairs": 6688,
+        "available": 96,
+        "sessions": 96
+      },
+      "complete150": {
+        "pairs": 4107,
+        "available": 96,
+        "sessions": 96
+      }
+    },
+    "duplicate": {
+      "batch": {
+        "pairs": 6720,
+        "available": 96,
+        "sessions": 96
+      },
+      "bound0": {
+        "pairs": 5801,
+        "available": 96,
+        "sessions": 96
+      },
+      "complete0": {
+        "pairs": 3805,
+        "available": 96,
+        "sessions": 96
+      },
+      "bound60": {
+        "pairs": 6561,
+        "available": 96,
+        "sessions": 96
+      },
+      "complete60": {
+        "pairs": 4896,
+        "available": 96,
+        "sessions": 96
+      },
+      "bound150": {
+        "pairs": 6708,
+        "available": 96,
+        "sessions": 96
+      },
+      "complete150": {
+        "pairs": 6037,
+        "available": 96,
+        "sessions": 96
+      }
+    },
+    "reorder": {
+      "batch": {
+        "pairs": 6720,
+        "available": 96,
+        "sessions": 96
+      },
+      "bound0": {
+        "pairs": 5749,
+        "available": 96,
+        "sessions": 96
+      },
+      "complete0": {
+        "pairs": 3342,
+        "available": 95,
+        "sessions": 96
+      },
+      "bound60": {
+        "pairs": 6529,
+        "available": 96,
+        "sessions": 96
+      },
+      "complete60": {
+        "pairs": 4796,
+        "available": 96,
+        "sessions": 96
+      },
+      "bound150": {
+        "pairs": 6684,
+        "available": 96,
+        "sessions": 96
+      },
+      "complete150": {
+        "pairs": 5928,
+        "available": 96,
+        "sessions": 96
+      }
+    },
+    "unknown_index": {
+      "batch": {
+        "pairs": 0,
+        "available": 0,
+        "sessions": 96
+      },
+      "bound0": {
+        "pairs": 0,
+        "available": 0,
+        "sessions": 96
+      },
+      "complete0": {
+        "pairs": 0,
+        "available": 0,
+        "sessions": 96
+      },
+      "bound60": {
+        "pairs": 0,
+        "available": 0,
+        "sessions": 96
+      },
+      "complete60": {
+        "pairs": 0,
+        "available": 0,
+        "sessions": 96
+      },
+      "bound150": {
+        "pairs": 0,
+        "available": 0,
+        "sessions": 96
+      },
+      "complete150": {
+        "pairs": 0,
+        "available": 0,
+        "sessions": 96
+      }
+    },
+    "hidden_gap": {
+      "batch": {
+        "pairs": 6720,
+        "available": 96,
+        "sessions": 96
+      },
+      "bound0": {
+        "pairs": 5258,
+        "available": 96,
+        "sessions": 96
+      },
+      "complete0": {
+        "pairs": 2906,
+        "available": 95,
+        "sessions": 96
+      },
+      "bound60": {
+        "pairs": 6396,
+        "available": 96,
+        "sessions": 96
+      },
+      "complete60": {
+        "pairs": 4005,
+        "available": 96,
+        "sessions": 96
+      },
+      "bound150": {
+        "pairs": 6594,
+        "available": 96,
+        "sessions": 96
+      },
+      "complete150": {
+        "pairs": 5217,
+        "available": 96,
+        "sessions": 96
+      }
+    },
+    "hidden_reset": {
+      "batch": {
+        "pairs": 6720,
+        "available": 96,
+        "sessions": 96
+      },
+      "bound0": {
+        "pairs": 5713,
+        "available": 96,
+        "sessions": 96
+      },
+      "complete0": {
+        "pairs": 3312,
+        "available": 96,
+        "sessions": 96
+      },
+      "bound60": {
+        "pairs": 6436,
+        "available": 96,
+        "sessions": 96
+      },
+      "complete60": {
+        "pairs": 4716,
+        "available": 96,
+        "sessions": 96
+      },
+      "bound150": {
+        "pairs": 6660,
+        "available": 96,
+        "sessions": 96
+      },
+      "complete150": {
+        "pairs": 5916,
+        "available": 96,
+        "sessions": 96
+      }
+    },
+    "common_burst": {
+      "batch": {
+        "pairs": 6720,
+        "available": 96,
+        "sessions": 96
+      },
+      "bound0": {
+        "pairs": 5827,
+        "available": 96,
+        "sessions": 96
+      },
+      "complete0": {
+        "pairs": 3496,
+        "available": 96,
+        "sessions": 96
+      },
+      "bound60": {
+        "pairs": 6479,
+        "available": 96,
+        "sessions": 96
+      },
+      "complete60": {
+        "pairs": 4893,
+        "available": 96,
+        "sessions": 96
+      },
+      "bound150": {
+        "pairs": 6680,
+        "available": 96,
+        "sessions": 96
+      },
+      "complete150": {
+        "pairs": 6065,
+        "available": 96,
+        "sessions": 96
+      }
+    },
+    "moving_source": {
+      "batch": {
+        "pairs": 6720,
+        "available": 96,
+        "sessions": 96
+      },
+      "bound0": {
+        "pairs": 5843,
+        "available": 96,
+        "sessions": 96
+      },
+      "complete0": {
+        "pairs": 3412,
+        "available": 96,
+        "sessions": 96
+      },
+      "bound60": {
+        "pairs": 6519,
+        "available": 96,
+        "sessions": 96
+      },
+      "complete60": {
+        "pairs": 4933,
+        "available": 96,
+        "sessions": 96
+      },
+      "bound150": {
+        "pairs": 6672,
+        "available": 96,
+        "sessions": 96
+      },
+      "complete150": {
+        "pairs": 6071,
+        "available": 96,
+        "sessions": 96
+      }
+    },
+    "weak_motion": {
+      "batch": {
+        "pairs": 6720,
+        "available": 96,
+        "sessions": 96
+      },
+      "bound0": {
+        "pairs": 5734,
+        "available": 96,
+        "sessions": 96
+      },
+      "complete0": {
+        "pairs": 3418,
+        "available": 96,
+        "sessions": 96
+      },
+      "bound60": {
+        "pairs": 6519,
+        "available": 96,
+        "sessions": 96
+      },
+      "complete60": {
+        "pairs": 4913,
+        "available": 96,
+        "sessions": 96
+      },
+      "bound150": {
+        "pairs": 6685,
+        "available": 96,
+        "sessions": 96
+      },
+      "complete150": {
+        "pairs": 5959,
+        "available": 96,
+        "sessions": 96
+      }
+    },
+    "dropout": {
+      "batch": {
+        "pairs": 2016,
+        "available": 96,
+        "sessions": 96
+      },
+      "bound0": {
+        "pairs": 1712,
+        "available": 96,
+        "sessions": 96
+      },
+      "complete0": {
+        "pairs": 1067,
+        "available": 45,
+        "sessions": 96
+      },
+      "bound60": {
+        "pairs": 1964,
+        "available": 96,
+        "sessions": 96
+      },
+      "complete60": {
+        "pairs": 1426,
+        "available": 80,
+        "sessions": 96
+      },
+      "bound150": {
+        "pairs": 2010,
+        "available": 96,
+        "sessions": 96
+      },
+      "complete150": {
+        "pairs": 1770,
+        "available": 96,
+        "sessions": 96
+      }
+    },
+    "ood_gain_step": {
+      "batch": {
+        "pairs": 3360,
+        "available": 48,
+        "sessions": 48
+      },
+      "bound0": {
+        "pairs": 2851,
+        "available": 48,
+        "sessions": 48
+      },
+      "complete0": {
+        "pairs": 1579,
+        "available": 48,
+        "sessions": 48
+      },
+      "bound60": {
+        "pairs": 3254,
+        "available": 48,
+        "sessions": 48
+      },
+      "complete60": {
+        "pairs": 2384,
+        "available": 48,
+        "sessions": 48
+      },
+      "bound150": {
+        "pairs": 3320,
+        "available": 48,
+        "sessions": 48
+      },
+      "complete150": {
+        "pairs": 2988,
+        "available": 48,
+        "sessions": 48
+      }
+    },
+    "ood_burst_edge": {
+      "batch": {
+        "pairs": 3360,
+        "available": 48,
+        "sessions": 48
+      },
+      "bound0": {
+        "pairs": 2857,
+        "available": 48,
+        "sessions": 48
+      },
+      "complete0": {
+        "pairs": 1655,
+        "available": 48,
+        "sessions": 48
+      },
+      "bound60": {
+        "pairs": 3265,
+        "available": 48,
+        "sessions": 48
+      },
+      "complete60": {
+        "pairs": 2322,
+        "available": 48,
+        "sessions": 48
+      },
+      "bound150": {
+        "pairs": 3344,
+        "available": 48,
+        "sessions": 48
+      },
+      "complete150": {
+        "pairs": 2945,
+        "available": 48,
+        "sessions": 48
+      }
+    },
+    "ood_queue_storm": {
+      "batch": {
+        "pairs": 3360,
+        "available": 48,
+        "sessions": 48
+      },
+      "bound0": {
+        "pairs": 1140,
+        "available": 48,
+        "sessions": 48
+      },
+      "complete0": {
+        "pairs": 568,
+        "available": 36,
+        "sessions": 48
+      },
+      "bound60": {
+        "pairs": 1501,
+        "available": 48,
+        "sessions": 48
+      },
+      "complete60": {
+        "pairs": 973,
+        "available": 47,
+        "sessions": 48
+      },
+      "bound150": {
+        "pairs": 2227,
+        "available": 48,
+        "sessions": 48
+      },
+      "complete150": {
+        "pairs": 1497,
+        "available": 48,
+        "sessions": 48
+      }
+    }
+  },
+  "results": {
+    "all": {
+      "coverage": {
+        "batch": 720,
+        "bound0": 720,
+        "complete0": 610,
+        "bound60": 720,
+        "complete60": 695,
+        "bound150": 720,
+        "complete150": 719
+      },
+      "metrics": {
+        "radar": {
+          "tp": 169,
+          "fp": 34,
+          "fn": 87,
+          "tn": 478,
+          "f1": 0.7363834422657952,
+          "brier": 0.11966389483906899
+        },
+        "batch": {
+          "tp": 218,
+          "fp": 47,
+          "fn": 38,
+          "tn": 465,
+          "f1": 0.836852207293666,
+          "brier": 0.08486865733683856
+        },
+        "batch_full": {
+          "tp": 218,
+          "fp": 47,
+          "fn": 38,
+          "tn": 465,
+          "f1": 0.836852207293666,
+          "brier": 0.08486865733683856
+        },
+        "bound0": {
+          "tp": 192,
+          "fp": 30,
+          "fn": 64,
+          "tn": 482,
+          "f1": 0.803347280334728,
+          "brier": 0.0981992644658079
+        },
+        "bound0_full": {
+          "tp": 192,
+          "fp": 30,
+          "fn": 64,
+          "tn": 482,
+          "f1": 0.803347280334728,
+          "brier": 0.0981992644658079
+        },
+        "complete0": {
+          "tp": 202,
+          "fp": 46,
+          "fn": 54,
+          "tn": 466,
+          "f1": 0.8015873015873016,
+          "brier": 0.09963089330775741
+        },
+        "complete0_full": {
+          "tp": 202,
+          "fp": 46,
+          "fn": 54,
+          "tn": 466,
+          "f1": 0.8015873015873016,
+          "brier": 0.09963089330775741
+        },
+        "bound60": {
+          "tp": 206,
+          "fp": 45,
+          "fn": 50,
+          "tn": 467,
+          "f1": 0.8126232741617357,
+          "brier": 0.09506697278562022
+        },
+        "bound60_full": {
+          "tp": 206,
+          "fp": 45,
+          "fn": 50,
+          "tn": 467,
+          "f1": 0.8126232741617357,
+          "brier": 0.09506697278562022
+        },
+        "complete60": {
+          "tp": 211,
+          "fp": 44,
+          "fn": 45,
+          "tn": 468,
+          "f1": 0.8258317025440313,
+          "brier": 0.08971929161223012
+        },
+        "complete60_full": {
+          "tp": 211,
+          "fp": 44,
+          "fn": 45,
+          "tn": 468,
+          "f1": 0.8258317025440313,
+          "brier": 0.08971929161223012
+        },
+        "bound150": {
+          "tp": 210,
+          "fp": 47,
+          "fn": 46,
+          "tn": 465,
+          "f1": 0.8187134502923976,
+          "brier": 0.08955443812127432
+        },
+        "bound150_full": {
+          "tp": 210,
+          "fp": 47,
+          "fn": 46,
+          "tn": 465,
+          "f1": 0.8187134502923976,
+          "brier": 0.08955443812127432
+        },
+        "complete150": {
+          "tp": 215,
+          "fp": 45,
+          "fn": 41,
+          "tn": 467,
+          "f1": 0.8333333333333334,
+          "brier": 0.08536865039107994
+        },
+        "complete150_full": {
+          "tp": 215,
+          "fp": 45,
+          "fn": 41,
+          "tn": 467,
+          "f1": 0.8333333333333334,
+          "brier": 0.08536865039107994
+        }
+      }
+    },
+    "in_distribution": {
+      "coverage": {
+        "batch": 576,
+        "bound0": 576,
+        "complete0": 478,
+        "bound60": 576,
+        "complete60": 552,
+        "bound150": 576,
+        "complete150": 575
+      },
+      "metrics": {
+        "radar": {
+          "tp": 135,
+          "fp": 30,
+          "fn": 73,
+          "tn": 386,
+          "f1": 0.7238605898123325,
+          "brier": 0.12404837855191508
+        },
+        "batch": {
+          "tp": 171,
+          "fp": 18,
+          "fn": 37,
+          "tn": 398,
+          "f1": 0.8614609571788413,
+          "brier": 0.07423110797697445
+        },
+        "batch_full": {
+          "tp": 171,
+          "fp": 18,
+          "fn": 37,
+          "tn": 398,
+          "f1": 0.8614609571788413,
+          "brier": 0.07423110797697445
+        },
+        "bound0": {
+          "tp": 152,
+          "fp": 18,
+          "fn": 56,
+          "tn": 398,
+          "f1": 0.8042328042328042,
+          "brier": 0.09672074272962938
+        },
+        "bound0_full": {
+          "tp": 152,
+          "fp": 18,
+          "fn": 56,
+          "tn": 398,
+          "f1": 0.8042328042328042,
+          "brier": 0.09672074272962938
+        },
+        "complete0": {
+          "tp": 159,
+          "fp": 19,
+          "fn": 49,
+          "tn": 397,
+          "f1": 0.8238341968911918,
+          "brier": 0.08908619730182732
+        },
+        "complete0_full": {
+          "tp": 159,
+          "fp": 19,
+          "fn": 49,
+          "tn": 397,
+          "f1": 0.8238341968911918,
+          "brier": 0.08908619730182732
+        },
+        "bound60": {
+          "tp": 161,
+          "fp": 18,
+          "fn": 47,
+          "tn": 398,
+          "f1": 0.8320413436692506,
+          "brier": 0.08402573787171873
+        },
+        "bound60_full": {
+          "tp": 161,
+          "fp": 18,
+          "fn": 47,
+          "tn": 398,
+          "f1": 0.8320413436692506,
+          "brier": 0.08402573787171873
+        },
+        "complete60": {
+          "tp": 167,
+          "fp": 15,
+          "fn": 41,
+          "tn": 401,
+          "f1": 0.8564102564102564,
+          "brier": 0.07654754622042824
+        },
+        "complete60_full": {
+          "tp": 167,
+          "fp": 15,
+          "fn": 41,
+          "tn": 401,
+          "f1": 0.8564102564102564,
+          "brier": 0.07654754622042824
+        },
+        "bound150": {
+          "tp": 165,
+          "fp": 18,
+          "fn": 43,
+          "tn": 398,
+          "f1": 0.8439897698209718,
+          "brier": 0.07800578378713206
+        },
+        "bound150_full": {
+          "tp": 165,
+          "fp": 18,
+          "fn": 43,
+          "tn": 398,
+          "f1": 0.8439897698209718,
+          "brier": 0.07800578378713206
+        },
+        "complete150": {
+          "tp": 170,
+          "fp": 15,
+          "fn": 38,
+          "tn": 401,
+          "f1": 0.8651399491094147,
+          "brier": 0.07345778684962892
+        },
+        "complete150_full": {
+          "tp": 170,
+          "fp": 15,
+          "fn": 38,
+          "tn": 401,
+          "f1": 0.8651399491094147,
+          "brier": 0.07345778684962892
+        }
+      }
+    },
+    "ood": {
+      "coverage": {
+        "batch": 144,
+        "bound0": 144,
+        "complete0": 132,
+        "bound60": 144,
+        "complete60": 143,
+        "bound150": 144,
+        "complete150": 144
+      },
+      "metrics": {
+        "radar": {
+          "tp": 34,
+          "fp": 4,
+          "fn": 14,
+          "tn": 92,
+          "f1": 0.7906976744186046,
+          "brier": 0.10066446541673614
+        },
+        "batch": {
+          "tp": 47,
+          "fp": 29,
+          "fn": 1,
+          "tn": 67,
+          "f1": 0.7580645161290323,
+          "brier": 0.13096470456291665
+        },
+        "batch_full": {
+          "tp": 47,
+          "fp": 29,
+          "fn": 1,
+          "tn": 67,
+          "f1": 0.7580645161290323,
+          "brier": 0.13096470456291665
+        },
+        "bound0": {
+          "tp": 40,
+          "fp": 12,
+          "fn": 8,
+          "tn": 84,
+          "f1": 0.8,
+          "brier": 0.10460619198924849
+        },
+        "bound0_full": {
+          "tp": 40,
+          "fp": 12,
+          "fn": 8,
+          "tn": 84,
+          "f1": 0.8,
+          "brier": 0.10460619198924849
+        },
+        "complete0": {
+          "tp": 43,
+          "fp": 27,
+          "fn": 5,
+          "tn": 69,
+          "f1": 0.7288135593220338,
+          "brier": 0.14532457600012058
+        },
+        "complete0_full": {
+          "tp": 43,
+          "fp": 27,
+          "fn": 5,
+          "tn": 69,
+          "f1": 0.7288135593220338,
+          "brier": 0.14532457600012058
+        },
+        "bound60": {
+          "tp": 45,
+          "fp": 27,
+          "fn": 3,
+          "tn": 69,
+          "f1": 0.75,
+          "brier": 0.14291232407919402
+        },
+        "bound60_full": {
+          "tp": 45,
+          "fp": 27,
+          "fn": 3,
+          "tn": 69,
+          "f1": 0.75,
+          "brier": 0.14291232407919402
+        },
+        "complete60": {
+          "tp": 44,
+          "fp": 29,
+          "fn": 4,
+          "tn": 67,
+          "f1": 0.7272727272727273,
+          "brier": 0.1467968549767049
+        },
+        "complete60_full": {
+          "tp": 44,
+          "fp": 29,
+          "fn": 4,
+          "tn": 67,
+          "f1": 0.7272727272727273,
+          "brier": 0.1467968549767049
+        },
+        "bound150": {
+          "tp": 45,
+          "fp": 29,
+          "fn": 3,
+          "tn": 67,
+          "f1": 0.7377049180327869,
+          "brier": 0.13959860690255788
+        },
+        "bound150_full": {
+          "tp": 45,
+          "fp": 29,
+          "fn": 3,
+          "tn": 67,
+          "f1": 0.7377049180327869,
+          "brier": 0.13959860690255788
+        },
+        "complete150": {
+          "tp": 45,
+          "fp": 30,
+          "fn": 3,
+          "tn": 66,
+          "f1": 0.7317073170731707,
+          "brier": 0.1369823924040344
+        },
+        "complete150_full": {
+          "tp": 45,
+          "fp": 30,
+          "fn": 3,
+          "tn": 66,
+          "f1": 0.7317073170731707,
+          "brier": 0.1369823924040344
+        }
+      }
+    },
+    "clean": {
+      "coverage": {
+        "batch": 48,
+        "bound0": 48,
+        "complete0": 48,
+        "bound60": 48,
+        "complete60": 48,
+        "bound150": 48,
+        "complete150": 48
+      },
+      "metrics": {
+        "radar": {
+          "tp": 12,
+          "fp": 2,
+          "fn": 4,
+          "tn": 30,
+          "f1": 0.8,
+          "brier": 0.1152546952939904
+        },
+        "batch": {
+          "tp": 15,
+          "fp": 0,
+          "fn": 1,
+          "tn": 32,
+          "f1": 0.967741935483871,
+          "brier": 0.042562673200458256
+        },
+        "batch_full": {
+          "tp": 15,
+          "fp": 0,
+          "fn": 1,
+          "tn": 32,
+          "f1": 0.967741935483871,
+          "brier": 0.042562673200458256
+        },
+        "bound0": {
+          "tp": 14,
+          "fp": 1,
+          "fn": 2,
+          "tn": 31,
+          "f1": 0.9032258064516129,
+          "brier": 0.07094290061196512
+        },
+        "bound0_full": {
+          "tp": 14,
+          "fp": 1,
+          "fn": 2,
+          "tn": 31,
+          "f1": 0.9032258064516129,
+          "brier": 0.07094290061196512
+        },
+        "complete0": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 2,
+          "tn": 32,
+          "f1": 0.9333333333333333,
+          "brier": 0.050243740389119995
+        },
+        "complete0_full": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 2,
+          "tn": 32,
+          "f1": 0.9333333333333333,
+          "brier": 0.050243740389119995
+        },
+        "bound60": {
+          "tp": 14,
+          "fp": 1,
+          "fn": 2,
+          "tn": 31,
+          "f1": 0.9032258064516129,
+          "brier": 0.05227687613249285
+        },
+        "bound60_full": {
+          "tp": 14,
+          "fp": 1,
+          "fn": 2,
+          "tn": 31,
+          "f1": 0.9032258064516129,
+          "brier": 0.05227687613249285
+        },
+        "complete60": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 2,
+          "tn": 32,
+          "f1": 0.9333333333333333,
+          "brier": 0.04427590293205049
+        },
+        "complete60_full": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 2,
+          "tn": 32,
+          "f1": 0.9333333333333333,
+          "brier": 0.04427590293205049
+        },
+        "bound150": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 2,
+          "tn": 32,
+          "f1": 0.9333333333333333,
+          "brier": 0.04433033081844953
+        },
+        "bound150_full": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 2,
+          "tn": 32,
+          "f1": 0.9333333333333333,
+          "brier": 0.04433033081844953
+        },
+        "complete150": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 2,
+          "tn": 32,
+          "f1": 0.9333333333333333,
+          "brier": 0.04340139767788806
+        },
+        "complete150_full": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 2,
+          "tn": 32,
+          "f1": 0.9333333333333333,
+          "brier": 0.04340139767788806
+        }
+      }
+    },
+    "short_gap": {
+      "coverage": {
+        "batch": 48,
+        "bound0": 48,
+        "complete0": 35,
+        "bound60": 48,
+        "complete60": 48,
+        "bound150": 48,
+        "complete150": 48
+      },
+      "metrics": {
+        "radar": {
+          "tp": 14,
+          "fp": 2,
+          "fn": 2,
+          "tn": 30,
+          "f1": 0.875,
+          "brier": 0.06986891200437956
+        },
+        "batch": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 0,
+          "tn": 32,
+          "f1": 1,
+          "brier": 0.013153183219783801
+        },
+        "batch_full": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 0,
+          "tn": 32,
+          "f1": 1,
+          "brier": 0.013153183219783801
+        },
+        "bound0": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 0,
+          "tn": 32,
+          "f1": 1,
+          "brier": 0.03379488882384978
+        },
+        "bound0_full": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 0,
+          "tn": 32,
+          "f1": 1,
+          "brier": 0.03379488882384978
+        },
+        "complete0": {
+          "tp": 16,
+          "fp": 2,
+          "fn": 0,
+          "tn": 30,
+          "f1": 0.9411764705882353,
+          "brier": 0.03424356842176262
+        },
+        "complete0_full": {
+          "tp": 16,
+          "fp": 2,
+          "fn": 0,
+          "tn": 30,
+          "f1": 0.9411764705882353,
+          "brier": 0.03424356842176262
+        },
+        "bound60": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 0,
+          "tn": 32,
+          "f1": 1,
+          "brier": 0.018803107274265877
+        },
+        "bound60_full": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 0,
+          "tn": 32,
+          "f1": 1,
+          "brier": 0.018803107274265877
+        },
+        "complete60": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 0,
+          "tn": 32,
+          "f1": 1,
+          "brier": 0.013645984656534738
+        },
+        "complete60_full": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 0,
+          "tn": 32,
+          "f1": 1,
+          "brier": 0.013645984656534738
+        },
+        "bound150": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 0,
+          "tn": 32,
+          "f1": 1,
+          "brier": 0.015890733312904918
+        },
+        "bound150_full": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 0,
+          "tn": 32,
+          "f1": 1,
+          "brier": 0.015890733312904918
+        },
+        "complete150": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 0,
+          "tn": 32,
+          "f1": 1,
+          "brier": 0.013184762805558007
+        },
+        "complete150_full": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 0,
+          "tn": 32,
+          "f1": 1,
+          "brier": 0.013184762805558007
+        }
+      }
+    },
+    "long_gap": {
+      "coverage": {
+        "batch": 48,
+        "bound0": 48,
+        "complete0": 2,
+        "bound60": 48,
+        "complete60": 30,
+        "bound150": 48,
+        "complete150": 47
+      },
+      "metrics": {
+        "radar": {
+          "tp": 12,
+          "fp": 1,
+          "fn": 4,
+          "tn": 31,
+          "f1": 0.8275862068965517,
+          "brier": 0.1128047436408907
+        },
+        "batch": {
+          "tp": 13,
+          "fp": 0,
+          "fn": 3,
+          "tn": 32,
+          "f1": 0.896551724137931,
+          "brier": 0.04770926486931368
+        },
+        "batch_full": {
+          "tp": 13,
+          "fp": 0,
+          "fn": 3,
+          "tn": 32,
+          "f1": 0.896551724137931,
+          "brier": 0.04770926486931368
+        },
+        "bound0": {
+          "tp": 11,
+          "fp": 0,
+          "fn": 5,
+          "tn": 32,
+          "f1": 0.8148148148148148,
+          "brier": 0.0925639995656316
+        },
+        "bound0_full": {
+          "tp": 11,
+          "fp": 0,
+          "fn": 5,
+          "tn": 32,
+          "f1": 0.8148148148148148,
+          "brier": 0.0925639995656316
+        },
+        "complete0": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 4,
+          "tn": 32,
+          "f1": 0.8571428571428571,
+          "brier": 0.10712985043023844
+        },
+        "complete0_full": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 4,
+          "tn": 32,
+          "f1": 0.8571428571428571,
+          "brier": 0.10712985043023844
+        },
+        "bound60": {
+          "tp": 10,
+          "fp": 0,
+          "fn": 6,
+          "tn": 32,
+          "f1": 0.7692307692307693,
+          "brier": 0.08236078900848598
+        },
+        "bound60_full": {
+          "tp": 10,
+          "fp": 0,
+          "fn": 6,
+          "tn": 32,
+          "f1": 0.7692307692307693,
+          "brier": 0.08236078900848598
+        },
+        "complete60": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 2,
+          "tn": 32,
+          "f1": 0.9333333333333333,
+          "brier": 0.0640930989282135
+        },
+        "complete60_full": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 2,
+          "tn": 32,
+          "f1": 0.9333333333333333,
+          "brier": 0.0640930989282135
+        },
+        "bound150": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 4,
+          "tn": 32,
+          "f1": 0.8571428571428571,
+          "brier": 0.0656243736937065
+        },
+        "bound150_full": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 4,
+          "tn": 32,
+          "f1": 0.8571428571428571,
+          "brier": 0.0656243736937065
+        },
+        "complete150": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 2,
+          "tn": 32,
+          "f1": 0.9333333333333333,
+          "brier": 0.04635264543113297
+        },
+        "complete150_full": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 2,
+          "tn": 32,
+          "f1": 0.9333333333333333,
+          "brier": 0.04635264543113297
+        }
+      }
+    },
+    "edge_gap": {
+      "coverage": {
+        "batch": 48,
+        "bound0": 48,
+        "complete0": 35,
+        "bound60": 48,
+        "complete60": 48,
+        "bound150": 48,
+        "complete150": 48
+      },
+      "metrics": {
+        "radar": {
+          "tp": 11,
+          "fp": 4,
+          "fn": 5,
+          "tn": 28,
+          "f1": 0.7096774193548387,
+          "brier": 0.12001303411453668
+        },
+        "batch": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 2,
+          "tn": 32,
+          "f1": 0.9333333333333333,
+          "brier": 0.040321972993906975
+        },
+        "batch_full": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 2,
+          "tn": 32,
+          "f1": 0.9333333333333333,
+          "brier": 0.040321972993906975
+        },
+        "bound0": {
+          "tp": 11,
+          "fp": 0,
+          "fn": 5,
+          "tn": 32,
+          "f1": 0.8148148148148148,
+          "brier": 0.06943338335358078
+        },
+        "bound0_full": {
+          "tp": 11,
+          "fp": 0,
+          "fn": 5,
+          "tn": 32,
+          "f1": 0.8148148148148148,
+          "brier": 0.06943338335358078
+        },
+        "complete0": {
+          "tp": 14,
+          "fp": 3,
+          "fn": 2,
+          "tn": 29,
+          "f1": 0.8484848484848485,
+          "brier": 0.07276073660027192
+        },
+        "complete0_full": {
+          "tp": 14,
+          "fp": 3,
+          "fn": 2,
+          "tn": 29,
+          "f1": 0.8484848484848485,
+          "brier": 0.07276073660027192
+        },
+        "bound60": {
+          "tp": 13,
+          "fp": 0,
+          "fn": 3,
+          "tn": 32,
+          "f1": 0.896551724137931,
+          "brier": 0.05263581306189181
+        },
+        "bound60_full": {
+          "tp": 13,
+          "fp": 0,
+          "fn": 3,
+          "tn": 32,
+          "f1": 0.896551724137931,
+          "brier": 0.05263581306189181
+        },
+        "complete60": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 2,
+          "tn": 32,
+          "f1": 0.9333333333333333,
+          "brier": 0.03793895451910308
+        },
+        "complete60_full": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 2,
+          "tn": 32,
+          "f1": 0.9333333333333333,
+          "brier": 0.03793895451910308
+        },
+        "bound150": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 4,
+          "tn": 32,
+          "f1": 0.8571428571428571,
+          "brier": 0.0479108904170441
+        },
+        "bound150_full": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 4,
+          "tn": 32,
+          "f1": 0.8571428571428571,
+          "brier": 0.0479108904170441
+        },
+        "complete150": {
+          "tp": 15,
+          "fp": 0,
+          "fn": 1,
+          "tn": 32,
+          "f1": 0.967741935483871,
+          "brier": 0.03424030915507534
+        },
+        "complete150_full": {
+          "tp": 15,
+          "fp": 0,
+          "fn": 1,
+          "tn": 32,
+          "f1": 0.967741935483871,
+          "brier": 0.03424030915507534
+        }
+      }
+    },
+    "duplicate": {
+      "coverage": {
+        "batch": 48,
+        "bound0": 48,
+        "complete0": 48,
+        "bound60": 48,
+        "complete60": 48,
+        "bound150": 48,
+        "complete150": 48
+      },
+      "metrics": {
+        "radar": {
+          "tp": 11,
+          "fp": 1,
+          "fn": 5,
+          "tn": 31,
+          "f1": 0.7857142857142857,
+          "brier": 0.10300538662702934
+        },
+        "batch": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 2,
+          "tn": 32,
+          "f1": 0.9333333333333333,
+          "brier": 0.03148911133243245
+        },
+        "batch_full": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 2,
+          "tn": 32,
+          "f1": 0.9333333333333333,
+          "brier": 0.03148911133243245
+        },
+        "bound0": {
+          "tp": 12,
+          "fp": 1,
+          "fn": 4,
+          "tn": 31,
+          "f1": 0.8275862068965517,
+          "brier": 0.06693550008966705
+        },
+        "bound0_full": {
+          "tp": 12,
+          "fp": 1,
+          "fn": 4,
+          "tn": 31,
+          "f1": 0.8275862068965517,
+          "brier": 0.06693550008966705
+        },
+        "complete0": {
+          "tp": 13,
+          "fp": 0,
+          "fn": 3,
+          "tn": 32,
+          "f1": 0.896551724137931,
+          "brier": 0.040145557815258
+        },
+        "complete0_full": {
+          "tp": 13,
+          "fp": 0,
+          "fn": 3,
+          "tn": 32,
+          "f1": 0.896551724137931,
+          "brier": 0.040145557815258
+        },
+        "bound60": {
+          "tp": 13,
+          "fp": 0,
+          "fn": 3,
+          "tn": 32,
+          "f1": 0.896551724137931,
+          "brier": 0.044369761024548
+        },
+        "bound60_full": {
+          "tp": 13,
+          "fp": 0,
+          "fn": 3,
+          "tn": 32,
+          "f1": 0.896551724137931,
+          "brier": 0.044369761024548
+        },
+        "complete60": {
+          "tp": 13,
+          "fp": 0,
+          "fn": 3,
+          "tn": 32,
+          "f1": 0.896551724137931,
+          "brier": 0.03716043655841283
+        },
+        "complete60_full": {
+          "tp": 13,
+          "fp": 0,
+          "fn": 3,
+          "tn": 32,
+          "f1": 0.896551724137931,
+          "brier": 0.03716043655841283
+        },
+        "bound150": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 2,
+          "tn": 32,
+          "f1": 0.9333333333333333,
+          "brier": 0.03431826603269412
+        },
+        "bound150_full": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 2,
+          "tn": 32,
+          "f1": 0.9333333333333333,
+          "brier": 0.03431826603269412
+        },
+        "complete150": {
+          "tp": 13,
+          "fp": 0,
+          "fn": 3,
+          "tn": 32,
+          "f1": 0.896551724137931,
+          "brier": 0.03373169822431354
+        },
+        "complete150_full": {
+          "tp": 13,
+          "fp": 0,
+          "fn": 3,
+          "tn": 32,
+          "f1": 0.896551724137931,
+          "brier": 0.03373169822431354
+        }
+      }
+    },
+    "reorder": {
+      "coverage": {
+        "batch": 48,
+        "bound0": 48,
+        "complete0": 47,
+        "bound60": 48,
+        "complete60": 48,
+        "bound150": 48,
+        "complete150": 48
+      },
+      "metrics": {
+        "radar": {
+          "tp": 12,
+          "fp": 2,
+          "fn": 4,
+          "tn": 30,
+          "f1": 0.8,
+          "brier": 0.10696609709657477
+        },
+        "batch": {
+          "tp": 15,
+          "fp": 0,
+          "fn": 1,
+          "tn": 32,
+          "f1": 0.967741935483871,
+          "brier": 0.028438614781742144
+        },
+        "batch_full": {
+          "tp": 15,
+          "fp": 0,
+          "fn": 1,
+          "tn": 32,
+          "f1": 0.967741935483871,
+          "brier": 0.028438614781742144
+        },
+        "bound0": {
+          "tp": 14,
+          "fp": 1,
+          "fn": 2,
+          "tn": 31,
+          "f1": 0.9032258064516129,
+          "brier": 0.06450879943768512
+        },
+        "bound0_full": {
+          "tp": 14,
+          "fp": 1,
+          "fn": 2,
+          "tn": 31,
+          "f1": 0.9032258064516129,
+          "brier": 0.06450879943768512
+        },
+        "complete0": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 2,
+          "tn": 32,
+          "f1": 0.9333333333333333,
+          "brier": 0.04130572664322741
+        },
+        "complete0_full": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 2,
+          "tn": 32,
+          "f1": 0.9333333333333333,
+          "brier": 0.04130572664322741
+        },
+        "bound60": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 2,
+          "tn": 32,
+          "f1": 0.9333333333333333,
+          "brier": 0.03463734688310836
+        },
+        "bound60_full": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 2,
+          "tn": 32,
+          "f1": 0.9333333333333333,
+          "brier": 0.03463734688310836
+        },
+        "complete60": {
+          "tp": 15,
+          "fp": 0,
+          "fn": 1,
+          "tn": 32,
+          "f1": 0.967741935483871,
+          "brier": 0.03177277142013677
+        },
+        "complete60_full": {
+          "tp": 15,
+          "fp": 0,
+          "fn": 1,
+          "tn": 32,
+          "f1": 0.967741935483871,
+          "brier": 0.03177277142013677
+        },
+        "bound150": {
+          "tp": 15,
+          "fp": 0,
+          "fn": 1,
+          "tn": 32,
+          "f1": 0.967741935483871,
+          "brier": 0.030302255109928723
+        },
+        "bound150_full": {
+          "tp": 15,
+          "fp": 0,
+          "fn": 1,
+          "tn": 32,
+          "f1": 0.967741935483871,
+          "brier": 0.030302255109928723
+        },
+        "complete150": {
+          "tp": 15,
+          "fp": 0,
+          "fn": 1,
+          "tn": 32,
+          "f1": 0.967741935483871,
+          "brier": 0.028734582867255526
+        },
+        "complete150_full": {
+          "tp": 15,
+          "fp": 0,
+          "fn": 1,
+          "tn": 32,
+          "f1": 0.967741935483871,
+          "brier": 0.028734582867255526
+        }
+      }
+    },
+    "unknown_index": {
+      "coverage": {
+        "batch": 0,
+        "bound0": 0,
+        "complete0": 0,
+        "bound60": 0,
+        "complete60": 0,
+        "bound150": 0,
+        "complete150": 0
+      },
+      "metrics": {
+        "radar": {
+          "tp": 9,
+          "fp": 3,
+          "fn": 7,
+          "tn": 29,
+          "f1": 0.6428571428571429,
+          "brier": 0.11154621718296816
+        },
+        "batch": {
+          "tp": 9,
+          "fp": 3,
+          "fn": 7,
+          "tn": 29,
+          "f1": 0.6428571428571429,
+          "brier": 0.11154621718296816
+        },
+        "batch_full": {
+          "tp": 9,
+          "fp": 3,
+          "fn": 7,
+          "tn": 29,
+          "f1": 0.6428571428571429,
+          "brier": 0.11154621718296816
+        },
+        "bound0": {
+          "tp": 9,
+          "fp": 3,
+          "fn": 7,
+          "tn": 29,
+          "f1": 0.6428571428571429,
+          "brier": 0.11154621718296816
+        },
+        "bound0_full": {
+          "tp": 9,
+          "fp": 3,
+          "fn": 7,
+          "tn": 29,
+          "f1": 0.6428571428571429,
+          "brier": 0.11154621718296816
+        },
+        "complete0": {
+          "tp": 9,
+          "fp": 3,
+          "fn": 7,
+          "tn": 29,
+          "f1": 0.6428571428571429,
+          "brier": 0.11154621718296816
+        },
+        "complete0_full": {
+          "tp": 9,
+          "fp": 3,
+          "fn": 7,
+          "tn": 29,
+          "f1": 0.6428571428571429,
+          "brier": 0.11154621718296816
+        },
+        "bound60": {
+          "tp": 9,
+          "fp": 3,
+          "fn": 7,
+          "tn": 29,
+          "f1": 0.6428571428571429,
+          "brier": 0.11154621718296816
+        },
+        "bound60_full": {
+          "tp": 9,
+          "fp": 3,
+          "fn": 7,
+          "tn": 29,
+          "f1": 0.6428571428571429,
+          "brier": 0.11154621718296816
+        },
+        "complete60": {
+          "tp": 9,
+          "fp": 3,
+          "fn": 7,
+          "tn": 29,
+          "f1": 0.6428571428571429,
+          "brier": 0.11154621718296816
+        },
+        "complete60_full": {
+          "tp": 9,
+          "fp": 3,
+          "fn": 7,
+          "tn": 29,
+          "f1": 0.6428571428571429,
+          "brier": 0.11154621718296816
+        },
+        "bound150": {
+          "tp": 9,
+          "fp": 3,
+          "fn": 7,
+          "tn": 29,
+          "f1": 0.6428571428571429,
+          "brier": 0.11154621718296816
+        },
+        "bound150_full": {
+          "tp": 9,
+          "fp": 3,
+          "fn": 7,
+          "tn": 29,
+          "f1": 0.6428571428571429,
+          "brier": 0.11154621718296816
+        },
+        "complete150": {
+          "tp": 9,
+          "fp": 3,
+          "fn": 7,
+          "tn": 29,
+          "f1": 0.6428571428571429,
+          "brier": 0.11154621718296816
+        },
+        "complete150_full": {
+          "tp": 9,
+          "fp": 3,
+          "fn": 7,
+          "tn": 29,
+          "f1": 0.6428571428571429,
+          "brier": 0.11154621718296816
+        }
+      }
+    },
+    "hidden_gap": {
+      "coverage": {
+        "batch": 48,
+        "bound0": 48,
+        "complete0": 47,
+        "bound60": 48,
+        "complete60": 48,
+        "bound150": 48,
+        "complete150": 48
+      },
+      "metrics": {
+        "radar": {
+          "tp": 14,
+          "fp": 4,
+          "fn": 2,
+          "tn": 28,
+          "f1": 0.8235294117647058,
+          "brier": 0.09805740335298004
+        },
+        "batch": {
+          "tp": 16,
+          "fp": 1,
+          "fn": 0,
+          "tn": 31,
+          "f1": 0.9696969696969697,
+          "brier": 0.031208360408290267
+        },
+        "batch_full": {
+          "tp": 16,
+          "fp": 1,
+          "fn": 0,
+          "tn": 31,
+          "f1": 0.9696969696969697,
+          "brier": 0.031208360408290267
+        },
+        "bound0": {
+          "tp": 15,
+          "fp": 2,
+          "fn": 1,
+          "tn": 30,
+          "f1": 0.9090909090909091,
+          "brier": 0.07255260618428798
+        },
+        "bound0_full": {
+          "tp": 15,
+          "fp": 2,
+          "fn": 1,
+          "tn": 30,
+          "f1": 0.9090909090909091,
+          "brier": 0.07255260618428798
+        },
+        "complete0": {
+          "tp": 15,
+          "fp": 1,
+          "fn": 1,
+          "tn": 31,
+          "f1": 0.9375,
+          "brier": 0.03916932011764005
+        },
+        "complete0_full": {
+          "tp": 15,
+          "fp": 1,
+          "fn": 1,
+          "tn": 31,
+          "f1": 0.9375,
+          "brier": 0.03916932011764005
+        },
+        "bound60": {
+          "tp": 15,
+          "fp": 1,
+          "fn": 1,
+          "tn": 31,
+          "f1": 0.9375,
+          "brier": 0.04801427876812215
+        },
+        "bound60_full": {
+          "tp": 15,
+          "fp": 1,
+          "fn": 1,
+          "tn": 31,
+          "f1": 0.9375,
+          "brier": 0.04801427876812215
+        },
+        "complete60": {
+          "tp": 16,
+          "fp": 1,
+          "fn": 0,
+          "tn": 31,
+          "f1": 0.9696969696969697,
+          "brier": 0.03240997428888034
+        },
+        "complete60_full": {
+          "tp": 16,
+          "fp": 1,
+          "fn": 0,
+          "tn": 31,
+          "f1": 0.9696969696969697,
+          "brier": 0.03240997428888034
+        },
+        "bound150": {
+          "tp": 16,
+          "fp": 1,
+          "fn": 0,
+          "tn": 31,
+          "f1": 0.9696969696969697,
+          "brier": 0.034918803489019865
+        },
+        "bound150_full": {
+          "tp": 16,
+          "fp": 1,
+          "fn": 0,
+          "tn": 31,
+          "f1": 0.9696969696969697,
+          "brier": 0.034918803489019865
+        },
+        "complete150": {
+          "tp": 16,
+          "fp": 1,
+          "fn": 0,
+          "tn": 31,
+          "f1": 0.9696969696969697,
+          "brier": 0.0292832085028607
+        },
+        "complete150_full": {
+          "tp": 16,
+          "fp": 1,
+          "fn": 0,
+          "tn": 31,
+          "f1": 0.9696969696969697,
+          "brier": 0.0292832085028607
+        }
+      }
+    },
+    "hidden_reset": {
+      "coverage": {
+        "batch": 48,
+        "bound0": 48,
+        "complete0": 48,
+        "bound60": 48,
+        "complete60": 48,
+        "bound150": 48,
+        "complete150": 48
+      },
+      "metrics": {
+        "radar": {
+          "tp": 11,
+          "fp": 1,
+          "fn": 5,
+          "tn": 31,
+          "f1": 0.7857142857142857,
+          "brier": 0.08313913805501708
+        },
+        "batch": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 0,
+          "tn": 32,
+          "f1": 1,
+          "brier": 0.017302657660190183
+        },
+        "batch_full": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 0,
+          "tn": 32,
+          "f1": 1,
+          "brier": 0.017302657660190183
+        },
+        "bound0": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 2,
+          "tn": 32,
+          "f1": 0.9333333333333333,
+          "brier": 0.04482007852807862
+        },
+        "bound0_full": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 2,
+          "tn": 32,
+          "f1": 0.9333333333333333,
+          "brier": 0.04482007852807862
+        },
+        "complete0": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 2,
+          "tn": 32,
+          "f1": 0.9333333333333333,
+          "brier": 0.02517554301464174
+        },
+        "complete0_full": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 2,
+          "tn": 32,
+          "f1": 0.9333333333333333,
+          "brier": 0.02517554301464174
+        },
+        "bound60": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 0,
+          "tn": 32,
+          "f1": 1,
+          "brier": 0.022907579952455348
+        },
+        "bound60_full": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 0,
+          "tn": 32,
+          "f1": 1,
+          "brier": 0.022907579952455348
+        },
+        "complete60": {
+          "tp": 15,
+          "fp": 0,
+          "fn": 1,
+          "tn": 32,
+          "f1": 0.967741935483871,
+          "brier": 0.021074648124159424
+        },
+        "complete60_full": {
+          "tp": 15,
+          "fp": 0,
+          "fn": 1,
+          "tn": 32,
+          "f1": 0.967741935483871,
+          "brier": 0.021074648124159424
+        },
+        "bound150": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 0,
+          "tn": 32,
+          "f1": 1,
+          "brier": 0.018347803179697263
+        },
+        "bound150_full": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 0,
+          "tn": 32,
+          "f1": 1,
+          "brier": 0.018347803179697263
+        },
+        "complete150": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 0,
+          "tn": 32,
+          "f1": 1,
+          "brier": 0.019111910411552867
+        },
+        "complete150_full": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 0,
+          "tn": 32,
+          "f1": 1,
+          "brier": 0.019111910411552867
+        }
+      }
+    },
+    "common_burst": {
+      "coverage": {
+        "batch": 48,
+        "bound0": 48,
+        "complete0": 48,
+        "bound60": 48,
+        "complete60": 48,
+        "bound150": 48,
+        "complete150": 48
+      },
+      "metrics": {
+        "radar": {
+          "tp": 12,
+          "fp": 3,
+          "fn": 4,
+          "tn": 29,
+          "f1": 0.7741935483870968,
+          "brier": 0.11219557855888436
+        },
+        "batch": {
+          "tp": 15,
+          "fp": 11,
+          "fn": 1,
+          "tn": 21,
+          "f1": 0.7142857142857143,
+          "brier": 0.16600550047814802
+        },
+        "batch_full": {
+          "tp": 15,
+          "fp": 11,
+          "fn": 1,
+          "tn": 21,
+          "f1": 0.7142857142857143,
+          "brier": 0.16600550047814802
+        },
+        "bound0": {
+          "tp": 13,
+          "fp": 5,
+          "fn": 3,
+          "tn": 27,
+          "f1": 0.7647058823529411,
+          "brier": 0.13058397504941333
+        },
+        "bound0_full": {
+          "tp": 13,
+          "fp": 5,
+          "fn": 3,
+          "tn": 27,
+          "f1": 0.7647058823529411,
+          "brier": 0.13058397504941333
+        },
+        "complete0": {
+          "tp": 14,
+          "fp": 8,
+          "fn": 2,
+          "tn": 24,
+          "f1": 0.7368421052631579,
+          "brier": 0.1375914110534354
+        },
+        "complete0_full": {
+          "tp": 14,
+          "fp": 8,
+          "fn": 2,
+          "tn": 24,
+          "f1": 0.7368421052631579,
+          "brier": 0.1375914110534354
+        },
+        "bound60": {
+          "tp": 14,
+          "fp": 10,
+          "fn": 2,
+          "tn": 22,
+          "f1": 0.7,
+          "brier": 0.16650481524575358
+        },
+        "bound60_full": {
+          "tp": 14,
+          "fp": 10,
+          "fn": 2,
+          "tn": 22,
+          "f1": 0.7,
+          "brier": 0.16650481524575358
+        },
+        "complete60": {
+          "tp": 14,
+          "fp": 10,
+          "fn": 2,
+          "tn": 22,
+          "f1": 0.7,
+          "brier": 0.1518162050232997
+        },
+        "complete60_full": {
+          "tp": 14,
+          "fp": 10,
+          "fn": 2,
+          "tn": 22,
+          "f1": 0.7,
+          "brier": 0.1518162050232997
+        },
+        "bound150": {
+          "tp": 15,
+          "fp": 12,
+          "fn": 1,
+          "tn": 20,
+          "f1": 0.6976744186046512,
+          "brier": 0.1644395691740196
+        },
+        "bound150_full": {
+          "tp": 15,
+          "fp": 12,
+          "fn": 1,
+          "tn": 20,
+          "f1": 0.6976744186046512,
+          "brier": 0.1644395691740196
+        },
+        "complete150": {
+          "tp": 15,
+          "fp": 10,
+          "fn": 1,
+          "tn": 22,
+          "f1": 0.7317073170731707,
+          "brier": 0.15472409396019907
+        },
+        "complete150_full": {
+          "tp": 15,
+          "fp": 10,
+          "fn": 1,
+          "tn": 22,
+          "f1": 0.7317073170731707,
+          "brier": 0.15472409396019907
+        }
+      }
+    },
+    "moving_source": {
+      "coverage": {
+        "batch": 48,
+        "bound0": 48,
+        "complete0": 48,
+        "bound60": 48,
+        "complete60": 48,
+        "bound150": 48,
+        "complete150": 48
+      },
+      "metrics": {
+        "radar": {
+          "tp": 10,
+          "fp": 3,
+          "fn": 6,
+          "tn": 29,
+          "f1": 0.6896551724137931,
+          "brier": 0.12368343845423557
+        },
+        "batch": {
+          "tp": 16,
+          "fp": 3,
+          "fn": 0,
+          "tn": 29,
+          "f1": 0.9142857142857143,
+          "brier": 0.07147421674157364
+        },
+        "batch_full": {
+          "tp": 16,
+          "fp": 3,
+          "fn": 0,
+          "tn": 29,
+          "f1": 0.9142857142857143,
+          "brier": 0.07147421674157364
+        },
+        "bound0": {
+          "tp": 13,
+          "fp": 2,
+          "fn": 3,
+          "tn": 30,
+          "f1": 0.8387096774193549,
+          "brier": 0.08297152325016244
+        },
+        "bound0_full": {
+          "tp": 13,
+          "fp": 2,
+          "fn": 3,
+          "tn": 30,
+          "f1": 0.8387096774193549,
+          "brier": 0.08297152325016244
+        },
+        "complete0": {
+          "tp": 16,
+          "fp": 1,
+          "fn": 0,
+          "tn": 31,
+          "f1": 0.9696969696969697,
+          "brier": 0.06620992032864412
+        },
+        "complete0_full": {
+          "tp": 16,
+          "fp": 1,
+          "fn": 0,
+          "tn": 31,
+          "f1": 0.9696969696969697,
+          "brier": 0.06620992032864412
+        },
+        "bound60": {
+          "tp": 16,
+          "fp": 2,
+          "fn": 0,
+          "tn": 30,
+          "f1": 0.9411764705882353,
+          "brier": 0.06913279286479511
+        },
+        "bound60_full": {
+          "tp": 16,
+          "fp": 2,
+          "fn": 0,
+          "tn": 30,
+          "f1": 0.9411764705882353,
+          "brier": 0.06913279286479511
+        },
+        "complete60": {
+          "tp": 16,
+          "fp": 1,
+          "fn": 0,
+          "tn": 31,
+          "f1": 0.9696969696969697,
+          "brier": 0.0606070224553173
+        },
+        "complete60_full": {
+          "tp": 16,
+          "fp": 1,
+          "fn": 0,
+          "tn": 31,
+          "f1": 0.9696969696969697,
+          "brier": 0.0606070224553173
+        },
+        "bound150": {
+          "tp": 16,
+          "fp": 2,
+          "fn": 0,
+          "tn": 30,
+          "f1": 0.9411764705882353,
+          "brier": 0.06899837303263785
+        },
+        "bound150_full": {
+          "tp": 16,
+          "fp": 2,
+          "fn": 0,
+          "tn": 30,
+          "f1": 0.9411764705882353,
+          "brier": 0.06899837303263785
+        },
+        "complete150": {
+          "tp": 16,
+          "fp": 1,
+          "fn": 0,
+          "tn": 31,
+          "f1": 0.9696969696969697,
+          "brier": 0.06445501067888428
+        },
+        "complete150_full": {
+          "tp": 16,
+          "fp": 1,
+          "fn": 0,
+          "tn": 31,
+          "f1": 0.9696969696969697,
+          "brier": 0.06445501067888428
+        }
+      }
+    },
+    "weak_motion": {
+      "coverage": {
+        "batch": 48,
+        "bound0": 48,
+        "complete0": 48,
+        "bound60": 48,
+        "complete60": 48,
+        "bound150": 48,
+        "complete150": 48
+      },
+      "metrics": {
+        "radar": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 16,
+          "tn": 32,
+          "f1": 0,
+          "brier": 0.2813334170387002
+        },
+        "batch": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 16,
+          "tn": 32,
+          "f1": 0,
+          "brier": 0.2972842589314619
+        },
+        "batch_full": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 16,
+          "tn": 32,
+          "f1": 0,
+          "brier": 0.2972842589314619
+        },
+        "bound0": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 16,
+          "tn": 32,
+          "f1": 0,
+          "brier": 0.2837962781380853
+        },
+        "bound0_full": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 16,
+          "tn": 32,
+          "f1": 0,
+          "brier": 0.2837962781380853
+        },
+        "complete0": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 16,
+          "tn": 32,
+          "f1": 0,
+          "brier": 0.29737190977281763
+        },
+        "complete0_full": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 16,
+          "tn": 32,
+          "f1": 0,
+          "brier": 0.29737190977281763
+        },
+        "bound60": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 16,
+          "tn": 32,
+          "f1": 0,
+          "brier": 0.29464437631711843
+        },
+        "bound60_full": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 16,
+          "tn": 32,
+          "f1": 0,
+          "brier": 0.29464437631711843
+        },
+        "complete60": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 16,
+          "tn": 32,
+          "f1": 0,
+          "brier": 0.30069486115915084
+        },
+        "complete60_full": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 16,
+          "tn": 32,
+          "f1": 0,
+          "brier": 0.30069486115915084
+        },
+        "bound150": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 16,
+          "tn": 32,
+          "f1": 0,
+          "brier": 0.2946267044283238
+        },
+        "bound150_full": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 16,
+          "tn": 32,
+          "f1": 0,
+          "brier": 0.2946267044283238
+        },
+        "complete150": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 16,
+          "tn": 32,
+          "f1": 0,
+          "brier": 0.29797916758268406
+        },
+        "complete150_full": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 16,
+          "tn": 32,
+          "f1": 0,
+          "brier": 0.29797916758268406
+        }
+      }
+    },
+    "dropout": {
+      "coverage": {
+        "batch": 48,
+        "bound0": 48,
+        "complete0": 24,
+        "bound60": 48,
+        "complete60": 42,
+        "bound150": 48,
+        "complete150": 48
+      },
+      "metrics": {
+        "radar": {
+          "tp": 7,
+          "fp": 4,
+          "fn": 9,
+          "tn": 28,
+          "f1": 0.5185185185185185,
+          "brier": 0.1747608597547098
+        },
+        "batch": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 4,
+          "tn": 32,
+          "f1": 0.8571428571428571,
+          "brier": 0.06650837190039877
+        },
+        "batch_full": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 4,
+          "tn": 32,
+          "f1": 0.8571428571428571,
+          "brier": 0.06650837190039877
+        },
+        "bound0": {
+          "tp": 10,
+          "fp": 3,
+          "fn": 6,
+          "tn": 29,
+          "f1": 0.6896551724137931,
+          "brier": 0.13291950526980703
+        },
+        "bound0_full": {
+          "tp": 10,
+          "fp": 3,
+          "fn": 6,
+          "tn": 29,
+          "f1": 0.6896551724137931,
+          "brier": 0.13291950526980703
+        },
+        "complete0": {
+          "tp": 8,
+          "fp": 1,
+          "fn": 8,
+          "tn": 31,
+          "f1": 0.64,
+          "brier": 0.13522706315372993
+        },
+        "complete0_full": {
+          "tp": 8,
+          "fp": 1,
+          "fn": 8,
+          "tn": 31,
+          "f1": 0.64,
+          "brier": 0.13522706315372993
+        },
+        "bound60": {
+          "tp": 11,
+          "fp": 1,
+          "fn": 5,
+          "tn": 31,
+          "f1": 0.7857142857142857,
+          "brier": 0.09450083861633797
+        },
+        "bound60_full": {
+          "tp": 11,
+          "fp": 1,
+          "fn": 5,
+          "tn": 31,
+          "f1": 0.7857142857142857,
+          "brier": 0.09450083861633797
+        },
+        "complete60": {
+          "tp": 11,
+          "fp": 0,
+          "fn": 5,
+          "tn": 32,
+          "f1": 0.8148148148148148,
+          "brier": 0.08808202361733934
+        },
+        "complete60_full": {
+          "tp": 11,
+          "fp": 0,
+          "fn": 5,
+          "tn": 32,
+          "f1": 0.8148148148148148,
+          "brier": 0.08808202361733934
+        },
+        "bound150": {
+          "tp": 10,
+          "fp": 0,
+          "fn": 6,
+          "tn": 32,
+          "f1": 0.7692307692307693,
+          "brier": 0.08282086936132223
+        },
+        "bound150_full": {
+          "tp": 10,
+          "fp": 0,
+          "fn": 6,
+          "tn": 32,
+          "f1": 0.7692307692307693,
+          "brier": 0.08282086936132223
+        },
+        "complete150": {
+          "tp": 11,
+          "fp": 0,
+          "fn": 5,
+          "tn": 32,
+          "f1": 0.8148148148148148,
+          "brier": 0.07820622456480329
+        },
+        "complete150_full": {
+          "tp": 11,
+          "fp": 0,
+          "fn": 5,
+          "tn": 32,
+          "f1": 0.8148148148148148,
+          "brier": 0.07820622456480329
+        }
+      }
+    },
+    "ood_gain_step": {
+      "coverage": {
+        "batch": 48,
+        "bound0": 48,
+        "complete0": 48,
+        "bound60": 48,
+        "complete60": 48,
+        "bound150": 48,
+        "complete150": 48
+      },
+      "metrics": {
+        "radar": {
+          "tp": 10,
+          "fp": 3,
+          "fn": 6,
+          "tn": 29,
+          "f1": 0.6896551724137931,
+          "brier": 0.1407909455788073
+        },
+        "batch": {
+          "tp": 15,
+          "fp": 29,
+          "fn": 1,
+          "tn": 3,
+          "f1": 0.5,
+          "brier": 0.33459737576540344
+        },
+        "batch_full": {
+          "tp": 15,
+          "fp": 29,
+          "fn": 1,
+          "tn": 3,
+          "f1": 0.5,
+          "brier": 0.33459737576540344
+        },
+        "bound0": {
+          "tp": 13,
+          "fp": 11,
+          "fn": 3,
+          "tn": 21,
+          "f1": 0.65,
+          "brier": 0.20012291655035638
+        },
+        "bound0_full": {
+          "tp": 13,
+          "fp": 11,
+          "fn": 3,
+          "tn": 21,
+          "f1": 0.65,
+          "brier": 0.20012291655035638
+        },
+        "complete0": {
+          "tp": 15,
+          "fp": 26,
+          "fn": 1,
+          "tn": 6,
+          "f1": 0.5263157894736842,
+          "brier": 0.3284702847207286
+        },
+        "complete0_full": {
+          "tp": 15,
+          "fp": 26,
+          "fn": 1,
+          "tn": 6,
+          "f1": 0.5263157894736842,
+          "brier": 0.3284702847207286
+        },
+        "bound60": {
+          "tp": 14,
+          "fp": 27,
+          "fn": 2,
+          "tn": 5,
+          "f1": 0.49122807017543857,
+          "brier": 0.3383700927093439
+        },
+        "bound60_full": {
+          "tp": 14,
+          "fp": 27,
+          "fn": 2,
+          "tn": 5,
+          "f1": 0.49122807017543857,
+          "brier": 0.3383700927093439
+        },
+        "complete60": {
+          "tp": 15,
+          "fp": 29,
+          "fn": 1,
+          "tn": 3,
+          "f1": 0.5,
+          "brier": 0.3601953743332449
+        },
+        "complete60_full": {
+          "tp": 15,
+          "fp": 29,
+          "fn": 1,
+          "tn": 3,
+          "f1": 0.5,
+          "brier": 0.3601953743332449
+        },
+        "bound150": {
+          "tp": 15,
+          "fp": 29,
+          "fn": 1,
+          "tn": 3,
+          "f1": 0.5,
+          "brier": 0.3446384261558271
+        },
+        "bound150_full": {
+          "tp": 15,
+          "fp": 29,
+          "fn": 1,
+          "tn": 3,
+          "f1": 0.5,
+          "brier": 0.3446384261558271
+        },
+        "complete150": {
+          "tp": 15,
+          "fp": 30,
+          "fn": 1,
+          "tn": 2,
+          "f1": 0.4918032786885246,
+          "brier": 0.3441671961650159
+        },
+        "complete150_full": {
+          "tp": 15,
+          "fp": 30,
+          "fn": 1,
+          "tn": 2,
+          "f1": 0.4918032786885246,
+          "brier": 0.3441671961650159
+        }
+      }
+    },
+    "ood_burst_edge": {
+      "coverage": {
+        "batch": 48,
+        "bound0": 48,
+        "complete0": 48,
+        "bound60": 48,
+        "complete60": 48,
+        "bound150": 48,
+        "complete150": 48
+      },
+      "metrics": {
+        "radar": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 4,
+          "tn": 32,
+          "f1": 0.8571428571428571,
+          "brier": 0.07547527829956542
+        },
+        "batch": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 0,
+          "tn": 32,
+          "f1": 1,
+          "brier": 0.038486660465035884
+        },
+        "batch_full": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 0,
+          "tn": 32,
+          "f1": 1,
+          "brier": 0.038486660465035884
+        },
+        "bound0": {
+          "tp": 13,
+          "fp": 0,
+          "fn": 3,
+          "tn": 32,
+          "f1": 0.896551724137931,
+          "brier": 0.05443565003171858
+        },
+        "bound0_full": {
+          "tp": 13,
+          "fp": 0,
+          "fn": 3,
+          "tn": 32,
+          "f1": 0.896551724137931,
+          "brier": 0.05443565003171858
+        },
+        "complete0": {
+          "tp": 16,
+          "fp": 1,
+          "fn": 0,
+          "tn": 31,
+          "f1": 0.9696969696969697,
+          "brier": 0.04945744260458993
+        },
+        "complete0_full": {
+          "tp": 16,
+          "fp": 1,
+          "fn": 0,
+          "tn": 31,
+          "f1": 0.9696969696969697,
+          "brier": 0.04945744260458993
+        },
+        "bound60": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 0,
+          "tn": 32,
+          "f1": 1,
+          "brier": 0.047452998897180874
+        },
+        "bound60_full": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 0,
+          "tn": 32,
+          "f1": 1,
+          "brier": 0.047452998897180874
+        },
+        "complete60": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 0,
+          "tn": 32,
+          "f1": 1,
+          "brier": 0.03922074813874105
+        },
+        "complete60_full": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 0,
+          "tn": 32,
+          "f1": 1,
+          "brier": 0.03922074813874105
+        },
+        "bound150": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 0,
+          "tn": 32,
+          "f1": 1,
+          "brier": 0.03970870169601981
+        },
+        "bound150_full": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 0,
+          "tn": 32,
+          "f1": 1,
+          "brier": 0.03970870169601981
+        },
+        "complete150": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 0,
+          "tn": 32,
+          "f1": 1,
+          "brier": 0.03655046174727841
+        },
+        "complete150_full": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 0,
+          "tn": 32,
+          "f1": 1,
+          "brier": 0.03655046174727841
+        }
+      }
+    },
+    "ood_queue_storm": {
+      "coverage": {
+        "batch": 48,
+        "bound0": 48,
+        "complete0": 36,
+        "bound60": 48,
+        "complete60": 47,
+        "bound150": 48,
+        "complete150": 48
+      },
+      "metrics": {
+        "radar": {
+          "tp": 12,
+          "fp": 1,
+          "fn": 4,
+          "tn": 31,
+          "f1": 0.8275862068965517,
+          "brier": 0.08572717237183568
+        },
+        "batch": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 0,
+          "tn": 32,
+          "f1": 1,
+          "brier": 0.019810077458310843
+        },
+        "batch_full": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 0,
+          "tn": 32,
+          "f1": 1,
+          "brier": 0.019810077458310843
+        },
+        "bound0": {
+          "tp": 14,
+          "fp": 1,
+          "fn": 2,
+          "tn": 31,
+          "f1": 0.9032258064516129,
+          "brier": 0.059260009385670505
+        },
+        "bound0_full": {
+          "tp": 14,
+          "fp": 1,
+          "fn": 2,
+          "tn": 31,
+          "f1": 0.9032258064516129,
+          "brier": 0.059260009385670505
+        },
+        "complete0": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 4,
+          "tn": 32,
+          "f1": 0.8571428571428571,
+          "brier": 0.058046000675043265
+        },
+        "complete0_full": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 4,
+          "tn": 32,
+          "f1": 0.8571428571428571,
+          "brier": 0.058046000675043265
+        },
+        "bound60": {
+          "tp": 15,
+          "fp": 0,
+          "fn": 1,
+          "tn": 32,
+          "f1": 0.967741935483871,
+          "brier": 0.04291388063105716
+        },
+        "bound60_full": {
+          "tp": 15,
+          "fp": 0,
+          "fn": 1,
+          "tn": 32,
+          "f1": 0.967741935483871,
+          "brier": 0.04291388063105716
+        },
+        "complete60": {
+          "tp": 13,
+          "fp": 0,
+          "fn": 3,
+          "tn": 32,
+          "f1": 0.896551724137931,
+          "brier": 0.04097444245812853
+        },
+        "complete60_full": {
+          "tp": 13,
+          "fp": 0,
+          "fn": 3,
+          "tn": 32,
+          "f1": 0.896551724137931,
+          "brier": 0.04097444245812853
+        },
+        "bound150": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 2,
+          "tn": 32,
+          "f1": 0.9333333333333333,
+          "brier": 0.03444869285582673
+        },
+        "bound150_full": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 2,
+          "tn": 32,
+          "f1": 0.9333333333333333,
+          "brier": 0.03444869285582673
+        },
+        "complete150": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 2,
+          "tn": 32,
+          "f1": 0.9333333333333333,
+          "brier": 0.03022951929980887
+        },
+        "complete150_full": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 2,
+          "tn": 32,
+          "f1": 0.9333333333333333,
+          "brier": 0.03022951929980887
+        }
+      }
+    }
+  }
+}
