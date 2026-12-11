@@ -36,3 +36,11 @@ See [results](noncoherent-fusion-results.json). Always retain radar-only fallbac
 ## Increment 8 — regional sensitivity and specificity audit
 
 [Audit](regional-sensitivity.md) · [code](regional-sensitivity.mjs) · [results](regional-sensitivity-results.json). 960 synthetic calibration sessions, 1056 distinct held-out IDs and 1152 windows including paired weak echoes. Two nominal regions pass fixed probe bounds; none pass all three tested conditions. Nominal regional suppression trades four false positives for four new misses on pooled radar-available windows; all-condition policy is exact radar fallback. Heuristic radar possible-region sets omit truth in 52/352 available motion windows. Multipath can satisfy sensitivity without specificity. No spatial reconstruction or production promotion.
+
+## Increment 9 — simultaneous region-support calibration
+
+[Audit](region-support.md) · [code](region-support.mjs) · [results](region-support-results.json). Worst-group support improves all-target region coverage to 99.36% in available synthetic motion windows at the cost of retaining 93.9 m² on average. No spatial precision gain; robust SDR correction rejected.
+
+## Increment 10 — aggregate mixed-IQ spatial fingerprints
+
+[Audit](aggregate-fingerprint.md) · [code](aggregate-fingerprint.mjs) · [results](aggregate-fingerprint-results.json). Same probe budget for point and area fingerprints; five receive-only mixed complex observations, no separate source channels. Radar F1 93.09%, point 81.13%, area 88.92%, guarded exact radar after conservative tuning. Center-only improvement fails off-grid transfer. Fixed height and synthetic stable surveyed maps; production geometry disabled.
