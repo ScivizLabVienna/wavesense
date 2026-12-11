@@ -14,4 +14,4 @@ See [results](noncoherent-fusion-results.json). Always retain radar-only fallbac
 
 ## Increment 3 — reference-assisted Doppler
 
-[Audit](reference-doppler.md) · [code](reference-doppler.mjs) · [results](reference-doppler-results.json). Conditional velocity experiment at fixed radar-derived locations; no standalone SDR localization or physical reference access established. Radar RMSE 0.1637 m/s, calibrated guarded 0.1637 m/s. Production geometry remains disabled.
+[Audit](reference-doppler.md) · [code](reference-doppler.mjs) · [results](reference-doppler-results.json). Conditional velocity experiment at fixed radar-derived locations; no standalone SDR localization or physical reference access established. Radar RMSE 0.1650 m/s, calibrated guarded 0.1650 m/s (selected weight 0); fixed guarded 0.1785 m/s. Corrected epoch timing and explicit missing-link withholding. Production geometry remains disabled.

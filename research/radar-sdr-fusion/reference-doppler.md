@@ -9,27 +9,32 @@ node research/radar-sdr-fusion/reference-doppler.mjs > /tmp/reference-doppler.js
 diff -u research/radar-sdr-fusion/reference-doppler-results.json /tmp/reference-doppler.json
 ```
 
-Seed 261211902. 32 disjoint calibration sessions, 170 held-out synthetic sessions (680 frames, 17 regimes). Two direct JS executions identical; Node CLI not independently run. Per execution: 1604 explicit assertions, 3770 synthetic 20x16 tensors, 1551360 quantized complex samples (both hypothetical channels), 139960 joint velocity hypotheses, 756 exact velocity-choice fallback checks (two guarded methods per invalid frame across calibration/test). No timing/throughput claim. 300 one-metre position candidates; 25 horizontal velocity candidates at .4 m/s increments. No actual 3D velocity validation.
+Seed 261211902. 32 disjoint calibration sessions, 170 held-out synthetic sessions (680 frames, 17 regimes). Two direct JS executions of corrected source identical; Node CLI not independently run. Per execution: 1604 explicit assertions, 3770 synthetic 20x16 tensors, 1551360 quantized complex samples, 137416 joint velocity hypotheses, 756 exact velocity-choice fallback checks. No timing/throughput claim. 300 one-metre position candidates; 25 horizontal velocity candidates at .4 m/s increments. No actual 3D velocity validation.
 
 Radar: Doppler-major 20×16 synthetic power, .7 m range gates and assumed .2 m/s Doppler bins. Known synthetic background deliberately optimistic; multipath, noise and disturbed empty included. Greedy signed range-profile residual pursuit, then velocity template correlation and two-target overlap penalty. No actual wire bytes, antenna gain, Doppler mapping or measured range resolution.
 
 SDR: 96 complex samples at **64 Hz effective slow-time**, 1.5 s window, NOT actual zsdr raw RF sample rate or a claimed front-end. Two hypothetical independently identifiable sources and five paired receivers. At each sample a random QPSK phasor drives an independently accessible noisy reference and a surveillance mixture with direct term plus target echo phasors. Echo phase follows exact bistatic path changes at lambda=.125 m with constant target velocity, independent target phases and local common CFO plus differential residual. Quantize both channels to CS16, form regularized local reference-conjugate product, derotate by a simulated independent residual-CFO pilot estimate (injected noisy scalar, NOT a measured estimator), Hann periodogram after weighted DC removal. A real single ESP observation does not establish access to this reference or a coherent slow-time series; no waveform separation, wideband delay processing or physical capture. No cross-node phase, direct SDR ranging, Wi-Fi CSI, TX or payloads. Bistatic Doppler prediction is negative path derivative / wavelength, using surveyed hypothetical source and estimated radar position. Near-zero predicted Doppler is not scored; stationary sensing must come from radar. Long coherent window uses future samples around center in this offline audit, so not causal or low latency.
 
-Guarded score averages bounded log spectral evidence across one selected source group, with local reference power, coverage, clipping, pilot magnitude, declared time uncertainty, absolute deadline and revocation tests; switch hysteresis and one-frame warmup. No source discovery; common or hidden mismatch can pass. Correlated gain is stressed through clipping and shared amplitude change, not a calibrated covariance model. Naive uses all available links without gates; both score peaks, not normalized probability densities. Two predicted echoes can reuse the same observed peak; unresolved collision is a limitation. Calibration picks weight from [0,.125,.25,.5,1,2] minimizing matched velocity MSE, independently for naive/guarded. A fixed guarded .5 ablation reports the risk of imposing a nonzero SDR contribution. Test includes explicit full radar outage, dropout, stationary, empty disturbed, hidden source movement, hidden residual CFO, burst availability, clock, reference switch, expiry and revocation. Absolute expiry at equality is checked. Revocation is local fixture metadata, not transport delivery. No spatial probability calibration or geometry improvement claim.
+Guarded score averages bounded log spectral evidence across one selected source group, with local reference power, coverage, clipping, pilot magnitude, declared time uncertainty, absolute deadline and revocation tests; switch hysteresis and one-frame warmup. No source discovery; common or hidden mismatch can pass. Correlated gain is stressed through clipping and shared amplitude change, not a calibrated covariance model. Naive uses all available links without gates; both score peaks, not normalized probability densities. Two predicted echoes can reuse the same observed peak; unresolved collision is a limitation. Calibration picks weight from [0,.125,.25,.5,1,2] minimizing matched velocity MSE, independently for naive/guarded. Fixed naive and guarded .5 ablations report the risk of imposing a nonzero SDR contribution. SDR-conditional comparator withholds velocity when no observed links; its RMSE then uses a different coverage subset and is not directly comparable without paired coverage matching. Test includes explicit full radar outage, dropout, stationary, empty disturbed, hidden source movement, hidden residual CFO, burst availability, clock, reference switch, expiry and revocation. Absolute expiry at equality is checked. Revocation is local fixture metadata, not transport delivery. No spatial probability calibration or geometry improvement claim.
 
 ## Held-out results
 
-Radar-conditioned positions: TP 559, FP 153, FN 561, unknown frames 40, empty false-alarm frames 0. All comparators identical on these counts.
+Radar-conditioned positions: TP 565, FP 146, FN 555, unknown frames 40, empty false-alarm frames 0. All comparators identical on these detection counts.
 
-| Method | Matched velocity RMSE m/s | Errors >.5 m/s | Stationary false motion |
-|---|---:|---:|---:|
-| radar | 0.1637 | 0 | 0/27 |
-| sdr_conditional | 0.7208 | 239 | 27/27 |
-| naive | 0.1637 | 0 | 0/27 |
-| guarded | 0.1637 | 0 | 0/27 |
-| guarded_fixed | 0.1732 | 1 | 0/27 |
+| Method | Matched velocity RMSE m/s | Velocity evaluated | Velocity withheld | Errors >.5 m/s | Stationary false motion |
+|---|---:|---:|---:|---:|---:|
+| radar | 0.1650 | 565 | 0 | 0 | 0/27 |
+| sdr_conditional | 0.6532 | 524 | 41 | 199 | 27/27 |
+| naive | 0.1754 | 565 | 0 | 1 | 0/27 |
+| naive_fixed | 0.1819 | 565 | 0 | 1 | 0/27 |
+| guarded | 0.1650 | 565 | 0 | 0 | 0/27 |
+| guarded_fixed | 0.1785 | 565 | 0 | 1 | 0/27 |
 
-Calibration selected naive weight 0, guarded 0. Session-cluster paired bootstrap (1000 draws, seed 271911, unstratified) guarded minus radar RMSE 95% percentile interval [0.0000, 0.0000] m/s. Synthetic regime family overlap, not physical generalization. See per-regime metrics and calibration curves in JSON. Position/count held constant; unknown cells remain unknown. No probability calibration attempted on this conditional velocity score. Illustrative replay explicitly non-admissible with missing dependency generation; adopt visualization generation barrier before actual replay, no re-stamping old evidence.
+Calibration selected naive weight 0.25, guarded 0. Session-cluster paired bootstrap (1000 draws, seed 271911, unstratified) guarded minus radar RMSE 95% percentile interval [0.0000, 0.0000] m/s. If selected weight is zero, this interval is identically zero by construction, not evidence of equivalent nonzero fusion. Synthetic regime family overlap, not physical generalization. See per-regime metrics and calibration curves in JSON. Position/count held constant; unknown cells remain unknown. No probability calibration attempted on this conditional velocity score. Illustrative replay explicitly non-admissible with missing dependency generation; adopt visualization generation barrier before actual replay, no re-stamping old evidence.
+
+### Correction to first committed version
+
+First commit 919006c0e9e84847313ed0f571cc91eb7f2ecc45 used .25 s center displacement for .5 s epoch intervals, and forced an arbitrary velocity on the conditional SDR comparator when no links were present. Corrected to .5 s displacement, explicit centered acquisition interval (end minus 750 ms), velocity withholding on absent links, and a fixed naive .5 comparator. Synthetic windows overlap in nominal time but are independently generated, not continuous I/Q; no temporal tracking claim. Age bounds remain injected rather than estimated, and do not account for intra-window target acceleration. This correction supersedes the first metrics.
 
 ## Coordination and sources
 
