@@ -11,3 +11,7 @@ See [results](noncoherent-fusion-results.json). Always retain radar-only fallbac
 ## Increment 2 — joint multi-target hypothesis calibration
 
 [Audit and reproduction](joint-hypothesis-calibration.md) · [code](joint-hypothesis-calibration.mjs) · [results and diagnostic replay](joint-hypothesis-calibration-results.json). First tensor + synthetic quantized I/Q comparison on this branch. Guarded F1 79.64% versus radar 79.05%, naive 81.66%; hidden emitter movement harms guarded detection. Conditional hypothesis weights are not calibrated occupancy, keep production geometry disabled.
+
+## Increment 3 — reference-assisted Doppler
+
+[Audit](reference-doppler.md) · [code](reference-doppler.mjs) · [results](reference-doppler-results.json). Conditional velocity experiment at fixed radar-derived locations; no standalone SDR localization or physical reference access established. Radar RMSE 0.1637 m/s, calibrated guarded 0.1637 m/s. Production geometry remains disabled.
