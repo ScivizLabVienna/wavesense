@@ -1,0 +1,3299 @@
+{
+  "seed": 261213981,
+  "alpha": 0.1,
+  "nCal": 96,
+  "nTest": 24,
+  "calibration": {
+    "clean": {
+      "n": 96,
+      "k": 88,
+      "q": 0.09994303279846639
+    },
+    "weak_radar": {
+      "n": 96,
+      "k": 88,
+      "q": 0.28645368052922415
+    },
+    "two": {
+      "n": 96,
+      "k": 88,
+      "q": 0.4168327234845053
+    },
+    "dropout": {
+      "n": 96,
+      "k": 88,
+      "q": 0.1511617865185052
+    },
+    "multipath": {
+      "n": 96,
+      "k": 88,
+      "q": 0.16005333463818827
+    }
+  },
+  "thresholds": {
+    "nominal": 0.09994303279846639,
+    "pooled": 0.26584306240282296,
+    "robust": 0.4168327234845053
+  },
+  "calibration_sessions": 480,
+  "test_sessions": 936,
+  "test_windows": 1008,
+  "tensors": 6912,
+  "iq": 5584896,
+  "checks": 334720,
+  "fall": 864,
+  "pairChecks": 72,
+  "unknownChecks": 360,
+  "spatial_motion": {
+    "heuristic": {
+      "n": 312,
+      "unknown": 24,
+      "miss": 51,
+      "coverage": 0.8365384615384616,
+      "mean_regions": 2.105769230769231,
+      "full": 41,
+      "empty": 0
+    },
+    "clean": {
+      "n": 312,
+      "unknown": 24,
+      "miss": 72,
+      "coverage": 0.7692307692307692,
+      "mean_regions": 1.6538461538461537,
+      "full": 13,
+      "empty": 0
+    },
+    "pooled": {
+      "n": 312,
+      "unknown": 24,
+      "miss": 12,
+      "coverage": 0.9615384615384616,
+      "mean_regions": 2.9935897435897436,
+      "full": 130,
+      "empty": 0
+    },
+    "worst_group": {
+      "n": 312,
+      "unknown": 24,
+      "miss": 2,
+      "coverage": 0.9935897435897436,
+      "mean_regions": 3.7564102564102564,
+      "full": 252,
+      "empty": 0
+    },
+    "all": {
+      "n": 312,
+      "unknown": 24,
+      "miss": 0,
+      "coverage": 1,
+      "mean_regions": 4,
+      "full": 312,
+      "empty": 0
+    }
+  },
+  "spatial_negative": {
+    "heuristic": {
+      "n": 624,
+      "unknown": 48,
+      "miss": 97,
+      "coverage": 0.844551282051282,
+      "mean_regions": 2.7596153846153846,
+      "full": 166,
+      "empty": 312
+    },
+    "clean": {
+      "n": 624,
+      "unknown": 48,
+      "miss": 143,
+      "coverage": 0.7708333333333334,
+      "mean_regions": 2.105769230769231,
+      "full": 52,
+      "empty": 312
+    },
+    "pooled": {
+      "n": 624,
+      "unknown": 48,
+      "miss": 21,
+      "coverage": 0.9663461538461539,
+      "mean_regions": 3.735576923076923,
+      "full": 493,
+      "empty": 312
+    },
+    "worst_group": {
+      "n": 624,
+      "unknown": 48,
+      "miss": 0,
+      "coverage": 1,
+      "mean_regions": 3.9951923076923075,
+      "full": 621,
+      "empty": 312
+    },
+    "all": {
+      "n": 624,
+      "unknown": 48,
+      "miss": 0,
+      "coverage": 1,
+      "mean_regions": 4,
+      "full": 624,
+      "empty": 312
+    }
+  },
+  "motion_metrics": {
+    "radar": {
+      "n": 936,
+      "unknown": 72,
+      "tp": 176,
+      "fp": 104,
+      "fn": 136,
+      "tn": 520,
+      "changed": 0,
+      "newMiss": 0,
+      "brier": 0.20389979761197569,
+      "ece": 0.10894643226464655,
+      "f1": 0.5945945945945946
+    },
+    "sdr": {
+      "n": 1008,
+      "unknown": 0,
+      "tp": 24,
+      "fp": 48,
+      "fn": 312,
+      "tn": 624,
+      "changed": 1008,
+      "newMiss": 162,
+      "brier": 0.21330677404867612,
+      "ece": 0.07894822483858083,
+      "f1": 0.11764705882352941
+    },
+    "naive": {
+      "n": 936,
+      "unknown": 72,
+      "tp": 175,
+      "fp": 109,
+      "fn": 137,
+      "tn": 515,
+      "changed": 864,
+      "newMiss": 10,
+      "brier": 0.20308772352817417,
+      "ece": 0.06680435260975864,
+      "f1": 0.587248322147651
+    },
+    "guarded": {
+      "n": 936,
+      "unknown": 72,
+      "tp": 198,
+      "fp": 197,
+      "fn": 114,
+      "tn": 427,
+      "changed": 732,
+      "newMiss": 24,
+      "brier": 0.2656837766275978,
+      "ece": 0.1912149042303638,
+      "f1": 0.5601131541725601
+    },
+    "old_regional": {
+      "n": 936,
+      "unknown": 72,
+      "tp": 169,
+      "fp": 103,
+      "fn": 143,
+      "tn": 521,
+      "changed": 64,
+      "newMiss": 7,
+      "brier": 0.20552666958783813,
+      "ece": 0.1094385155736591,
+      "f1": 0.5787671232876712
+    },
+    "clean_support": {
+      "n": 936,
+      "unknown": 72,
+      "tp": 169,
+      "fp": 103,
+      "fn": 143,
+      "tn": 521,
+      "changed": 106,
+      "newMiss": 7,
+      "brier": 0.20510793902835378,
+      "ece": 0.10534999806625983,
+      "f1": 0.5787671232876712
+    },
+    "pooled_support": {
+      "n": 936,
+      "unknown": 72,
+      "tp": 173,
+      "fp": 104,
+      "fn": 139,
+      "tn": 520,
+      "changed": 12,
+      "newMiss": 3,
+      "brier": 0.20478428365569984,
+      "ece": 0.1087446368999368,
+      "f1": 0.5874363327674024
+    },
+    "worst_group_support": {
+      "n": 936,
+      "unknown": 72,
+      "tp": 175,
+      "fp": 104,
+      "fn": 137,
+      "tn": 520,
+      "changed": 1,
+      "newMiss": 1,
+      "brier": 0.20416359583477514,
+      "ece": 0.10872072106143682,
+      "f1": 0.5922165820642978
+    },
+    "production_fallback": {
+      "n": 936,
+      "unknown": 72,
+      "tp": 176,
+      "fp": 104,
+      "fn": 136,
+      "tn": 520,
+      "changed": 0,
+      "newMiss": 0,
+      "brier": 0.20389979761197569,
+      "ece": 0.10894643226464655,
+      "f1": 0.5945945945945946
+    }
+  },
+  "groups": {
+    "clean": {
+      "motion_support": {
+        "heuristic": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 5,
+          "coverage": 0.7916666666666666,
+          "mean_regions": 1.5833333333333333,
+          "full": 2,
+          "empty": 0
+        },
+        "clean": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 5,
+          "coverage": 0.7916666666666666,
+          "mean_regions": 1.25,
+          "full": 0,
+          "empty": 0
+        },
+        "pooled": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 2.6666666666666665,
+          "full": 6,
+          "empty": 0
+        },
+        "worst_group": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 3.5833333333333335,
+          "full": 16,
+          "empty": 0
+        },
+        "all": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 4,
+          "full": 24,
+          "empty": 0
+        }
+      },
+      "negative_support": {
+        "heuristic": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 9,
+          "coverage": 0.8125,
+          "mean_regions": 2.6875,
+          "full": 11,
+          "empty": 24
+        },
+        "clean": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 10,
+          "coverage": 0.7916666666666666,
+          "mean_regions": 1.9791666666666667,
+          "full": 3,
+          "empty": 24
+        },
+        "pooled": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 2,
+          "coverage": 0.9583333333333334,
+          "mean_regions": 3.6666666666666665,
+          "full": 35,
+          "empty": 24
+        },
+        "worst_group": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 4,
+          "full": 48,
+          "empty": 24
+        },
+        "all": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 4,
+          "full": 48,
+          "empty": 24
+        }
+      },
+      "motion_metrics": {
+        "radar": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 14,
+          "fp": 3,
+          "fn": 10,
+          "tn": 45,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.13581107086938352,
+          "ece": 0.07699016245253011,
+          "f1": 0.6829268292682927
+        },
+        "sdr": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 24,
+          "tn": 48,
+          "changed": 72,
+          "newMiss": 14,
+          "brier": 0.20249757599780033,
+          "ece": 0.07292857363458882,
+          "f1": 0
+        },
+        "naive": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 14,
+          "fp": 1,
+          "fn": 10,
+          "tn": 47,
+          "changed": 72,
+          "newMiss": 0,
+          "brier": 0.12249513458717932,
+          "ece": 0.10387718509093807,
+          "f1": 0.717948717948718
+        },
+        "guarded": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 14,
+          "fp": 0,
+          "fn": 10,
+          "tn": 48,
+          "changed": 72,
+          "newMiss": 5,
+          "brier": 0.0932381051321173,
+          "ece": 0.12460727263269128,
+          "f1": 0.7368421052631579
+        },
+        "old_regional": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 13,
+          "fp": 3,
+          "fn": 11,
+          "tn": 45,
+          "changed": 8,
+          "newMiss": 1,
+          "brier": 0.14314596086305678,
+          "ece": 0.06811762350870579,
+          "f1": 0.65
+        },
+        "clean_support": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 13,
+          "fp": 3,
+          "fn": 11,
+          "tn": 45,
+          "changed": 15,
+          "newMiss": 1,
+          "brier": 0.13838848942638637,
+          "ece": 0.07983095137141667,
+          "f1": 0.65
+        },
+        "pooled_support": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 14,
+          "fp": 3,
+          "fn": 10,
+          "tn": 45,
+          "changed": 2,
+          "newMiss": 0,
+          "brier": 0.1346943178850895,
+          "ece": 0.07348745513148572,
+          "f1": 0.6829268292682927
+        },
+        "worst_group_support": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 14,
+          "fp": 3,
+          "fn": 10,
+          "tn": 45,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.13581107086938352,
+          "ece": 0.07699016245253011,
+          "f1": 0.6829268292682927
+        },
+        "production_fallback": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 14,
+          "fp": 3,
+          "fn": 10,
+          "tn": 45,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.13581107086938352,
+          "ece": 0.07699016245253011,
+          "f1": 0.6829268292682927
+        }
+      }
+    },
+    "weak_radar": {
+      "motion_support": {
+        "heuristic": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 7,
+          "coverage": 0.7083333333333333,
+          "mean_regions": 2.5833333333333335,
+          "full": 3,
+          "empty": 0
+        },
+        "clean": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 13,
+          "coverage": 0.45833333333333337,
+          "mean_regions": 1.7083333333333333,
+          "full": 1,
+          "empty": 0
+        },
+        "pooled": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 3,
+          "coverage": 0.875,
+          "mean_regions": 3.625,
+          "full": 17,
+          "empty": 0
+        },
+        "worst_group": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 4,
+          "full": 24,
+          "empty": 0
+        },
+        "all": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 4,
+          "full": 24,
+          "empty": 0
+        }
+      },
+      "negative_support": {
+        "heuristic": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 10,
+          "coverage": 0.7916666666666666,
+          "mean_regions": 2.6875,
+          "full": 12,
+          "empty": 24
+        },
+        "clean": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 20,
+          "coverage": 0.5833333333333333,
+          "mean_regions": 1.875,
+          "full": 1,
+          "empty": 24
+        },
+        "pooled": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 2,
+          "coverage": 0.9583333333333334,
+          "mean_regions": 3.7291666666666665,
+          "full": 39,
+          "empty": 24
+        },
+        "worst_group": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 4,
+          "full": 48,
+          "empty": 24
+        },
+        "all": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 4,
+          "full": 48,
+          "empty": 24
+        }
+      },
+      "motion_metrics": {
+        "radar": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 3,
+          "fp": 1,
+          "fn": 21,
+          "tn": 47,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.22381467096159646,
+          "ece": 0.095642552128959,
+          "f1": 0.21428571428571427
+        },
+        "sdr": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 24,
+          "tn": 48,
+          "changed": 72,
+          "newMiss": 3,
+          "brier": 0.2036115230001014,
+          "ece": 0.0746570854097678,
+          "f1": 0
+        },
+        "naive": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 2,
+          "fp": 0,
+          "fn": 22,
+          "tn": 48,
+          "changed": 72,
+          "newMiss": 1,
+          "brier": 0.2134363107971965,
+          "ece": 0.11101585069810493,
+          "f1": 0.15384615384615385
+        },
+        "guarded": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 7,
+          "fp": 0,
+          "fn": 17,
+          "tn": 48,
+          "changed": 72,
+          "newMiss": 1,
+          "brier": 0.17020510820808654,
+          "ece": 0.13845879550824808,
+          "f1": 0.45161290322580644
+        },
+        "old_regional": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 2,
+          "fp": 1,
+          "fn": 22,
+          "tn": 47,
+          "changed": 11,
+          "newMiss": 1,
+          "brier": 0.22170054608199963,
+          "ece": 0.11459482548230383,
+          "f1": 0.14814814814814814
+        },
+        "clean_support": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 2,
+          "fp": 1,
+          "fn": 22,
+          "tn": 47,
+          "changed": 20,
+          "newMiss": 1,
+          "brier": 0.22761603829820817,
+          "ece": 0.15137671955300833,
+          "f1": 0.14814814814814814
+        },
+        "pooled_support": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 3,
+          "fp": 1,
+          "fn": 21,
+          "tn": 47,
+          "changed": 1,
+          "newMiss": 0,
+          "brier": 0.2237170348973375,
+          "ece": 0.09632908607309279,
+          "f1": 0.21428571428571427
+        },
+        "worst_group_support": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 3,
+          "fp": 1,
+          "fn": 21,
+          "tn": 47,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.22381467096159646,
+          "ece": 0.095642552128959,
+          "f1": 0.21428571428571427
+        },
+        "production_fallback": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 3,
+          "fp": 1,
+          "fn": 21,
+          "tn": 47,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.22381467096159646,
+          "ece": 0.095642552128959,
+          "f1": 0.21428571428571427
+        }
+      }
+    },
+    "two": {
+      "motion_support": {
+        "heuristic": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 13,
+          "coverage": 0.45833333333333337,
+          "mean_regions": 2.1666666666666665,
+          "full": 1,
+          "empty": 0
+        },
+        "clean": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 14,
+          "coverage": 0.41666666666666663,
+          "mean_regions": 1.9583333333333333,
+          "full": 0,
+          "empty": 0
+        },
+        "pooled": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 7,
+          "coverage": 0.7083333333333333,
+          "mean_regions": 3.0833333333333335,
+          "full": 10,
+          "empty": 0
+        },
+        "worst_group": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 2,
+          "coverage": 0.9166666666666666,
+          "mean_regions": 3.8333333333333335,
+          "full": 21,
+          "empty": 0
+        },
+        "all": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 4,
+          "full": 24,
+          "empty": 0
+        }
+      },
+      "negative_support": {
+        "heuristic": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 12,
+          "coverage": 0.75,
+          "mean_regions": 2.75,
+          "full": 12,
+          "empty": 24
+        },
+        "clean": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 19,
+          "coverage": 0.6041666666666667,
+          "mean_regions": 2.0833333333333335,
+          "full": 3,
+          "empty": 24
+        },
+        "pooled": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 2,
+          "coverage": 0.9583333333333334,
+          "mean_regions": 3.75,
+          "full": 37,
+          "empty": 24
+        },
+        "worst_group": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 3.9791666666666665,
+          "full": 47,
+          "empty": 24
+        },
+        "all": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 4,
+          "full": 48,
+          "empty": 24
+        }
+      },
+      "motion_metrics": {
+        "radar": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 18,
+          "fp": 2,
+          "fn": 6,
+          "tn": 46,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.1188570516234201,
+          "ece": 0.09361756891415446,
+          "f1": 0.8181818181818182
+        },
+        "sdr": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 24,
+          "tn": 48,
+          "changed": 72,
+          "newMiss": 18,
+          "brier": 0.17807052160016298,
+          "ece": 0.05655817839923713,
+          "f1": 0
+        },
+        "naive": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 18,
+          "fp": 1,
+          "fn": 6,
+          "tn": 47,
+          "changed": 72,
+          "newMiss": 0,
+          "brier": 0.0969953336951854,
+          "ece": 0.10409353564044953,
+          "f1": 0.8372093023255814
+        },
+        "guarded": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 20,
+          "fp": 0,
+          "fn": 4,
+          "tn": 48,
+          "changed": 72,
+          "newMiss": 0,
+          "brier": 0.041299656857696626,
+          "ece": 0.10344662733480152,
+          "f1": 0.9090909090909091
+        },
+        "old_regional": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 18,
+          "fp": 1,
+          "fn": 6,
+          "tn": 47,
+          "changed": 5,
+          "newMiss": 0,
+          "brier": 0.11364695875230896,
+          "ece": 0.11077630139208026,
+          "f1": 0.8372093023255814
+        },
+        "clean_support": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 18,
+          "fp": 1,
+          "fn": 6,
+          "tn": 47,
+          "changed": 10,
+          "newMiss": 0,
+          "brier": 0.11020514095845722,
+          "ece": 0.10267387731380001,
+          "f1": 0.8372093023255814
+        },
+        "pooled_support": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 18,
+          "fp": 2,
+          "fn": 6,
+          "tn": 46,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.1188570516234201,
+          "ece": 0.09361756891415446,
+          "f1": 0.8181818181818182
+        },
+        "worst_group_support": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 18,
+          "fp": 2,
+          "fn": 6,
+          "tn": 46,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.1188570516234201,
+          "ece": 0.09361756891415446,
+          "f1": 0.8181818181818182
+        },
+        "production_fallback": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 18,
+          "fp": 2,
+          "fn": 6,
+          "tn": 46,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.1188570516234201,
+          "ece": 0.09361756891415446,
+          "f1": 0.8181818181818182
+        }
+      }
+    },
+    "dropout": {
+      "motion_support": {
+        "heuristic": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 3,
+          "coverage": 0.875,
+          "mean_regions": 1.7916666666666667,
+          "full": 0,
+          "empty": 0
+        },
+        "clean": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 7,
+          "coverage": 0.7083333333333333,
+          "mean_regions": 1.5,
+          "full": 0,
+          "empty": 0
+        },
+        "pooled": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 2.5416666666666665,
+          "full": 6,
+          "empty": 0
+        },
+        "worst_group": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 3.5416666666666665,
+          "full": 15,
+          "empty": 0
+        },
+        "all": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 4,
+          "full": 24,
+          "empty": 0
+        }
+      },
+      "negative_support": {
+        "heuristic": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 10,
+          "coverage": 0.7916666666666666,
+          "mean_regions": 2.5208333333333335,
+          "full": 6,
+          "empty": 24
+        },
+        "clean": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 12,
+          "coverage": 0.75,
+          "mean_regions": 1.8958333333333333,
+          "full": 4,
+          "empty": 24
+        },
+        "pooled": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 5,
+          "coverage": 0.8958333333333334,
+          "mean_regions": 3.5625,
+          "full": 33,
+          "empty": 24
+        },
+        "worst_group": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 4,
+          "full": 48,
+          "empty": 24
+        },
+        "all": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 4,
+          "full": 48,
+          "empty": 24
+        }
+      },
+      "motion_metrics": {
+        "radar": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 15,
+          "fp": 3,
+          "fn": 9,
+          "tn": 45,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.14204238190301346,
+          "ece": 0.0665295637624401,
+          "f1": 0.7142857142857143
+        },
+        "sdr": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 24,
+          "tn": 48,
+          "changed": 72,
+          "newMiss": 15,
+          "brier": 0.20035228295310192,
+          "ece": 0.07652868975896104,
+          "f1": 0
+        },
+        "naive": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 15,
+          "fp": 1,
+          "fn": 9,
+          "tn": 47,
+          "changed": 72,
+          "newMiss": 0,
+          "brier": 0.12621239073433493,
+          "ece": 0.057485334755009165,
+          "f1": 0.75
+        },
+        "guarded": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 15,
+          "fp": 0,
+          "fn": 9,
+          "tn": 48,
+          "changed": 72,
+          "newMiss": 3,
+          "brier": 0.09847576663208141,
+          "ece": 0.09295664009436946,
+          "f1": 0.7692307692307693
+        },
+        "old_regional": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 15,
+          "fp": 3,
+          "fn": 9,
+          "tn": 45,
+          "changed": 12,
+          "newMiss": 0,
+          "brier": 0.1421043687767698,
+          "ece": 0.06974443412197312,
+          "f1": 0.7142857142857143
+        },
+        "clean_support": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 15,
+          "fp": 3,
+          "fn": 9,
+          "tn": 45,
+          "changed": 19,
+          "newMiss": 0,
+          "brier": 0.1419371609241042,
+          "ece": 0.06673268543964166,
+          "f1": 0.7142857142857143
+        },
+        "pooled_support": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 15,
+          "fp": 3,
+          "fn": 9,
+          "tn": 45,
+          "changed": 2,
+          "newMiss": 0,
+          "brier": 0.14143310061920178,
+          "ece": 0.06375411705037973,
+          "f1": 0.7142857142857143
+        },
+        "worst_group_support": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 15,
+          "fp": 3,
+          "fn": 9,
+          "tn": 45,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.14204238190301346,
+          "ece": 0.0665295637624401,
+          "f1": 0.7142857142857143
+        },
+        "production_fallback": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 15,
+          "fp": 3,
+          "fn": 9,
+          "tn": 45,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.14204238190301346,
+          "ece": 0.0665295637624401,
+          "f1": 0.7142857142857143
+        }
+      }
+    },
+    "multipath": {
+      "motion_support": {
+        "heuristic": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 2,
+          "coverage": 0.9166666666666666,
+          "mean_regions": 2.0833333333333335,
+          "full": 2,
+          "empty": 0
+        },
+        "clean": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 3,
+          "coverage": 0.875,
+          "mean_regions": 1.5833333333333333,
+          "full": 0,
+          "empty": 0
+        },
+        "pooled": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 3.3333333333333335,
+          "full": 14,
+          "empty": 0
+        },
+        "worst_group": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 3.8333333333333335,
+          "full": 22,
+          "empty": 0
+        },
+        "all": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 4,
+          "full": 24,
+          "empty": 0
+        }
+      },
+      "negative_support": {
+        "heuristic": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 8,
+          "coverage": 0.8333333333333334,
+          "mean_regions": 2.7708333333333335,
+          "full": 13,
+          "empty": 24
+        },
+        "clean": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 9,
+          "coverage": 0.8125,
+          "mean_regions": 1.875,
+          "full": 4,
+          "empty": 24
+        },
+        "pooled": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 2,
+          "coverage": 0.9583333333333334,
+          "mean_regions": 3.7083333333333335,
+          "full": 37,
+          "empty": 24
+        },
+        "worst_group": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 4,
+          "full": 48,
+          "empty": 24
+        },
+        "all": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 4,
+          "full": 48,
+          "empty": 24
+        }
+      },
+      "motion_metrics": {
+        "radar": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 22,
+          "fp": 29,
+          "fn": 2,
+          "tn": 19,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.25752095234552025,
+          "ece": 0.29455801190194886,
+          "f1": 0.5866666666666667
+        },
+        "sdr": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 24,
+          "tn": 48,
+          "changed": 72,
+          "newMiss": 22,
+          "brier": 0.228741389835791,
+          "ece": 0.08729169638586104,
+          "f1": 0
+        },
+        "naive": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 23,
+          "fp": 38,
+          "fn": 1,
+          "tn": 10,
+          "changed": 72,
+          "newMiss": 0,
+          "brier": 0.296857826551829,
+          "ece": 0.3511367324318959,
+          "f1": 0.5411764705882353
+        },
+        "guarded": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 24,
+          "fp": 48,
+          "fn": 0,
+          "tn": 0,
+          "changed": 72,
+          "newMiss": 0,
+          "brier": 0.5588524770131522,
+          "ece": 0.5963719011697292,
+          "f1": 0.5
+        },
+        "old_regional": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 22,
+          "fp": 29,
+          "fn": 2,
+          "tn": 19,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.25752095234552025,
+          "ece": 0.29455801190194886,
+          "f1": 0.5866666666666667
+        },
+        "clean_support": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 22,
+          "fp": 29,
+          "fn": 2,
+          "tn": 19,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.25752095234552025,
+          "ece": 0.29455801190194886,
+          "f1": 0.5866666666666667
+        },
+        "pooled_support": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 22,
+          "fp": 29,
+          "fn": 2,
+          "tn": 19,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.25752095234552025,
+          "ece": 0.29455801190194886,
+          "f1": 0.5866666666666667
+        },
+        "worst_group_support": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 22,
+          "fp": 29,
+          "fn": 2,
+          "tn": 19,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.25752095234552025,
+          "ece": 0.29455801190194886,
+          "f1": 0.5866666666666667
+        },
+        "production_fallback": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 22,
+          "fp": 29,
+          "fn": 2,
+          "tn": 19,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.25752095234552025,
+          "ece": 0.29455801190194886,
+          "f1": 0.5866666666666667
+        }
+      }
+    },
+    "slow": {
+      "motion_support": {
+        "heuristic": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 4,
+          "coverage": 0.8333333333333334,
+          "mean_regions": 3,
+          "full": 7,
+          "empty": 0
+        },
+        "clean": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 5,
+          "coverage": 0.7916666666666666,
+          "mean_regions": 2.2916666666666665,
+          "full": 5,
+          "empty": 0
+        },
+        "pooled": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 3.5833333333333335,
+          "full": 16,
+          "empty": 0
+        },
+        "worst_group": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 4,
+          "full": 24,
+          "empty": 0
+        },
+        "all": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 4,
+          "full": 24,
+          "empty": 0
+        }
+      },
+      "negative_support": {
+        "heuristic": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 7,
+          "coverage": 0.8541666666666666,
+          "mean_regions": 2.7291666666666665,
+          "full": 13,
+          "empty": 24
+        },
+        "clean": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 9,
+          "coverage": 0.8125,
+          "mean_regions": 2.25,
+          "full": 4,
+          "empty": 24
+        },
+        "pooled": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 3.7916666666666665,
+          "full": 40,
+          "empty": 24
+        },
+        "worst_group": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 4,
+          "full": 48,
+          "empty": 24
+        },
+        "all": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 4,
+          "full": 48,
+          "empty": 24
+        }
+      },
+      "motion_metrics": {
+        "radar": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 0,
+          "fp": 2,
+          "fn": 24,
+          "tn": 46,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.2371489535615084,
+          "ece": 0.10837023211694634,
+          "f1": 0
+        },
+        "sdr": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 24,
+          "tn": 48,
+          "changed": 72,
+          "newMiss": 0,
+          "brier": 0.21323720215989075,
+          "ece": 0.0822896464829778,
+          "f1": 0
+        },
+        "naive": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 24,
+          "tn": 48,
+          "changed": 72,
+          "newMiss": 0,
+          "brier": 0.2357633072624943,
+          "ece": 0.1453326490975008,
+          "f1": 0
+        },
+        "guarded": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 2,
+          "fp": 0,
+          "fn": 22,
+          "tn": 48,
+          "changed": 72,
+          "newMiss": 0,
+          "brier": 0.21614021944062184,
+          "ece": 0.18599234823319935,
+          "f1": 0.15384615384615385
+        },
+        "old_regional": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 0,
+          "fp": 2,
+          "fn": 24,
+          "tn": 46,
+          "changed": 7,
+          "newMiss": 0,
+          "brier": 0.2373894254527591,
+          "ece": 0.11659792805598831,
+          "f1": 0
+        },
+        "clean_support": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 0,
+          "fp": 2,
+          "fn": 24,
+          "tn": 46,
+          "changed": 10,
+          "newMiss": 0,
+          "brier": 0.23569923124408687,
+          "ece": 0.12200938064796893,
+          "f1": 0
+        },
+        "pooled_support": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 0,
+          "fp": 2,
+          "fn": 24,
+          "tn": 46,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.2371489535615084,
+          "ece": 0.10837023211694634,
+          "f1": 0
+        },
+        "worst_group_support": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 0,
+          "fp": 2,
+          "fn": 24,
+          "tn": 46,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.2371489535615084,
+          "ece": 0.10837023211694634,
+          "f1": 0
+        },
+        "production_fallback": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 0,
+          "fp": 2,
+          "fn": 24,
+          "tn": 46,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.2371489535615084,
+          "ece": 0.10837023211694634,
+          "f1": 0
+        }
+      }
+    },
+    "weak_echo": {
+      "motion_support": {
+        "heuristic": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 5,
+          "coverage": 0.7916666666666666,
+          "mean_regions": 1.5833333333333333,
+          "full": 2,
+          "empty": 0
+        },
+        "clean": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 5,
+          "coverage": 0.7916666666666666,
+          "mean_regions": 1.25,
+          "full": 0,
+          "empty": 0
+        },
+        "pooled": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 2.6666666666666665,
+          "full": 6,
+          "empty": 0
+        },
+        "worst_group": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 3.5833333333333335,
+          "full": 16,
+          "empty": 0
+        },
+        "all": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 4,
+          "full": 24,
+          "empty": 0
+        }
+      },
+      "negative_support": {
+        "heuristic": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 9,
+          "coverage": 0.8125,
+          "mean_regions": 2.6875,
+          "full": 11,
+          "empty": 24
+        },
+        "clean": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 10,
+          "coverage": 0.7916666666666666,
+          "mean_regions": 1.9791666666666667,
+          "full": 3,
+          "empty": 24
+        },
+        "pooled": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 2,
+          "coverage": 0.9583333333333334,
+          "mean_regions": 3.6666666666666665,
+          "full": 35,
+          "empty": 24
+        },
+        "worst_group": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 4,
+          "full": 48,
+          "empty": 24
+        },
+        "all": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 4,
+          "full": 48,
+          "empty": 24
+        }
+      },
+      "motion_metrics": {
+        "radar": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 14,
+          "fp": 3,
+          "fn": 10,
+          "tn": 45,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.13581107086938352,
+          "ece": 0.07699016245253011,
+          "f1": 0.6829268292682927
+        },
+        "sdr": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 24,
+          "tn": 48,
+          "changed": 72,
+          "newMiss": 14,
+          "brier": 0.2296561540329127,
+          "ece": 0.0917520199254837,
+          "f1": 0
+        },
+        "naive": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 12,
+          "fp": 1,
+          "fn": 12,
+          "tn": 47,
+          "changed": 72,
+          "newMiss": 2,
+          "brier": 0.1406862712746671,
+          "ece": 0.06449900257013073,
+          "f1": 0.6486486486486487
+        },
+        "guarded": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 4,
+          "fp": 0,
+          "fn": 20,
+          "tn": 48,
+          "changed": 72,
+          "newMiss": 10,
+          "brier": 0.17325518382611393,
+          "ece": 0.14356117838131116,
+          "f1": 0.2857142857142857
+        },
+        "old_regional": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 9,
+          "fp": 3,
+          "fn": 15,
+          "tn": 45,
+          "changed": 12,
+          "newMiss": 5,
+          "brier": 0.1607781319060326,
+          "ece": 0.02307545774939425,
+          "f1": 0.5
+        },
+        "clean_support": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 9,
+          "fp": 3,
+          "fn": 15,
+          "tn": 45,
+          "changed": 21,
+          "newMiss": 5,
+          "brier": 0.16265506005843844,
+          "ece": 0.04873432999800604,
+          "f1": 0.5
+        },
+        "pooled_support": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 11,
+          "fp": 3,
+          "fn": 13,
+          "tn": 45,
+          "changed": 6,
+          "newMiss": 3,
+          "brier": 0.14927178845376127,
+          "ece": 0.046122004874763964,
+          "f1": 0.5789473684210527
+        },
+        "worst_group_support": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 13,
+          "fp": 3,
+          "fn": 11,
+          "tn": 45,
+          "changed": 1,
+          "newMiss": 1,
+          "brier": 0.1392404477657767,
+          "ece": 0.06895443459456331,
+          "f1": 0.65
+        },
+        "production_fallback": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 14,
+          "fp": 3,
+          "fn": 10,
+          "tn": 45,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.13581107086938352,
+          "ece": 0.07699016245253011,
+          "f1": 0.6829268292682927
+        }
+      }
+    },
+    "hidden_radar_gain": {
+      "motion_support": {
+        "heuristic": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 2,
+          "coverage": 0.9166666666666666,
+          "mean_regions": 3.125,
+          "full": 10,
+          "empty": 0
+        },
+        "clean": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 3,
+          "coverage": 0.875,
+          "mean_regions": 2.4583333333333335,
+          "full": 5,
+          "empty": 0
+        },
+        "pooled": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 3.8333333333333335,
+          "full": 20,
+          "empty": 0
+        },
+        "worst_group": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 4,
+          "full": 24,
+          "empty": 0
+        },
+        "all": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 4,
+          "full": 24,
+          "empty": 0
+        }
+      },
+      "negative_support": {
+        "heuristic": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 3,
+          "coverage": 0.9375,
+          "mean_regions": 3.5625,
+          "full": 30,
+          "empty": 24
+        },
+        "clean": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 8,
+          "coverage": 0.8333333333333334,
+          "mean_regions": 2.9583333333333335,
+          "full": 12,
+          "empty": 24
+        },
+        "pooled": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 4,
+          "full": 48,
+          "empty": 24
+        },
+        "worst_group": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 4,
+          "full": 48,
+          "empty": 24
+        },
+        "all": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 4,
+          "full": 48,
+          "empty": 24
+        }
+      },
+      "motion_metrics": {
+        "radar": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 24,
+          "fp": 48,
+          "fn": 0,
+          "tn": 0,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.6666666666666663,
+          "ece": 0.6666666666666665,
+          "f1": 0.5
+        },
+        "sdr": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 24,
+          "tn": 48,
+          "changed": 72,
+          "newMiss": 24,
+          "brier": 0.2032588522556741,
+          "ece": 0.07622511658074253,
+          "f1": 0
+        },
+        "naive": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 24,
+          "fp": 48,
+          "fn": 0,
+          "tn": 0,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.6666666666666663,
+          "ece": 0.6666666666666665,
+          "f1": 0.5
+        },
+        "guarded": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 24,
+          "fp": 48,
+          "fn": 0,
+          "tn": 0,
+          "changed": 12,
+          "newMiss": 0,
+          "brier": 0.6666666666666651,
+          "ece": 0.6666666666666655,
+          "f1": 0.5
+        },
+        "old_regional": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 24,
+          "fp": 48,
+          "fn": 0,
+          "tn": 0,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.6666666666666663,
+          "ece": 0.6666666666666665,
+          "f1": 0.5
+        },
+        "clean_support": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 24,
+          "fp": 48,
+          "fn": 0,
+          "tn": 0,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.6666666666666663,
+          "ece": 0.6666666666666665,
+          "f1": 0.5
+        },
+        "pooled_support": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 24,
+          "fp": 48,
+          "fn": 0,
+          "tn": 0,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.6666666666666663,
+          "ece": 0.6666666666666665,
+          "f1": 0.5
+        },
+        "worst_group_support": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 24,
+          "fp": 48,
+          "fn": 0,
+          "tn": 0,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.6666666666666663,
+          "ece": 0.6666666666666665,
+          "f1": 0.5
+        },
+        "production_fallback": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 24,
+          "fp": 48,
+          "fn": 0,
+          "tn": 0,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.6666666666666663,
+          "ece": 0.6666666666666665,
+          "f1": 0.5
+        }
+      }
+    },
+    "common_burst": {
+      "motion_support": {
+        "heuristic": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 2,
+          "coverage": 0.9166666666666666,
+          "mean_regions": 1.7083333333333333,
+          "full": 1,
+          "empty": 0
+        },
+        "clean": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 4,
+          "coverage": 0.8333333333333334,
+          "mean_regions": 1.3333333333333333,
+          "full": 0,
+          "empty": 0
+        },
+        "pooled": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 1,
+          "coverage": 0.9583333333333334,
+          "mean_regions": 2.4583333333333335,
+          "full": 4,
+          "empty": 0
+        },
+        "worst_group": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 3.7083333333333335,
+          "full": 18,
+          "empty": 0
+        },
+        "all": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 4,
+          "full": 24,
+          "empty": 0
+        }
+      },
+      "negative_support": {
+        "heuristic": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 7,
+          "coverage": 0.8541666666666666,
+          "mean_regions": 2.4583333333333335,
+          "full": 9,
+          "empty": 24
+        },
+        "clean": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 9,
+          "coverage": 0.8125,
+          "mean_regions": 2.125,
+          "full": 5,
+          "empty": 24
+        },
+        "pooled": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 2,
+          "coverage": 0.9583333333333334,
+          "mean_regions": 3.6666666666666665,
+          "full": 37,
+          "empty": 24
+        },
+        "worst_group": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 4,
+          "full": 48,
+          "empty": 24
+        },
+        "all": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 4,
+          "full": 48,
+          "empty": 24
+        }
+      },
+      "motion_metrics": {
+        "radar": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 12,
+          "fp": 3,
+          "fn": 12,
+          "tn": 45,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.17400428828165182,
+          "ece": 0.13346131555042753,
+          "f1": 0.6153846153846154
+        },
+        "sdr": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 24,
+          "tn": 48,
+          "changed": 72,
+          "newMiss": 12,
+          "brier": 0.2034130747288733,
+          "ece": 0.035247443204382965,
+          "f1": 0
+        },
+        "naive": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 10,
+          "fp": 2,
+          "fn": 14,
+          "tn": 46,
+          "changed": 72,
+          "newMiss": 3,
+          "brier": 0.16093614396249223,
+          "ece": 0.13312650849291163,
+          "f1": 0.5555555555555556
+        },
+        "guarded": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 13,
+          "fp": 1,
+          "fn": 11,
+          "tn": 47,
+          "changed": 72,
+          "newMiss": 5,
+          "brier": 0.12936425339180305,
+          "ece": 0.06944034007701307,
+          "f1": 0.6842105263157895
+        },
+        "old_regional": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 12,
+          "fp": 3,
+          "fn": 12,
+          "tn": 45,
+          "changed": 9,
+          "newMiss": 0,
+          "brier": 0.1698734319232431,
+          "ece": 0.10448264370113576,
+          "f1": 0.6153846153846154
+        },
+        "clean_support": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 12,
+          "fp": 3,
+          "fn": 12,
+          "tn": 45,
+          "changed": 11,
+          "newMiss": 0,
+          "brier": 0.16669420557319273,
+          "ece": 0.11361084790942935,
+          "f1": 0.6153846153846154
+        },
+        "pooled_support": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 12,
+          "fp": 3,
+          "fn": 12,
+          "tn": 45,
+          "changed": 1,
+          "newMiss": 0,
+          "brier": 0.1738655595980531,
+          "ece": 0.13421903768963048,
+          "f1": 0.6153846153846154
+        },
+        "worst_group_support": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 12,
+          "fp": 3,
+          "fn": 12,
+          "tn": 45,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.17400428828165182,
+          "ece": 0.13346131555042753,
+          "f1": 0.6153846153846154
+        },
+        "production_fallback": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 12,
+          "fp": 3,
+          "fn": 12,
+          "tn": 45,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.17400428828165182,
+          "ece": 0.13346131555042753,
+          "f1": 0.6153846153846154
+        }
+      }
+    },
+    "hidden_move": {
+      "motion_support": {
+        "heuristic": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 2.125,
+          "full": 7,
+          "empty": 0
+        },
+        "clean": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 1,
+          "coverage": 0.9583333333333334,
+          "mean_regions": 1.6666666666666667,
+          "full": 2,
+          "empty": 0
+        },
+        "pooled": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 2.7916666666666665,
+          "full": 9,
+          "empty": 0
+        },
+        "worst_group": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 3.6666666666666665,
+          "full": 19,
+          "empty": 0
+        },
+        "all": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 4,
+          "full": 24,
+          "empty": 0
+        }
+      },
+      "negative_support": {
+        "heuristic": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 7,
+          "coverage": 0.8541666666666666,
+          "mean_regions": 2.8125,
+          "full": 13,
+          "empty": 24
+        },
+        "clean": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 12,
+          "coverage": 0.75,
+          "mean_regions": 2.1666666666666665,
+          "full": 5,
+          "empty": 24
+        },
+        "pooled": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 1,
+          "coverage": 0.9791666666666666,
+          "mean_regions": 3.75,
+          "full": 38,
+          "empty": 24
+        },
+        "worst_group": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 4,
+          "full": 48,
+          "empty": 24
+        },
+        "all": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 4,
+          "full": 48,
+          "empty": 24
+        }
+      },
+      "motion_metrics": {
+        "radar": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 13,
+          "fp": 2,
+          "fn": 11,
+          "tn": 46,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.13874833108889095,
+          "ece": 0.09188210118418759,
+          "f1": 0.6666666666666666
+        },
+        "sdr": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 24,
+          "tn": 48,
+          "changed": 72,
+          "newMiss": 13,
+          "brier": 0.22734162708119193,
+          "ece": 0.09149400258329352,
+          "f1": 0
+        },
+        "naive": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 17,
+          "fp": 6,
+          "fn": 7,
+          "tn": 42,
+          "changed": 72,
+          "newMiss": 0,
+          "brier": 0.14395276870650797,
+          "ece": 0.10730116862734777,
+          "f1": 0.723404255319149
+        },
+        "guarded": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 24,
+          "fp": 47,
+          "fn": 0,
+          "tn": 1,
+          "changed": 72,
+          "newMiss": 0,
+          "brier": 0.3982055651442924,
+          "ece": 0.4754861189513261,
+          "f1": 0.5052631578947369
+        },
+        "old_regional": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 13,
+          "fp": 2,
+          "fn": 11,
+          "tn": 46,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.13874833108889095,
+          "ece": 0.09188210118418759,
+          "f1": 0.6666666666666666
+        },
+        "clean_support": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 13,
+          "fp": 2,
+          "fn": 11,
+          "tn": 46,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.13874833108889095,
+          "ece": 0.09188210118418759,
+          "f1": 0.6666666666666666
+        },
+        "pooled_support": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 13,
+          "fp": 2,
+          "fn": 11,
+          "tn": 46,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.13874833108889095,
+          "ece": 0.09188210118418759,
+          "f1": 0.6666666666666666
+        },
+        "worst_group_support": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 13,
+          "fp": 2,
+          "fn": 11,
+          "tn": 46,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.13874833108889095,
+          "ece": 0.09188210118418759,
+          "f1": 0.6666666666666666
+        },
+        "production_fallback": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 13,
+          "fp": 2,
+          "fn": 11,
+          "tn": 46,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.13874833108889095,
+          "ece": 0.09188210118418759,
+          "f1": 0.6666666666666666
+        }
+      }
+    },
+    "hidden_offset": {
+      "motion_support": {
+        "heuristic": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 2,
+          "coverage": 0.9166666666666666,
+          "mean_regions": 1.9166666666666667,
+          "full": 2,
+          "empty": 0
+        },
+        "clean": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 3,
+          "coverage": 0.875,
+          "mean_regions": 1.5833333333333333,
+          "full": 0,
+          "empty": 0
+        },
+        "pooled": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 1,
+          "coverage": 0.9583333333333334,
+          "mean_regions": 2.875,
+          "full": 7,
+          "empty": 0
+        },
+        "worst_group": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 3.875,
+          "full": 21,
+          "empty": 0
+        },
+        "all": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 4,
+          "full": 24,
+          "empty": 0
+        }
+      },
+      "negative_support": {
+        "heuristic": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 3,
+          "coverage": 0.9375,
+          "mean_regions": 2.8958333333333335,
+          "full": 14,
+          "empty": 24
+        },
+        "clean": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 9,
+          "coverage": 0.8125,
+          "mean_regions": 2.1875,
+          "full": 3,
+          "empty": 24
+        },
+        "pooled": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 3.8333333333333335,
+          "full": 41,
+          "empty": 24
+        },
+        "worst_group": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 4,
+          "full": 48,
+          "empty": 24
+        },
+        "all": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 4,
+          "full": 48,
+          "empty": 24
+        }
+      },
+      "motion_metrics": {
+        "radar": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 14,
+          "fp": 3,
+          "fn": 10,
+          "tn": 45,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.14125465516993005,
+          "ece": 0.0889902287820153,
+          "f1": 0.6829268292682927
+        },
+        "sdr": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 24,
+          "fp": 48,
+          "fn": 0,
+          "tn": 0,
+          "changed": 72,
+          "newMiss": 0,
+          "brier": 0.28370575335815174,
+          "ece": 0.24680798984322352,
+          "f1": 0.5
+        },
+        "naive": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 17,
+          "fp": 11,
+          "fn": 7,
+          "tn": 37,
+          "changed": 72,
+          "newMiss": 0,
+          "brier": 0.17133967466279293,
+          "ece": 0.19734282856786756,
+          "f1": 0.6538461538461539
+        },
+        "guarded": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 24,
+          "fp": 48,
+          "fn": 0,
+          "tn": 0,
+          "changed": 72,
+          "newMiss": 0,
+          "brier": 0.6291688182314228,
+          "ece": 0.6431417053402826,
+          "f1": 0.5
+        },
+        "old_regional": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 14,
+          "fp": 3,
+          "fn": 10,
+          "tn": 45,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.14125465516993005,
+          "ece": 0.0889902287820153,
+          "f1": 0.6829268292682927
+        },
+        "clean_support": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 14,
+          "fp": 3,
+          "fn": 10,
+          "tn": 45,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.14125465516993005,
+          "ece": 0.0889902287820153,
+          "f1": 0.6829268292682927
+        },
+        "pooled_support": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 14,
+          "fp": 3,
+          "fn": 10,
+          "tn": 45,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.14125465516993005,
+          "ece": 0.0889902287820153,
+          "f1": 0.6829268292682927
+        },
+        "worst_group_support": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 14,
+          "fp": 3,
+          "fn": 10,
+          "tn": 45,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.14125465516993005,
+          "ece": 0.0889902287820153,
+          "f1": 0.6829268292682927
+        },
+        "production_fallback": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 14,
+          "fp": 3,
+          "fn": 10,
+          "tn": 45,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.14125465516993005,
+          "ece": 0.0889902287820153,
+          "f1": 0.6829268292682927
+        }
+      }
+    },
+    "expiry": {
+      "motion_support": {
+        "heuristic": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 2,
+          "coverage": 0.9166666666666666,
+          "mean_regions": 1.7916666666666667,
+          "full": 2,
+          "empty": 0
+        },
+        "clean": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 4,
+          "coverage": 0.8333333333333334,
+          "mean_regions": 1.375,
+          "full": 0,
+          "empty": 0
+        },
+        "pooled": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 2.7916666666666665,
+          "full": 8,
+          "empty": 0
+        },
+        "worst_group": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 3.6666666666666665,
+          "full": 16,
+          "empty": 0
+        },
+        "all": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 4,
+          "full": 24,
+          "empty": 0
+        }
+      },
+      "negative_support": {
+        "heuristic": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 6,
+          "coverage": 0.875,
+          "mean_regions": 2.5416666666666665,
+          "full": 8,
+          "empty": 24
+        },
+        "clean": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 7,
+          "coverage": 0.8541666666666666,
+          "mean_regions": 1.9791666666666667,
+          "full": 2,
+          "empty": 24
+        },
+        "pooled": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 1,
+          "coverage": 0.9791666666666666,
+          "mean_regions": 3.6458333333333335,
+          "full": 34,
+          "empty": 24
+        },
+        "worst_group": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 4,
+          "full": 48,
+          "empty": 24
+        },
+        "all": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 4,
+          "full": 48,
+          "empty": 24
+        }
+      },
+      "motion_metrics": {
+        "radar": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 15,
+          "fp": 3,
+          "fn": 9,
+          "tn": 45,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.12544870100238004,
+          "ece": 0.0946149763156477,
+          "f1": 0.7142857142857143
+        },
+        "sdr": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 24,
+          "tn": 48,
+          "changed": 72,
+          "newMiss": 15,
+          "brier": 0.20439527712857697,
+          "ece": 0.07467470448637063,
+          "f1": 0
+        },
+        "naive": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 13,
+          "fp": 0,
+          "fn": 11,
+          "tn": 48,
+          "changed": 72,
+          "newMiss": 2,
+          "brier": 0.11907889387738921,
+          "ece": 0.11282936929120552,
+          "f1": 0.7027027027027027
+        },
+        "guarded": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 15,
+          "fp": 3,
+          "fn": 9,
+          "tn": 45,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.12544870100238004,
+          "ece": 0.0946149763156477,
+          "f1": 0.7142857142857143
+        },
+        "old_regional": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 15,
+          "fp": 3,
+          "fn": 9,
+          "tn": 45,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.12544870100238004,
+          "ece": 0.0946149763156477,
+          "f1": 0.7142857142857143
+        },
+        "clean_support": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 15,
+          "fp": 3,
+          "fn": 9,
+          "tn": 45,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.12544870100238004,
+          "ece": 0.0946149763156477,
+          "f1": 0.7142857142857143
+        },
+        "pooled_support": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 15,
+          "fp": 3,
+          "fn": 9,
+          "tn": 45,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.12544870100238004,
+          "ece": 0.0946149763156477,
+          "f1": 0.7142857142857143
+        },
+        "worst_group_support": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 15,
+          "fp": 3,
+          "fn": 9,
+          "tn": 45,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.12544870100238004,
+          "ece": 0.0946149763156477,
+          "f1": 0.7142857142857143
+        },
+        "production_fallback": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 15,
+          "fp": 3,
+          "fn": 9,
+          "tn": 45,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.12544870100238004,
+          "ece": 0.0946149763156477,
+          "f1": 0.7142857142857143
+        }
+      }
+    },
+    "revocation": {
+      "motion_support": {
+        "heuristic": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 4,
+          "coverage": 0.8333333333333334,
+          "mean_regions": 1.9166666666666667,
+          "full": 2,
+          "empty": 0
+        },
+        "clean": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 5,
+          "coverage": 0.7916666666666666,
+          "mean_regions": 1.5416666666666667,
+          "full": 0,
+          "empty": 0
+        },
+        "pooled": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 2.6666666666666665,
+          "full": 7,
+          "empty": 0
+        },
+        "worst_group": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 3.5416666666666665,
+          "full": 16,
+          "empty": 0
+        },
+        "all": {
+          "n": 24,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 4,
+          "full": 24,
+          "empty": 0
+        }
+      },
+      "negative_support": {
+        "heuristic": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 6,
+          "coverage": 0.875,
+          "mean_regions": 2.7708333333333335,
+          "full": 14,
+          "empty": 24
+        },
+        "clean": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 9,
+          "coverage": 0.8125,
+          "mean_regions": 2.0208333333333335,
+          "full": 3,
+          "empty": 24
+        },
+        "pooled": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 2,
+          "coverage": 0.9583333333333334,
+          "mean_regions": 3.7916666666666665,
+          "full": 39,
+          "empty": 24
+        },
+        "worst_group": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 3.9583333333333335,
+          "full": 46,
+          "empty": 24
+        },
+        "all": {
+          "n": 48,
+          "unknown": 0,
+          "miss": 0,
+          "coverage": 1,
+          "mean_regions": 4,
+          "full": 48,
+          "empty": 24
+        }
+      },
+      "motion_metrics": {
+        "radar": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 12,
+          "fp": 2,
+          "fn": 12,
+          "tn": 46,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.15356857461233672,
+          "ece": 0.058701458228604016,
+          "f1": 0.631578947368421
+        },
+        "sdr": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 24,
+          "tn": 48,
+          "changed": 72,
+          "newMiss": 12,
+          "brier": 0.20356929870757706,
+          "ece": 0.07311241549316844,
+          "f1": 0
+        },
+        "naive": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 10,
+          "fp": 0,
+          "fn": 14,
+          "tn": 48,
+          "changed": 72,
+          "newMiss": 2,
+          "brier": 0.14571968308752895,
+          "ece": 0.05872081888385103,
+          "f1": 0.5882352941176471
+        },
+        "guarded": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 12,
+          "fp": 2,
+          "fn": 12,
+          "tn": 46,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.15356857461233672,
+          "ece": 0.058701458228604016,
+          "f1": 0.631578947368421
+        },
+        "old_regional": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 12,
+          "fp": 2,
+          "fn": 12,
+          "tn": 46,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.15356857461233672,
+          "ece": 0.058701458228604016,
+          "f1": 0.631578947368421
+        },
+        "clean_support": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 12,
+          "fp": 2,
+          "fn": 12,
+          "tn": 46,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.15356857461233672,
+          "ece": 0.058701458228604016,
+          "f1": 0.631578947368421
+        },
+        "pooled_support": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 12,
+          "fp": 2,
+          "fn": 12,
+          "tn": 46,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.15356857461233672,
+          "ece": 0.058701458228604016,
+          "f1": 0.631578947368421
+        },
+        "worst_group_support": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 12,
+          "fp": 2,
+          "fn": 12,
+          "tn": 46,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.15356857461233672,
+          "ece": 0.058701458228604016,
+          "f1": 0.631578947368421
+        },
+        "production_fallback": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 12,
+          "fp": 2,
+          "fn": 12,
+          "tn": 46,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": 0.15356857461233672,
+          "ece": 0.058701458228604016,
+          "f1": 0.631578947368421
+        }
+      }
+    },
+    "radar_outage": {
+      "motion_support": {
+        "heuristic": {
+          "n": 0,
+          "unknown": 24,
+          "miss": 0,
+          "coverage": null,
+          "mean_regions": null,
+          "full": 0,
+          "empty": 0
+        },
+        "clean": {
+          "n": 0,
+          "unknown": 24,
+          "miss": 0,
+          "coverage": null,
+          "mean_regions": null,
+          "full": 0,
+          "empty": 0
+        },
+        "pooled": {
+          "n": 0,
+          "unknown": 24,
+          "miss": 0,
+          "coverage": null,
+          "mean_regions": null,
+          "full": 0,
+          "empty": 0
+        },
+        "worst_group": {
+          "n": 0,
+          "unknown": 24,
+          "miss": 0,
+          "coverage": null,
+          "mean_regions": null,
+          "full": 0,
+          "empty": 0
+        },
+        "all": {
+          "n": 0,
+          "unknown": 24,
+          "miss": 0,
+          "coverage": null,
+          "mean_regions": null,
+          "full": 0,
+          "empty": 0
+        }
+      },
+      "negative_support": {
+        "heuristic": {
+          "n": 0,
+          "unknown": 48,
+          "miss": 0,
+          "coverage": null,
+          "mean_regions": null,
+          "full": 0,
+          "empty": 0
+        },
+        "clean": {
+          "n": 0,
+          "unknown": 48,
+          "miss": 0,
+          "coverage": null,
+          "mean_regions": null,
+          "full": 0,
+          "empty": 0
+        },
+        "pooled": {
+          "n": 0,
+          "unknown": 48,
+          "miss": 0,
+          "coverage": null,
+          "mean_regions": null,
+          "full": 0,
+          "empty": 0
+        },
+        "worst_group": {
+          "n": 0,
+          "unknown": 48,
+          "miss": 0,
+          "coverage": null,
+          "mean_regions": null,
+          "full": 0,
+          "empty": 0
+        },
+        "all": {
+          "n": 0,
+          "unknown": 48,
+          "miss": 0,
+          "coverage": null,
+          "mean_regions": null,
+          "full": 0,
+          "empty": 0
+        }
+      },
+      "motion_metrics": {
+        "radar": {
+          "n": 0,
+          "unknown": 72,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": null,
+          "ece": null,
+          "f1": null
+        },
+        "sdr": {
+          "n": 72,
+          "unknown": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 24,
+          "tn": 48,
+          "changed": 72,
+          "newMiss": 0,
+          "brier": 0.2044443038416598,
+          "ece": 0.07538569792621368,
+          "f1": 0
+        },
+        "naive": {
+          "n": 0,
+          "unknown": 72,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": null,
+          "ece": null,
+          "f1": null
+        },
+        "guarded": {
+          "n": 0,
+          "unknown": 72,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": null,
+          "ece": null,
+          "f1": null
+        },
+        "old_regional": {
+          "n": 0,
+          "unknown": 72,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": null,
+          "ece": null,
+          "f1": null
+        },
+        "clean_support": {
+          "n": 0,
+          "unknown": 72,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": null,
+          "ece": null,
+          "f1": null
+        },
+        "pooled_support": {
+          "n": 0,
+          "unknown": 72,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": null,
+          "ece": null,
+          "f1": null
+        },
+        "worst_group_support": {
+          "n": 0,
+          "unknown": 72,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": null,
+          "ece": null,
+          "f1": null
+        },
+        "production_fallback": {
+          "n": 0,
+          "unknown": 72,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "changed": 0,
+          "newMiss": 0,
+          "brier": null,
+          "ece": null,
+          "f1": null
+        }
+      }
+    }
+  },
+  "replay_contract": {
+    "synthetic": true,
+    "scope": "possible_motion_regions_only",
+    "occupancy_probability": null,
+    "unknown_cells": "all cells; no occupancy inference",
+    "production_sdr_geometry": false,
+    "example": {
+      "session": 500200,
+      "radar_receivers": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "radar_candidate_regions": [
+        0,
+        1
+      ],
+      "radar_motion_probability": 0.5212617107699329,
+      "calibration_id": "synthetic-frozen-261213981",
+      "acquisition_interval_ns": null,
+      "clock_uncertainty_ns": null,
+      "reference_epoch": null,
+      "eligible_for_live_display": false
+    }
+  }
+}
