@@ -27,7 +27,7 @@ function session(id,mode,label){
     }return [sum];
   });
   const links=[];
-  const common=Array.from({length:T},(_,t)=>(mode==="common_burst"||mode==="async_common")?((t%5<2)?.25:1.55):1);
+  const common=t=>(mode==="common_burst"||mode==="async_common")?((t%5<2)?.25:1.55):1;
   // One complex mixture per receiver; no separated reference, no data/payload extraction.
   for(let j=0;j<5;j++){
    let tiles=[],clip=0;
@@ -36,7 +36,7 @@ function session(id,mode,label){
    for(let t=0;t<T;t++){
     let power=0,offset=(mode==="async_common"||mode==="async_clean")?j%3:0,time=epoch+(t+offset)*dt;
     const gain=(mode==="hidden_gain"||mode==="declared_gain")&&j%2===0&&t>=T/2?1.8:1;
-    const weights=tx.map((_,k)=>common[(t+offset)%T]*(mode==="independent_burst"&&k===j%2&&t%4<2?.13:1));
+    const weights=tx.map((_,k)=>common(t+offset)*(mode==="independent_burst"&&k===j%2&&t%4<2?.13:1));
     const h=tx.map((a,k)=>{
       const ap=mode==="hidden_move"&&k===0?[2+1.6*Math.sin(time*5),4,1.3]:a;
       let re=baseAmp[j][k]*Math.cos(staticPhase[j][k]),im=baseAmp[j][k]*Math.sin(staticPhase[j][k]);
@@ -70,7 +70,7 @@ function session(id,mode,label){
   rows.push({mode,label,y:+moving,rad:radar.length>=3?avg(radar):null,all,guard,now,groups:eligible.map(l=>l.j),deadline:guard?Math.min(...eligible.map(l=>l.expires)):null});
  }return rows;
 }
-const partitions=[[],[],[],[],[]], reps=[12,12,16,12,12], labels=["empty","stationary","motion"];
+const partitions=[[],[],[],[],[]], reps=[18,18,16,12,12], labels=["empty","stationary","motion"];
 // Clean fit/tune, nuisance fit/tune (common source burst and hidden gain only), fresh test.
 const banks=[modes.slice(0,4),modes.slice(0,4),modes,[...modes.slice(0,4),"common_burst","hidden_gain"],[...modes.slice(0,4),"common_burst","hidden_gain"]];
 for(let split=0;split<5;split++)for(let m=0;m<banks[split].length;m++)for(let l=0;l<3;l++)for(let i=0;i<reps[split];i++)partitions[split].push(...session(split*100000+m*1000+l*100+i,banks[split][m],labels[l]));
