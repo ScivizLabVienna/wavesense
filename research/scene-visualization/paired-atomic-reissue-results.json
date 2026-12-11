@@ -1,0 +1,28 @@
+{
+  "scope": "synthetic atomic control+scene replay, no live acquisition or physical scanout",
+  "seed": 61211123,
+  "ttl_ms": 300,
+  "assumed_radar_oldest_ms": -50,
+  "tick_ms": 5,
+  "cases": 16992,
+  "checks": 1880127,
+  "positiveCases": 4032,
+  "bytesSeparate": 40402,
+  "bytesAtomic": 86332,
+  "totals": {
+    "split": {
+      "valid_reissue_ticks": 22486,
+      "revoked_before_signal_ticks": 97605,
+      "revoked_after_signal_ticks": 0,
+      "withheld_after_revocation_ticks": 899429,
+      "cases_with_reissue": 2906
+    },
+    "atomic": {
+      "valid_reissue_ticks": 65584,
+      "revoked_before_signal_ticks": 97605,
+      "revoked_after_signal_ticks": 0,
+      "withheld_after_revocation_ticks": 856331,
+      "cases_with_reissue": 6850
+    }
+  }
+}
