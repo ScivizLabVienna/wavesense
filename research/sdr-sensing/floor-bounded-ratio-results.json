@@ -1,0 +1,244 @@
+{
+  "seed": 6121018,
+  "windows_per_condition": 240,
+  "tiles_per_window": 64,
+  "assertions": 15,
+  "parameters": {
+    "floorLo": 0.002,
+    "floorHi": 0.008,
+    "err": 0.0005,
+    "nominal": 0.005,
+    "S0": 1,
+    "R0": 0.025,
+    "cut": 0.5011872336272722,
+    "referenceLowerThreshold": 0.012
+  },
+  "notes": "Synthetic feature-level power, no actual samples, RF control, hardware or throughput. Interval refers to conditional band ratio over retained reference-active tiles, not target attenuation unless source identity and baseline validated. Thresholds illustrative.",
+  "results": [
+    {
+      "case": "matched_floor",
+      "old": {
+        "accepted": 240,
+        "quiet_accepted": 120,
+        "active_accepted": 120,
+        "quiet_attenuation_flags": 0,
+        "active_attenuation_flags": 120,
+        "target_factor_covered": null,
+        "latent_ratio_covered": null,
+        "zero_lower": null,
+        "median_width_linear": null
+      },
+      "bounded": {
+        "accepted": 240,
+        "quiet_accepted": 120,
+        "active_accepted": 120,
+        "quiet_attenuation_flags": 0,
+        "active_attenuation_flags": 120,
+        "target_factor_covered": 240,
+        "latent_ratio_covered": 240,
+        "zero_lower": 0,
+        "median_width_linear": 0.11963360366433207
+      },
+      "statuses": {
+        "conditional_band_ratio_interval": 240
+      }
+    },
+    {
+      "case": "weak_reference",
+      "old": {
+        "accepted": 0,
+        "quiet_accepted": 0,
+        "active_accepted": 0,
+        "quiet_attenuation_flags": 0,
+        "active_attenuation_flags": 0,
+        "target_factor_covered": null,
+        "latent_ratio_covered": null,
+        "zero_lower": null,
+        "median_width_linear": null
+      },
+      "bounded": {
+        "accepted": 0,
+        "quiet_accepted": 0,
+        "active_accepted": 0,
+        "quiet_attenuation_flags": 0,
+        "active_attenuation_flags": 0,
+        "target_factor_covered": 0,
+        "latent_ratio_covered": 0,
+        "zero_lower": 0,
+        "median_width_linear": null
+      },
+      "statuses": {
+        "insufficient_reference": 240
+      }
+    },
+    {
+      "case": "deep_fade",
+      "old": {
+        "accepted": 120,
+        "quiet_accepted": 120,
+        "active_accepted": 0,
+        "quiet_attenuation_flags": 0,
+        "active_attenuation_flags": 0,
+        "target_factor_covered": null,
+        "latent_ratio_covered": null,
+        "zero_lower": null,
+        "median_width_linear": null
+      },
+      "bounded": {
+        "accepted": 240,
+        "quiet_accepted": 120,
+        "active_accepted": 120,
+        "quiet_attenuation_flags": 0,
+        "active_attenuation_flags": 120,
+        "target_factor_covered": 240,
+        "latent_ratio_covered": 240,
+        "zero_lower": 118,
+        "median_width_linear": 0.09607386878879948
+      },
+      "statuses": {
+        "conditional_band_ratio_interval": 240
+      }
+    },
+    {
+      "case": "signal_source_off",
+      "old": {
+        "accepted": 120,
+        "quiet_accepted": 120,
+        "active_accepted": 0,
+        "quiet_attenuation_flags": 0,
+        "active_attenuation_flags": 0,
+        "target_factor_covered": null,
+        "latent_ratio_covered": null,
+        "zero_lower": null,
+        "median_width_linear": null
+      },
+      "bounded": {
+        "accepted": 240,
+        "quiet_accepted": 120,
+        "active_accepted": 120,
+        "quiet_attenuation_flags": 0,
+        "active_attenuation_flags": 120,
+        "target_factor_covered": 120,
+        "latent_ratio_covered": 240,
+        "zero_lower": 120,
+        "median_width_linear": 0.10121919525617569
+      },
+      "statuses": {
+        "conditional_band_ratio_interval": 240
+      }
+    },
+    {
+      "case": "relative_source_change",
+      "old": {
+        "accepted": 240,
+        "quiet_accepted": 120,
+        "active_accepted": 120,
+        "quiet_attenuation_flags": 120,
+        "active_attenuation_flags": 120,
+        "target_factor_covered": null,
+        "latent_ratio_covered": null,
+        "zero_lower": null,
+        "median_width_linear": null
+      },
+      "bounded": {
+        "accepted": 240,
+        "quiet_accepted": 120,
+        "active_accepted": 120,
+        "quiet_attenuation_flags": 120,
+        "active_attenuation_flags": 120,
+        "target_factor_covered": 120,
+        "latent_ratio_covered": 240,
+        "zero_lower": 0,
+        "median_width_linear": 0.06641512290686498
+      },
+      "statuses": {
+        "conditional_band_ratio_interval": 240
+      }
+    },
+    {
+      "case": "high_unmodeled_floor",
+      "old": {
+        "accepted": 0,
+        "quiet_accepted": 0,
+        "active_accepted": 0,
+        "quiet_attenuation_flags": 0,
+        "active_attenuation_flags": 0,
+        "target_factor_covered": null,
+        "latent_ratio_covered": null,
+        "zero_lower": null,
+        "median_width_linear": null
+      },
+      "bounded": {
+        "accepted": 240,
+        "quiet_accepted": 120,
+        "active_accepted": 120,
+        "quiet_attenuation_flags": 115,
+        "active_attenuation_flags": 120,
+        "target_factor_covered": 0,
+        "latent_ratio_covered": 0,
+        "zero_lower": 0,
+        "median_width_linear": 0.02178926895588461
+      },
+      "statuses": {
+        "conditional_band_ratio_interval": 240
+      }
+    },
+    {
+      "case": "low_unmodeled_floor",
+      "old": {
+        "accepted": 205,
+        "quiet_accepted": 100,
+        "active_accepted": 105,
+        "quiet_attenuation_flags": 0,
+        "active_attenuation_flags": 105,
+        "target_factor_covered": null,
+        "latent_ratio_covered": null,
+        "zero_lower": null,
+        "median_width_linear": null
+      },
+      "bounded": {
+        "accepted": 0,
+        "quiet_accepted": 0,
+        "active_accepted": 0,
+        "quiet_attenuation_flags": 0,
+        "active_attenuation_flags": 0,
+        "target_factor_covered": 0,
+        "latent_ratio_covered": 0,
+        "zero_lower": 0,
+        "median_width_linear": null
+      },
+      "statuses": {
+        "floor_contradiction": 240
+      }
+    },
+    {
+      "case": "selective_loss",
+      "old": {
+        "accepted": 143,
+        "quiet_accepted": 120,
+        "active_accepted": 23,
+        "quiet_attenuation_flags": 0,
+        "active_attenuation_flags": 23,
+        "target_factor_covered": null,
+        "latent_ratio_covered": null,
+        "zero_lower": null,
+        "median_width_linear": null
+      },
+      "bounded": {
+        "accepted": 133,
+        "quiet_accepted": 120,
+        "active_accepted": 13,
+        "quiet_attenuation_flags": 0,
+        "active_attenuation_flags": 13,
+        "target_factor_covered": 133,
+        "latent_ratio_covered": 133,
+        "zero_lower": 0,
+        "median_width_linear": 0.24417414912890267
+      },
+      "statuses": {
+        "conditional_band_ratio_interval": 133,
+        "insufficient_reference": 107
+      }
+    }
+  ]
+}

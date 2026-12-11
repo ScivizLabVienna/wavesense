@@ -1,0 +1,143 @@
+{
+  "scope": "synthetic output-quantum model; actual scanout identity is an oracle-like architectural assumption, not a TD capability",
+  "fixture_frames": 64,
+  "pairs": 61,
+  "pair_counts": {
+    "same_session_candidates": 24,
+    "same_session_empty_or_unavailable": 7,
+    "restart_same_seq": 30
+  },
+  "cases": 32940,
+  "ticks": 933300,
+  "checks": 99069,
+  "TTL": 300000,
+  "PPM": 100,
+  "totals": {
+    "same_session_candidates": {
+      "latest_lease": {
+        "cases": 12960,
+        "stale_cases": 11664,
+        "mismatch_cases": 11664,
+        "stale_us": 1347186192,
+        "mismatch_us": 1347186192,
+        "safe_current_us": 1104788448,
+        "oracle_current_us": 1233587160,
+        "max_stale_us": 241657
+      },
+      "submitted_ack": {
+        "cases": 12960,
+        "stale_cases": 10152,
+        "mismatch_cases": 10152,
+        "stale_us": 1176187632,
+        "mismatch_us": 1176187632,
+        "safe_current_us": 1104788448,
+        "oracle_current_us": 1233587160,
+        "max_stale_us": 241657
+      },
+      "scanout_seq_only": {
+        "cases": 12960,
+        "stale_cases": 0,
+        "mismatch_cases": 0,
+        "stale_us": 0,
+        "mismatch_us": 0,
+        "safe_current_us": 1104788448,
+        "oracle_current_us": 1233587160,
+        "max_stale_us": 0
+      },
+      "scanout_full_identity": {
+        "cases": 12960,
+        "stale_cases": 0,
+        "mismatch_cases": 0,
+        "stale_us": 0,
+        "mismatch_us": 0,
+        "safe_current_us": 1104788448,
+        "oracle_current_us": 1233587160,
+        "max_stale_us": 0
+      }
+    },
+    "same_session_empty_or_unavailable": {
+      "latest_lease": {
+        "cases": 3780,
+        "stale_cases": 0,
+        "mismatch_cases": 0,
+        "stale_us": 0,
+        "mismatch_us": 0,
+        "safe_current_us": 0,
+        "oracle_current_us": 0,
+        "max_stale_us": 0
+      },
+      "submitted_ack": {
+        "cases": 3780,
+        "stale_cases": 0,
+        "mismatch_cases": 0,
+        "stale_us": 0,
+        "mismatch_us": 0,
+        "safe_current_us": 0,
+        "oracle_current_us": 0,
+        "max_stale_us": 0
+      },
+      "scanout_seq_only": {
+        "cases": 3780,
+        "stale_cases": 0,
+        "mismatch_cases": 0,
+        "stale_us": 0,
+        "mismatch_us": 0,
+        "safe_current_us": 0,
+        "oracle_current_us": 0,
+        "max_stale_us": 0
+      },
+      "scanout_full_identity": {
+        "cases": 3780,
+        "stale_cases": 0,
+        "mismatch_cases": 0,
+        "stale_us": 0,
+        "mismatch_us": 0,
+        "safe_current_us": 0,
+        "oracle_current_us": 0,
+        "max_stale_us": 0
+      }
+    },
+    "restart_same_seq": {
+      "latest_lease": {
+        "cases": 16200,
+        "stale_cases": 14580,
+        "mismatch_cases": 14580,
+        "stale_us": 1683982740,
+        "mismatch_us": 1683982740,
+        "safe_current_us": 1380985560,
+        "oracle_current_us": 1541983950,
+        "max_stale_us": 241657
+      },
+      "submitted_ack": {
+        "cases": 16200,
+        "stale_cases": 12690,
+        "mismatch_cases": 12690,
+        "stale_us": 1470234540,
+        "mismatch_us": 1470234540,
+        "safe_current_us": 1380985560,
+        "oracle_current_us": 1541983950,
+        "max_stale_us": 241657
+      },
+      "scanout_seq_only": {
+        "cases": 16200,
+        "stale_cases": 14580,
+        "mismatch_cases": 14580,
+        "stale_us": 1683982740,
+        "mismatch_us": 1683982740,
+        "safe_current_us": 1380985560,
+        "oracle_current_us": 1541983950,
+        "max_stale_us": 241657
+      },
+      "scanout_full_identity": {
+        "cases": 16200,
+        "stale_cases": 0,
+        "mismatch_cases": 0,
+        "stale_us": 0,
+        "mismatch_us": 0,
+        "safe_current_us": 1380985560,
+        "oracle_current_us": 1541983950,
+        "max_stale_us": 0
+      }
+    }
+  }
+}

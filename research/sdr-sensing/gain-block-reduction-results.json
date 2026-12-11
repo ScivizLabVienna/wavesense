@@ -1,0 +1,149 @@
+{
+  "seed": 6121024,
+  "syntheticOnly": true,
+  "assertions": 178027,
+  "samples": 3801088,
+  "outputs": 59080,
+  "rows": {
+    "gain": {
+      "captures": 64,
+      "outputs": 4096,
+      "valid": 1768,
+      "exactFalseAccept": 0,
+      "exactFalseReject": 0,
+      "coarseFalseAccept": 0,
+      "coarseFalseReject": 40,
+      "subsampleFalseAccept": 1028,
+      "subsampleFalseReject": 0
+    },
+    "railIpos": {
+      "captures": 64,
+      "outputs": 4096,
+      "valid": 1768,
+      "exactFalseAccept": 0,
+      "exactFalseReject": 0,
+      "coarseFalseAccept": 0,
+      "coarseFalseReject": 40,
+      "subsampleFalseAccept": 1029,
+      "subsampleFalseReject": 0
+    },
+    "railIneg": {
+      "captures": 64,
+      "outputs": 4096,
+      "valid": 1768,
+      "exactFalseAccept": 0,
+      "exactFalseReject": 0,
+      "coarseFalseAccept": 0,
+      "coarseFalseReject": 40,
+      "subsampleFalseAccept": 1029,
+      "subsampleFalseReject": 0
+    },
+    "railQpos": {
+      "captures": 64,
+      "outputs": 4096,
+      "valid": 1768,
+      "exactFalseAccept": 0,
+      "exactFalseReject": 0,
+      "coarseFalseAccept": 0,
+      "coarseFalseReject": 40,
+      "subsampleFalseAccept": 1029,
+      "subsampleFalseReject": 0
+    },
+    "railQneg": {
+      "captures": 64,
+      "outputs": 4096,
+      "valid": 1768,
+      "exactFalseAccept": 0,
+      "exactFalseReject": 0,
+      "coarseFalseAccept": 0,
+      "coarseFalseReject": 40,
+      "subsampleFalseAccept": 1029,
+      "subsampleFalseReject": 0
+    },
+    "missing": {
+      "captures": 64,
+      "outputs": 4096,
+      "valid": 1768,
+      "exactFalseAccept": 0,
+      "exactFalseReject": 0,
+      "coarseFalseAccept": 0,
+      "coarseFalseReject": 40,
+      "subsampleFalseAccept": 1028,
+      "subsampleFalseReject": 0
+    },
+    "uncertified": {
+      "captures": 64,
+      "outputs": 4096,
+      "valid": 1768,
+      "exactFalseAccept": 0,
+      "exactFalseReject": 0,
+      "coarseFalseAccept": 0,
+      "coarseFalseReject": 40,
+      "subsampleFalseAccept": 1028,
+      "subsampleFalseReject": 0
+    },
+    "stable": {
+      "captures": 48,
+      "outputs": 6144,
+      "valid": 5280,
+      "exactFalseAccept": 0,
+      "exactFalseReject": 0,
+      "coarseFalseAccept": 0,
+      "coarseFalseReject": 0,
+      "subsampleFalseAccept": 0,
+      "subsampleFalseReject": 0
+    },
+    "mixed": {
+      "captures": 48,
+      "outputs": 6144,
+      "valid": 4219,
+      "exactFalseAccept": 0,
+      "exactFalseReject": 0,
+      "coarseFalseAccept": 0,
+      "coarseFalseReject": 28,
+      "subsampleFalseAccept": 18,
+      "subsampleFalseReject": 0
+    },
+    "reset": {
+      "captures": 48,
+      "outputs": 6096,
+      "valid": 4368,
+      "exactFalseAccept": 0,
+      "exactFalseReject": 0,
+      "coarseFalseAccept": 0,
+      "coarseFalseReject": 0,
+      "subsampleFalseAccept": 0,
+      "subsampleFalseReject": 0
+    },
+    "gap": {
+      "captures": 48,
+      "outputs": 5928,
+      "valid": 4200,
+      "exactFalseAccept": 0,
+      "exactFalseReject": 0,
+      "coarseFalseAccept": 0,
+      "coarseFalseReject": 0,
+      "subsampleFalseAccept": 0,
+      "subsampleFalseReject": 0
+    },
+    "unaligned": {
+      "captures": 48,
+      "outputs": 6096,
+      "valid": 5232,
+      "exactFalseAccept": 0,
+      "exactFalseReject": 0,
+      "coarseFalseAccept": 0,
+      "coarseFalseReject": 0,
+      "subsampleFalseAccept": 0,
+      "subsampleFalseReject": 0
+    }
+  },
+  "aggregate": {
+    "fullBlocks": 18,
+    "oldestTailWords": 24,
+    "tailHistoryEntries": 19,
+    "certificateLookupsPerOutputAtMost": 2,
+    "rawWordsInspectedPerOutput": 64
+  },
+  "notes": "Exact equivalence to conservative 1176-word support gate, not physical gain validity. Subsample comparator checks one in eight support words and endpoint code; no firmware or timing benchmark."
+}

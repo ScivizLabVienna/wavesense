@@ -1,0 +1,19 @@
+{
+  "loopback": "pass",
+  "fixture_voxels": 500,
+  "frame_bytes": 3215,
+  "skipped_on_pause": 2,
+  "reconnect": "pass",
+  "worker": "pass",
+  "empty_support": "pass",
+  "invalid_cases_rejected": 7,
+  "receipt_staleness": "pass",
+  "benchmark": {
+    "pulls": 200,
+    "warmup": 20,
+    "scope": "localhost TCP + JSON validation and decode; unpaced",
+    "p50_ms": 0.5235,
+    "p95_ms": 0.6607,
+    "python": "3.13.5"
+  }
+}

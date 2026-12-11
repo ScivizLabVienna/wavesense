@@ -1,0 +1,85 @@
+{
+  "seed": 6121023,
+  "syntheticOnly": true,
+  "D": 64,
+  "L": 1176,
+  "assertions": 42077,
+  "rawWordsGenerated": 2621440,
+  "totalCandidates": 40657,
+  "rows": [
+    {
+      "kind": "stable",
+      "candidates": 5120,
+      "accepted": 4400,
+      "endpointOnlyAccepted": 5120,
+      "endpointOnlyInvalid": 720
+    },
+    {
+      "kind": "transition",
+      "candidates": 5120,
+      "accepted": 3666,
+      "endpointOnlyAccepted": 5120,
+      "endpointOnlyInvalid": 1454
+    },
+    {
+      "kind": "hidden",
+      "candidates": 5120,
+      "accepted": 3408,
+      "endpointOnlyAccepted": 5120,
+      "endpointOnlyInvalid": 1712
+    },
+    {
+      "kind": "clip",
+      "candidates": 5120,
+      "accepted": 3446,
+      "endpointOnlyAccepted": 5120,
+      "endpointOnlyInvalid": 1674
+    },
+    {
+      "kind": "missing",
+      "candidates": 5120,
+      "accepted": 3440,
+      "endpointOnlyAccepted": 4895,
+      "endpointOnlyInvalid": 1455
+    },
+    {
+      "kind": "gap",
+      "candidates": 4857,
+      "accepted": 3417,
+      "endpointOnlyAccepted": 4857,
+      "endpointOnlyInvalid": 1440
+    },
+    {
+      "kind": "reset",
+      "candidates": 5080,
+      "accepted": 3642,
+      "endpointOnlyAccepted": 5080,
+      "endpointOnlyInvalid": 1438
+    },
+    {
+      "kind": "uncertified",
+      "candidates": 5120,
+      "accepted": 0,
+      "endpointOnlyAccepted": 0,
+      "endpointOnlyInvalid": 0
+    }
+  ],
+  "sidecarSizes": {
+    "stable": {
+      "bytes": 36,
+      "mode": 1,
+      "percentOf4096": 0.8789
+    },
+    "warmup": {
+      "bytes": 40,
+      "mode": 1,
+      "percentOf4096": 0.9766
+    },
+    "frequent": {
+      "bytes": 1180,
+      "mode": 0,
+      "percentOf4096": 28.8086
+    }
+  },
+  "notes": "Proposed WGS1 sidecar, not upstream protocol. CRC32 detects accidental corruption, not authenticity. A validated gain certificate and exact producer association are prerequisites. No RF acquisition or throughput."
+}

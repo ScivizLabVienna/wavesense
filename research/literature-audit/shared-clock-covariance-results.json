@@ -1,0 +1,233 @@
+{
+  "seed": 2026121006,
+  "trials_per_layout_scenario": 12000,
+  "tests": 7,
+  "model": "Linearized 2D single-target scalar pseudo-range residuals, additive Gaussian approximation to range gate midpoint error, known nominal velocity (controlled calibration target), no association, no raw RD tensor, no physical measurements.",
+  "sigma_m": 0.23501772982763094,
+  "assumed_common_clock_std_s": 0.25,
+  "hidden_fixed_clock_s": 0.7,
+  "nominal_velocity_m_s": [
+    1.2,
+    0.6
+  ],
+  "anchor_m": [
+    4,
+    5
+  ],
+  "layouts": [
+    [
+      [
+        0,
+        0
+      ],
+      [
+        10,
+        0
+      ],
+      [
+        10,
+        10
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        1
+      ],
+      [
+        9,
+        0
+      ],
+      [
+        10,
+        9
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        10,
+        5
+      ]
+    ]
+  ],
+  "results": [
+    {
+      "layout": 1,
+      "scenario": "independent_noise_only",
+      "trials": 12000,
+      "methods": [
+        {
+          "method": "ignore_clock",
+          "rmse_m": 0.21556875579725987,
+          "mean_nees": 2.0037453077437966,
+          "coverage": 0.95,
+          "ellipse_area_m2": 0.425772306818483
+        },
+        {
+          "method": "independent_clock",
+          "rmse_m": 0.2238358267299873,
+          "mean_nees": 1.3119931042537356,
+          "coverage": 0.988,
+          "ellipse_area_m2": 0.7252726972409189
+        },
+        {
+          "method": "common_clock",
+          "rmse_m": 0.21556875579725987,
+          "mean_nees": 1.1846795431570842,
+          "coverage": 0.9845833333333334,
+          "ellipse_area_m2": 0.9678011989644164
+        }
+      ]
+    },
+    {
+      "layout": 1,
+      "scenario": "shared_zero_mean_clock",
+      "trials": 12000,
+      "methods": [
+        {
+          "method": "ignore_clock",
+          "rmse_m": 0.3995498497391562,
+          "mean_nees": 6.200225545650749,
+          "coverage": 0.65525,
+          "ellipse_area_m2": 0.425772306818483
+        },
+        {
+          "method": "independent_clock",
+          "rmse_m": 0.4048873060726268,
+          "mean_nees": 3.0845248668678282,
+          "coverage": 0.8556666666666667,
+          "ellipse_area_m2": 0.7252726972409189
+        },
+        {
+          "method": "common_clock",
+          "rmse_m": 0.39954984973915625,
+          "mean_nees": 2.0165882544674916,
+          "coverage": 0.9514166666666667,
+          "ellipse_area_m2": 0.9678011989644164
+        }
+      ]
+    },
+    {
+      "layout": 1,
+      "scenario": "unmodeled_fixed_clock",
+      "trials": 12000,
+      "methods": [
+        {
+          "method": "ignore_clock",
+          "rmse_m": 0.9631279693628881,
+          "mean_nees": 34.631560919047224,
+          "coverage": 0.0005,
+          "ellipse_area_m2": 0.425772306818483
+        },
+        {
+          "method": "independent_clock",
+          "rmse_m": 0.9650388589006981,
+          "mean_nees": 14.931697318277093,
+          "coverage": 0.0235,
+          "ellipse_area_m2": 0.7252726972409189
+        },
+        {
+          "method": "common_clock",
+          "rmse_m": 0.963127969362888,
+          "mean_nees": 7.51552889971466,
+          "coverage": 0.3005833333333333,
+          "ellipse_area_m2": 0.9678011989644164
+        }
+      ]
+    },
+    {
+      "layout": 2,
+      "scenario": "independent_noise_only",
+      "trials": 12000,
+      "methods": [
+        {
+          "method": "ignore_clock",
+          "rmse_m": 0.21301116066061115,
+          "mean_nees": 1.9893443325266293,
+          "coverage": 0.9505,
+          "ellipse_area_m2": 0.42299927616983063
+        },
+        {
+          "method": "independent_clock",
+          "rmse_m": 0.21853558712236762,
+          "mean_nees": 1.2449782461048775,
+          "coverage": 0.9873333333333333,
+          "ellipse_area_m2": 0.7730789324929151
+        },
+        {
+          "method": "common_clock",
+          "rmse_m": 0.2130111606606112,
+          "mean_nees": 1.1325624528463119,
+          "coverage": 0.9843333333333333,
+          "ellipse_area_m2": 1.093575727583999
+        }
+      ]
+    },
+    {
+      "layout": 2,
+      "scenario": "shared_zero_mean_clock",
+      "trials": 12000,
+      "methods": [
+        {
+          "method": "ignore_clock",
+          "rmse_m": 0.3965674834734909,
+          "mean_nees": 7.637543107961831,
+          "coverage": 0.5996666666666667,
+          "ellipse_area_m2": 0.42299927616983063
+        },
+        {
+          "method": "independent_clock",
+          "rmse_m": 0.399374020773016,
+          "mean_nees": 3.35569293910419,
+          "coverage": 0.8326666666666667,
+          "ellipse_area_m2": 0.7730789324929151
+        },
+        {
+          "method": "common_clock",
+          "rmse_m": 0.3965674834734909,
+          "mean_nees": 1.9940165008762776,
+          "coverage": 0.9494166666666667,
+          "ellipse_area_m2": 1.093575727583999
+        }
+      ]
+    },
+    {
+      "layout": 2,
+      "scenario": "unmodeled_fixed_clock",
+      "trials": 12000,
+      "methods": [
+        {
+          "method": "ignore_clock",
+          "rmse_m": 0.9637583879740157,
+          "mean_nees": 46.63004163269402,
+          "coverage": 0,
+          "ellipse_area_m2": 0.42299927616983063
+        },
+        {
+          "method": "independent_clock",
+          "rmse_m": 0.964927042088393,
+          "mean_nees": 17.87623789837194,
+          "coverage": 0.0018333333333333333,
+          "ellipse_area_m2": 0.7730789324929151
+        },
+        {
+          "method": "common_clock",
+          "rmse_m": 0.9637583879740158,
+          "mean_nees": 7.836084578859005,
+          "coverage": 0.23433333333333334,
+          "ellipse_area_m2": 1.093575727583999
+        }
+      ]
+    }
+  ]
+}

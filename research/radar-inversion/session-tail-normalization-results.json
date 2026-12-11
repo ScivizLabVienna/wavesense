@@ -1,0 +1,347 @@
+{
+  "synthetic": true,
+  "seed": 26121197,
+  "replicates": 1000,
+  "training_sessions": 79,
+  "calibration_sessions": 39,
+  "frames_per_session": 4,
+  "receivers": 5,
+  "projected_coordinates": 12,
+  "conditions": [
+    [
+      "null",
+      0,
+      0,
+      0
+    ],
+    [
+      "outside_weak",
+      0.8,
+      0,
+      0
+    ],
+    [
+      "outside_strong",
+      1.5,
+      0,
+      0
+    ],
+    [
+      "inside_variance_weak",
+      0,
+      1.5,
+      0
+    ],
+    [
+      "inside_variance_strong",
+      0,
+      3.5,
+      0
+    ],
+    [
+      "inside_mean_weak",
+      0,
+      0,
+      1.5
+    ],
+    [
+      "inside_mean_strong",
+      0,
+      0,
+      3.5
+    ],
+    [
+      "mixed",
+      0.8,
+      1.5,
+      1.5
+    ]
+  ],
+  "assertions": 8011,
+  "counts": {
+    "null": {
+      "outside": 55,
+      "inside": 48,
+      "naive_max": 48,
+      "robust_log_max": 55,
+      "empirical_tail_max": 40
+    },
+    "outside_weak": {
+      "outside": 264,
+      "inside": 49,
+      "naive_max": 62,
+      "robust_log_max": 215,
+      "empirical_tail_max": 144
+    },
+    "outside_strong": {
+      "outside": 951,
+      "inside": 43,
+      "naive_max": 417,
+      "robust_log_max": 932,
+      "empirical_tail_max": 666
+    },
+    "inside_variance_weak": {
+      "outside": 51,
+      "inside": 111,
+      "naive_max": 111,
+      "robust_log_max": 82,
+      "empirical_tail_max": 58
+    },
+    "inside_variance_strong": {
+      "outside": 39,
+      "inside": 781,
+      "naive_max": 781,
+      "robust_log_max": 678,
+      "empirical_tail_max": 501
+    },
+    "inside_mean_weak": {
+      "outside": 56,
+      "inside": 137,
+      "naive_max": 137,
+      "robust_log_max": 107,
+      "empirical_tail_max": 83
+    },
+    "inside_mean_strong": {
+      "outside": 57,
+      "inside": 785,
+      "naive_max": 785,
+      "robust_log_max": 692,
+      "empirical_tail_max": 521
+    },
+    "mixed": {
+      "outside": 292,
+      "inside": 273,
+      "naive_max": 275,
+      "robust_log_max": 351,
+      "empirical_tail_max": 244
+    }
+  },
+  "paired": {
+    "null": {
+      "robust_only": 32,
+      "naive_only": 25,
+      "both": 23,
+      "neither": 920
+    },
+    "outside_weak": {
+      "robust_only": 172,
+      "naive_only": 19,
+      "both": 43,
+      "neither": 766
+    },
+    "outside_strong": {
+      "robust_only": 516,
+      "naive_only": 1,
+      "both": 416,
+      "neither": 67
+    },
+    "inside_variance_weak": {
+      "robust_only": 22,
+      "naive_only": 51,
+      "both": 60,
+      "neither": 867
+    },
+    "inside_variance_strong": {
+      "robust_only": 3,
+      "naive_only": 106,
+      "both": 675,
+      "neither": 216
+    },
+    "inside_mean_weak": {
+      "robust_only": 26,
+      "naive_only": 56,
+      "both": 81,
+      "neither": 837
+    },
+    "inside_mean_strong": {
+      "robust_only": 4,
+      "naive_only": 97,
+      "both": 688,
+      "neither": 211
+    },
+    "mixed": {
+      "robust_only": 151,
+      "naive_only": 75,
+      "both": 200,
+      "neither": 574
+    }
+  },
+  "intervals": {
+    "null": {
+      "outside": [
+        0.04249742737476844,
+        0.07090838767737563
+      ],
+      "inside": [
+        0.036393301020807914,
+        0.06306608865013393
+      ],
+      "naive_max": [
+        0.036393301020807914,
+        0.06306608865013393
+      ],
+      "robust_log_max": [
+        0.04249742737476844,
+        0.07090838767737563
+      ],
+      "empirical_tail_max": [
+        0.02951097368545276,
+        0.05400964412125796
+      ]
+    },
+    "outside_weak": {
+      "outside": [
+        0.23761996823603918,
+        0.29218626176914286
+      ],
+      "inside": [
+        0.037261034647360615,
+        0.06419070150661013
+      ],
+      "naive_max": [
+        0.04866418011998064,
+        0.07868806031336564
+      ],
+      "robust_log_max": [
+        0.19065343629137976,
+        0.2415278160453867
+      ],
+      "empirical_tail_max": [
+        0.1236009499120135,
+        0.16712370212970176
+      ]
+    },
+    "outside_strong": {
+      "outside": [
+        0.9358092984933898,
+        0.9627389653526394
+      ],
+      "inside": [
+        0.03207865341171336,
+        0.057419003844084014
+      ],
+      "naive_max": [
+        0.38681470363066783,
+        0.4478205382779342
+      ],
+      "robust_log_max": [
+        0.9146861384770105,
+        0.9460075421914699
+      ],
+      "empirical_tail_max": [
+        0.6361818350568,
+        0.6945476811259959
+      ]
+    },
+    "inside_variance_weak": {
+      "outside": [
+        0.03900094277526684,
+        0.06643548634476165
+      ],
+      "inside": [
+        0.09299921045824965,
+        0.13197800764351225
+      ],
+      "naive_max": [
+        0.09299921045824965,
+        0.13197800764351225
+      ],
+      "robust_log_max": [
+        0.06655195342021952,
+        0.10064721667370458
+      ],
+      "empirical_tail_max": [
+        0.04513327823499824,
+        0.0742495762662325
+      ]
+    },
+    "inside_variance_strong": {
+      "outside": [
+        0.028658960904180485,
+        0.052869310419501346
+      ],
+      "inside": [
+        0.7543184071059555,
+        0.8055309546251624
+      ],
+      "naive_max": [
+        0.7543184071059555,
+        0.8055309546251624
+      ],
+      "robust_log_max": [
+        0.6484067877958661,
+        0.7062308861832765
+      ],
+      "empirical_tail_max": [
+        0.47006583523375295,
+        0.5319265112492759
+      ]
+    },
+    "inside_mean_weak": {
+      "outside": [
+        0.043374813385442,
+        0.07202334814973096
+      ],
+      "inside": [
+        0.11707313063299474,
+        0.1597050960275183
+      ],
+      "naive_max": [
+        0.11707313063299474,
+        0.1597050960275183
+      ],
+      "robust_log_max": [
+        0.08932287430802001,
+        0.12768495786162629
+      ],
+      "empirical_tail_max": [
+        0.06745502144289929,
+        0.10173649513405368
+      ]
+    },
+    "inside_mean_strong": {
+      "outside": [
+        0.04425344035871594,
+        0.07313706765948591
+      ],
+      "inside": [
+        0.7584721839546134,
+        0.8093465637086203
+      ],
+      "naive_max": [
+        0.7584721839546134,
+        0.8093465637086203
+      ],
+      "robust_log_max": [
+        0.662696751104677,
+        0.7198337736368697
+      ],
+      "empirical_tail_max": [
+        0.49001642660541767,
+        0.5518228495381892
+      ]
+    },
+    "mixed": {
+      "outside": [
+        0.2646576946068598,
+        0.3209342369231311
+      ],
+      "inside": [
+        0.2462959489171712,
+        0.3014413994352708
+      ],
+      "naive_max": [
+        0.24822587402252644,
+        0.30349616729597334
+      ],
+      "robust_log_max": [
+        0.322039577987741,
+        0.3811007960409543
+      ],
+      "empirical_tail_max": [
+        0.2183928321652609,
+        0.2715664681793434
+      ]
+    }
+  }
+}

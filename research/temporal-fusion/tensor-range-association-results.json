@@ -1,0 +1,5782 @@
+{
+  "scope": "synthetic tensor-derived planar tracking; no hardware",
+  "parameters": {
+    "R": 16,
+    "D": 20,
+    "dr": 0.7,
+    "dv": 0.2,
+    "dt": 0.25,
+    "F": 48,
+    "reps": 6,
+    "refs": [
+      2,
+      5,
+      8
+    ],
+    "gridStep": 0.5,
+    "matchRadius": 0.75,
+    "seedRule": "baseSeed+10007*modeIndex+137*rep",
+    "baseSeed": 7612399
+  },
+  "scenes": 60,
+  "tensors": 12422,
+  "backgroundTensors": 3600,
+  "detectorStats": {
+    "tp": 3839,
+    "fp": 898,
+    "fn": 1057,
+    "frames": 2880
+  },
+  "packets": 11321,
+  "assertions": 70720,
+  "alternativeClaims": 16404,
+  "jointSelections": 23835,
+  "mergedSelections": 0,
+  "seeds": [
+    {
+      "mode": "stationary",
+      "rep": 0,
+      "seed": 7612399
+    },
+    {
+      "mode": "stationary",
+      "rep": 1,
+      "seed": 7612536
+    },
+    {
+      "mode": "stationary",
+      "rep": 2,
+      "seed": 7612673
+    },
+    {
+      "mode": "stationary",
+      "rep": 3,
+      "seed": 7612810
+    },
+    {
+      "mode": "stationary",
+      "rep": 4,
+      "seed": 7612947
+    },
+    {
+      "mode": "stationary",
+      "rep": 5,
+      "seed": 7613084
+    },
+    {
+      "mode": "crossing",
+      "rep": 0,
+      "seed": 7622406
+    },
+    {
+      "mode": "crossing",
+      "rep": 1,
+      "seed": 7622543
+    },
+    {
+      "mode": "crossing",
+      "rep": 2,
+      "seed": 7622680
+    },
+    {
+      "mode": "crossing",
+      "rep": 3,
+      "seed": 7622817
+    },
+    {
+      "mode": "crossing",
+      "rep": 4,
+      "seed": 7622954
+    },
+    {
+      "mode": "crossing",
+      "rep": 5,
+      "seed": 7623091
+    },
+    {
+      "mode": "parallel",
+      "rep": 0,
+      "seed": 7632413
+    },
+    {
+      "mode": "parallel",
+      "rep": 1,
+      "seed": 7632550
+    },
+    {
+      "mode": "parallel",
+      "rep": 2,
+      "seed": 7632687
+    },
+    {
+      "mode": "parallel",
+      "rep": 3,
+      "seed": 7632824
+    },
+    {
+      "mode": "parallel",
+      "rep": 4,
+      "seed": 7632961
+    },
+    {
+      "mode": "parallel",
+      "rep": 5,
+      "seed": 7633098
+    },
+    {
+      "mode": "dropout",
+      "rep": 0,
+      "seed": 7642420
+    },
+    {
+      "mode": "dropout",
+      "rep": 1,
+      "seed": 7642557
+    },
+    {
+      "mode": "dropout",
+      "rep": 2,
+      "seed": 7642694
+    },
+    {
+      "mode": "dropout",
+      "rep": 3,
+      "seed": 7642831
+    },
+    {
+      "mode": "dropout",
+      "rep": 4,
+      "seed": 7642968
+    },
+    {
+      "mode": "dropout",
+      "rep": 5,
+      "seed": 7643105
+    },
+    {
+      "mode": "oneOverlap",
+      "rep": 0,
+      "seed": 7652427
+    },
+    {
+      "mode": "oneOverlap",
+      "rep": 1,
+      "seed": 7652564
+    },
+    {
+      "mode": "oneOverlap",
+      "rep": 2,
+      "seed": 7652701
+    },
+    {
+      "mode": "oneOverlap",
+      "rep": 3,
+      "seed": 7652838
+    },
+    {
+      "mode": "oneOverlap",
+      "rep": 4,
+      "seed": 7652975
+    },
+    {
+      "mode": "oneOverlap",
+      "rep": 5,
+      "seed": 7653112
+    },
+    {
+      "mode": "twoOverlap",
+      "rep": 0,
+      "seed": 7662434
+    },
+    {
+      "mode": "twoOverlap",
+      "rep": 1,
+      "seed": 7662571
+    },
+    {
+      "mode": "twoOverlap",
+      "rep": 2,
+      "seed": 7662708
+    },
+    {
+      "mode": "twoOverlap",
+      "rep": 3,
+      "seed": 7662845
+    },
+    {
+      "mode": "twoOverlap",
+      "rep": 4,
+      "seed": 7662982
+    },
+    {
+      "mode": "twoOverlap",
+      "rep": 5,
+      "seed": 7663119
+    },
+    {
+      "mode": "staleStep",
+      "rep": 0,
+      "seed": 7672441
+    },
+    {
+      "mode": "staleStep",
+      "rep": 1,
+      "seed": 7672578
+    },
+    {
+      "mode": "staleStep",
+      "rep": 2,
+      "seed": 7672715
+    },
+    {
+      "mode": "staleStep",
+      "rep": 3,
+      "seed": 7672852
+    },
+    {
+      "mode": "staleStep",
+      "rep": 4,
+      "seed": 7672989
+    },
+    {
+      "mode": "staleStep",
+      "rep": 5,
+      "seed": 7673126
+    },
+    {
+      "mode": "emptyClutter",
+      "rep": 0,
+      "seed": 7682448
+    },
+    {
+      "mode": "emptyClutter",
+      "rep": 1,
+      "seed": 7682585
+    },
+    {
+      "mode": "emptyClutter",
+      "rep": 2,
+      "seed": 7682722
+    },
+    {
+      "mode": "emptyClutter",
+      "rep": 3,
+      "seed": 7682859
+    },
+    {
+      "mode": "emptyClutter",
+      "rep": 4,
+      "seed": 7682996
+    },
+    {
+      "mode": "emptyClutter",
+      "rep": 5,
+      "seed": 7683133
+    },
+    {
+      "mode": "weakCrossing",
+      "rep": 0,
+      "seed": 7692455
+    },
+    {
+      "mode": "weakCrossing",
+      "rep": 1,
+      "seed": 7692592
+    },
+    {
+      "mode": "weakCrossing",
+      "rep": 2,
+      "seed": 7692729
+    },
+    {
+      "mode": "weakCrossing",
+      "rep": 3,
+      "seed": 7692866
+    },
+    {
+      "mode": "weakCrossing",
+      "rep": 4,
+      "seed": 7693003
+    },
+    {
+      "mode": "weakCrossing",
+      "rep": 5,
+      "seed": 7693140
+    },
+    {
+      "mode": "equalRange",
+      "rep": 0,
+      "seed": 7702462
+    },
+    {
+      "mode": "equalRange",
+      "rep": 1,
+      "seed": 7702599
+    },
+    {
+      "mode": "equalRange",
+      "rep": 2,
+      "seed": 7702736
+    },
+    {
+      "mode": "equalRange",
+      "rep": 3,
+      "seed": 7702873
+    },
+    {
+      "mode": "equalRange",
+      "rep": 4,
+      "seed": 7703010
+    },
+    {
+      "mode": "equalRange",
+      "rep": 5,
+      "seed": 7703147
+    }
+  ],
+  "claims": {
+    "stationary": {
+      "total": 0,
+      "sharedGroups": 0,
+      "sharedClaims": 0,
+      "exclusiveKept": 0,
+      "abstainKept": 0
+    },
+    "crossing": {
+      "total": 0,
+      "sharedGroups": 0,
+      "sharedClaims": 0,
+      "exclusiveKept": 0,
+      "abstainKept": 0
+    },
+    "parallel": {
+      "total": 0,
+      "sharedGroups": 0,
+      "sharedClaims": 0,
+      "exclusiveKept": 0,
+      "abstainKept": 0
+    },
+    "dropout": {
+      "total": 0,
+      "sharedGroups": 0,
+      "sharedClaims": 0,
+      "exclusiveKept": 0,
+      "abstainKept": 0
+    },
+    "oneOverlap": {
+      "total": 0,
+      "sharedGroups": 0,
+      "sharedClaims": 0,
+      "exclusiveKept": 0,
+      "abstainKept": 0
+    },
+    "twoOverlap": {
+      "total": 0,
+      "sharedGroups": 0,
+      "sharedClaims": 0,
+      "exclusiveKept": 0,
+      "abstainKept": 0
+    },
+    "staleStep": {
+      "total": 0,
+      "sharedGroups": 0,
+      "sharedClaims": 0,
+      "exclusiveKept": 0,
+      "abstainKept": 0
+    },
+    "emptyClutter": {
+      "total": 0,
+      "sharedGroups": 0,
+      "sharedClaims": 0,
+      "exclusiveKept": 0,
+      "abstainKept": 0
+    },
+    "weakCrossing": {
+      "total": 0,
+      "sharedGroups": 0,
+      "sharedClaims": 0,
+      "exclusiveKept": 0,
+      "abstainKept": 0
+    },
+    "equalRange": {
+      "total": 0,
+      "sharedGroups": 0,
+      "sharedClaims": 0,
+      "exclusiveKept": 0,
+      "abstainKept": 0
+    }
+  },
+  "result": {
+    "stationary": {
+      "position": {
+        "tp": 282,
+        "fp": 4,
+        "fn": 6,
+        "truth": 288,
+        "stationary": 288,
+        "stationaryTP": 282,
+        "dropoutTruth": 0,
+        "dropoutTP": 0,
+        "idChanges": 2,
+        "fragmentations": 0,
+        "velocitySE": 13.173733880128243,
+        "ghostCoast": 3,
+        "usedRadials": 0,
+        "staleUsed": 0,
+        "precision": 0.986013986013986,
+        "recall": 0.9791666666666666,
+        "f1": 0.9825783972125436,
+        "velocityRMSE": 0.21613738309059147
+      },
+      "joint": {
+        "tp": 282,
+        "fp": 0,
+        "fn": 6,
+        "truth": 288,
+        "stationary": 288,
+        "stationaryTP": 282,
+        "dropoutTruth": 0,
+        "dropoutTP": 0,
+        "idChanges": 0,
+        "fragmentations": 0,
+        "velocitySE": 9.750858856346325,
+        "ghostCoast": 0,
+        "usedRadials": 0,
+        "staleUsed": 0,
+        "precision": 1,
+        "recall": 0.9791666666666666,
+        "f1": 0.9894736842105263,
+        "velocityRMSE": 0.1859502989376112
+      },
+      "rangeOnly": {
+        "tp": 282,
+        "fp": 0,
+        "fn": 6,
+        "truth": 288,
+        "stationary": 288,
+        "stationaryTP": 282,
+        "dropoutTruth": 0,
+        "dropoutTP": 0,
+        "idChanges": 0,
+        "fragmentations": 0,
+        "velocitySE": 9.750858856346325,
+        "ghostCoast": 0,
+        "usedRadials": 0,
+        "staleUsed": 0,
+        "precision": 1,
+        "recall": 0.9791666666666666,
+        "f1": 0.9894736842105263,
+        "velocityRMSE": 0.1859502989376112
+      }
+    },
+    "crossing": {
+      "position": {
+        "tp": 527,
+        "fp": 61,
+        "fn": 49,
+        "truth": 576,
+        "stationary": 0,
+        "stationaryTP": 0,
+        "dropoutTruth": 0,
+        "dropoutTP": 0,
+        "idChanges": 23,
+        "fragmentations": 16,
+        "velocitySE": 104.9702571236592,
+        "ghostCoast": 33,
+        "usedRadials": 0,
+        "staleUsed": 0,
+        "precision": 0.8962585034013606,
+        "recall": 0.9149305555555556,
+        "f1": 0.9054982817869416,
+        "velocityRMSE": 0.4463009619323537
+      },
+      "joint": {
+        "tp": 527,
+        "fp": 53,
+        "fn": 49,
+        "truth": 576,
+        "stationary": 0,
+        "stationaryTP": 0,
+        "dropoutTruth": 0,
+        "dropoutTP": 0,
+        "idChanges": 21,
+        "fragmentations": 16,
+        "velocitySE": 95.15179586127283,
+        "ghostCoast": 29,
+        "usedRadials": 0,
+        "staleUsed": 0,
+        "precision": 0.9086206896551724,
+        "recall": 0.9149305555555556,
+        "f1": 0.9117647058823529,
+        "velocityRMSE": 0.4249161003496821
+      },
+      "rangeOnly": {
+        "tp": 527,
+        "fp": 53,
+        "fn": 49,
+        "truth": 576,
+        "stationary": 0,
+        "stationaryTP": 0,
+        "dropoutTruth": 0,
+        "dropoutTP": 0,
+        "idChanges": 21,
+        "fragmentations": 16,
+        "velocitySE": 95.15179586127283,
+        "ghostCoast": 29,
+        "usedRadials": 0,
+        "staleUsed": 0,
+        "precision": 0.9086206896551724,
+        "recall": 0.9149305555555556,
+        "f1": 0.9117647058823529,
+        "velocityRMSE": 0.4249161003496821
+      }
+    },
+    "parallel": {
+      "position": {
+        "tp": 435,
+        "fp": 86,
+        "fn": 141,
+        "truth": 576,
+        "stationary": 0,
+        "stationaryTP": 0,
+        "dropoutTruth": 0,
+        "dropoutTP": 0,
+        "idChanges": 32,
+        "fragmentations": 30,
+        "velocitySE": 107.3540015017047,
+        "ghostCoast": 56,
+        "usedRadials": 0,
+        "staleUsed": 0,
+        "precision": 0.8349328214971209,
+        "recall": 0.7552083333333334,
+        "f1": 0.7930720145852325,
+        "velocityRMSE": 0.4967804424993962
+      },
+      "joint": {
+        "tp": 435,
+        "fp": 85,
+        "fn": 141,
+        "truth": 576,
+        "stationary": 0,
+        "stationaryTP": 0,
+        "dropoutTruth": 0,
+        "dropoutTP": 0,
+        "idChanges": 32,
+        "fragmentations": 30,
+        "velocitySE": 106.88674037126322,
+        "ghostCoast": 55,
+        "usedRadials": 0,
+        "staleUsed": 0,
+        "precision": 0.8365384615384616,
+        "recall": 0.7552083333333334,
+        "f1": 0.7937956204379562,
+        "velocityRMSE": 0.49569813851944167
+      },
+      "rangeOnly": {
+        "tp": 435,
+        "fp": 85,
+        "fn": 141,
+        "truth": 576,
+        "stationary": 0,
+        "stationaryTP": 0,
+        "dropoutTruth": 0,
+        "dropoutTP": 0,
+        "idChanges": 32,
+        "fragmentations": 30,
+        "velocitySE": 106.88674037126322,
+        "ghostCoast": 55,
+        "usedRadials": 0,
+        "staleUsed": 0,
+        "precision": 0.8365384615384616,
+        "recall": 0.7552083333333334,
+        "f1": 0.7937956204379562,
+        "velocityRMSE": 0.49569813851944167
+      }
+    },
+    "dropout": {
+      "position": {
+        "tp": 436,
+        "fp": 10,
+        "fn": 140,
+        "truth": 576,
+        "stationary": 0,
+        "stationaryTP": 0,
+        "dropoutTruth": 144,
+        "dropoutTP": 36,
+        "idChanges": 12,
+        "fragmentations": 14,
+        "velocitySE": 81.31519541355716,
+        "ghostCoast": 6,
+        "usedRadials": 0,
+        "staleUsed": 0,
+        "precision": 0.9775784753363229,
+        "recall": 0.7569444444444444,
+        "f1": 0.8532289628180039,
+        "velocityRMSE": 0.4318596320266733
+      },
+      "joint": {
+        "tp": 436,
+        "fp": 10,
+        "fn": 140,
+        "truth": 576,
+        "stationary": 0,
+        "stationaryTP": 0,
+        "dropoutTruth": 144,
+        "dropoutTP": 36,
+        "idChanges": 12,
+        "fragmentations": 14,
+        "velocitySE": 81.31519541355716,
+        "ghostCoast": 6,
+        "usedRadials": 0,
+        "staleUsed": 0,
+        "precision": 0.9775784753363229,
+        "recall": 0.7569444444444444,
+        "f1": 0.8532289628180039,
+        "velocityRMSE": 0.4318596320266733
+      },
+      "rangeOnly": {
+        "tp": 436,
+        "fp": 10,
+        "fn": 140,
+        "truth": 576,
+        "stationary": 0,
+        "stationaryTP": 0,
+        "dropoutTruth": 144,
+        "dropoutTP": 36,
+        "idChanges": 12,
+        "fragmentations": 14,
+        "velocitySE": 81.31519541355716,
+        "ghostCoast": 6,
+        "usedRadials": 0,
+        "staleUsed": 0,
+        "precision": 0.9775784753363229,
+        "recall": 0.7569444444444444,
+        "f1": 0.8532289628180039,
+        "velocityRMSE": 0.4318596320266733
+      }
+    },
+    "oneOverlap": {
+      "position": {
+        "tp": 504,
+        "fp": 315,
+        "fn": 72,
+        "truth": 576,
+        "stationary": 0,
+        "stationaryTP": 0,
+        "dropoutTruth": 0,
+        "dropoutTP": 0,
+        "idChanges": 19,
+        "fragmentations": 19,
+        "velocitySE": 89.50324403982025,
+        "ghostCoast": 185,
+        "usedRadials": 0,
+        "staleUsed": 0,
+        "precision": 0.6153846153846154,
+        "recall": 0.875,
+        "f1": 0.7225806451612903,
+        "velocityRMSE": 0.4214093041999785
+      },
+      "joint": {
+        "tp": 506,
+        "fp": 300,
+        "fn": 70,
+        "truth": 576,
+        "stationary": 0,
+        "stationaryTP": 0,
+        "dropoutTruth": 0,
+        "dropoutTP": 0,
+        "idChanges": 17,
+        "fragmentations": 17,
+        "velocitySE": 79.98037815327119,
+        "ghostCoast": 175,
+        "usedRadials": 0,
+        "staleUsed": 0,
+        "precision": 0.6277915632754343,
+        "recall": 0.8784722222222222,
+        "f1": 0.7322720694645442,
+        "velocityRMSE": 0.3975726203414918
+      },
+      "rangeOnly": {
+        "tp": 503,
+        "fp": 297,
+        "fn": 73,
+        "truth": 576,
+        "stationary": 0,
+        "stationaryTP": 0,
+        "dropoutTruth": 0,
+        "dropoutTP": 0,
+        "idChanges": 16,
+        "fragmentations": 18,
+        "velocitySE": 87.31367110391771,
+        "ghostCoast": 173,
+        "usedRadials": 0,
+        "staleUsed": 0,
+        "precision": 0.62875,
+        "recall": 0.8732638888888888,
+        "f1": 0.7311046511627907,
+        "velocityRMSE": 0.4166363249218306
+      }
+    },
+    "twoOverlap": {
+      "position": {
+        "tp": 454,
+        "fp": 448,
+        "fn": 122,
+        "truth": 576,
+        "stationary": 0,
+        "stationaryTP": 0,
+        "dropoutTruth": 0,
+        "dropoutTP": 0,
+        "idChanges": 23,
+        "fragmentations": 18,
+        "velocitySE": 81.29166773264247,
+        "ghostCoast": 282,
+        "usedRadials": 0,
+        "staleUsed": 0,
+        "precision": 0.5033259423503326,
+        "recall": 0.7881944444444444,
+        "f1": 0.6143437077131259,
+        "velocityRMSE": 0.42315072593112807
+      },
+      "joint": {
+        "tp": 455,
+        "fp": 440,
+        "fn": 121,
+        "truth": 576,
+        "stationary": 0,
+        "stationaryTP": 0,
+        "dropoutTruth": 0,
+        "dropoutTP": 0,
+        "idChanges": 22,
+        "fragmentations": 18,
+        "velocitySE": 78.35228018562125,
+        "ghostCoast": 278,
+        "usedRadials": 0,
+        "staleUsed": 0,
+        "precision": 0.5083798882681564,
+        "recall": 0.7899305555555556,
+        "f1": 0.6186267845003399,
+        "velocityRMSE": 0.4149732685303621
+      },
+      "rangeOnly": {
+        "tp": 455,
+        "fp": 439,
+        "fn": 121,
+        "truth": 576,
+        "stationary": 0,
+        "stationaryTP": 0,
+        "dropoutTruth": 0,
+        "dropoutTP": 0,
+        "idChanges": 21,
+        "fragmentations": 18,
+        "velocitySE": 77.5817628939129,
+        "ghostCoast": 277,
+        "usedRadials": 0,
+        "staleUsed": 0,
+        "precision": 0.5089485458612976,
+        "recall": 0.7899305555555556,
+        "f1": 0.6190476190476191,
+        "velocityRMSE": 0.4129278011924249
+      }
+    },
+    "staleStep": {
+      "position": {
+        "tp": 499,
+        "fp": 47,
+        "fn": 77,
+        "truth": 576,
+        "stationary": 0,
+        "stationaryTP": 0,
+        "dropoutTruth": 0,
+        "dropoutTP": 0,
+        "idChanges": 21,
+        "fragmentations": 22,
+        "velocitySE": 84.13586076375013,
+        "ghostCoast": 28,
+        "usedRadials": 0,
+        "staleUsed": 0,
+        "precision": 0.9139194139194139,
+        "recall": 0.8663194444444444,
+        "f1": 0.8894830659536542,
+        "velocityRMSE": 0.4106201887466237
+      },
+      "joint": {
+        "tp": 501,
+        "fp": 47,
+        "fn": 75,
+        "truth": 576,
+        "stationary": 0,
+        "stationaryTP": 0,
+        "dropoutTruth": 0,
+        "dropoutTP": 0,
+        "idChanges": 21,
+        "fragmentations": 21,
+        "velocitySE": 78.21090411554093,
+        "ghostCoast": 29,
+        "usedRadials": 0,
+        "staleUsed": 0,
+        "precision": 0.9142335766423357,
+        "recall": 0.8697916666666666,
+        "f1": 0.891459074733096,
+        "velocityRMSE": 0.39510706024187403
+      },
+      "rangeOnly": {
+        "tp": 499,
+        "fp": 47,
+        "fn": 77,
+        "truth": 576,
+        "stationary": 0,
+        "stationaryTP": 0,
+        "dropoutTruth": 0,
+        "dropoutTP": 0,
+        "idChanges": 21,
+        "fragmentations": 22,
+        "velocitySE": 84.13586076375013,
+        "ghostCoast": 28,
+        "usedRadials": 0,
+        "staleUsed": 0,
+        "precision": 0.9139194139194139,
+        "recall": 0.8663194444444444,
+        "f1": 0.8894830659536542,
+        "velocityRMSE": 0.4106201887466237
+      }
+    },
+    "emptyClutter": {
+      "position": {
+        "tp": 0,
+        "fp": 86,
+        "fn": 0,
+        "truth": 0,
+        "stationary": 0,
+        "stationaryTP": 0,
+        "dropoutTruth": 0,
+        "dropoutTP": 0,
+        "idChanges": 0,
+        "fragmentations": 0,
+        "velocitySE": 0,
+        "ghostCoast": 19,
+        "usedRadials": 0,
+        "staleUsed": 0,
+        "precision": 0,
+        "recall": null,
+        "f1": 0,
+        "velocityRMSE": null
+      },
+      "joint": {
+        "tp": 0,
+        "fp": 86,
+        "fn": 0,
+        "truth": 0,
+        "stationary": 0,
+        "stationaryTP": 0,
+        "dropoutTruth": 0,
+        "dropoutTP": 0,
+        "idChanges": 0,
+        "fragmentations": 0,
+        "velocitySE": 0,
+        "ghostCoast": 19,
+        "usedRadials": 0,
+        "staleUsed": 0,
+        "precision": 0,
+        "recall": null,
+        "f1": 0,
+        "velocityRMSE": null
+      },
+      "rangeOnly": {
+        "tp": 0,
+        "fp": 86,
+        "fn": 0,
+        "truth": 0,
+        "stationary": 0,
+        "stationaryTP": 0,
+        "dropoutTruth": 0,
+        "dropoutTP": 0,
+        "idChanges": 0,
+        "fragmentations": 0,
+        "velocitySE": 0,
+        "ghostCoast": 19,
+        "usedRadials": 0,
+        "staleUsed": 0,
+        "precision": 0,
+        "recall": null,
+        "f1": 0,
+        "velocityRMSE": null
+      }
+    },
+    "weakCrossing": {
+      "position": {
+        "tp": 441,
+        "fp": 45,
+        "fn": 135,
+        "truth": 576,
+        "stationary": 0,
+        "stationaryTP": 0,
+        "dropoutTruth": 0,
+        "dropoutTP": 0,
+        "idChanges": 15,
+        "fragmentations": 13,
+        "velocitySE": 52.260824122579976,
+        "ghostCoast": 31,
+        "usedRadials": 0,
+        "staleUsed": 0,
+        "precision": 0.9074074074074074,
+        "recall": 0.765625,
+        "f1": 0.8305084745762712,
+        "velocityRMSE": 0.34424594423061683
+      },
+      "joint": {
+        "tp": 442,
+        "fp": 46,
+        "fn": 134,
+        "truth": 576,
+        "stationary": 0,
+        "stationaryTP": 0,
+        "dropoutTruth": 0,
+        "dropoutTP": 0,
+        "idChanges": 14,
+        "fragmentations": 13,
+        "velocitySE": 53.638513324988125,
+        "ghostCoast": 33,
+        "usedRadials": 0,
+        "staleUsed": 0,
+        "precision": 0.9057377049180327,
+        "recall": 0.7673611111111112,
+        "f1": 0.8308270676691729,
+        "velocityRMSE": 0.34835915740112533
+      },
+      "rangeOnly": {
+        "tp": 442,
+        "fp": 44,
+        "fn": 134,
+        "truth": 576,
+        "stationary": 0,
+        "stationaryTP": 0,
+        "dropoutTruth": 0,
+        "dropoutTP": 0,
+        "idChanges": 13,
+        "fragmentations": 13,
+        "velocitySE": 53.89341688944733,
+        "ghostCoast": 31,
+        "usedRadials": 0,
+        "staleUsed": 0,
+        "precision": 0.9094650205761317,
+        "recall": 0.7673611111111112,
+        "f1": 0.832391713747646,
+        "velocityRMSE": 0.34918592102515894
+      }
+    },
+    "equalRange": {
+      "position": {
+        "tp": 561,
+        "fp": 18,
+        "fn": 15,
+        "truth": 576,
+        "stationary": 0,
+        "stationaryTP": 0,
+        "dropoutTruth": 0,
+        "dropoutTP": 0,
+        "idChanges": 0,
+        "fragmentations": 1,
+        "velocitySE": 30.260126181016556,
+        "ghostCoast": 12,
+        "usedRadials": 0,
+        "staleUsed": 0,
+        "precision": 0.9689119170984456,
+        "recall": 0.9739583333333334,
+        "f1": 0.9714285714285714,
+        "velocityRMSE": 0.23224904490867573
+      },
+      "joint": {
+        "tp": 561,
+        "fp": 18,
+        "fn": 15,
+        "truth": 576,
+        "stationary": 0,
+        "stationaryTP": 0,
+        "dropoutTruth": 0,
+        "dropoutTP": 0,
+        "idChanges": 0,
+        "fragmentations": 1,
+        "velocitySE": 30.260126181016556,
+        "ghostCoast": 12,
+        "usedRadials": 0,
+        "staleUsed": 0,
+        "precision": 0.9689119170984456,
+        "recall": 0.9739583333333334,
+        "f1": 0.9714285714285714,
+        "velocityRMSE": 0.23224904490867573
+      },
+      "rangeOnly": {
+        "tp": 561,
+        "fp": 18,
+        "fn": 15,
+        "truth": 576,
+        "stationary": 0,
+        "stationaryTP": 0,
+        "dropoutTruth": 0,
+        "dropoutTP": 0,
+        "idChanges": 0,
+        "fragmentations": 1,
+        "velocitySE": 30.260126181016556,
+        "ghostCoast": 12,
+        "usedRadials": 0,
+        "staleUsed": 0,
+        "precision": 0.9689119170984456,
+        "recall": 0.9739583333333334,
+        "f1": 0.9714285714285714,
+        "velocityRMSE": 0.23224904490867573
+      }
+    }
+  },
+  "sceneMetrics": [
+    {
+      "mode": "stationary",
+      "rep": 0,
+      "seed": 7612399,
+      "layout": [
+        [
+          0,
+          0
+        ],
+        [
+          9.811726368789095,
+          0
+        ],
+        [
+          10,
+          9.916889786662068
+        ],
+        [
+          0.09008077747421339,
+          9.824062363419216
+        ],
+        [
+          5.023407469096128,
+          0
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 47,
+          "fp": 0,
+          "fn": 1,
+          "truth": 48,
+          "stationary": 48,
+          "stationaryTP": 47,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 0.12578972755360654,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 47,
+          "fp": 0,
+          "fn": 1,
+          "truth": 48,
+          "stationary": 48,
+          "stationaryTP": 47,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 0.12578972755360654,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 47,
+          "fp": 0,
+          "fn": 1,
+          "truth": 48,
+          "stationary": 48,
+          "stationaryTP": 47,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 0.12578972755360654,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "stationary",
+      "rep": 1,
+      "seed": 7612536,
+      "layout": [
+        [
+          0.06443919352022931,
+          0
+        ],
+        [
+          10,
+          0.1514529183623381
+        ],
+        [
+          9.786874169192743,
+          9.84441264817724
+        ],
+        [
+          0.08114431885769591,
+          9.865283704653848
+        ],
+        [
+          4.9764260446536355,
+          0.17991419095778838
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 47,
+          "fp": 4,
+          "fn": 1,
+          "truth": 48,
+          "stationary": 48,
+          "stationaryTP": 47,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 2,
+          "fragmentations": 0,
+          "velocitySE": 5.665188085001524,
+          "ghostCoast": 3,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 47,
+          "fp": 0,
+          "fn": 1,
+          "truth": 48,
+          "stationary": 48,
+          "stationaryTP": 47,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 2.242313061219605,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 47,
+          "fp": 0,
+          "fn": 1,
+          "truth": 48,
+          "stationary": 48,
+          "stationaryTP": 47,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 2.242313061219605,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "stationary",
+      "rep": 2,
+      "seed": 7612673,
+      "layout": [
+        [
+          0.14464610518189147,
+          0.1761649862746708
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          9.927251710847486,
+          9.771935509692412
+        ],
+        [
+          0.07220786024117842,
+          9.90650504588848
+        ],
+        [
+          4.929444620211143,
+          0
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 47,
+          "fp": 0,
+          "fn": 1,
+          "truth": 48,
+          "stationary": 48,
+          "stationaryTP": 47,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 3.896799656847156,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 47,
+          "fp": 0,
+          "fn": 1,
+          "truth": 48,
+          "stationary": 48,
+          "stationaryTP": 47,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 3.8967996568471577,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 47,
+          "fp": 0,
+          "fn": 1,
+          "truth": 48,
+          "stationary": 48,
+          "stationaryTP": 47,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 3.8967996568471577,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "stationary",
+      "rep": 3,
+      "seed": 7612810,
+      "layout": [
+        [
+          0.22485301684355363,
+          0.08579861448379233
+        ],
+        [
+          10,
+          0.05046722019324079
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          0.06327140162466094,
+          9.947726387123112
+        ],
+        [
+          4.882463195768651,
+          0.16887391154887155
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 47,
+          "fp": 0,
+          "fn": 1,
+          "truth": 48,
+          "stationary": 48,
+          "stationaryTP": 47,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 3.3129799809946068,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 47,
+          "fp": 0,
+          "fn": 1,
+          "truth": 48,
+          "stationary": 48,
+          "stationaryTP": 47,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 3.312979980994606,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 47,
+          "fp": 0,
+          "fn": 1,
+          "truth": 48,
+          "stationary": 48,
+          "stationaryTP": 47,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 3.312979980994606,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "stationary",
+      "rep": 4,
+      "seed": 7612947,
+      "layout": [
+        [
+          0,
+          0
+        ],
+        [
+          9.971705520816613,
+          0.24997437110869214
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          0.054334943008143455,
+          9.988947728357743
+        ],
+        [
+          4.835481771326158,
+          0
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 47,
+          "fp": 0,
+          "fn": 1,
+          "truth": 48,
+          "stationary": 48,
+          "stationaryTP": 47,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 0.08650574052629523,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 47,
+          "fp": 0,
+          "fn": 1,
+          "truth": 48,
+          "stationary": 48,
+          "stationaryTP": 47,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 0.08650574052629523,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 47,
+          "fp": 0,
+          "fn": 1,
+          "truth": 48,
+          "stationary": 48,
+          "stationaryTP": 47,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 0.08650574052629523,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "stationary",
+      "rep": 5,
+      "seed": 7613084,
+      "layout": [
+        [
+          0,
+          0
+        ],
+        [
+          9.886700308823492,
+          0
+        ],
+        [
+          9.848384335811716,
+          10
+        ],
+        [
+          0.04539848439162597,
+          10
+        ],
+        [
+          4.788500346883666,
+          0.15783363213995472
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 47,
+          "fp": 0,
+          "fn": 1,
+          "truth": 48,
+          "stationary": 48,
+          "stationaryTP": 47,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 0.08647068920505419,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 47,
+          "fp": 0,
+          "fn": 1,
+          "truth": 48,
+          "stationary": 48,
+          "stationaryTP": 47,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 0.08647068920505419,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 47,
+          "fp": 0,
+          "fn": 1,
+          "truth": 48,
+          "stationary": 48,
+          "stationaryTP": 47,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 0.08647068920505419,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "crossing",
+      "rep": 0,
+      "seed": 7622406,
+      "layout": [
+        [
+          0.2005137781961821,
+          0
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          0,
+          9.878821208199952
+        ],
+        [
+          4.989516123139765,
+          0
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 84,
+          "fp": 18,
+          "fn": 12,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 8,
+          "fragmentations": 5,
+          "velocitySE": 29.99643479256172,
+          "ghostCoast": 6,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 84,
+          "fp": 15,
+          "fn": 12,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 7,
+          "fragmentations": 5,
+          "velocitySE": 28.257537885892912,
+          "ghostCoast": 5,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 84,
+          "fp": 15,
+          "fn": 12,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 7,
+          "fragmentations": 5,
+          "velocitySE": 28.257537885892912,
+          "ghostCoast": 5,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "crossing",
+      "rep": 1,
+      "seed": 7622543,
+      "layout": [
+        [
+          0,
+          0.2242227265960537
+        ],
+        [
+          9.951924394641537,
+          0.07092780311359093
+        ],
+        [
+          10,
+          9.951867211551871
+        ],
+        [
+          0,
+          9.920042549434584
+        ],
+        [
+          4.942534698697273,
+          0.1872861761949025
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 93,
+          "fp": 11,
+          "fn": 3,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 6,
+          "fragmentations": 1,
+          "velocitySE": 17.287470328873017,
+          "ghostCoast": 6,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 93,
+          "fp": 11,
+          "fn": 3,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 6,
+          "fragmentations": 1,
+          "velocitySE": 17.287470328872995,
+          "ghostCoast": 6,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 93,
+          "fp": 11,
+          "fn": 3,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 6,
+          "fragmentations": 1,
+          "velocitySE": 17.287470328872995,
+          "ghostCoast": 6,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "crossing",
+      "rep": 2,
+      "seed": 7622680,
+      "layout": [
+        [
+          0,
+          0.13385635480517522
+        ],
+        [
+          9.866919182648417,
+          0
+        ],
+        [
+          9.859792289964389,
+          9.879390073067043
+        ],
+        [
+          0,
+          9.961263890669215
+        ],
+        [
+          4.89555327425478,
+          0
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 85,
+          "fp": 5,
+          "fn": 11,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 2,
+          "fragmentations": 4,
+          "velocitySE": 13.392782718247254,
+          "ghostCoast": 3,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 85,
+          "fp": 5,
+          "fn": 11,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 2,
+          "fragmentations": 4,
+          "velocitySE": 13.392782718247254,
+          "ghostCoast": 3,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 85,
+          "fp": 5,
+          "fn": 11,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 2,
+          "fragmentations": 4,
+          "velocitySE": 13.392782718247254,
+          "ghostCoast": 3,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "crossing",
+      "rep": 3,
+      "seed": 7622817,
+      "layout": [
+        [
+          0,
+          0.04348998301429674
+        ],
+        [
+          9.781913970655296,
+          0
+        ],
+        [
+          10,
+          9.806912934582215
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          4.848571849812288,
+          0.17624589678598568
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 84,
+          "fp": 1,
+          "fn": 12,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 4,
+          "fragmentations": 4,
+          "velocitySE": 19.334858170469474,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 84,
+          "fp": 1,
+          "fn": 12,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 4,
+          "fragmentations": 4,
+          "velocitySE": 19.334858170469474,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 84,
+          "fp": 1,
+          "fn": 12,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 4,
+          "fragmentations": 4,
+          "velocitySE": 19.334858170469474,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "crossing",
+      "rep": 4,
+      "seed": 7622954,
+      "layout": [
+        [
+          0.021341424842830747,
+          0
+        ],
+        [
+          10,
+          0.16944925585994497
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          4.801590425369795,
+          0
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 94,
+          "fp": 12,
+          "fn": 2,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 6.447597540307626,
+          "ghostCoast": 9,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 94,
+          "fp": 12,
+          "fn": 2,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 6.447597540307626,
+          "ghostCoast": 9,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 94,
+          "fp": 12,
+          "fn": 2,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 6.447597540307626,
+          "ghostCoast": 9,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "crossing",
+      "rep": 5,
+      "seed": 7623091,
+      "layout": [
+        [
+          0.10154833650449291,
+          0
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          9.780924914928619,
+          10
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          4.754609000927303,
+          0.16520561737706885
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 87,
+          "fp": 14,
+          "fn": 9,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 3,
+          "fragmentations": 2,
+          "velocitySE": 18.511113573200106,
+          "ghostCoast": 9,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 87,
+          "fp": 9,
+          "fn": 9,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 2,
+          "fragmentations": 2,
+          "velocitySE": 10.43154921748257,
+          "ghostCoast": 6,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 87,
+          "fp": 9,
+          "fn": 9,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 2,
+          "fragmentations": 2,
+          "velocitySE": 10.43154921748257,
+          "ghostCoast": 6,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "parallel",
+      "rep": 0,
+      "seed": 7632413,
+      "layout": [
+        [
+          0,
+          0
+        ],
+        [
+          9.76213284448022,
+          0
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          0.204283093160484,
+          9.933580052980687
+        ],
+        [
+          4.955624777183402,
+          0
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 77,
+          "fp": 6,
+          "fn": 19,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 4,
+          "fragmentations": 8,
+          "velocitySE": 18.29577571916812,
+          "ghostCoast": 6,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 77,
+          "fp": 6,
+          "fn": 19,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 4,
+          "fragmentations": 8,
+          "velocitySE": 18.29577571916812,
+          "ghostCoast": 6,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 77,
+          "fp": 6,
+          "fn": 19,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 4,
+          "fragmentations": 8,
+          "velocitySE": 18.29577571916812,
+          "ghostCoast": 6,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "parallel",
+      "rep": 1,
+      "seed": 7632550,
+      "layout": [
+        [
+          0,
+          0.1819140951265581
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          0.1953466345439665,
+          9.97480139421532
+        ],
+        [
+          4.90864335274091,
+          0.19465816143201664
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 77,
+          "fp": 15,
+          "fn": 19,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 7,
+          "fragmentations": 4,
+          "velocitySE": 29.893931322445376,
+          "ghostCoast": 11,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 77,
+          "fp": 14,
+          "fn": 19,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 7,
+          "fragmentations": 4,
+          "velocitySE": 29.72177496922729,
+          "ghostCoast": 10,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 77,
+          "fp": 14,
+          "fn": 19,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 7,
+          "fragmentations": 4,
+          "velocitySE": 29.72177496922729,
+          "ghostCoast": 10,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "parallel",
+      "rep": 2,
+      "seed": 7632687,
+      "layout": [
+        [
+          0.07720909785712138,
+          0.09154772333567962
+        ],
+        [
+          10,
+          0.1899098387802951
+        ],
+        [
+          9.792332869081292,
+          9.986844636441674
+        ],
+        [
+          0.18641017592744902,
+          10
+        ],
+        [
+          4.8616619282984175,
+          0
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 74,
+          "fp": 4,
+          "fn": 22,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 4,
+          "fragmentations": 5,
+          "velocitySE": 20.294845616260282,
+          "ghostCoast": 3,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 74,
+          "fp": 4,
+          "fn": 22,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 4,
+          "fragmentations": 5,
+          "velocitySE": 20.294845616260297,
+          "ghostCoast": 3,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 74,
+          "fp": 4,
+          "fn": 22,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 4,
+          "fragmentations": 5,
+          "velocitySE": 20.294845616260297,
+          "ghostCoast": 3,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "parallel",
+      "rep": 3,
+      "seed": 7632824,
+      "layout": [
+        [
+          0.15741600951878354,
+          0.0011813515448011458
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          9.932710410736036,
+          9.914367497956846
+        ],
+        [
+          0.17747371731093153,
+          10
+        ],
+        [
+          4.814680503855925,
+          0.1836178820230998
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 56,
+          "fp": 20,
+          "fn": 40,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 4,
+          "fragmentations": 3,
+          "velocitySE": 10.535124830699928,
+          "ghostCoast": 14,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 56,
+          "fp": 20,
+          "fn": 40,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 4,
+          "fragmentations": 3,
+          "velocitySE": 10.240020053476513,
+          "ghostCoast": 14,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 56,
+          "fp": 20,
+          "fn": 40,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 4,
+          "fragmentations": 3,
+          "velocitySE": 10.240020053476513,
+          "ghostCoast": 14,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "parallel",
+      "rep": 4,
+      "seed": 7632961,
+      "layout": [
+        [
+          0.2376229211804457,
+          0
+        ],
+        [
+          9.922111996507738,
+          0.0889241406111978
+        ],
+        [
+          10,
+          9.841890359472018
+        ],
+        [
+          0.16853725869441405,
+          10
+        ],
+        [
+          4.767699079413433,
+          0
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 71,
+          "fp": 16,
+          "fn": 25,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 3,
+          "fragmentations": 5,
+          "velocitySE": 6.394278725952773,
+          "ghostCoast": 8,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 71,
+          "fp": 16,
+          "fn": 25,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 3,
+          "fragmentations": 5,
+          "velocitySE": 6.394278725952773,
+          "ghostCoast": 8,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 71,
+          "fp": 16,
+          "fn": 25,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 3,
+          "fragmentations": 5,
+          "velocitySE": 6.394278725952773,
+          "ghostCoast": 8,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "parallel",
+      "rep": 5,
+      "seed": 7633098,
+      "layout": [
+        [
+          0,
+          0
+        ],
+        [
+          9.837106784514617,
+          0
+        ],
+        [
+          10,
+          9.76941322098719
+        ],
+        [
+          0.15960080007789657,
+          10
+        ],
+        [
+          5.22071765497094,
+          0.17257760261418298
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 80,
+          "fp": 25,
+          "fn": 16,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 10,
+          "fragmentations": 5,
+          "velocitySE": 21.940045287178222,
+          "ghostCoast": 14,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 80,
+          "fp": 25,
+          "fn": 16,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 10,
+          "fragmentations": 5,
+          "velocitySE": 21.940045287178222,
+          "ghostCoast": 14,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 80,
+          "fp": 25,
+          "fn": 16,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 10,
+          "fragmentations": 5,
+          "velocitySE": 21.940045287178222,
+          "ghostCoast": 14,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "dropout",
+      "rep": 0,
+      "seed": 7642420,
+      "layout": [
+        [
+          0.133076770871412,
+          0.22997183544794098
+        ],
+        [
+          9.987336082325783,
+          0.21037042170064524
+        ],
+        [
+          9.944118364888709,
+          10
+        ],
+        [
+          0.011384251003619283,
+          9.988338897761423
+        ],
+        [
+          4.9217334312270395,
+          0
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 73,
+          "fp": 1,
+          "fn": 23,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 24,
+          "dropoutTP": 6,
+          "idChanges": 2,
+          "fragmentations": 3,
+          "velocitySE": 7.4347822956356655,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 73,
+          "fp": 1,
+          "fn": 23,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 24,
+          "dropoutTP": 6,
+          "idChanges": 2,
+          "fragmentations": 3,
+          "velocitySE": 7.4347822956356655,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 73,
+          "fp": 1,
+          "fn": 23,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 24,
+          "dropoutTP": 6,
+          "idChanges": 2,
+          "fragmentations": 3,
+          "velocitySE": 7.4347822956356655,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "dropout",
+      "rep": 1,
+      "seed": 7642557,
+      "layout": [
+        [
+          0.21328368253307417,
+          0.1396054636570625
+        ],
+        [
+          9.902330870332662,
+          0
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          0.0024477923871017992,
+          10
+        ],
+        [
+          4.874752006784547,
+          0.20203014666913077
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 72,
+          "fp": 0,
+          "fn": 24,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 24,
+          "dropoutTP": 6,
+          "idChanges": 2,
+          "fragmentations": 2,
+          "velocitySE": 8.462233253856619,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 72,
+          "fp": 0,
+          "fn": 24,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 24,
+          "dropoutTP": 6,
+          "idChanges": 2,
+          "fragmentations": 2,
+          "velocitySE": 8.462233253856619,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 72,
+          "fp": 0,
+          "fn": 24,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 24,
+          "dropoutTP": 6,
+          "idChanges": 2,
+          "fragmentations": 2,
+          "velocitySE": 8.462233253856619,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "dropout",
+      "rep": 2,
+      "seed": 7642694,
+      "layout": [
+        [
+          0,
+          0.049239091866184026
+        ],
+        [
+          9.817325658339541,
+          0.10938472353154793
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          4.827770582342055,
+          0
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 71,
+          "fp": 1,
+          "fn": 25,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 24,
+          "dropoutTP": 6,
+          "idChanges": 2,
+          "fragmentations": 3,
+          "velocitySE": 4.652799105231626,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 71,
+          "fp": 1,
+          "fn": 25,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 24,
+          "dropoutTP": 6,
+          "idChanges": 2,
+          "fragmentations": 3,
+          "velocitySE": 4.652799105231626,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 71,
+          "fp": 1,
+          "fn": 25,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 24,
+          "dropoutTP": 6,
+          "idChanges": 2,
+          "fragmentations": 3,
+          "velocitySE": 4.652799105231626,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "dropout",
+      "rep": 3,
+      "seed": 7642831,
+      "layout": [
+        [
+          0,
+          0
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          9.865250989852939,
+          10
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          4.780789157899562,
+          0.19098986726021394
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 73,
+          "fp": 0,
+          "fn": 23,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 24,
+          "dropoutTP": 6,
+          "idChanges": 2,
+          "fragmentations": 2,
+          "velocitySE": 9.394868224291521,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 73,
+          "fp": 0,
+          "fn": 23,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 24,
+          "dropoutTP": 6,
+          "idChanges": 2,
+          "fragmentations": 2,
+          "velocitySE": 9.394868224291521,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 73,
+          "fp": 0,
+          "fn": 23,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 24,
+          "dropoutTP": 6,
+          "idChanges": 2,
+          "fragmentations": 2,
+          "velocitySE": 9.394868224291521,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "dropout",
+      "rep": 4,
+      "seed": 7642968,
+      "layout": [
+        [
+          0,
+          0
+        ],
+        [
+          10,
+          0.00839902536245063
+        ],
+        [
+          10,
+          9.949344922846649
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          5.23380773345707,
+          0
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 73,
+          "fp": 8,
+          "fn": 23,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 24,
+          "dropoutTP": 6,
+          "idChanges": 2,
+          "fragmentations": 2,
+          "velocitySE": 29.229400648160215,
+          "ghostCoast": 6,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 73,
+          "fp": 8,
+          "fn": 23,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 24,
+          "dropoutTP": 6,
+          "idChanges": 2,
+          "fragmentations": 2,
+          "velocitySE": 29.229400648160215,
+          "ghostCoast": 6,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 73,
+          "fp": 8,
+          "fn": 23,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 24,
+          "dropoutTP": 6,
+          "idChanges": 2,
+          "fragmentations": 2,
+          "velocitySE": 29.229400648160215,
+          "ghostCoast": 6,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "dropout",
+      "rep": 5,
+      "seed": 7643105,
+      "layout": [
+        [
+          0.034111329179722816,
+          0
+        ],
+        [
+          10,
+          0.20790617627790198
+        ],
+        [
+          10,
+          9.87686778436182
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          5.186826309014577,
+          0.1799495878512971
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 74,
+          "fp": 0,
+          "fn": 22,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 24,
+          "dropoutTP": 6,
+          "idChanges": 2,
+          "fragmentations": 2,
+          "velocitySE": 22.141111886381516,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 74,
+          "fp": 0,
+          "fn": 22,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 24,
+          "dropoutTP": 6,
+          "idChanges": 2,
+          "fragmentations": 2,
+          "velocitySE": 22.141111886381516,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 74,
+          "fp": 0,
+          "fn": 22,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 24,
+          "dropoutTP": 6,
+          "idChanges": 2,
+          "fragmentations": 2,
+          "velocitySE": 22.141111886381516,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "oneOverlap",
+      "rep": 0,
+      "seed": 7652427,
+      "layout": [
+        [
+          0,
+          0.18766320397844538
+        ],
+        [
+          10,
+          0.12984530645189807
+        ],
+        [
+          9.876658944005612,
+          9.846708040160593
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          4.887842085270677,
+          0
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 86,
+          "fp": 46,
+          "fn": 10,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 2,
+          "fragmentations": 3,
+          "velocitySE": 13.842735788757274,
+          "ghostCoast": 25,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 86,
+          "fp": 45,
+          "fn": 10,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 2,
+          "fragmentations": 2,
+          "velocitySE": 12.99854688583867,
+          "ghostCoast": 24,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 86,
+          "fp": 45,
+          "fn": 10,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 2,
+          "fragmentations": 2,
+          "velocitySE": 12.99854688583867,
+          "ghostCoast": 24,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "oneOverlap",
+      "rep": 1,
+      "seed": 7652564,
+      "layout": [
+        [
+          0,
+          0.0972968321875669
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          10,
+          9.774230901675764
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          4.840860660828184,
+          0.2094021319062449
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 89,
+          "fp": 43,
+          "fn": 7,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 1,
+          "fragmentations": 1,
+          "velocitySE": 6.36037117453419,
+          "ghostCoast": 30,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 89,
+          "fp": 43,
+          "fn": 7,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 1,
+          "fragmentations": 1,
+          "velocitySE": 6.360371174534189,
+          "ghostCoast": 30,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 89,
+          "fp": 43,
+          "fn": 7,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 1,
+          "fragmentations": 1,
+          "velocitySE": 6.360371174534189,
+          "ghostCoast": 30,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "oneOverlap",
+      "rep": 2,
+      "seed": 7652701,
+      "layout": [
+        [
+          0.009772090532351285,
+          0.0069304603966884315
+        ],
+        [
+          10,
+          0.028859608282800764
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          4.793879236385692,
+          0
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 84,
+          "fp": 52,
+          "fn": 12,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 1,
+          "fragmentations": 2,
+          "velocitySE": 6.895100748399528,
+          "ghostCoast": 24,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 84,
+          "fp": 52,
+          "fn": 12,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 1,
+          "fragmentations": 2,
+          "velocitySE": 6.895100748399528,
+          "ghostCoast": 24,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 84,
+          "fp": 52,
+          "fn": 12,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 1,
+          "fragmentations": 2,
+          "velocitySE": 6.895100748399528,
+          "ghostCoast": 24,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "oneOverlap",
+      "rep": 3,
+      "seed": 7652838,
+      "layout": [
+        [
+          0.08997900219401345,
+          0
+        ],
+        [
+          9.957523684191983,
+          0.2283667591982521
+        ],
+        [
+          9.797791568969842,
+          10
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          5.2468978119431995,
+          0.19836185249732807
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 82,
+          "fp": 40,
+          "fn": 14,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 2,
+          "fragmentations": 7,
+          "velocitySE": 14.97080248547547,
+          "ghostCoast": 24,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 82,
+          "fp": 40,
+          "fn": 14,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 2,
+          "fragmentations": 7,
+          "velocitySE": 14.970802485475474,
+          "ghostCoast": 24,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 82,
+          "fp": 40,
+          "fn": 14,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 2,
+          "fragmentations": 7,
+          "velocitySE": 14.970802485475474,
+          "ghostCoast": 24,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "oneOverlap",
+      "rep": 4,
+      "seed": 7652975,
+      "layout": [
+        [
+          0.1701859138556756,
+          0
+        ],
+        [
+          9.872518472198863,
+          0
+        ],
+        [
+          9.938169110624585,
+          10
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          5.199916387500707,
+          0
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 89,
+          "fp": 76,
+          "fn": 7,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 10,
+          "fragmentations": 3,
+          "velocitySE": 37.56625840240497,
+          "ghostCoast": 48,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 91,
+          "fp": 62,
+          "fn": 5,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 8,
+          "fragmentations": 2,
+          "velocitySE": 28.887581418774516,
+          "ghostCoast": 39,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 88,
+          "fp": 59,
+          "fn": 8,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 7,
+          "fragmentations": 3,
+          "velocitySE": 36.22087436942104,
+          "ghostCoast": 37,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "oneOverlap",
+      "rep": 5,
+      "seed": 7653112,
+      "layout": [
+        [
+          0,
+          0.235831345024053
+        ],
+        [
+          9.787513260205742,
+          0.1273810610291548
+        ],
+        [
+          10,
+          9.984322347736452
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          5.152934963058215,
+          0.18732157308841124
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 74,
+          "fp": 58,
+          "fn": 22,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 3,
+          "fragmentations": 3,
+          "velocitySE": 9.867975440248813,
+          "ghostCoast": 34,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 74,
+          "fp": 58,
+          "fn": 22,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 3,
+          "fragmentations": 3,
+          "velocitySE": 9.867975440248813,
+          "ghostCoast": 34,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 74,
+          "fp": 58,
+          "fn": 22,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 3,
+          "fragmentations": 3,
+          "velocitySE": 9.867975440248813,
+          "ghostCoast": 34,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "twoOverlap",
+      "rep": 0,
+      "seed": 7662434,
+      "layout": [
+        [
+          0.06563976354664192,
+          0.1453545725089498
+        ],
+        [
+          9.937742558016907,
+          0.0493201912031509
+        ],
+        [
+          9.809199523122516,
+          9.954162603535224
+        ],
+        [
+          0.12558656668988988,
+          10
+        ],
+        [
+          4.853950739314314,
+          0
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 74,
+          "fp": 69,
+          "fn": 22,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 2,
+          "fragmentations": 3,
+          "velocitySE": 9.70854251322564,
+          "ghostCoast": 47,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 74,
+          "fp": 69,
+          "fn": 22,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 2,
+          "fragmentations": 3,
+          "velocitySE": 9.70854251322564,
+          "ghostCoast": 47,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 74,
+          "fp": 69,
+          "fn": 22,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 2,
+          "fragmentations": 3,
+          "velocitySE": 9.70854251322564,
+          "ghostCoast": 47,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "twoOverlap",
+      "rep": 1,
+      "seed": 7662571,
+      "layout": [
+        [
+          0.14584667520830408,
+          0.05498820071807131
+        ],
+        [
+          9.852737346023787,
+          0.24882734211860225
+        ],
+        [
+          9.949577064777259,
+          9.881685465050396
+        ],
+        [
+          0.1166501080733724,
+          10
+        ],
+        [
+          4.8069693148718216,
+          0.21677411714335904
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 74,
+          "fp": 83,
+          "fn": 22,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 4,
+          "fragmentations": 3,
+          "velocitySE": 17.062285091424116,
+          "ghostCoast": 55,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 74,
+          "fp": 83,
+          "fn": 22,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 4,
+          "fragmentations": 3,
+          "velocitySE": 17.062285091424116,
+          "ghostCoast": 55,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 74,
+          "fp": 83,
+          "fn": 22,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 4,
+          "fragmentations": 3,
+          "velocitySE": 17.062285091424116,
+          "ghostCoast": 55,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "twoOverlap",
+      "rep": 2,
+      "seed": 7662708,
+      "layout": [
+        [
+          0.22605358686996624,
+          0
+        ],
+        [
+          9.767732134030666,
+          0
+        ],
+        [
+          10,
+          9.809208326565567
+        ],
+        [
+          0.10771364945685491,
+          10
+        ],
+        [
+          4.759987890429329,
+          0
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 70,
+          "fp": 94,
+          "fn": 26,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 5,
+          "fragmentations": 2,
+          "velocitySE": 17.576856201470545,
+          "ghostCoast": 56,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 71,
+          "fp": 91,
+          "fn": 25,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 4,
+          "fragmentations": 2,
+          "velocitySE": 14.1972018973476,
+          "ghostCoast": 55,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 71,
+          "fp": 91,
+          "fn": 25,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 4,
+          "fragmentations": 2,
+          "velocitySE": 14.1972018973476,
+          "ghostCoast": 55,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "twoOverlap",
+      "rep": 3,
+      "seed": 7662845,
+      "layout": [
+        [
+          0,
+          0
+        ],
+        [
+          10,
+          0.14784164394950494
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          0.09877719084033743,
+          10
+        ],
+        [
+          5.213006465986837,
+          0.2057338377344422
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 81,
+          "fp": 60,
+          "fn": 15,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 5,
+          "fragmentations": 5,
+          "velocitySE": 13.845513254079151,
+          "ghostCoast": 37,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 81,
+          "fp": 60,
+          "fn": 15,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 5,
+          "fragmentations": 5,
+          "velocitySE": 13.845513254079151,
+          "ghostCoast": 37,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 81,
+          "fp": 60,
+          "fn": 15,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 5,
+          "fragmentations": 5,
+          "velocitySE": 13.845513254079151,
+          "ghostCoast": 37,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "twoOverlap",
+      "rep": 4,
+      "seed": 7662982,
+      "layout": [
+        [
+          0,
+          0
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          9.870709689741489,
+          10
+        ],
+        [
+          0.08984073222381994,
+          9.762741952261422
+        ],
+        [
+          5.166025041544344,
+          0
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 73,
+          "fp": 75,
+          "fn": 23,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 4,
+          "fragmentations": 3,
+          "velocitySE": 15.773060095962592,
+          "ghostCoast": 43,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 73,
+          "fp": 70,
+          "fn": 23,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 4,
+          "fragmentations": 3,
+          "velocitySE": 16.213326853064324,
+          "ghostCoast": 40,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 73,
+          "fp": 70,
+          "fn": 23,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 4,
+          "fragmentations": 3,
+          "velocitySE": 16.213326853064324,
+          "ghostCoast": 40,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "twoOverlap",
+      "rep": 5,
+      "seed": 7663119,
+      "layout": [
+        [
+          0,
+          0.1935227135545574
+        ],
+        [
+          10,
+          0.04685594578040764
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          0.08090427360730246,
+          9.803963293496054
+        ],
+        [
+          5.119043617101852,
+          0.19469355832552537
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 82,
+          "fp": 67,
+          "fn": 14,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 3,
+          "fragmentations": 2,
+          "velocitySE": 7.325410576480422,
+          "ghostCoast": 44,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 82,
+          "fp": 67,
+          "fn": 14,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 3,
+          "fragmentations": 2,
+          "velocitySE": 7.325410576480422,
+          "ghostCoast": 44,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 82,
+          "fp": 66,
+          "fn": 14,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 2,
+          "fragmentations": 2,
+          "velocitySE": 6.554893284772064,
+          "ghostCoast": 43,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "staleStep",
+      "rep": 0,
+      "seed": 7672441,
+      "layout": [
+        [
+          0,
+          0.10304594103945419
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          4.820059393357951,
+          0
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 92,
+          "fp": 8,
+          "fn": 4,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 3,
+          "fragmentations": 1,
+          "velocitySE": 12.440156527275013,
+          "ghostCoast": 6,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 94,
+          "fp": 8,
+          "fn": 2,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 4,
+          "fragmentations": 0,
+          "velocitySE": 9.489161729003564,
+          "ghostCoast": 6,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 92,
+          "fp": 8,
+          "fn": 4,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 3,
+          "fragmentations": 1,
+          "velocitySE": 12.440156527275013,
+          "ghostCoast": 6,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "staleStep",
+      "rep": 1,
+      "seed": 7672578,
+      "layout": [
+        [
+          0,
+          0.012679569248575717
+        ],
+        [
+          10,
+          0.16830222686985508
+        ],
+        [
+          9.882117643894162,
+          9.989140028425027
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          4.773077968915459,
+          0.22414610238047317
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 80,
+          "fp": 13,
+          "fn": 16,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 3,
+          "fragmentations": 3,
+          "velocitySE": 14.070638445201668,
+          "ghostCoast": 8,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 80,
+          "fp": 11,
+          "fn": 16,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 2,
+          "fragmentations": 3,
+          "velocitySE": 11.096676595263878,
+          "ghostCoast": 7,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 80,
+          "fp": 13,
+          "fn": 16,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 3,
+          "fragmentations": 3,
+          "velocitySE": 14.070638445201668,
+          "ghostCoast": 8,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "staleStep",
+      "rep": 2,
+      "seed": 7672715,
+      "layout": [
+        [
+          0,
+          0
+        ],
+        [
+          9.992935371876229,
+          0
+        ],
+        [
+          10,
+          9.916662889940199
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          5.226096544472966,
+          0
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 78,
+          "fp": 10,
+          "fn": 18,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 4,
+          "fragmentations": 7,
+          "velocitySE": 15.396198491764274,
+          "ghostCoast": 5,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 78,
+          "fp": 10,
+          "fn": 18,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 4,
+          "fragmentations": 7,
+          "velocitySE": 15.39619849176431,
+          "ghostCoast": 5,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 78,
+          "fp": 10,
+          "fn": 18,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 4,
+          "fragmentations": 7,
+          "velocitySE": 15.396198491764274,
+          "ghostCoast": 5,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "staleStep",
+      "rep": 3,
+      "seed": 7672852,
+      "layout": [
+        [
+          0.022541994869243354,
+          0
+        ],
+        [
+          9.907930159883108,
+          0.06731652870075777
+        ],
+        [
+          10,
+          9.84418575145537
+        ],
+        [
+          0,
+          9.776279455807526
+        ],
+        [
+          5.179115120030474,
+          0.21310582297155634
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 83,
+          "fp": 1,
+          "fn": 13,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 2,
+          "fragmentations": 2,
+          "velocitySE": 18.785446460616036,
+          "ghostCoast": 1,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 83,
+          "fp": 1,
+          "fn": 13,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 2,
+          "fragmentations": 2,
+          "velocitySE": 18.785446460616036,
+          "ghostCoast": 1,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 83,
+          "fp": 1,
+          "fn": 13,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 2,
+          "fragmentations": 2,
+          "velocitySE": 18.785446460616036,
+          "ghostCoast": 1,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "staleStep",
+      "rep": 4,
+      "seed": 7672989,
+      "layout": [
+        [
+          0.10274890653090551,
+          0.2415804538759403
+        ],
+        [
+          9.822924947889987,
+          0
+        ],
+        [
+          9.803250268858392,
+          9.771708612970542
+        ],
+        [
+          0,
+          9.817500797042158
+        ],
+        [
+          5.1321336955879815,
+          0
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 77,
+          "fp": 13,
+          "fn": 19,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 3,
+          "fragmentations": 7,
+          "velocitySE": 13.640768858467304,
+          "ghostCoast": 8,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 77,
+          "fp": 15,
+          "fn": 19,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 3,
+          "fragmentations": 7,
+          "velocitySE": 13.640768858467304,
+          "ghostCoast": 10,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 77,
+          "fp": 13,
+          "fn": 19,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 3,
+          "fragmentations": 7,
+          "velocitySE": 13.640768858467304,
+          "ghostCoast": 8,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "staleStep",
+      "rep": 5,
+      "seed": 7673126,
+      "layout": [
+        [
+          0.18295581819256768,
+          0.15121408208506182
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          9.943627810513135,
+          10
+        ],
+        [
+          0,
+          9.85872213827679
+        ],
+        [
+          5.085152271145489,
+          0.2020655435626395
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 89,
+          "fp": 2,
+          "fn": 7,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 6,
+          "fragmentations": 2,
+          "velocitySE": 9.802651980425836,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 89,
+          "fp": 2,
+          "fn": 7,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 6,
+          "fragmentations": 2,
+          "velocitySE": 9.802651980425836,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 89,
+          "fp": 2,
+          "fn": 7,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 6,
+          "fragmentations": 2,
+          "velocitySE": 9.802651980425836,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "emptyClutter",
+      "rep": 0,
+      "seed": 7682448,
+      "layout": [
+        [
+          0,
+          0.0607373095699586
+        ],
+        [
+          9.888149033708032,
+          0
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          0.23978888237616047,
+          10
+        ],
+        [
+          4.786168047401588,
+          0
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 0,
+          "fp": 14,
+          "fn": 0,
+          "truth": 0,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 0,
+          "ghostCoast": 3,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 0,
+          "fp": 14,
+          "fn": 0,
+          "truth": 0,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 0,
+          "ghostCoast": 3,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 0,
+          "fp": 14,
+          "fn": 0,
+          "truth": 0,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 0,
+          "ghostCoast": 3,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "emptyClutter",
+      "rep": 1,
+      "seed": 7682585,
+      "layout": [
+        [
+          0.07840966788353398,
+          0
+        ],
+        [
+          9.803143821714912,
+          0.0877771116211079
+        ],
+        [
+          9.814658223011065,
+          10
+        ],
+        [
+          0.230852423759643,
+          10
+        ],
+        [
+          5.239186622959096,
+          0.2315180876175873
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 0,
+          "fp": 14,
+          "fn": 0,
+          "truth": 0,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 0,
+          "ghostCoast": 3,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 0,
+          "fp": 14,
+          "fn": 0,
+          "truth": 0,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 0,
+          "ghostCoast": 3,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 0,
+          "fp": 14,
+          "fn": 0,
+          "truth": 0,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 0,
+          "ghostCoast": 3,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "emptyClutter",
+      "rep": 2,
+      "seed": 7682722,
+      "layout": [
+        [
+          0.15861657954519615,
+          0
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          9.955035764665809,
+          10
+        ],
+        [
+          0.2219159651431255,
+          9.78981695935363
+        ],
+        [
+          5.192205198516604,
+          0
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 0,
+          "fp": 15,
+          "fn": 0,
+          "truth": 0,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 0,
+          "ghostCoast": 3,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 0,
+          "fp": 15,
+          "fn": 0,
+          "truth": 0,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 0,
+          "ghostCoast": 3,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 0,
+          "fp": 15,
+          "fn": 0,
+          "truth": 0,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 0,
+          "ghostCoast": 3,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "emptyClutter",
+      "rep": 3,
+      "seed": 7682859,
+      "layout": [
+        [
+          0.2388234912068583,
+          0
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          10,
+          9.951640314830001
+        ],
+        [
+          0.21297950652660802,
+          9.831038300588261
+        ],
+        [
+          5.145223774074111,
+          0.22047780820867047
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 0,
+          "fp": 14,
+          "fn": 0,
+          "truth": 0,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 0,
+          "ghostCoast": 3,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 0,
+          "fp": 14,
+          "fn": 0,
+          "truth": 0,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 0,
+          "ghostCoast": 3,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 0,
+          "fp": 14,
+          "fn": 0,
+          "truth": 0,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 0,
+          "ghostCoast": 3,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "emptyClutter",
+      "rep": 4,
+      "seed": 7682996,
+      "layout": [
+        [
+          0,
+          0.1992718224064447
+        ],
+        [
+          10,
+          0.18629856436746195
+        ],
+        [
+          10,
+          9.879163176345173
+        ],
+        [
+          0.20404304791009054,
+          9.872259641822893
+        ],
+        [
+          5.098242349631619,
+          0
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 0,
+          "fp": 15,
+          "fn": 0,
+          "truth": 0,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 0,
+          "ghostCoast": 4,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 0,
+          "fp": 15,
+          "fn": 0,
+          "truth": 0,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 0,
+          "ghostCoast": 4,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 0,
+          "fp": 15,
+          "fn": 0,
+          "truth": 0,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 0,
+          "ghostCoast": 4,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "emptyClutter",
+      "rep": 5,
+      "seed": 7683133,
+      "layout": [
+        [
+          0,
+          0.10890545061556622
+        ],
+        [
+          9.96312297374243,
+          0
+        ],
+        [
+          9.876168389630038,
+          9.806686037860345
+        ],
+        [
+          0.19510658929357305,
+          9.913480983057525
+        ],
+        [
+          5.051260925189126,
+          0.20943752879975364
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 0,
+          "fp": 14,
+          "fn": 0,
+          "truth": 0,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 0,
+          "ghostCoast": 3,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 0,
+          "fp": 14,
+          "fn": 0,
+          "truth": 0,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 0,
+          "ghostCoast": 3,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 0,
+          "fp": 14,
+          "fn": 0,
+          "truth": 0,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 0,
+          "ghostCoast": 3,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "weakCrossing",
+      "rep": 0,
+      "seed": 7692455,
+      "layout": [
+        [
+          0.21448425255948678,
+          0.018428678100463003
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          10,
+          9.776526293659117
+        ],
+        [
+          0.04689004021929577,
+          9.762133121665101
+        ],
+        [
+          4.752276701445226,
+          0
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 80,
+          "fp": 10,
+          "fn": 16,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 4,
+          "fragmentations": 3,
+          "velocitySE": 9.54573604055396,
+          "ghostCoast": 7,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 81,
+          "fp": 7,
+          "fn": 15,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 3,
+          "fragmentations": 3,
+          "velocitySE": 10.124803005940233,
+          "ghostCoast": 5,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 81,
+          "fp": 7,
+          "fn": 15,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 3,
+          "fragmentations": 3,
+          "velocitySE": 10.124803005940233,
+          "ghostCoast": 5,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "weakCrossing",
+      "rep": 1,
+      "seed": 7692592,
+      "layout": [
+        [
+          0,
+          0
+        ],
+        [
+          10,
+          0.007251996372360736
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          0.037953581602778286,
+          9.803354462899733
+        ],
+        [
+          5.205295277002733,
+          0.23889007285470143
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 69,
+          "fp": 3,
+          "fn": 27,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 2,
+          "fragmentations": 2,
+          "velocitySE": 12.754330499421899,
+          "ghostCoast": 3,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 69,
+          "fp": 3,
+          "fn": 27,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 2,
+          "fragmentations": 2,
+          "velocitySE": 12.754330499421894,
+          "ghostCoast": 3,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 69,
+          "fp": 3,
+          "fn": 27,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 2,
+          "fragmentations": 2,
+          "velocitySE": 12.754330499421894,
+          "ghostCoast": 3,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "weakCrossing",
+      "rep": 2,
+      "seed": 7692729,
+      "layout": [
+        [
+          0,
+          0
+        ],
+        [
+          9.943341847567353,
+          0.20675914728781208
+        ],
+        [
+          9.887576343782712,
+          10
+        ],
+        [
+          0.0290171229862608,
+          9.844575804134365
+        ],
+        [
+          5.158313852560241,
+          0
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 76,
+          "fp": 9,
+          "fn": 20,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 2,
+          "fragmentations": 2,
+          "velocitySE": 5.834149734146543,
+          "ghostCoast": 6,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 76,
+          "fp": 9,
+          "fn": 20,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 2,
+          "fragmentations": 2,
+          "velocitySE": 5.834149734146543,
+          "ghostCoast": 6,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 76,
+          "fp": 9,
+          "fn": 20,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 2,
+          "fragmentations": 2,
+          "velocitySE": 5.834149734146543,
+          "ghostCoast": 6,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "weakCrossing",
+      "rep": 3,
+      "seed": 7692866,
+      "layout": [
+        [
+          0,
+          0.24732956272782758
+        ],
+        [
+          9.858336635574233,
+          0
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          0.020080664369743317,
+          9.885797145368997
+        ],
+        [
+          5.111332428117748,
+          0.2278497934457846
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 74,
+          "fp": 6,
+          "fn": 22,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 2,
+          "fragmentations": 3,
+          "velocitySE": 10.408755043845872,
+          "ghostCoast": 4,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 74,
+          "fp": 6,
+          "fn": 22,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 2,
+          "fragmentations": 3,
+          "velocitySE": 10.40875504384588,
+          "ghostCoast": 4,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 74,
+          "fp": 6,
+          "fn": 22,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 2,
+          "fragmentations": 3,
+          "velocitySE": 10.40875504384588,
+          "ghostCoast": 4,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "weakCrossing",
+      "rep": 4,
+      "seed": 7693003,
+      "layout": [
+        [
+          0.03531189920613542,
+          0.1569631909369491
+        ],
+        [
+          9.773331423581112,
+          0.10577344911871478
+        ],
+        [
+          10,
+          9.986617739719804
+        ],
+        [
+          0.011144205753225833,
+          9.927018486603629
+        ],
+        [
+          5.064351003675256,
+          0
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 73,
+          "fp": 7,
+          "fn": 23,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 3,
+          "fragmentations": 1,
+          "velocitySE": 7.337951106772479,
+          "ghostCoast": 4,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 73,
+          "fp": 11,
+          "fn": 23,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 3,
+          "fragmentations": 1,
+          "velocitySE": 8.136573343794353,
+          "ghostCoast": 8,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 73,
+          "fp": 9,
+          "fn": 23,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 2,
+          "fragmentations": 1,
+          "velocitySE": 8.391476908253559,
+          "ghostCoast": 6,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "weakCrossing",
+      "rep": 5,
+      "seed": 7693140,
+      "layout": [
+        [
+          0.11551881086779758,
+          0.06659681914607063
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          9.808708968746942,
+          9.914140601234976
+        ],
+        [
+          0.002207747136708349,
+          9.96823982783826
+        ],
+        [
+          5.0173695792327635,
+          0.21680951403686777
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 69,
+          "fp": 10,
+          "fn": 27,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 2,
+          "fragmentations": 2,
+          "velocitySE": 6.379901697839223,
+          "ghostCoast": 7,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 69,
+          "fp": 10,
+          "fn": 27,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 2,
+          "fragmentations": 2,
+          "velocitySE": 6.379901697839223,
+          "ghostCoast": 7,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 69,
+          "fp": 10,
+          "fn": 27,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 2,
+          "fragmentations": 2,
+          "velocitySE": 6.379901697839223,
+          "ghostCoast": 7,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "equalRange",
+      "rep": 0,
+      "seed": 7702462,
+      "layout": [
+        [
+          0,
+          0
+        ],
+        [
+          9.838555509399157,
+          0.22721973020816222
+        ],
+        [
+          10,
+          9.883980857033748
+        ],
+        [
+          0,
+          9.816891966445837
+        ],
+        [
+          5.218385355488863,
+          0.0017821977962739766
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 94,
+          "fp": 0,
+          "fn": 2,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 4.920250447790317,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 94,
+          "fp": 0,
+          "fn": 2,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 4.920250447790317,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 94,
+          "fp": 0,
+          "fn": 2,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 4.920250447790317,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "equalRange",
+      "rep": 1,
+      "seed": 7702599,
+      "layout": [
+        [
+          0.010972660558763891,
+          0
+        ],
+        [
+          9.753550297406036,
+          0
+        ],
+        [
+          10,
+          9.81150371854892
+        ],
+        [
+          0,
+          9.858113307680469
+        ],
+        [
+          5.17140393104637,
+          0.24626205809181556
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 94,
+          "fp": 0,
+          "fn": 2,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 5.895413124902224,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 94,
+          "fp": 0,
+          "fn": 2,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 5.895413124902224,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 94,
+          "fp": 0,
+          "fn": 2,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 5.895413124902224,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "equalRange",
+      "rep": 2,
+      "seed": 7702736,
+      "layout": [
+        [
+          0.09117957222042605,
+          0
+        ],
+        [
+          10,
+          0.12623403203906491
+        ],
+        [
+          9.820116922899615,
+          10
+        ],
+        [
+          0,
+          9.8993346489151
+        ],
+        [
+          5.124422506603878,
+          0
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 93,
+          "fp": 6,
+          "fn": 3,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 1,
+          "velocitySE": 3.8788068087543905,
+          "ghostCoast": 3,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 93,
+          "fp": 6,
+          "fn": 3,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 1,
+          "velocitySE": 3.8788068087543905,
+          "ghostCoast": 3,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 93,
+          "fp": 6,
+          "fn": 3,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 1,
+          "velocitySE": 3.8788068087543905,
+          "ghostCoast": 3,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "equalRange",
+      "rep": 3,
+      "seed": 7702873,
+      "layout": [
+        [
+          0.17138648388208821,
+          0.20502093125833198
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          9.960494464554358,
+          10
+        ],
+        [
+          0,
+          9.940555990149733
+        ],
+        [
+          5.077441082161386,
+          0.23522177868289873
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 94,
+          "fp": 0,
+          "fn": 2,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 5.9728493411558805,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 94,
+          "fp": 0,
+          "fn": 2,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 5.9728493411558805,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 94,
+          "fp": 0,
+          "fn": 2,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 5.9728493411558805,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "equalRange",
+      "rep": 4,
+      "seed": 7703010,
+      "layout": [
+        [
+          0,
+          0.11465455946745351
+        ],
+        [
+          9.998534661426675,
+          0.02524833386996761
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          0,
+          9.981777331384365
+        ],
+        [
+          5.030459657718893,
+          0
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 94,
+          "fp": 0,
+          "fn": 2,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 4.464402437429367,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 94,
+          "fp": 0,
+          "fn": 2,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 4.464402437429367,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 94,
+          "fp": 0,
+          "fn": 2,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 4.464402437429367,
+          "ghostCoast": 0,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    },
+    {
+      "mode": "equalRange",
+      "rep": 5,
+      "seed": 7703147,
+      "layout": [
+        [
+          0,
+          0.024288187676575035
+        ],
+        [
+          9.913529449433554,
+          0.22475548478541896
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          4.983478233276401,
+          0.2241814992739819
+        ]
+      ],
+      "by": {
+        "position": {
+          "tp": 92,
+          "fp": 12,
+          "fn": 4,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 5.128404020984377,
+          "ghostCoast": 9,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "joint": {
+          "tp": 92,
+          "fp": 12,
+          "fn": 4,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 5.128404020984377,
+          "ghostCoast": 9,
+          "usedRadials": 0,
+          "staleUsed": 0
+        },
+        "rangeOnly": {
+          "tp": 92,
+          "fp": 12,
+          "fn": 4,
+          "truth": 96,
+          "stationary": 0,
+          "stationaryTP": 0,
+          "dropoutTruth": 0,
+          "dropoutTP": 0,
+          "idChanges": 0,
+          "fragmentations": 0,
+          "velocitySE": 5.128404020984377,
+          "ghostCoast": 9,
+          "usedRadials": 0,
+          "staleUsed": 0
+        }
+      }
+    }
+  ],
+  "aggregate": {
+    "position": {
+      "tp": 4139,
+      "fp": 1120,
+      "fn": 757,
+      "idChanges": 147,
+      "fragmentations": 133,
+      "ghostCoast": 655,
+      "velocitySE": 644.2649107588588,
+      "stationary": 288,
+      "stationaryTP": 282,
+      "dropoutTruth": 144,
+      "dropoutTP": 36,
+      "precision": 0.7870317550865183,
+      "recall": 0.8453839869281046,
+      "f1": 0.8151649433776464,
+      "velocityRMSE": 0.39453408218434005
+    },
+    "joint": {
+      "tp": 4145,
+      "fp": 1085,
+      "fn": 751,
+      "idChanges": 139,
+      "fragmentations": 130,
+      "ghostCoast": 636,
+      "velocitySE": 613.5467924628775,
+      "stationary": 288,
+      "stationaryTP": 282,
+      "dropoutTruth": 144,
+      "dropoutTP": 36,
+      "precision": 0.7925430210325047,
+      "recall": 0.846609477124183,
+      "f1": 0.8186845743630259,
+      "velocityRMSE": 0.3847348945368445
+    },
+    "rangeOnly": {
+      "tp": 4140,
+      "fp": 1079,
+      "fn": 756,
+      "idChanges": 136,
+      "fragmentations": 132,
+      "ghostCoast": 630,
+      "velocitySE": 626.2894283344841,
+      "stationary": 288,
+      "stationaryTP": 282,
+      "dropoutTruth": 144,
+      "dropoutTP": 36,
+      "precision": 0.7932554129143514,
+      "recall": 0.8455882352941176,
+      "f1": 0.8185862580326249,
+      "velocityRMSE": 0.3889442629661991
+    }
+  },
+  "bootstrap": {
+    "seed": 5819041,
+    "draws": 2000,
+    "unit": "scene, stratified by regime",
+    "intervals": [
+      {
+        "a": "joint",
+        "b": "position",
+        "delta": {
+          "f1": 0.0035196309853794405,
+          "idChanges": -8,
+          "ghostCoast": -19
+        },
+        "percentile95": {
+          "f1": [
+            0.0009737216230495394,
+            0.006544096630332841
+          ],
+          "idChanges": [
+            -15,
+            -2
+          ],
+          "ghostCoast": [
+            -40,
+            -1
+          ]
+        }
+      },
+      {
+        "a": "rangeOnly",
+        "b": "position",
+        "delta": {
+          "f1": 0.0034213146549784135,
+          "idChanges": -11,
+          "ghostCoast": -25
+        },
+        "percentile95": {
+          "f1": [
+            0.0011354268114242005,
+            0.006229987859782349
+          ],
+          "idChanges": [
+            -19,
+            -4
+          ],
+          "ghostCoast": [
+            -49,
+            -7
+          ]
+        }
+      },
+      {
+        "a": "joint",
+        "b": "rangeOnly",
+        "delta": {
+          "f1": 0.00009831633040102705,
+          "idChanges": 3,
+          "ghostCoast": 6
+        },
+        "percentile95": {
+          "f1": [
+            -0.000622514976149624,
+            0.0008264165580540439
+          ],
+          "idChanges": [
+            -1,
+            7
+          ],
+          "ghostCoast": [
+            0,
+            13
+          ]
+        }
+      }
+    ]
+  }
+}

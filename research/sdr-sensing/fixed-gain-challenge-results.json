@@ -1,0 +1,149 @@
+{
+  "seed": 6121110,
+  "trials_per_condition": 64,
+  "windows_per_trial": 40,
+  "window_ms": 20,
+  "tile_ms": 1,
+  "microstep_ms": 0.1,
+  "synthetic_microsteps": 3072000,
+  "guard_tolerance_db": 0.5,
+  "oracle_limit_db": 1,
+  "assumed_tile_ratio_error_bound_db": 0.08,
+  "slope_tolerance": 0.1,
+  "checks": 22802,
+  "results": {
+    "stable": {
+      "windows": 2560,
+      "oracle_bad": 0,
+      "slope_session_pass": 64,
+      "guards": {
+        "command_readback": {
+          "false_accept": 0,
+          "false_reject": 0,
+          "accepted": 2560
+        },
+        "window_mean": {
+          "false_accept": 0,
+          "false_reject": 0,
+          "accepted": 2560
+        },
+        "all_tiles": {
+          "false_accept": 0,
+          "false_reject": 0,
+          "accepted": 2560
+        }
+      }
+    },
+    "constant_offset": {
+      "windows": 2560,
+      "oracle_bad": 2560,
+      "slope_session_pass": 64,
+      "guards": {
+        "command_readback": {
+          "false_accept": 2560,
+          "false_reject": 0,
+          "accepted": 2560
+        },
+        "window_mean": {
+          "false_accept": 0,
+          "false_reject": 0,
+          "accepted": 0
+        },
+        "all_tiles": {
+          "false_accept": 0,
+          "false_reject": 0,
+          "accepted": 0
+        }
+      }
+    },
+    "compression": {
+      "windows": 2560,
+      "oracle_bad": 1280,
+      "slope_session_pass": 0,
+      "guards": {
+        "command_readback": {
+          "false_accept": 1280,
+          "false_reject": 0,
+          "accepted": 2560
+        },
+        "window_mean": {
+          "false_accept": 0,
+          "false_reject": 640,
+          "accepted": 640
+        },
+        "all_tiles": {
+          "false_accept": 0,
+          "false_reject": 640,
+          "accepted": 640
+        }
+      }
+    },
+    "single_tile_loss": {
+      "windows": 2560,
+      "oracle_bad": 640,
+      "slope_session_pass": 64,
+      "guards": {
+        "command_readback": {
+          "false_accept": 640,
+          "false_reject": 0,
+          "accepted": 2560
+        },
+        "window_mean": {
+          "false_accept": 640,
+          "false_reject": 0,
+          "accepted": 2560
+        },
+        "all_tiles": {
+          "false_accept": 0,
+          "false_reject": 0,
+          "accepted": 1920
+        }
+      }
+    },
+    "subtile_loss": {
+      "windows": 2560,
+      "oracle_bad": 640,
+      "slope_session_pass": 64,
+      "guards": {
+        "command_readback": {
+          "false_accept": 640,
+          "false_reject": 0,
+          "accepted": 2560
+        },
+        "window_mean": {
+          "false_accept": 640,
+          "false_reject": 0,
+          "accepted": 2560
+        },
+        "all_tiles": {
+          "false_accept": 640,
+          "false_reject": 0,
+          "accepted": 2560
+        }
+      }
+    },
+    "balanced_subtile": {
+      "windows": 2560,
+      "oracle_bad": 640,
+      "slope_session_pass": 64,
+      "guards": {
+        "command_readback": {
+          "false_accept": 640,
+          "false_reject": 0,
+          "accepted": 2560
+        },
+        "window_mean": {
+          "false_accept": 640,
+          "false_reject": 0,
+          "accepted": 2560
+        },
+        "all_tiles": {
+          "false_accept": 640,
+          "false_reject": 0,
+          "accepted": 2560
+        }
+      }
+    }
+  },
+  "notes": "Synthetic scalar power transfer model; no actual I/Q, AGC dynamics, hardware or physical gain calibration. Command readback deliberately unchanged. No guard is a continuous gain certificate."
+}

@@ -1,0 +1,90 @@
+{
+  "seed": 6121013,
+  "synthetic_only": true,
+  "nodes": 5,
+  "nominal_rate_hz": 250000,
+  "calibration_observations_per_node": 160,
+  "heldout_per_node": 80,
+  "observation_spacing_s": 0.25,
+  "delay_bounds_ms": [
+    2,
+    22
+  ],
+  "period_prior_ppm": 200,
+  "checks": 8,
+  "cases": [
+    {
+      "mode": "bounded",
+      "rejected_nodes": 0,
+      "heldout_predictions": 400,
+      "covered": 400,
+      "interval_width_ms": {
+        "median": 1.344269,
+        "max": 2.511589
+      },
+      "midpoint_abs_error_ms": {
+        "median": 0.335552,
+        "max": 0.736895
+      },
+      "arrival_abs_error_ms": {
+        "median": 11.608604,
+        "max": 21.921974
+      },
+      "period_interval_width_ppm": {
+        "median": 41.186904829126895,
+        "max": 82.90402121224894
+      },
+      "period_midpoint_abs_error_ppm": {
+        "median": 13.3803837016033,
+        "max": 20.321174430348865
+      },
+      "pairwise_relative_time_abs_error_ms": {
+        "median": 0.427452,
+        "max": 1.156705
+      }
+    },
+    {
+      "mode": "ramp",
+      "rejected_nodes": 5,
+      "heldout_predictions": 0,
+      "covered": 0,
+      "interval_width_ms": null,
+      "midpoint_abs_error_ms": null,
+      "arrival_abs_error_ms": null,
+      "period_interval_width_ppm": null,
+      "period_midpoint_abs_error_ppm": null,
+      "pairwise_relative_time_abs_error_ms": null
+    },
+    {
+      "mode": "hidden",
+      "rejected_nodes": 0,
+      "heldout_predictions": 400,
+      "covered": 0,
+      "interval_width_ms": {
+        "median": 1.531618,
+        "max": 4.029499
+      },
+      "midpoint_abs_error_ms": {
+        "median": 30.108806,
+        "max": 30.48945
+      },
+      "arrival_abs_error_ms": {
+        "median": 41.687685,
+        "max": 51.978645
+      },
+      "period_interval_width_ppm": {
+        "median": 43.83644367822459,
+        "max": 87.55590977460591
+      },
+      "period_midpoint_abs_error_ppm": {
+        "median": 2.7834932522485545,
+        "max": 12.272348777392956
+      },
+      "pairwise_relative_time_abs_error_ms": {
+        "median": 0.302045,
+        "max": 0.502486
+      }
+    }
+  ],
+  "notes": "Independent synthetic affine sample clocks. Predictions use only first 160 arrivals and held-out sample indices, not held-out arrivals or ground truth. Delay bounds and clock prior are assumed, not measured. Hidden extra latency invalidates coverage without making fit inconsistent. No hardware, RF, or USB timing test."
+}

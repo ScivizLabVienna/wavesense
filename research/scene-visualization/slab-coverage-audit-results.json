@@ -1,0 +1,300 @@
+{
+  "deterministic": {
+    "scope": "synthetic score and exported-support volume; not occupancy",
+    "fixture_blob": "7616ec27b85c8f5e34aa94b3acbbf8057332ead0",
+    "inherited_seed": 93261,
+    "stress_seed": 519231,
+    "checks": 884239,
+    "worstMassL1": 3.0760620636960943e-16,
+    "worstVolumeL1": 6.523055904951967e-16,
+    "maxPartitionMass": 1.3322676295501878e-15,
+    "maxPartitionVolume": 1.3877787807814457e-16,
+    "metrics": [
+      {
+        "view": "top",
+        "depth_mm": [
+          0,
+          2800
+        ],
+        "mass": 340.92500000000007,
+        "support_volume_m3": 21.382375000000025,
+        "in_room_prism_m3": 280.0000000000134,
+        "positive_pixels": 497,
+        "positive_partial": 341,
+        "positive_at_most_quarter": 180,
+        "unlisted_pixels": 3103,
+        "outside_pixels": 0
+      },
+      {
+        "view": "top",
+        "depth_mm": [
+          0,
+          413
+        ],
+        "mass": 51.98973999999999,
+        "support_volume_m3": 3.2730775000000163,
+        "in_room_prism_m3": 41.29999999999933,
+        "positive_pixels": 408,
+        "positive_partial": 201,
+        "positive_at_most_quarter": 94,
+        "unlisted_pixels": 3192,
+        "outside_pixels": 0
+      },
+      {
+        "view": "top",
+        "depth_mm": [
+          413,
+          1197
+        ],
+        "mass": 94.27522000000003,
+        "support_volume_m3": 5.9287549999999865,
+        "in_room_prism_m3": 78.39999999999706,
+        "positive_pixels": 396,
+        "positive_partial": 199,
+        "positive_at_most_quarter": 92,
+        "unlisted_pixels": 3204,
+        "outside_pixels": 0
+      },
+      {
+        "view": "top",
+        "depth_mm": [
+          1197,
+          2081
+        ],
+        "mass": 102.92976571428568,
+        "support_volume_m3": 6.474737500000027,
+        "in_room_prism_m3": 88.39999999999857,
+        "positive_pixels": 391,
+        "positive_partial": 198,
+        "positive_at_most_quarter": 99,
+        "unlisted_pixels": 3209,
+        "outside_pixels": 0
+      },
+      {
+        "view": "top",
+        "depth_mm": [
+          2081,
+          2800
+        ],
+        "mass": 91.73027428571429,
+        "support_volume_m3": 5.705804999999977,
+        "in_room_prism_m3": 71.89999999999944,
+        "positive_pixels": 427,
+        "positive_partial": 228,
+        "positive_at_most_quarter": 113,
+        "unlisted_pixels": 3173,
+        "outside_pixels": 0
+      },
+      {
+        "view": "front_padded",
+        "depth_mm": [
+          -300,
+          10300
+        ],
+        "mass": 340.92499999999967,
+        "support_volume_m3": 21.382375000000227,
+        "in_room_prism_m3": 279.9999999999863,
+        "positive_pixels": 1565,
+        "positive_partial": 1565,
+        "positive_at_most_quarter": 1565,
+        "unlisted_pixels": 407,
+        "outside_pixels": 285
+      },
+      {
+        "view": "front_padded",
+        "depth_mm": [
+          -300,
+          1777
+        ],
+        "mass": 0.09288,
+        "support_volume_m3": 0.006615000000000002,
+        "in_room_prism_m3": 49.75600000000173,
+        "positive_pixels": 27,
+        "positive_partial": 27,
+        "positive_at_most_quarter": 27,
+        "unlisted_pixels": 1945,
+        "outside_pixels": 285
+      },
+      {
+        "view": "front_padded",
+        "depth_mm": [
+          1777,
+          5133
+        ],
+        "mass": 152.47212000000007,
+        "support_volume_m3": 9.983260000000021,
+        "in_room_prism_m3": 93.96799999999858,
+        "positive_pixels": 849,
+        "positive_partial": 849,
+        "positive_at_most_quarter": 398,
+        "unlisted_pixels": 1123,
+        "outside_pixels": 285
+      },
+      {
+        "view": "front_padded",
+        "depth_mm": [
+          5133,
+          8021
+        ],
+        "mass": 188.3599999999999,
+        "support_volume_m3": 11.392500000000016,
+        "in_room_prism_m3": 80.86400000000346,
+        "positive_pixels": 768,
+        "positive_partial": 768,
+        "positive_at_most_quarter": 191,
+        "unlisted_pixels": 1204,
+        "outside_pixels": 285
+      },
+      {
+        "view": "front_padded",
+        "depth_mm": [
+          8021,
+          10300
+        ],
+        "mass": 0,
+        "support_volume_m3": 0,
+        "in_room_prism_m3": 55.41200000000058,
+        "positive_pixels": 0,
+        "positive_partial": 0,
+        "positive_at_most_quarter": 0,
+        "unlisted_pixels": 1972,
+        "outside_pixels": 285
+      },
+      {
+        "view": "side_crop",
+        "depth_mm": [
+          0,
+          10000
+        ],
+        "mass": 292.6781714285706,
+        "support_volume_m3": 18.362959999999983,
+        "in_room_prism_m3": 177.82671999999923,
+        "positive_pixels": 1341,
+        "positive_partial": 1341,
+        "positive_at_most_quarter": 1060,
+        "unlisted_pixels": 832,
+        "outside_pixels": 0
+      },
+      {
+        "view": "side_crop",
+        "depth_mm": [
+          0,
+          2123
+        ],
+        "mass": 34.89197980408171,
+        "support_volume_m3": 2.3485031499999915,
+        "in_room_prism_m3": 37.752612656000935,
+        "positive_pixels": 559,
+        "positive_partial": 559,
+        "positive_at_most_quarter": 304,
+        "unlisted_pixels": 1614,
+        "outside_pixels": 0
+      },
+      {
+        "view": "side_crop",
+        "depth_mm": [
+          2123,
+          5555
+        ],
+        "mass": 133.89508399183623,
+        "support_volume_m3": 8.112995100000001,
+        "in_room_prism_m3": 61.03013030400124,
+        "positive_pixels": 1073,
+        "positive_partial": 1073,
+        "positive_at_most_quarter": 396,
+        "unlisted_pixels": 1100,
+        "outside_pixels": 0
+      },
+      {
+        "view": "side_crop",
+        "depth_mm": [
+          5555,
+          9103
+        ],
+        "mass": 121.85263507755104,
+        "support_volume_m3": 7.799787799999993,
+        "in_room_prism_m3": 63.09292025600169,
+        "positive_pixels": 829,
+        "positive_partial": 829,
+        "positive_at_most_quarter": 352,
+        "unlisted_pixels": 1344,
+        "outside_pixels": 0
+      },
+      {
+        "view": "side_crop",
+        "depth_mm": [
+          9103,
+          10000
+        ],
+        "mass": 2.038472555102041,
+        "support_volume_m3": 0.10167394999999999,
+        "in_room_prism_m3": 15.951056784000706,
+        "positive_pixels": 54,
+        "positive_partial": 54,
+        "positive_at_most_quarter": 36,
+        "unlisted_pixels": 2119,
+        "outside_pixels": 0
+      }
+    ]
+  },
+  "timings": [
+    [
+      {
+        "view": "top",
+        "loops": 200,
+        "project_ms": 512,
+        "serialize_ms": 229,
+        "bytes_per_image": 57600,
+        "checksum": 72461.4749999998,
+        "bytecheck": 11520000
+      },
+      {
+        "view": "front_padded",
+        "loops": 200,
+        "project_ms": 478,
+        "serialize_ms": 129,
+        "bytes_per_image": 36112,
+        "checksum": 72461.4749999998,
+        "bytecheck": 7222400
+      },
+      {
+        "view": "side_crop",
+        "loops": 200,
+        "project_ms": 436,
+        "serialize_ms": 122,
+        "bytes_per_image": 34768,
+        "checksum": 62208.226285714394,
+        "bytecheck": 6953600
+      }
+    ],
+    [
+      {
+        "view": "top",
+        "loops": 200,
+        "project_ms": 496,
+        "serialize_ms": 211,
+        "bytes_per_image": 57600,
+        "checksum": 72461.4749999998,
+        "bytecheck": 11520000
+      },
+      {
+        "view": "front_padded",
+        "loops": 200,
+        "project_ms": 497,
+        "serialize_ms": 158,
+        "bytes_per_image": 36112,
+        "checksum": 72461.4749999998,
+        "bytecheck": 7222400
+      },
+      {
+        "view": "side_crop",
+        "loops": 200,
+        "project_ms": 443,
+        "serialize_ms": 122,
+        "bytes_per_image": 34768,
+        "checksum": 62208.226285714394,
+        "bytecheck": 6953600
+      }
+    ]
+  ]
+}

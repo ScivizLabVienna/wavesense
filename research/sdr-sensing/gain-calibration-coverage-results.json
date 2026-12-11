@@ -1,0 +1,115 @@
+{
+  "synthetic_only": true,
+  "seed": 6121020,
+  "assertions": 3860,
+  "window_samples": 2048,
+  "tiles_per_window": 8,
+  "windows": 1920,
+  "rows": [
+    {
+      "kind": "stable",
+      "windows": 240,
+      "rawAccepted": 240,
+      "rawCovered": 240,
+      "endpointAccepted": 240,
+      "endpointCovered": 240,
+      "guardAccepted": 240,
+      "guardCovered": 240,
+      "guardReasons": {
+        "conditional_calibration_covered": 240
+      }
+    },
+    {
+      "kind": "known_transition",
+      "windows": 240,
+      "rawAccepted": 240,
+      "rawCovered": 0,
+      "endpointAccepted": 0,
+      "endpointCovered": 0,
+      "guardAccepted": 0,
+      "guardCovered": 0,
+      "guardReasons": {
+        "calibration_conflict_or_unverified": 240
+      }
+    },
+    {
+      "kind": "hidden_return",
+      "windows": 240,
+      "rawAccepted": 240,
+      "rawCovered": 0,
+      "endpointAccepted": 240,
+      "endpointCovered": 0,
+      "guardAccepted": 0,
+      "guardCovered": 0,
+      "guardReasons": {
+        "no_unique_full_window_certificate": 240
+      }
+    },
+    {
+      "kind": "unknown_agc",
+      "windows": 240,
+      "rawAccepted": 240,
+      "rawCovered": 0,
+      "endpointAccepted": 240,
+      "endpointCovered": 0,
+      "guardAccepted": 0,
+      "guardCovered": 0,
+      "guardReasons": {
+        "calibration_conflict_or_unverified": 240
+      }
+    },
+    {
+      "kind": "missing_certificate",
+      "windows": 240,
+      "rawAccepted": 240,
+      "rawCovered": 240,
+      "endpointAccepted": 0,
+      "endpointCovered": 0,
+      "guardAccepted": 0,
+      "guardCovered": 0,
+      "guardReasons": {
+        "no_unique_full_window_certificate": 240
+      }
+    },
+    {
+      "kind": "wrong_config",
+      "windows": 240,
+      "rawAccepted": 240,
+      "rawCovered": 240,
+      "endpointAccepted": 0,
+      "endpointCovered": 0,
+      "guardAccepted": 0,
+      "guardCovered": 0,
+      "guardReasons": {
+        "calibration_conflict_or_unverified": 240
+      }
+    },
+    {
+      "kind": "false_certificate",
+      "windows": 240,
+      "rawAccepted": 240,
+      "rawCovered": 0,
+      "endpointAccepted": 240,
+      "endpointCovered": 0,
+      "guardAccepted": 240,
+      "guardCovered": 0,
+      "guardReasons": {
+        "conditional_calibration_covered": 240
+      }
+    },
+    {
+      "kind": "transition_outside",
+      "windows": 240,
+      "rawAccepted": 240,
+      "rawCovered": 240,
+      "endpointAccepted": 240,
+      "endpointCovered": 240,
+      "guardAccepted": 240,
+      "guardCovered": 240,
+      "guardReasons": {
+        "conditional_calibration_covered": 240
+      }
+    }
+  ],
+  "notes": "Feature-level synthetic fixture, no real gain metadata, no RF control, no physical accuracy or throughput; exact calibration certificate is an external assumption."
+}

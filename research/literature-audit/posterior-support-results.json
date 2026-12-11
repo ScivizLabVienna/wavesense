@@ -1,0 +1,186 @@
+{
+  "seed": 2026121011,
+  "gridPoints": 500,
+  "checks": 8017,
+  "notes": "Synthetic range-bin categorical model; one known target; no learned flow, no real data. ESS fractions; no-low counts when reference low mass >0.1.",
+  "out": [
+    {
+      "layout": 0,
+      "sensors": [
+        [
+          0,
+          0,
+          1.1
+        ],
+        [
+          10,
+          0,
+          1.1
+        ],
+        [
+          10,
+          10,
+          1.1
+        ],
+        [
+          0,
+          10,
+          1.1
+        ],
+        [
+          5,
+          0,
+          1.1
+        ]
+      ],
+      "trials": 250,
+      "rows": {
+        "exact": {
+          "tv": 0,
+          "lowMassError": 0,
+          "coverage": 0.98,
+          "lowCoverage": 0.9913793103448276,
+          "lowN": 116,
+          "exactReweightTV": 2.1562187791545363e-15,
+          "ess128": 1,
+          "weightedLowMassError128": 0.029104048943919117,
+          "weightedNoLow128": 0,
+          "ess2048": 1,
+          "weightedLowMassError2048": 0.008147836460544698,
+          "weightedNoLow2048": 0
+        },
+        "soft": {
+          "tv": 0.394716048130789,
+          "lowMassError": 0.3947160481307893,
+          "coverage": 0.52,
+          "lowCoverage": 0,
+          "lowN": 116,
+          "exactReweightTV": 2.1562187791545363e-15,
+          "ess128": 0.4554301077290709,
+          "weightedLowMassError128": 0.1954749884662405,
+          "weightedNoLow128": 82,
+          "ess2048": 0.09261700328221976,
+          "weightedLowMassError2048": 0.048657612371034054,
+          "weightedNoLow2048": 0
+        },
+        "hard": {
+          "tv": 0.40239262006957904,
+          "lowMassError": 0.402392620069579,
+          "coverage": 0.52,
+          "lowCoverage": 0,
+          "lowN": 116,
+          "exactReweightTV": 0.40239262006957904,
+          "ess128": 1.0000000000000002,
+          "weightedLowMassError128": 0.402392620069579,
+          "weightedNoLow128": 222,
+          "ess2048": 0.9999999999999933,
+          "weightedLowMassError2048": 0.402392620069579,
+          "weightedNoLow2048": 222
+        },
+        "defensive": {
+          "tv": 0.40629222247099317,
+          "lowMassError": 0.3639638966734966,
+          "coverage": 0.536,
+          "lowCoverage": 0,
+          "lowN": 116,
+          "exactReweightTV": 2.1562187791545363e-15,
+          "ess128": 0.8566722573857296,
+          "weightedLowMassError128": 0.4047405709350818,
+          "weightedNoLow128": 0,
+          "ess2048": 0.3813766603578694,
+          "weightedLowMassError2048": 0.22498546926827245,
+          "weightedNoLow2048": 0
+        }
+      }
+    },
+    {
+      "layout": 1,
+      "sensors": [
+        [
+          0,
+          2,
+          1.1
+        ],
+        [
+          8,
+          0,
+          1.1
+        ],
+        [
+          10,
+          8,
+          1.1
+        ],
+        [
+          2,
+          10,
+          1.1
+        ],
+        [
+          5,
+          10,
+          2.7
+        ]
+      ],
+      "trials": 250,
+      "rows": {
+        "exact": {
+          "tv": 0,
+          "lowMassError": 0,
+          "coverage": 0.984,
+          "lowCoverage": 0.9647058823529412,
+          "lowN": 85,
+          "exactReweightTV": 2.6326588941488556e-15,
+          "ess128": 1,
+          "weightedLowMassError128": 0.02779735193835577,
+          "weightedNoLow128": 0,
+          "ess2048": 1,
+          "weightedLowMassError2048": 0.006926544498343959,
+          "weightedNoLow2048": 0
+        },
+        "soft": {
+          "tv": 0.362337838714097,
+          "lowMassError": 0.3623378387140981,
+          "coverage": 0.704,
+          "lowCoverage": 0.1411764705882353,
+          "lowN": 85,
+          "exactReweightTV": 2.6326588941488556e-15,
+          "ess128": 0.5464651420429367,
+          "weightedLowMassError128": 0.15984025260870802,
+          "weightedNoLow128": 64,
+          "ess2048": 0.22838833825018867,
+          "weightedLowMassError2048": 0.03916056330004452,
+          "weightedNoLow2048": 0
+        },
+        "hard": {
+          "tv": 0.3806901752539409,
+          "lowMassError": 0.3806901752539425,
+          "coverage": 0.656,
+          "lowCoverage": 0,
+          "lowN": 85,
+          "exactReweightTV": 0.3806901752539409,
+          "ess128": 1,
+          "weightedLowMassError128": 0.3806901752539425,
+          "weightedNoLow128": 185,
+          "ess2048": 0.9999999999999946,
+          "weightedLowMassError2048": 0.3806901752539425,
+          "weightedNoLow2048": 185
+        },
+        "defensive": {
+          "tv": 0.39610366838471994,
+          "lowMassError": 0.3472520961802251,
+          "coverage": 0.66,
+          "lowCoverage": 0,
+          "lowN": 85,
+          "exactReweightTV": 2.6326588941488556e-15,
+          "ess128": 0.8419232327641323,
+          "weightedLowMassError128": 0.3858164193839212,
+          "weightedNoLow128": 3,
+          "ess2048": 0.43661706334853156,
+          "weightedLowMassError2048": 0.2239769865598328,
+          "weightedNoLow2048": 0
+        }
+      }
+    }
+  ]
+}

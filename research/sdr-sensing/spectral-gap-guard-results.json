@@ -1,0 +1,243 @@
+{
+  "synthetic_only": true,
+  "seed": 6121016,
+  "fs_hz": 125000,
+  "fft_size": 256,
+  "tiles": 8,
+  "window_ms": 16.384,
+  "bin_hz": 488.28125,
+  "reference_power": 0.0006250000000000001,
+  "signal_bins": [
+    27,
+    33
+  ],
+  "reference_bins": [
+    38,
+    42
+  ],
+  "guard_bins": [
+    [
+      35,
+      37
+    ],
+    [
+      43,
+      45
+    ]
+  ],
+  "min_complete_tiles": 4,
+  "guard_limit": 0.1,
+  "assertions": 12,
+  "rows": [
+    {
+      "scenario": "clean",
+      "method": "rect_zero",
+      "windows": 80,
+      "accepted": 0,
+      "coverage": 1,
+      "completeTiles": 8,
+      "median_reference_bias_db": null,
+      "median_absolute_reference_error_db": null,
+      "accepted_over_1db_error": 0,
+      "reasons": {
+        "reference_guard": 80
+      }
+    },
+    {
+      "scenario": "clean",
+      "method": "hann_zero",
+      "windows": 80,
+      "accepted": 80,
+      "coverage": 1,
+      "completeTiles": 8,
+      "median_reference_bias_db": 0.0013650310985739839,
+      "median_absolute_reference_error_db": 0.012711106939822194,
+      "accepted_over_1db_error": 0,
+      "reasons": {
+        "ok": 80
+      }
+    },
+    {
+      "scenario": "clean",
+      "method": "hann_complete",
+      "windows": 80,
+      "accepted": 80,
+      "coverage": 1,
+      "completeTiles": 8,
+      "median_reference_bias_db": 0.0013650310985739839,
+      "median_absolute_reference_error_db": 0.012711106939822194,
+      "accepted_over_1db_error": 0,
+      "reasons": {
+        "ok": 80
+      }
+    },
+    {
+      "scenario": "clustered",
+      "method": "rect_zero",
+      "windows": 80,
+      "accepted": 0,
+      "coverage": 0.859375,
+      "completeTiles": 6,
+      "median_reference_bias_db": null,
+      "median_absolute_reference_error_db": null,
+      "accepted_over_1db_error": 0,
+      "reasons": {
+        "reference_guard": 80
+      }
+    },
+    {
+      "scenario": "clustered",
+      "method": "hann_zero",
+      "windows": 80,
+      "accepted": 0,
+      "coverage": 0.859375,
+      "completeTiles": 6,
+      "median_reference_bias_db": null,
+      "median_absolute_reference_error_db": null,
+      "accepted_over_1db_error": 0,
+      "reasons": {
+        "reference_guard": 80
+      }
+    },
+    {
+      "scenario": "clustered",
+      "method": "hann_complete",
+      "windows": 80,
+      "accepted": 80,
+      "coverage": 0.859375,
+      "completeTiles": 6,
+      "median_reference_bias_db": 0.0000870152709439554,
+      "median_absolute_reference_error_db": 0.016135981411905417,
+      "accepted_over_1db_error": 0,
+      "reasons": {
+        "ok": 80
+      }
+    },
+    {
+      "scenario": "scattered",
+      "method": "rect_zero",
+      "windows": 80,
+      "accepted": 0,
+      "coverage": 0.875,
+      "completeTiles": 0,
+      "median_reference_bias_db": null,
+      "median_absolute_reference_error_db": null,
+      "accepted_over_1db_error": 0,
+      "reasons": {
+        "reference_guard": 80
+      }
+    },
+    {
+      "scenario": "scattered",
+      "method": "hann_zero",
+      "windows": 80,
+      "accepted": 0,
+      "coverage": 0.875,
+      "completeTiles": 0,
+      "median_reference_bias_db": null,
+      "median_absolute_reference_error_db": null,
+      "accepted_over_1db_error": 0,
+      "reasons": {
+        "reference_guard": 80
+      }
+    },
+    {
+      "scenario": "scattered",
+      "method": "hann_complete",
+      "windows": 80,
+      "accepted": 0,
+      "coverage": 0.875,
+      "completeTiles": 0,
+      "median_reference_bias_db": null,
+      "median_absolute_reference_error_db": null,
+      "accepted_over_1db_error": 0,
+      "reasons": {
+        "insufficient_contiguous_tiles": 80
+      }
+    },
+    {
+      "scenario": "nearby",
+      "method": "rect_zero",
+      "windows": 80,
+      "accepted": 0,
+      "coverage": 1,
+      "completeTiles": 8,
+      "median_reference_bias_db": null,
+      "median_absolute_reference_error_db": null,
+      "accepted_over_1db_error": 0,
+      "reasons": {
+        "reference_guard": 80
+      }
+    },
+    {
+      "scenario": "nearby",
+      "method": "hann_zero",
+      "windows": 80,
+      "accepted": 0,
+      "coverage": 1,
+      "completeTiles": 8,
+      "median_reference_bias_db": null,
+      "median_absolute_reference_error_db": null,
+      "accepted_over_1db_error": 0,
+      "reasons": {
+        "reference_guard": 80
+      }
+    },
+    {
+      "scenario": "nearby",
+      "method": "hann_complete",
+      "windows": 80,
+      "accepted": 0,
+      "coverage": 1,
+      "completeTiles": 8,
+      "median_reference_bias_db": null,
+      "median_absolute_reference_error_db": null,
+      "accepted_over_1db_error": 0,
+      "reasons": {
+        "reference_guard": 80
+      }
+    },
+    {
+      "scenario": "cochannel",
+      "method": "rect_zero",
+      "windows": 80,
+      "accepted": 0,
+      "coverage": 1,
+      "completeTiles": 8,
+      "median_reference_bias_db": null,
+      "median_absolute_reference_error_db": null,
+      "accepted_over_1db_error": 0,
+      "reasons": {
+        "reference_guard": 80
+      }
+    },
+    {
+      "scenario": "cochannel",
+      "method": "hann_zero",
+      "windows": 80,
+      "accepted": 80,
+      "coverage": 1,
+      "completeTiles": 8,
+      "median_reference_bias_db": 9.542183280842515,
+      "median_absolute_reference_error_db": 9.542183280842515,
+      "accepted_over_1db_error": 80,
+      "reasons": {
+        "ok": 80
+      }
+    },
+    {
+      "scenario": "cochannel",
+      "method": "hann_complete",
+      "windows": 80,
+      "accepted": 80,
+      "coverage": 1,
+      "completeTiles": 8,
+      "median_reference_bias_db": 9.542183280842515,
+      "median_absolute_reference_error_db": 9.542183280842515,
+      "accepted_over_1db_error": 80,
+      "reasons": {
+        "ok": 80
+      }
+    }
+  ]
+}

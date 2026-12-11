@@ -1,0 +1,65 @@
+{
+  "scope": "Synthetic pinned candidate replay, frozen cook, simulated independent display gate; not a physical watchdog or TouchDesigner test",
+  "checks": 25417,
+  "frames": 64,
+  "candidateFrames": 39,
+  "candidates": 80,
+  "TTL": 300000,
+  "PPM": 100,
+  "horizon": 1000000,
+  "sums": {
+    "cook_only": {
+      "cases": 6318,
+      "visible": 6318,
+      "unsafe_cases": 6318,
+      "unsafe_us": 4738500000,
+      "safe_us": 1389960000,
+      "oracle_safe_us": 1389960000,
+      "max_unsafe_us": 750000
+    },
+    "naive_watchdog": {
+      "cases": 6318,
+      "visible": 6318,
+      "unsafe_cases": 3744,
+      "unsafe_us": 68873493,
+      "safe_us": 1304715282,
+      "oracle_safe_us": 1389960000,
+      "max_unsafe_us": 60000
+    },
+    "bounded_watchdog": {
+      "cases": 6318,
+      "visible": 6318,
+      "unsafe_cases": 0,
+      "unsafe_us": 0,
+      "safe_us": 1171957722,
+      "oracle_safe_us": 1389960000,
+      "max_unsafe_us": 0
+    },
+    "violated_blank_bound": {
+      "cases": 6318,
+      "visible": 6318,
+      "unsafe_cases": 6006,
+      "unsafe_us": 295919871,
+      "safe_us": 1349887851,
+      "oracle_safe_us": 1389960000,
+      "max_unsafe_us": 73337
+    }
+  },
+  "byBlank": {
+    "0": {
+      "cases": 2106,
+      "oracle_safe_us": 463320000,
+      "bounded_safe_us": 390002691
+    },
+    "5000": {
+      "cases": 2106,
+      "oracle_safe_us": 463320000,
+      "bounded_safe_us": 391822626
+    },
+    "20000": {
+      "cases": 2106,
+      "oracle_safe_us": 463320000,
+      "bounded_safe_us": 390132405
+    }
+  }
+}

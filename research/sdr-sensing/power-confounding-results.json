@@ -1,0 +1,416 @@
+{
+  "seed": 6121014,
+  "synthetic_only": true,
+  "nodes": 5,
+  "calibration_frames": 1000,
+  "heldout_frames_per_case": 2400,
+  "checks": 10,
+  "rows": [
+    {
+      "case": "clean",
+      "assumptions": {
+        "name": "clean"
+      },
+      "methods": [
+        {
+          "name": "raw",
+          "threshold_db": 0.6551033560941788,
+          "tp": 1200,
+          "fp": 9,
+          "tn": 1191,
+          "fn": 0,
+          "recall": 1,
+          "false_alarm": 0.0075,
+          "precision": 0.9925558312655087,
+          "f1": 0.9962640099626401
+        },
+        {
+          "name": "spatial_median",
+          "threshold_db": 0.6240078905125632,
+          "tp": 1200,
+          "fp": 26,
+          "tn": 1174,
+          "fn": 0,
+          "recall": 1,
+          "false_alarm": 0.021666666666666667,
+          "precision": 0.9787928221859706,
+          "f1": 0.989282769991756
+        },
+        {
+          "name": "band_ratio",
+          "threshold_db": 0.8531428226670432,
+          "tp": 1200,
+          "fp": 11,
+          "tn": 1189,
+          "fn": 0,
+          "recall": 1,
+          "false_alarm": 0.009166666666666667,
+          "precision": 0.990916597853014,
+          "f1": 0.9954375777685608
+        },
+        {
+          "name": "ratio_then_median",
+          "threshold_db": 0.9482669964178021,
+          "tp": 1200,
+          "fp": 10,
+          "tn": 1190,
+          "fn": 0,
+          "recall": 1,
+          "false_alarm": 0.008333333333333333,
+          "precision": 0.9917355371900827,
+          "f1": 0.995850622406639
+        }
+      ]
+    },
+    {
+      "case": "shared_illumination",
+      "assumptions": {
+        "name": "shared_illumination",
+        "tx": 3
+      },
+      "methods": [
+        {
+          "name": "raw",
+          "threshold_db": 0.6551033560941788,
+          "tp": 1200,
+          "fp": 1070,
+          "tn": 130,
+          "fn": 0,
+          "recall": 1,
+          "false_alarm": 0.8916666666666667,
+          "precision": 0.5286343612334802,
+          "f1": 0.69164265129683
+        },
+        {
+          "name": "spatial_median",
+          "threshold_db": 0.6240078905125632,
+          "tp": 1200,
+          "fp": 26,
+          "tn": 1174,
+          "fn": 0,
+          "recall": 1,
+          "false_alarm": 0.021666666666666667,
+          "precision": 0.9787928221859706,
+          "f1": 0.989282769991756
+        },
+        {
+          "name": "band_ratio",
+          "threshold_db": 0.8531428226670432,
+          "tp": 1200,
+          "fp": 1027,
+          "tn": 173,
+          "fn": 0,
+          "recall": 1,
+          "false_alarm": 0.8558333333333333,
+          "precision": 0.5388414907947912,
+          "f1": 0.7003209804493726
+        },
+        {
+          "name": "ratio_then_median",
+          "threshold_db": 0.9482669964178021,
+          "tp": 1200,
+          "fp": 10,
+          "tn": 1190,
+          "fn": 0,
+          "recall": 1,
+          "false_alarm": 0.008333333333333333,
+          "precision": 0.9917355371900827,
+          "f1": 0.995850622406639
+        }
+      ]
+    },
+    {
+      "case": "independent_gain",
+      "assumptions": {
+        "name": "independent_gain",
+        "gain": 3
+      },
+      "methods": [
+        {
+          "name": "raw",
+          "threshold_db": 0.6551033560941788,
+          "tp": 1199,
+          "fp": 1199,
+          "tn": 1,
+          "fn": 1,
+          "recall": 0.9991666666666666,
+          "false_alarm": 0.9991666666666666,
+          "precision": 0.5,
+          "f1": 0.6664813785436353
+        },
+        {
+          "name": "spatial_median",
+          "threshold_db": 0.6240078905125632,
+          "tp": 1200,
+          "fp": 1198,
+          "tn": 2,
+          "fn": 0,
+          "recall": 1,
+          "false_alarm": 0.9983333333333333,
+          "precision": 0.5004170141784821,
+          "f1": 0.6670372429127293
+        },
+        {
+          "name": "band_ratio",
+          "threshold_db": 0.8531428226670432,
+          "tp": 1200,
+          "fp": 11,
+          "tn": 1189,
+          "fn": 0,
+          "recall": 1,
+          "false_alarm": 0.009166666666666667,
+          "precision": 0.990916597853014,
+          "f1": 0.9954375777685608
+        },
+        {
+          "name": "ratio_then_median",
+          "threshold_db": 0.9482669964178021,
+          "tp": 1200,
+          "fp": 10,
+          "tn": 1190,
+          "fn": 0,
+          "recall": 1,
+          "false_alarm": 0.008333333333333333,
+          "precision": 0.9917355371900827,
+          "f1": 0.995850622406639
+        }
+      ]
+    },
+    {
+      "case": "both_ideal_proxy",
+      "assumptions": {
+        "name": "both_ideal_proxy",
+        "tx": 3,
+        "gain": 3
+      },
+      "methods": [
+        {
+          "name": "raw",
+          "threshold_db": 0.6551033560941788,
+          "tp": 1200,
+          "fp": 1200,
+          "tn": 0,
+          "fn": 0,
+          "recall": 1,
+          "false_alarm": 1,
+          "precision": 0.5,
+          "f1": 0.6666666666666666
+        },
+        {
+          "name": "spatial_median",
+          "threshold_db": 0.6240078905125632,
+          "tp": 1200,
+          "fp": 1198,
+          "tn": 2,
+          "fn": 0,
+          "recall": 1,
+          "false_alarm": 0.9983333333333333,
+          "precision": 0.5004170141784821,
+          "f1": 0.6670372429127293
+        },
+        {
+          "name": "band_ratio",
+          "threshold_db": 0.8531428226670432,
+          "tp": 1200,
+          "fp": 1027,
+          "tn": 173,
+          "fn": 0,
+          "recall": 1,
+          "false_alarm": 0.8558333333333333,
+          "precision": 0.5388414907947912,
+          "f1": 0.7003209804493726
+        },
+        {
+          "name": "ratio_then_median",
+          "threshold_db": 0.9482669964178021,
+          "tp": 1200,
+          "fp": 10,
+          "tn": 1190,
+          "fn": 0,
+          "recall": 1,
+          "false_alarm": 0.008333333333333333,
+          "precision": 0.9917355371900827,
+          "f1": 0.995850622406639
+        }
+      ]
+    },
+    {
+      "case": "both_post_gain_floor",
+      "assumptions": {
+        "name": "both_post_gain_floor",
+        "tx": 3,
+        "gain": 3,
+        "floor": 0.02
+      },
+      "methods": [
+        {
+          "name": "raw",
+          "threshold_db": 0.655103356094179,
+          "tp": 1200,
+          "fp": 1200,
+          "tn": 0,
+          "fn": 0,
+          "recall": 1,
+          "false_alarm": 1,
+          "precision": 0.5,
+          "f1": 0.6666666666666666
+        },
+        {
+          "name": "spatial_median",
+          "threshold_db": 0.624007890512562,
+          "tp": 1199,
+          "fp": 1198,
+          "tn": 2,
+          "fn": 1,
+          "recall": 0.9991666666666666,
+          "false_alarm": 0.9983333333333333,
+          "precision": 0.5002085940759282,
+          "f1": 0.6666666666666666
+        },
+        {
+          "name": "band_ratio",
+          "threshold_db": 0.8531428226670467,
+          "tp": 1200,
+          "fp": 1190,
+          "tn": 10,
+          "fn": 0,
+          "recall": 1,
+          "false_alarm": 0.9916666666666667,
+          "precision": 0.502092050209205,
+          "f1": 0.6685236768802229
+        },
+        {
+          "name": "ratio_then_median",
+          "threshold_db": 0.9482669964178054,
+          "tp": 1186,
+          "fp": 1132,
+          "tn": 68,
+          "fn": 14,
+          "recall": 0.9883333333333333,
+          "false_alarm": 0.9433333333333334,
+          "precision": 0.5116479723899914,
+          "f1": 0.6742467310972143
+        }
+      ]
+    },
+    {
+      "case": "both_proxy_contaminated",
+      "assumptions": {
+        "name": "both_proxy_contaminated",
+        "tx": 3,
+        "gain": 3,
+        "contam": 3
+      },
+      "methods": [
+        {
+          "name": "raw",
+          "threshold_db": 0.6551033560941788,
+          "tp": 1200,
+          "fp": 1200,
+          "tn": 0,
+          "fn": 0,
+          "recall": 1,
+          "false_alarm": 1,
+          "precision": 0.5,
+          "f1": 0.6666666666666666
+        },
+        {
+          "name": "spatial_median",
+          "threshold_db": 0.6240078905125632,
+          "tp": 1200,
+          "fp": 1198,
+          "tn": 2,
+          "fn": 0,
+          "recall": 1,
+          "false_alarm": 0.9983333333333333,
+          "precision": 0.5004170141784821,
+          "f1": 0.6670372429127293
+        },
+        {
+          "name": "band_ratio",
+          "threshold_db": 0.8531428226670432,
+          "tp": 1200,
+          "fp": 1098,
+          "tn": 102,
+          "fn": 0,
+          "recall": 1,
+          "false_alarm": 0.915,
+          "precision": 0.5221932114882507,
+          "f1": 0.6861063464837049
+        },
+        {
+          "name": "ratio_then_median",
+          "threshold_db": 0.9482669964178021,
+          "tp": 1200,
+          "fp": 10,
+          "tn": 1190,
+          "fn": 0,
+          "recall": 1,
+          "false_alarm": 0.008333333333333333,
+          "precision": 0.9917355371900827,
+          "f1": 0.995850622406639
+        }
+      ]
+    },
+    {
+      "case": "common_target_change",
+      "assumptions": {
+        "name": "common_target_change",
+        "tx": 3,
+        "gain": 3,
+        "global": true
+      },
+      "methods": [
+        {
+          "name": "raw",
+          "threshold_db": 0.6551033560941788,
+          "tp": 1200,
+          "fp": 1200,
+          "tn": 0,
+          "fn": 0,
+          "recall": 1,
+          "false_alarm": 1,
+          "precision": 0.5,
+          "f1": 0.6666666666666666
+        },
+        {
+          "name": "spatial_median",
+          "threshold_db": 0.6240078905125632,
+          "tp": 1200,
+          "fp": 1198,
+          "tn": 2,
+          "fn": 0,
+          "recall": 1,
+          "false_alarm": 0.9983333333333333,
+          "precision": 0.5004170141784821,
+          "f1": 0.6670372429127293
+        },
+        {
+          "name": "band_ratio",
+          "threshold_db": 0.8531428226670432,
+          "tp": 1110,
+          "fp": 1027,
+          "tn": 173,
+          "fn": 90,
+          "recall": 0.925,
+          "false_alarm": 0.8558333333333333,
+          "precision": 0.5194197473093122,
+          "f1": 0.665268204974528
+        },
+        {
+          "name": "ratio_then_median",
+          "threshold_db": 0.9482669964178021,
+          "tp": 11,
+          "fp": 10,
+          "tn": 1190,
+          "fn": 1189,
+          "recall": 0.009166666666666667,
+          "false_alarm": 0.008333333333333333,
+          "precision": 0.5238095238095238,
+          "f1": 0.018018018018018018
+        }
+      ]
+    }
+  ],
+  "notes": "Independent hypothetical band-power observations; no physical SDR, no raw I/Q DSP benchmark, no target geometry, no radar fusion. Calibration separate from heldout and thresholds fixed at quiet 99th percentile. All methods evaluated on same frames. All nodes valid in simulated scoring; missing-node abstention tested separately."
+}

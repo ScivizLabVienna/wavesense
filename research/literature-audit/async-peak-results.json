@@ -1,0 +1,222 @@
+{
+  "seed": 821203,
+  "scenes_per_regime": 64,
+  "truth_instances_per_regime": 96,
+  "sensors": [
+    [
+      0,
+      0
+    ],
+    [
+      10,
+      0
+    ],
+    [
+      10,
+      10
+    ],
+    [
+      0,
+      10
+    ],
+    [
+      5,
+      0
+    ]
+  ],
+  "range_bins": 16,
+  "range_gate_m": 0.7,
+  "doppler_bins": 20,
+  "assumed_velocity_bin_mps": 0.2,
+  "grid_m": 0.5,
+  "velocity_bank": [
+    [
+      0,
+      0
+    ],
+    [
+      0.8,
+      0
+    ],
+    [
+      0.5656854249492381,
+      0.565685424949238
+    ],
+    [
+      4.898587196589413e-17,
+      0.8
+    ],
+    [
+      -0.565685424949238,
+      0.5656854249492381
+    ],
+    [
+      -0.8,
+      9.797174393178826e-17
+    ],
+    [
+      -0.5656854249492381,
+      -0.565685424949238
+    ],
+    [
+      -1.4695761589768238e-16,
+      -0.8
+    ],
+    [
+      0.5656854249492379,
+      -0.5656854249492381
+    ],
+    [
+      1.6,
+      0
+    ],
+    [
+      1.1313708498984762,
+      1.131370849898476
+    ],
+    [
+      9.797174393178826e-17,
+      1.6
+    ],
+    [
+      -1.131370849898476,
+      1.1313708498984762
+    ],
+    [
+      -1.6,
+      1.9594348786357652e-16
+    ],
+    [
+      -1.1313708498984762,
+      -1.131370849898476
+    ],
+    [
+      -2.9391523179536476e-16,
+      -1.6
+    ],
+    [
+      1.1313708498984758,
+      -1.1313708498984762
+    ]
+  ],
+  "notes": "Synthetic unordered quantized peak lists, not actual RD tensors or a validated detector. Broad beam 2D, independent missing and false peaks, clock noise 20 ms, biased arm +350 ms age; no SDR, no tracking, no multipath or actual hardware. Paired within regime. Fixed heuristic score/gates; no target count at inference. Ages refer to the same output epoch. Matching is max-cardinality then min-error.",
+  "rows": [
+    {
+      "regime": "short_skew",
+      "mode": "simultaneous",
+      "tp": 76,
+      "tp075": 73,
+      "fp": 2,
+      "fn": 20,
+      "sum_error": 23.473434124275286,
+      "empty_fp": 0,
+      "f1": 0.8735632183908046,
+      "f1_075": 0.8390804597701149,
+      "matched_mean_error_m": 0.30886097531941165
+    },
+    {
+      "regime": "short_skew",
+      "mode": "timestamped",
+      "tp": 77,
+      "tp075": 74,
+      "fp": 2,
+      "fn": 19,
+      "sum_error": 24.07228449418947,
+      "empty_fp": 0,
+      "f1": 0.88,
+      "f1_075": 0.8457142857142858,
+      "matched_mean_error_m": 0.31262707135311
+    },
+    {
+      "regime": "short_skew",
+      "mode": "biased_clock",
+      "tp": 75,
+      "tp075": 69,
+      "fp": 3,
+      "fn": 21,
+      "sum_error": 33.571167482822254,
+      "empty_fp": 0,
+      "f1": 0.8620689655172413,
+      "f1_075": 0.7931034482758621,
+      "matched_mean_error_m": 0.44761556643763006
+    },
+    {
+      "regime": "long_skew",
+      "mode": "simultaneous",
+      "tp": 80,
+      "tp075": 68,
+      "fp": 2,
+      "fn": 16,
+      "sum_error": 32.964096025199765,
+      "empty_fp": 0,
+      "f1": 0.898876404494382,
+      "f1_075": 0.7640449438202247,
+      "matched_mean_error_m": 0.4120512003149971
+    },
+    {
+      "regime": "long_skew",
+      "mode": "timestamped",
+      "tp": 79,
+      "tp075": 77,
+      "fp": 1,
+      "fn": 17,
+      "sum_error": 24.261536453268032,
+      "empty_fp": 0,
+      "f1": 0.8977272727272727,
+      "f1_075": 0.875,
+      "matched_mean_error_m": 0.30710805637048144
+    },
+    {
+      "regime": "long_skew",
+      "mode": "biased_clock",
+      "tp": 81,
+      "tp075": 72,
+      "fp": 0,
+      "fn": 15,
+      "sum_error": 36.14197161410689,
+      "empty_fp": 0,
+      "f1": 0.9152542372881356,
+      "f1_075": 0.8135593220338984,
+      "matched_mean_error_m": 0.44619718042107276
+    },
+    {
+      "regime": "long_skew_acceleration",
+      "mode": "simultaneous",
+      "tp": 65,
+      "tp075": 60,
+      "fp": 3,
+      "fn": 31,
+      "sum_error": 26.04749071439377,
+      "empty_fp": 0,
+      "f1": 0.7926829268292683,
+      "f1_075": 0.7317073170731707,
+      "matched_mean_error_m": 0.4007306263752888
+    },
+    {
+      "regime": "long_skew_acceleration",
+      "mode": "timestamped",
+      "tp": 70,
+      "tp075": 64,
+      "fp": 2,
+      "fn": 26,
+      "sum_error": 23.606188630726667,
+      "empty_fp": 0,
+      "f1": 0.8333333333333334,
+      "f1_075": 0.7619047619047619,
+      "matched_mean_error_m": 0.3372312661532381
+    },
+    {
+      "regime": "long_skew_acceleration",
+      "mode": "biased_clock",
+      "tp": 72,
+      "tp075": 57,
+      "fp": 1,
+      "fn": 24,
+      "sum_error": 36.351201266926815,
+      "empty_fp": 0,
+      "f1": 0.8520710059171598,
+      "f1_075": 0.6745562130177515,
+      "matched_mean_error_m": 0.5048777953739836
+    }
+  ]
+}

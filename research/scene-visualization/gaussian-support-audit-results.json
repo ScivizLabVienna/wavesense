@@ -1,0 +1,52 @@
+{
+  "scope": "synthetic vertical-only display-kernel integral audit; no probability calibration, xy blur, perspective, rendering benchmark or hardware",
+  "fixture_blob": "7616ec27b85c8f5e34aa94b3acbbf8057332ead0",
+  "inherited_seed": 93261,
+  "columns": 87,
+  "known_cells": 500,
+  "unknown_cells_within_exported_columns": 196,
+  "internal_holes": 16,
+  "source_weight_sum": 340.92499999999995,
+  "checks": 1115,
+  "totals": {
+    "unmasked_column": {
+      "unknown_mass": 7.5384071572441265,
+      "outside_vertical_room_mass": 26.5348715108862,
+      "known_absolute_error": 104.37695440439208,
+      "known_max_absolute_error": 0.5871397636097789,
+      "unknown_cells_above_0_1": 25,
+      "unknown_cells_above_0_5": 1,
+      "columns_with_unknown_above_0_1": 14,
+      "known_mass": 306.8517213318696,
+      "unknown_fraction_of_source_mass": 0.02211162911855724,
+      "outside_fraction_of_source_mass": 0.07783199093902238,
+      "known_mean_absolute_error": 0.20875390880878417
+    },
+    "masked_renormalized_column": {
+      "unknown_mass": 0,
+      "outside_vertical_room_mass": 0,
+      "known_absolute_error": 109.56434390427404,
+      "known_max_absolute_error": 0.4575023537430321,
+      "unknown_cells_above_0_1": 0,
+      "unknown_cells_above_0_5": 0,
+      "columns_with_unknown_above_0_1": 0,
+      "known_mass": 340.92499999999984,
+      "unknown_fraction_of_source_mass": 0,
+      "outside_fraction_of_source_mass": 0,
+      "known_mean_absolute_error": 0.21912868780854808
+    },
+    "cell_conservative": {
+      "unknown_mass": 0,
+      "outside_vertical_room_mass": 0,
+      "known_absolute_error": 0.00004476885368653871,
+      "known_max_absolute_error": 0.000001297254075161014,
+      "unknown_cells_above_0_1": 0,
+      "unknown_cells_above_0_5": 0,
+      "columns_with_unknown_above_0_1": 0,
+      "known_mass": 340.9249787166279,
+      "unknown_fraction_of_source_mass": 0,
+      "outside_fraction_of_source_mass": 0,
+      "known_mean_absolute_error": 8.953770737307742e-8
+    }
+  }
+}

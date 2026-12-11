@@ -1,0 +1,119 @@
+{
+  "seed": 6121111,
+  "trials_per_scenario": 64,
+  "tiles_per_trial": 100,
+  "tile_us": 1000,
+  "source_step_us": 5000,
+  "assumed_offset_bound_us": 600,
+  "assumed_ratio_error_db": 0.08,
+  "tolerance_db": 0.5,
+  "checks": 84333,
+  "results": {
+    "stable": {
+      "tiles": 6400,
+      "truth_fault": 0,
+      "bounds_available": 6400,
+      "bounds_cover_truth": 6400,
+      "naive": {
+        "pass": 5638,
+        "fault": 762,
+        "unknown": 0,
+        "false_fault": 762,
+        "false_pass": 0
+      },
+      "bounded": {
+        "pass": 4545,
+        "fault": 0,
+        "unknown": 1855,
+        "false_fault": 0,
+        "false_pass": 0
+      },
+      "max_interval_db": 10.120456
+    },
+    "gain_fault": {
+      "tiles": 6400,
+      "truth_fault": 1600,
+      "bounds_available": 6400,
+      "bounds_cover_truth": 6400,
+      "naive": {
+        "pass": 4190,
+        "fault": 2210,
+        "unknown": 0,
+        "false_fault": 633,
+        "false_pass": 23
+      },
+      "bounded": {
+        "pass": 3386,
+        "fault": 1313,
+        "unknown": 1701,
+        "false_fault": 0,
+        "false_pass": 0
+      },
+      "max_interval_db": 10.120456
+    },
+    "hidden_clock_offset": {
+      "tiles": 6400,
+      "truth_fault": 0,
+      "bounds_available": 6400,
+      "bounds_cover_truth": 4017,
+      "naive": {
+        "pass": 4097,
+        "fault": 2303,
+        "unknown": 0,
+        "false_fault": 2303,
+        "false_pass": 0
+      },
+      "bounded": {
+        "pass": 3122,
+        "fault": 2298,
+        "unknown": 980,
+        "false_fault": 2298,
+        "false_pass": 0
+      },
+      "max_interval_db": 10.120456
+    },
+    "monitor_gap": {
+      "tiles": 6400,
+      "truth_fault": 0,
+      "bounds_available": 5056,
+      "bounds_cover_truth": 5056,
+      "naive": {
+        "pass": 4743,
+        "fault": 697,
+        "unknown": 960,
+        "false_fault": 697,
+        "false_pass": 0
+      },
+      "bounded": {
+        "pass": 3743,
+        "fault": 0,
+        "unknown": 2657,
+        "false_fault": 0,
+        "false_pass": 0
+      },
+      "max_interval_db": 10.120456
+    },
+    "wrong_monitor_scale": {
+      "tiles": 6400,
+      "truth_fault": 0,
+      "bounds_available": 6400,
+      "bounds_cover_truth": 1102,
+      "naive": {
+        "pass": 100,
+        "fault": 6300,
+        "unknown": 0,
+        "false_fault": 6300,
+        "false_pass": 0
+      },
+      "bounded": {
+        "pass": 0,
+        "fault": 5156,
+        "unknown": 1244,
+        "false_fault": 5156,
+        "false_pass": 0
+      },
+      "max_interval_db": 10.120456
+    }
+  },
+  "notes": "Synthetic scalar piecewise-constant independently monitored source; exact source levels and step times except deliberate gap/scale mismatches. Constant true offset per trial; no actual RF, FIR, settling, gain dynamics, calibration or throughput. Gain is constant within each tile. Bounds conditional on independently established timing, power and noise models."
+}
