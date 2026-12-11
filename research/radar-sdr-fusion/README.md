@@ -23,3 +23,16 @@ See [results](noncoherent-fusion-results.json). Always retain radar-only fallbac
 ## Increment 5 — timestamp-aware mixed-IQ contrast
 
 [Audit](overlap-motion.md) · [code](overlap-motion.mjs) · [results](overlap-motion-results.json). Known timing improves common-burst suppression, but hidden offsets trigger 96/96 negative-window false positives; pooled guarded Brier .1904 vs nuisance-trained radar .1631. No promotion.
+
+
+## Increment 6 — asymmetric motion suppression
+
+[Audit](robust-motion.md) · [code](robust-motion.mjs) · [results](robust-motion-results.json). Nominal synthetic gains do not establish weak-echo safety.
+
+## Increment 7 — paired weak-reflection falsification
+
+[Audit](weak-reflection-audit.md) · [code](weak-reflection-audit.mjs) · [results](weak-reflection-audit-results.json). Global negative corrections introduce missed motion at weak echo strength. Worst-group tuning selects zero SDR weight.
+
+## Increment 8 — regional sensitivity and specificity audit
+
+[Audit](regional-sensitivity.md) · [code](regional-sensitivity.mjs) · [results](regional-sensitivity-results.json). 960 synthetic calibration sessions, 1056 distinct held-out IDs and 1152 windows including paired weak echoes. Two nominal regions pass fixed probe bounds; none pass all three tested conditions. Nominal regional suppression trades four false positives for four new misses on pooled radar-available windows; all-condition policy is exact radar fallback. Heuristic radar possible-region sets omit truth in 52/352 available motion windows. Multipath can satisfy sensitivity without specificity. No spatial reconstruction or production promotion.

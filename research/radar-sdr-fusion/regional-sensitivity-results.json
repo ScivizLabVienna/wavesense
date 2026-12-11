@@ -1984,6 +1984,248 @@
       }
     }
   },
+  "contrastAudit": {
+    "clean": {
+      "empty": {
+        "n": 32,
+        "high": 2,
+        "low": 30,
+        "invalid": 0
+      },
+      "stationary": {
+        "n": 32,
+        "high": 2,
+        "low": 30,
+        "invalid": 0
+      },
+      "motion": {
+        "n": 32,
+        "high": 19,
+        "low": 13,
+        "invalid": 0
+      }
+    },
+    "weak_echo": {
+      "empty": {
+        "n": 32,
+        "high": 2,
+        "low": 30,
+        "invalid": 0
+      },
+      "stationary": {
+        "n": 32,
+        "high": 2,
+        "low": 30,
+        "invalid": 0
+      },
+      "motion": {
+        "n": 32,
+        "high": 4,
+        "low": 28,
+        "invalid": 0
+      }
+    },
+    "weak_radar": {
+      "empty": {
+        "n": 32,
+        "high": 5,
+        "low": 27,
+        "invalid": 0
+      },
+      "stationary": {
+        "n": 32,
+        "high": 2,
+        "low": 30,
+        "invalid": 0
+      },
+      "motion": {
+        "n": 32,
+        "high": 21,
+        "low": 11,
+        "invalid": 0
+      }
+    },
+    "two": {
+      "empty": {
+        "n": 32,
+        "high": 5,
+        "low": 27,
+        "invalid": 0
+      },
+      "stationary": {
+        "n": 32,
+        "high": 1,
+        "low": 31,
+        "invalid": 0
+      },
+      "motion": {
+        "n": 32,
+        "high": 32,
+        "low": 0,
+        "invalid": 0
+      }
+    },
+    "common_burst": {
+      "empty": {
+        "n": 32,
+        "high": 9,
+        "low": 23,
+        "invalid": 0
+      },
+      "stationary": {
+        "n": 32,
+        "high": 11,
+        "low": 21,
+        "invalid": 0
+      },
+      "motion": {
+        "n": 32,
+        "high": 25,
+        "low": 7,
+        "invalid": 0
+      }
+    },
+    "hidden_offset": {
+      "empty": {
+        "n": 32,
+        "high": 32,
+        "low": 0,
+        "invalid": 0
+      },
+      "stationary": {
+        "n": 32,
+        "high": 32,
+        "low": 0,
+        "invalid": 0
+      },
+      "motion": {
+        "n": 32,
+        "high": 32,
+        "low": 0,
+        "invalid": 0
+      }
+    },
+    "multipath": {
+      "empty": {
+        "n": 32,
+        "high": 32,
+        "low": 0,
+        "invalid": 0
+      },
+      "stationary": {
+        "n": 32,
+        "high": 32,
+        "low": 0,
+        "invalid": 0
+      },
+      "motion": {
+        "n": 32,
+        "high": 32,
+        "low": 0,
+        "invalid": 0
+      }
+    },
+    "dropout": {
+      "empty": {
+        "n": 32,
+        "high": 1,
+        "low": 31,
+        "invalid": 0
+      },
+      "stationary": {
+        "n": 32,
+        "high": 0,
+        "low": 32,
+        "invalid": 0
+      },
+      "motion": {
+        "n": 32,
+        "high": 17,
+        "low": 15,
+        "invalid": 0
+      }
+    },
+    "expiry": {
+      "empty": {
+        "n": 32,
+        "high": 0,
+        "low": 0,
+        "invalid": 32
+      },
+      "stationary": {
+        "n": 32,
+        "high": 0,
+        "low": 0,
+        "invalid": 32
+      },
+      "motion": {
+        "n": 32,
+        "high": 0,
+        "low": 0,
+        "invalid": 32
+      }
+    },
+    "revocation": {
+      "empty": {
+        "n": 32,
+        "high": 0,
+        "low": 0,
+        "invalid": 32
+      },
+      "stationary": {
+        "n": 32,
+        "high": 0,
+        "low": 0,
+        "invalid": 32
+      },
+      "motion": {
+        "n": 32,
+        "high": 0,
+        "low": 0,
+        "invalid": 32
+      }
+    },
+    "hidden_move": {
+      "empty": {
+        "n": 32,
+        "high": 32,
+        "low": 0,
+        "invalid": 0
+      },
+      "stationary": {
+        "n": 32,
+        "high": 32,
+        "low": 0,
+        "invalid": 0
+      },
+      "motion": {
+        "n": 32,
+        "high": 32,
+        "low": 0,
+        "invalid": 0
+      }
+    },
+    "radar_outage": {
+      "empty": {
+        "n": 32,
+        "high": 2,
+        "low": 30,
+        "invalid": 0
+      },
+      "stationary": {
+        "n": 32,
+        "high": 0,
+        "low": 32,
+        "invalid": 0
+      },
+      "motion": {
+        "n": 32,
+        "high": 19,
+        "low": 13,
+        "invalid": 0
+      }
+    }
+  },
   "replay_contract": {
     "synthetic": true,
     "scope": "room_motion_only",
@@ -1994,14 +2236,31 @@
       "session": 500001,
       "radar_probability": 0.6186950469229289,
       "diagnostic_probability": 0.35615479234404385,
-      "dependencies": [
+      "selected_sdr_receivers": [
         0,
         1,
         2,
         3,
         4
       ],
-      "original_deadline_ms": 10000,
+      "potential_sdr_receivers": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "radar_receivers": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "selected_sdr_deadline_ms": 10000,
+      "full_dependency_lease": null,
+      "reference_epoch": null,
+      "correlation_group": null,
       "acquisition_interval_ms": null,
       "generation": null,
       "eligible_for_live_display": false

@@ -69,3 +69,25 @@ See JSON for every condition and probe region. Never promote empirical certifica
 
 ## Cross-track review
 Main 1e5fa283c39feeabce64c2c5ec58ac41b2f42ff8 README/HANDOVER/index; radar 4d3b8dab485b43f3476db8c6c9b6e0aade390337 frequency-resolved loss guard fails under receiver-specific gain; temporal 73d78f0259157fa9a7be8bdb5e24b8cbd67acd29 fractional interval support bounds not arbitrary filters; SDR 9656197aca1a5b8215af2a3af4f569b68be4f13d warmup with fresh epoch-bound support; visualization 1b5267e382fb0a5fa79be76ef91bd0e394b77e33 equal capacity control lanes, no immediate remote invalidation; literature dc54b132d9f700868e170e3c86f712258f9dd06c nonlattice independent spatial certificate remains fallible; hardware 7ac3018f6c530c7a40ba7816f737bf7574bdbf8d synthetic paired metadata contract, no verified radar UART or concurrent SDR/UART; checked issue #3 and PRs #1/#5. Do not equate host receipt with acquisition time. No changes outside this research directory. No automatic merge.
+
+## Specificity and conservative provenance follow-up
+The committed code was re-fetched, extended with diagnostic counts and re-executed in V8 (25.51 s). All previously committed numerical metrics and counted assertions reproduced exactly. This adds a specificity audit rather than changing the inference policy. Counts of eligible high-contrast windows (not a classifier or geometric evidence):
+
+| Condition | Empty | Stationary | Moving |
+|---|---:|---:|---:|
+| clean | 2/32 | 2/32 | 19/32 |
+| weak_echo | 2/32 | 2/32 | 4/32 |
+| weak_radar | 5/32 | 2/32 | 21/32 |
+| two | 5/32 | 1/32 | 32/32 |
+| common_burst | 9/32 | 11/32 | 25/32 |
+| hidden_offset | 32/32 | 32/32 | 32/32 |
+| multipath | 32/32 | 32/32 | 32/32 |
+| dropout | 1/32 | 0/32 | 17/32 |
+| expiry | 0/32 | 0/32 | 0/32 |
+| revocation | 0/32 | 0/32 | 0/32 |
+| hidden_move | 32/32 | 32/32 | 32/32 |
+| radar_outage | 2/32 | 0/32 | 19/32 |
+
+The moving-target-only probe bounds are sensitivity and incremental-miss bounds, not specificity bounds. In particular, multipath may pass all moving-probe certificates because nuisance contrast is high even without genuine motion. A good certificate must independently control negative windows and evaluate conditional new-miss risk among radar-positive cases, not just unconditional moving-window risk. Seed separation creates distinct simulated sessions; formal independence of a deterministic pseudorandom bank and transfer to real rooms are assumptions, not established properties. Region multipliers and the 85% support rule are intentionally artificial stress fixtures; cannot infer which physical room quadrants are observable. The nominal map admits some unsafe corrections even in clean conditions. The robust map makes no correction; do not promote either. A failed gate does not imply free space.
+
+Replay example now explicitly identifies all captured SDR receivers that could affect subset selection, the selected subset and the radar inputs separately; the selected SDR lease is not a full dependency lease. Acquisition intervals, complete dependency validity, correlation group, reference epoch and generation remain unknown. No live display or schema compatibility claim. Independent Node CLI and actual TouchDesigner execution remain outstanding. Initial attempt had a duplicate variable declaration; corrected before execution/commit; no metrics from failed attempt used.
