@@ -1,0 +1,110 @@
+{
+  "scope": "synthetic delivery scheduling only; no live clocks, hardware, socket or TD runtime",
+  "fixture_blob": "9e616ea92b5b057d9ed44945287185809a10b9f8",
+  "ttl_us": 300000,
+  "render_tick_us": 25000,
+  "seeds": [
+    917201,
+    917239,
+    917283,
+    917327,
+    917369,
+    917413,
+    917459,
+    917503
+  ],
+  "profiles": {
+    "nominal": {
+      "delay": [
+        20000
+      ],
+      "skip": []
+    },
+    "jitter_reorder": {
+      "delay": [
+        20000,
+        310000,
+        15000,
+        170000,
+        290000,
+        15000,
+        0,
+        320000
+      ],
+      "skip": []
+    },
+    "outage": {
+      "delay": [
+        20000,
+        70000,
+        5000,
+        35000,
+        120000,
+        15000,
+        30000,
+        20000
+      ],
+      "skip": [
+        3,
+        4,
+        5
+      ]
+    }
+  },
+  "frames": 64,
+  "candidateCount": 80,
+  "wire_bytes_total": 54103,
+  "wire_bytes_mean": 845.359375,
+  "wire_bytes_max": 1393,
+  "checks": 2501,
+  "results": {
+    "nominal": {
+      "ticks": 760,
+      "baseline_visible_ticks": 406,
+      "evidence_visible_ticks": 390,
+      "baseline_expired_visible_ticks": 16,
+      "evidence_expired_visible_ticks": 0,
+      "baseline_expired_candidate_ticks": 32,
+      "valid_empty_ticks": 90,
+      "unavailable_source_ticks": 160,
+      "stale_evidence_ticks": 16,
+      "stale_receipt_ticks": 96,
+      "unknown_ticks": 8,
+      "duplicates": 32,
+      "older": 0,
+      "gaps": 0
+    },
+    "jitter_reorder": {
+      "ticks": 760,
+      "baseline_visible_ticks": 312,
+      "evidence_visible_ticks": 144,
+      "baseline_expired_visible_ticks": 168,
+      "evidence_expired_visible_ticks": 0,
+      "baseline_expired_candidate_ticks": 348,
+      "valid_empty_ticks": 48,
+      "unavailable_source_ticks": 176,
+      "stale_evidence_ticks": 192,
+      "stale_receipt_ticks": 192,
+      "unknown_ticks": 8,
+      "duplicates": 24,
+      "older": 24,
+      "gaps": 16
+    },
+    "outage": {
+      "ticks": 760,
+      "baseline_visible_ticks": 288,
+      "evidence_visible_ticks": 248,
+      "baseline_expired_visible_ticks": 40,
+      "evidence_expired_visible_ticks": 0,
+      "baseline_expired_candidate_ticks": 84,
+      "valid_empty_ticks": 56,
+      "unavailable_source_ticks": 72,
+      "stale_evidence_ticks": 48,
+      "stale_receipt_ticks": 328,
+      "unknown_ticks": 8,
+      "duplicates": 24,
+      "older": 0,
+      "gaps": 24
+    }
+  }
+}

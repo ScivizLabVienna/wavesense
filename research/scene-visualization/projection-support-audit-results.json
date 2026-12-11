@@ -1,0 +1,54 @@
+{
+  "scope": "synthetic orthographic pixel-integrated voxel projection; no calibrated probabilities, perspective, Gaussian shader or GPU benchmark",
+  "fixture_blob": "7616ec27b85c8f5e34aa94b3acbbf8057332ead0",
+  "inherited_seed": 93261,
+  "known_cells": 500,
+  "clipped_cells": 3,
+  "source_weight_sum": 340.92500000000024,
+  "pixels_per_view": 6400,
+  "screen_pixel_m": 0.2,
+  "subsamples_per_axis": [
+    4,
+    8
+  ],
+  "checks": 4199,
+  "metrics": [
+    {
+      "view": "top",
+      "reference_mass": 340.9250000000004,
+      "relative_mass_error": 5.001987433670864e-16,
+      "coarse_fine_l1_over_total": 6.449095614554647e-16,
+      "support_pixels": 334,
+      "blur_definitely_unsupported_pixels": 385,
+      "blur_definitely_unsupported_mass_fraction": 0.07442800354265779,
+      "blur_sample_zero_mass_fraction": 0.09444775257851913,
+      "masked_blur_l1_over_total": 0.14932302022290297,
+      "unmasked_blur_l1_over_total": 0.27870790545080715,
+      "analytic_top_l1_over_total": 4.7646084498558556e-15
+    },
+    {
+      "view": "side",
+      "reference_mass": 340.9250000000003,
+      "relative_mass_error": 1.6673291445569546e-16,
+      "coarse_fine_l1_over_total": 4.918336032497413e-16,
+      "support_pixels": 558,
+      "blur_definitely_unsupported_pixels": 176,
+      "blur_definitely_unsupported_mass_fraction": 0.02297201360195025,
+      "blur_sample_zero_mass_fraction": 0.08054425221635914,
+      "masked_blur_l1_over_total": 0.133622844164796,
+      "unmasked_blur_l1_over_total": 0.2209416061008988
+    },
+    {
+      "view": "oblique",
+      "reference_mass": 340.9173628994109,
+      "relative_mass_error": -0.00002240111634336993,
+      "coarse_fine_l1_over_total": 0.0014131566353641455,
+      "support_pixels": 672,
+      "blur_definitely_unsupported_pixels": 424,
+      "blur_definitely_unsupported_mass_fraction": 0.01736109401232653,
+      "blur_sample_zero_mass_fraction": 0.021465444368495932,
+      "masked_blur_l1_over_total": 0.14211929039968343,
+      "unmasked_blur_l1_over_total": 0.17041487085288665
+    }
+  ]
+}

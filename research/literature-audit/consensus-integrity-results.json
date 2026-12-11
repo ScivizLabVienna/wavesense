@@ -1,0 +1,637 @@
+{
+  "seed": 26121109,
+  "checks": 3003,
+  "grid_points": 1600,
+  "windows": 2880,
+  "assumptions": {
+    "gate": 0.7,
+    "tol": 0.18,
+    "step": 0.25,
+    "z": 1.1,
+    "noise_sd_m": 0.12,
+    "acceptance_radius_m": 1,
+    "matching_radius_m": 1,
+    "layouts": [
+      [
+        [
+          0,
+          0,
+          1.1
+        ],
+        [
+          10,
+          0,
+          1.1
+        ],
+        [
+          10,
+          10,
+          1.1
+        ],
+        [
+          0,
+          10,
+          1.1
+        ],
+        [
+          5,
+          0,
+          2.7
+        ]
+      ],
+      [
+        [
+          0,
+          2,
+          1.1
+        ],
+        [
+          8,
+          0,
+          1.1
+        ],
+        [
+          10,
+          8,
+          1.1
+        ],
+        [
+          2,
+          10,
+          1.1
+        ],
+        [
+          5,
+          10,
+          2.7
+        ]
+      ]
+    ]
+  },
+  "rows": [
+    {
+      "layout": 0,
+      "condition": "clean",
+      "n": 240,
+      "metrics": [
+        {
+          "method": "all_L2",
+          "emitted": 240,
+          "correct": 240,
+          "wrong": 0,
+          "absent_false": 0,
+          "mean_error_emitted_m": 0.2429
+        },
+        {
+          "method": "trim_one",
+          "emitted": 240,
+          "correct": 239,
+          "wrong": 1,
+          "absent_false": 0,
+          "mean_error_emitted_m": 0.4358
+        },
+        {
+          "method": "consensus3",
+          "emitted": 0,
+          "correct": 0,
+          "wrong": 0,
+          "absent_false": 0,
+          "mean_error_emitted_m": null
+        },
+        {
+          "method": "consensus4",
+          "emitted": 238,
+          "correct": 238,
+          "wrong": 0,
+          "absent_false": 0,
+          "mean_error_emitted_m": 0.2134
+        },
+        {
+          "method": "consensus5",
+          "emitted": 239,
+          "correct": 239,
+          "wrong": 0,
+          "absent_false": 0,
+          "mean_error_emitted_m": 0.1943
+        }
+      ]
+    },
+    {
+      "layout": 0,
+      "condition": "one_random",
+      "n": 240,
+      "metrics": [
+        {
+          "method": "all_L2",
+          "emitted": 240,
+          "correct": 17,
+          "wrong": 223,
+          "absent_false": 0,
+          "mean_error_emitted_m": 1.9719
+        },
+        {
+          "method": "trim_one",
+          "emitted": 240,
+          "correct": 240,
+          "wrong": 0,
+          "absent_false": 0,
+          "mean_error_emitted_m": 0.2733
+        },
+        {
+          "method": "consensus3",
+          "emitted": 51,
+          "correct": 51,
+          "wrong": 0,
+          "absent_false": 0,
+          "mean_error_emitted_m": 0.211
+        },
+        {
+          "method": "consensus4",
+          "emitted": 238,
+          "correct": 238,
+          "wrong": 0,
+          "absent_false": 0,
+          "mean_error_emitted_m": 0.2325
+        },
+        {
+          "method": "consensus5",
+          "emitted": 0,
+          "correct": 0,
+          "wrong": 0,
+          "absent_false": 0,
+          "mean_error_emitted_m": null
+        }
+      ]
+    },
+    {
+      "layout": 0,
+      "condition": "two_random",
+      "n": 240,
+      "metrics": [
+        {
+          "method": "all_L2",
+          "emitted": 240,
+          "correct": 8,
+          "wrong": 232,
+          "absent_false": 0,
+          "mean_error_emitted_m": 2.7114
+        },
+        {
+          "method": "trim_one",
+          "emitted": 240,
+          "correct": 15,
+          "wrong": 225,
+          "absent_false": 0,
+          "mean_error_emitted_m": 2.5858
+        },
+        {
+          "method": "consensus3",
+          "emitted": 108,
+          "correct": 108,
+          "wrong": 0,
+          "absent_false": 0,
+          "mean_error_emitted_m": 0.302
+        },
+        {
+          "method": "consensus4",
+          "emitted": 17,
+          "correct": 0,
+          "wrong": 17,
+          "absent_false": 0,
+          "mean_error_emitted_m": 3.999
+        },
+        {
+          "method": "consensus5",
+          "emitted": 0,
+          "correct": 0,
+          "wrong": 0,
+          "absent_false": 0,
+          "mean_error_emitted_m": null
+        }
+      ]
+    },
+    {
+      "layout": 0,
+      "condition": "one_missing",
+      "n": 240,
+      "metrics": [
+        {
+          "method": "all_L2",
+          "emitted": 240,
+          "correct": 240,
+          "wrong": 0,
+          "absent_false": 0,
+          "mean_error_emitted_m": 0.3007
+        },
+        {
+          "method": "trim_one",
+          "emitted": 240,
+          "correct": 218,
+          "wrong": 22,
+          "absent_false": 0,
+          "mean_error_emitted_m": 0.6188
+        },
+        {
+          "method": "consensus3",
+          "emitted": 100,
+          "correct": 100,
+          "wrong": 0,
+          "absent_false": 0,
+          "mean_error_emitted_m": 0.2292
+        },
+        {
+          "method": "consensus4",
+          "emitted": 239,
+          "correct": 239,
+          "wrong": 0,
+          "absent_false": 0,
+          "mean_error_emitted_m": 0.2441
+        },
+        {
+          "method": "consensus5",
+          "emitted": 0,
+          "correct": 0,
+          "wrong": 0,
+          "absent_false": 0,
+          "mean_error_emitted_m": null
+        }
+      ]
+    },
+    {
+      "layout": 0,
+      "condition": "empty_random",
+      "n": 240,
+      "metrics": [
+        {
+          "method": "all_L2",
+          "emitted": 240,
+          "correct": 0,
+          "wrong": 0,
+          "absent_false": 240,
+          "mean_error_emitted_m": null
+        },
+        {
+          "method": "trim_one",
+          "emitted": 240,
+          "correct": 0,
+          "wrong": 0,
+          "absent_false": 240,
+          "mean_error_emitted_m": null
+        },
+        {
+          "method": "consensus3",
+          "emitted": 87,
+          "correct": 0,
+          "wrong": 0,
+          "absent_false": 87,
+          "mean_error_emitted_m": null
+        },
+        {
+          "method": "consensus4",
+          "emitted": 16,
+          "correct": 0,
+          "wrong": 0,
+          "absent_false": 16,
+          "mean_error_emitted_m": null
+        },
+        {
+          "method": "consensus5",
+          "emitted": 0,
+          "correct": 0,
+          "wrong": 0,
+          "absent_false": 0,
+          "mean_error_emitted_m": null
+        }
+      ]
+    },
+    {
+      "layout": 0,
+      "condition": "empty_consistent_ghost",
+      "n": 240,
+      "metrics": [
+        {
+          "method": "all_L2",
+          "emitted": 240,
+          "correct": 0,
+          "wrong": 0,
+          "absent_false": 240,
+          "mean_error_emitted_m": null
+        },
+        {
+          "method": "trim_one",
+          "emitted": 240,
+          "correct": 0,
+          "wrong": 0,
+          "absent_false": 240,
+          "mean_error_emitted_m": null
+        },
+        {
+          "method": "consensus3",
+          "emitted": 0,
+          "correct": 0,
+          "wrong": 0,
+          "absent_false": 0,
+          "mean_error_emitted_m": null
+        },
+        {
+          "method": "consensus4",
+          "emitted": 238,
+          "correct": 0,
+          "wrong": 0,
+          "absent_false": 238,
+          "mean_error_emitted_m": null
+        },
+        {
+          "method": "consensus5",
+          "emitted": 240,
+          "correct": 0,
+          "wrong": 0,
+          "absent_false": 240,
+          "mean_error_emitted_m": null
+        }
+      ]
+    },
+    {
+      "layout": 1,
+      "condition": "clean",
+      "n": 240,
+      "metrics": [
+        {
+          "method": "all_L2",
+          "emitted": 240,
+          "correct": 240,
+          "wrong": 0,
+          "absent_false": 0,
+          "mean_error_emitted_m": 0.2476
+        },
+        {
+          "method": "trim_one",
+          "emitted": 240,
+          "correct": 239,
+          "wrong": 1,
+          "absent_false": 0,
+          "mean_error_emitted_m": 0.4216
+        },
+        {
+          "method": "consensus3",
+          "emitted": 0,
+          "correct": 0,
+          "wrong": 0,
+          "absent_false": 0,
+          "mean_error_emitted_m": null
+        },
+        {
+          "method": "consensus4",
+          "emitted": 223,
+          "correct": 223,
+          "wrong": 0,
+          "absent_false": 0,
+          "mean_error_emitted_m": 0.2375
+        },
+        {
+          "method": "consensus5",
+          "emitted": 240,
+          "correct": 240,
+          "wrong": 0,
+          "absent_false": 0,
+          "mean_error_emitted_m": 0.2112
+        }
+      ]
+    },
+    {
+      "layout": 1,
+      "condition": "one_random",
+      "n": 240,
+      "metrics": [
+        {
+          "method": "all_L2",
+          "emitted": 240,
+          "correct": 17,
+          "wrong": 223,
+          "absent_false": 0,
+          "mean_error_emitted_m": 1.893
+        },
+        {
+          "method": "trim_one",
+          "emitted": 240,
+          "correct": 240,
+          "wrong": 0,
+          "absent_false": 0,
+          "mean_error_emitted_m": 0.2888
+        },
+        {
+          "method": "consensus3",
+          "emitted": 53,
+          "correct": 53,
+          "wrong": 0,
+          "absent_false": 0,
+          "mean_error_emitted_m": 0.2261
+        },
+        {
+          "method": "consensus4",
+          "emitted": 234,
+          "correct": 234,
+          "wrong": 0,
+          "absent_false": 0,
+          "mean_error_emitted_m": 0.2344
+        },
+        {
+          "method": "consensus5",
+          "emitted": 0,
+          "correct": 0,
+          "wrong": 0,
+          "absent_false": 0,
+          "mean_error_emitted_m": null
+        }
+      ]
+    },
+    {
+      "layout": 1,
+      "condition": "two_random",
+      "n": 240,
+      "metrics": [
+        {
+          "method": "all_L2",
+          "emitted": 240,
+          "correct": 14,
+          "wrong": 226,
+          "absent_false": 0,
+          "mean_error_emitted_m": 2.6953
+        },
+        {
+          "method": "trim_one",
+          "emitted": 240,
+          "correct": 10,
+          "wrong": 230,
+          "absent_false": 0,
+          "mean_error_emitted_m": 2.769
+        },
+        {
+          "method": "consensus3",
+          "emitted": 85,
+          "correct": 85,
+          "wrong": 0,
+          "absent_false": 0,
+          "mean_error_emitted_m": 0.2896
+        },
+        {
+          "method": "consensus4",
+          "emitted": 12,
+          "correct": 0,
+          "wrong": 12,
+          "absent_false": 0,
+          "mean_error_emitted_m": 3.4356
+        },
+        {
+          "method": "consensus5",
+          "emitted": 0,
+          "correct": 0,
+          "wrong": 0,
+          "absent_false": 0,
+          "mean_error_emitted_m": null
+        }
+      ]
+    },
+    {
+      "layout": 1,
+      "condition": "one_missing",
+      "n": 240,
+      "metrics": [
+        {
+          "method": "all_L2",
+          "emitted": 240,
+          "correct": 240,
+          "wrong": 0,
+          "absent_false": 0,
+          "mean_error_emitted_m": 0.2984
+        },
+        {
+          "method": "trim_one",
+          "emitted": 240,
+          "correct": 208,
+          "wrong": 32,
+          "absent_false": 0,
+          "mean_error_emitted_m": 0.68
+        },
+        {
+          "method": "consensus3",
+          "emitted": 103,
+          "correct": 103,
+          "wrong": 0,
+          "absent_false": 0,
+          "mean_error_emitted_m": 0.2441
+        },
+        {
+          "method": "consensus4",
+          "emitted": 239,
+          "correct": 239,
+          "wrong": 0,
+          "absent_false": 0,
+          "mean_error_emitted_m": 0.2334
+        },
+        {
+          "method": "consensus5",
+          "emitted": 0,
+          "correct": 0,
+          "wrong": 0,
+          "absent_false": 0,
+          "mean_error_emitted_m": null
+        }
+      ]
+    },
+    {
+      "layout": 1,
+      "condition": "empty_random",
+      "n": 240,
+      "metrics": [
+        {
+          "method": "all_L2",
+          "emitted": 240,
+          "correct": 0,
+          "wrong": 0,
+          "absent_false": 240,
+          "mean_error_emitted_m": null
+        },
+        {
+          "method": "trim_one",
+          "emitted": 240,
+          "correct": 0,
+          "wrong": 0,
+          "absent_false": 240,
+          "mean_error_emitted_m": null
+        },
+        {
+          "method": "consensus3",
+          "emitted": 83,
+          "correct": 0,
+          "wrong": 0,
+          "absent_false": 83,
+          "mean_error_emitted_m": null
+        },
+        {
+          "method": "consensus4",
+          "emitted": 17,
+          "correct": 0,
+          "wrong": 0,
+          "absent_false": 17,
+          "mean_error_emitted_m": null
+        },
+        {
+          "method": "consensus5",
+          "emitted": 0,
+          "correct": 0,
+          "wrong": 0,
+          "absent_false": 0,
+          "mean_error_emitted_m": null
+        }
+      ]
+    },
+    {
+      "layout": 1,
+      "condition": "empty_consistent_ghost",
+      "n": 240,
+      "metrics": [
+        {
+          "method": "all_L2",
+          "emitted": 240,
+          "correct": 0,
+          "wrong": 0,
+          "absent_false": 240,
+          "mean_error_emitted_m": null
+        },
+        {
+          "method": "trim_one",
+          "emitted": 240,
+          "correct": 0,
+          "wrong": 0,
+          "absent_false": 240,
+          "mean_error_emitted_m": null
+        },
+        {
+          "method": "consensus3",
+          "emitted": 0,
+          "correct": 0,
+          "wrong": 0,
+          "absent_false": 0,
+          "mean_error_emitted_m": null
+        },
+        {
+          "method": "consensus4",
+          "emitted": 225,
+          "correct": 0,
+          "wrong": 0,
+          "absent_false": 225,
+          "mean_error_emitted_m": null
+        },
+        {
+          "method": "consensus5",
+          "emitted": 239,
+          "correct": 0,
+          "wrong": 0,
+          "absent_false": 239,
+          "mean_error_emitted_m": null
+        }
+      ]
+    }
+  ]
+}

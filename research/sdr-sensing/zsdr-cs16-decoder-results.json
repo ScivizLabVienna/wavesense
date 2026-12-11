@@ -1,0 +1,32 @@
+{
+  "synthetic_only": true,
+  "assertions": 312,
+  "chunk_sizes_tested": 14,
+  "fixture_blocks": 5,
+  "fixture_samples": 1047,
+  "known_missing_samples": 10,
+  "ambiguous_boundaries": 1,
+  "rejected": [
+    "bad magic",
+    "unsupported flags 0",
+    "unsupported flags 12",
+    "unsupported flags 20",
+    "unsupported flags 36",
+    "unsupported flags 68",
+    "unsupported flags 132",
+    "unsupported flags 260",
+    "unsupported flags 32772",
+    "zero count",
+    "oversize count",
+    "truncation",
+    "overlap",
+    "reset",
+    "index wrap",
+    "callback failure"
+  ],
+  "block_bytes": 4096,
+  "header_bytes": 16,
+  "max_cs16_pairs_per_block": 1020,
+  "wire_bytes_per_s_at_250ksps_full_blocks": 1003921.568627451,
+  "notes": "Synthetic fixtures, no physical USB capture or throughput test. Strict aligned input; never searches payload for magic."
+}

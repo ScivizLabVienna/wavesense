@@ -1,0 +1,204 @@
+{
+  "scope": "synthetic heuristic weight only; uniform density within room-clipped candidate cells",
+  "fixture_blob": "7616ec27b85c8f5e34aa94b3acbbf8057332ead0",
+  "inherited_seed": 93261,
+  "cells": 500,
+  "columns": 87,
+  "pixels": 9216,
+  "midpoint_samples_per_axis": 16,
+  "cameras": [
+    {
+      "name": "overhead",
+      "eye": [
+        5,
+        5,
+        12
+      ],
+      "aim": [
+        5,
+        5,
+        1.4
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "extent": 1,
+      "near": 0.1
+    },
+    {
+      "name": "oblique-near",
+      "eye": [
+        5,
+        -2,
+        4.5
+      ],
+      "aim": [
+        5,
+        5,
+        1.4
+      ],
+      "up": [
+        0,
+        0,
+        1
+      ],
+      "extent": 1.6,
+      "near": 0.1
+    },
+    {
+      "name": "oblique-far",
+      "eye": [
+        5,
+        -16,
+        10.7
+      ],
+      "aim": [
+        5,
+        5,
+        1.4
+      ],
+      "up": [
+        0,
+        0,
+        1
+      ],
+      "extent": 1.6,
+      "near": 0.1
+    },
+    {
+      "name": "cropped",
+      "eye": [
+        5,
+        -2,
+        4.5
+      ],
+      "aim": [
+        5,
+        5,
+        1.4
+      ],
+      "up": [
+        0,
+        0,
+        1
+      ],
+      "extent": 0.24,
+      "near": 0.1
+    },
+    {
+      "name": "inside-near-plane",
+      "eye": [
+        5,
+        4,
+        1.2
+      ],
+      "aim": [
+        5,
+        6,
+        1.2
+      ],
+      "up": [
+        0,
+        0,
+        1
+      ],
+      "extent": 0.8,
+      "near": 0.2
+    }
+  ],
+  "checks": 118029,
+  "metrics": [
+    {
+      "name": "overhead",
+      "source_weight": 340.92500000000024,
+      "visible_weight": 340.92499999999995,
+      "excluded_weight": 2.8421709430404007e-13,
+      "visible_cells": 500,
+      "partial_cells": 0,
+      "excluded_cells": 0,
+      "near_plane_straddling_cells": 0,
+      "pixel_cell_pairs": 4037,
+      "partition_max_cell_abs": 7.66053886991358e-15,
+      "partition_total_abs": 1.1368683772161603e-13,
+      "midpoint16_signed_relative_mass_error": 0.000035904105391154876,
+      "midpoint16_pixel_l1_relative": 0.00027074196897466734,
+      "midpoint16_cell_l1_relative": 0.0024550114877567824,
+      "positive_exact_pixels": 442,
+      "missed_positive_pixels": 0
+    },
+    {
+      "name": "oblique-near",
+      "source_weight": 340.92500000000024,
+      "visible_weight": 340.92500000000035,
+      "excluded_weight": -1.1368683772161603e-13,
+      "visible_cells": 500,
+      "partial_cells": 0,
+      "excluded_cells": 0,
+      "near_plane_straddling_cells": 0,
+      "pixel_cell_pairs": 4280,
+      "partition_max_cell_abs": 6.328271240363392e-15,
+      "partition_total_abs": 6.821210263296962e-13,
+      "midpoint16_signed_relative_mass_error": 0.000024481286870365134,
+      "midpoint16_pixel_l1_relative": 0.0002620411695795884,
+      "midpoint16_cell_l1_relative": 0.0026634097005713967,
+      "positive_exact_pixels": 681,
+      "missed_positive_pixels": 5
+    },
+    {
+      "name": "oblique-far",
+      "source_weight": 340.92500000000024,
+      "visible_weight": 340.9249999999998,
+      "excluded_weight": 4.547473508864641e-13,
+      "visible_cells": 500,
+      "partial_cells": 0,
+      "excluded_cells": 0,
+      "near_plane_straddling_cells": 0,
+      "pixel_cell_pairs": 1182,
+      "partition_max_cell_abs": 1.609823385706477e-14,
+      "partition_total_abs": 5.684341886080802e-14,
+      "midpoint16_signed_relative_mass_error": 0.00036461766081375107,
+      "midpoint16_pixel_l1_relative": 0.003217568170934493,
+      "midpoint16_cell_l1_relative": 0.0236228846935184,
+      "positive_exact_pixels": 69,
+      "missed_positive_pixels": 2
+    },
+    {
+      "name": "cropped",
+      "source_weight": 340.92500000000024,
+      "visible_weight": 202.72053204357786,
+      "excluded_weight": 138.20446795642238,
+      "visible_cells": 319,
+      "partial_cells": 82,
+      "excluded_cells": 181,
+      "near_plane_straddling_cells": 0,
+      "pixel_cell_pairs": 31935,
+      "partition_max_cell_abs": 3.774758283725532e-15,
+      "partition_total_abs": 0,
+      "midpoint16_signed_relative_mass_error": 7.739923507208144e-7,
+      "midpoint16_pixel_l1_relative": 0.000014798020306330967,
+      "midpoint16_cell_l1_relative": 0.000036943316218213935,
+      "positive_exact_pixels": 6476,
+      "missed_positive_pixels": 27
+    },
+    {
+      "name": "inside-near-plane",
+      "source_weight": 340.92500000000024,
+      "visible_weight": 167.04682193877562,
+      "excluded_weight": 173.87817806122462,
+      "visible_cells": 256,
+      "partial_cells": 36,
+      "excluded_cells": 244,
+      "near_plane_straddling_cells": 25,
+      "pixel_cell_pairs": 23288,
+      "partition_max_cell_abs": 4.440892098500626e-15,
+      "partition_total_abs": 2.5863755581667647e-12,
+      "midpoint16_signed_relative_mass_error": 0.000001449922008008505,
+      "midpoint16_pixel_l1_relative": 0.0000099875948456764,
+      "midpoint16_cell_l1_relative": 0.00007734350403726587,
+      "positive_exact_pixels": 5071,
+      "missed_positive_pixels": 0
+    }
+  ]
+}

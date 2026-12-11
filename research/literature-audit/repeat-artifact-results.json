@@ -1,0 +1,132 @@
+{
+  "seeds": {
+    "cal": 72831,
+    "test": 81029
+  },
+  "sensors": [
+    [
+      0,
+      0
+    ],
+    [
+      10,
+      0
+    ],
+    [
+      10,
+      10
+    ],
+    [
+      0,
+      10
+    ],
+    [
+      5,
+      0
+    ]
+  ],
+  "range_bins": 16,
+  "gate_m": 0.7,
+  "kernel_sigma_m": 0.42,
+  "noise_sd": 0.09,
+  "grid_m": 0.5,
+  "calibration_snapshots_per_sensor": 20,
+  "true_echo_gain": [
+    0.65,
+    0.85,
+    1.05,
+    0.75,
+    0.9
+  ],
+  "fitted_echo_gain": [
+    0.6563019827946046,
+    0.8275162558992136,
+    1.0378708975561146,
+    0.7458453800117698,
+    0.8744009196836942
+  ],
+  "scenes_per_regime": 120,
+  "truth_instances_per_regime": 180,
+  "threshold_improvement": 0.75,
+  "notes": "Synthetic range-only 2D ideal broad-beam additive powers with equal direct gain across sensors, strong deliberately injected repeat artifact and known family. No actual radar artifact confirmed. Separate synthetic calibration and test RNG. Fifth sensor excluded only in heldout measurement prediction; all five used for localization. No oracle target count; 5 candidate cap. Shifted echo factors independently vary per target/sensor. Signed noise is background-subtracted residual surrogate. F1 uses maximum cardinality matching.",
+  "rows": [
+    {
+      "regime": "matched_repeat",
+      "method": "direct",
+      "tp": 173,
+      "tp075": 172,
+      "fp": 107,
+      "fn": 7,
+      "empty_fp": 0,
+      "sse": 345.63816126599085,
+      "f1": 0.7521739130434782,
+      "f1_075": 0.7478260869565218,
+      "heldout_sensor_rmse": 0.4242874917545534
+    },
+    {
+      "regime": "matched_repeat",
+      "method": "repeat",
+      "tp": 180,
+      "tp075": 178,
+      "fp": 4,
+      "fn": 0,
+      "empty_fp": 0,
+      "sse": 212.49380386983552,
+      "f1": 0.989010989010989,
+      "f1_075": 0.978021978021978,
+      "heldout_sensor_rmse": 0.33267680439460456
+    },
+    {
+      "regime": "no_repeat",
+      "method": "direct",
+      "tp": 180,
+      "tp075": 180,
+      "fp": 0,
+      "fn": 0,
+      "empty_fp": 0,
+      "sse": 66.44879252564934,
+      "f1": 1,
+      "f1_075": 1,
+      "heldout_sensor_rmse": 0.1860342605734466
+    },
+    {
+      "regime": "no_repeat",
+      "method": "repeat",
+      "tp": 179,
+      "tp075": 177,
+      "fp": 11,
+      "fn": 1,
+      "empty_fp": 0,
+      "sse": 218.56540900419517,
+      "f1": 0.9675675675675676,
+      "f1_075": 0.9567567567567568,
+      "heldout_sensor_rmse": 0.3373961329402255
+    },
+    {
+      "regime": "shifted_echo",
+      "method": "direct",
+      "tp": 179,
+      "tp075": 174,
+      "fp": 136,
+      "fn": 1,
+      "empty_fp": 0,
+      "sse": 469.5358120179387,
+      "f1": 0.7232323232323232,
+      "f1_075": 0.703030303030303,
+      "heldout_sensor_rmse": 0.49451987027082783
+    },
+    {
+      "regime": "shifted_echo",
+      "method": "repeat",
+      "tp": 173,
+      "tp075": 163,
+      "fp": 134,
+      "fn": 7,
+      "empty_fp": 0,
+      "sse": 565.0753196688325,
+      "f1": 0.7104722792607803,
+      "f1_075": 0.6694045174537988,
+      "heldout_sensor_rmse": 0.5425035136545356
+    }
+  ]
+}

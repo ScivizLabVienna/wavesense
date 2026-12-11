@@ -1,0 +1,7 @@
+{
+  "cases": 1298,
+  "frame_bytes": 1288,
+  "uart_115200_8n1_wire_ms": 111.80555555555556,
+  "uart_115200_8n1_ceiling_fps": 8.944099378881987,
+  "fixture": "synthetic only"
+}

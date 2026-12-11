@@ -1,0 +1,154 @@
+// Synthetic shared-peak association ablation; derived from calibration-aware-association.mjs. No hardware claims.
+function experiment(){
+const R=16,D=20,dr=.7,dv=.2,dt=.25,F=48,reps=8,refs=[2,5,8],sensors=[[0,0],[10,0],[10,10],[0,10],[5,0]],modes=["stationary","crossing","parallel","dropout","oneOverlap","twoOverlap","staleStep","emptyClutter","weakCrossing","equalRange"],methods=["position","uncertainty","exclusive","abstain"];
+let assertions=0,tensors=0,packets=0;const ck=(b,m)=>{assertions++;if(!b)throw Error(m)};
+const norm=a=>Math.hypot(...a),sub=(a,b)=>a.map((x,i)=>x-b[i]),dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0),clamp=(x,l,h)=>Math.max(l,Math.min(h,x));
+function rng(seed){let s=seed;const u=()=>((s=(Math.imul(s,1664525)+1013904223)>>>0)+.5)/4294967296;return{u,n:()=>Math.sqrt(-2*Math.log(u()))*Math.cos(2*Math.PI*u())}}
+function add(a,r,d,amp){for(let j=Math.max(0,Math.floor(r)-3);j<=Math.min(R-1,Math.ceil(r)+3);j++)for(let k=Math.max(0,Math.floor(d)-3);k<=Math.min(D-1,Math.ceil(d)+3);k++)a[j*D+k]+=amp*Math.exp(-.5*((j-r)**2/.58**2+(k-d)**2/.78**2))}
+function peak(a,lo,hi){
+ let r=-1,d=-1,best=-Infinity;
+ for(let j=Math.max(1,lo);j<=Math.min(R-2,hi);j++)for(let k=1;k<D-1;k++)if(a[j*D+k]>best){best=a[j*D+k];r=j;d=k}
+ if(best<.19||r<0||d===1||d===D-2)return null;
+ function interp(l,c,h){if(Math.min(l,c,h)<=0)return null;let x=Math.log(l),y=Math.log(c),z=Math.log(h),den=x-2*y+z;if(den>=-.15)return null;let off=.5*(x-z)/den;return Math.abs(off)<=.5?off:null}
+ let ro=interp(a[(r-1)*D+d],best,a[(r+1)*D+d]),vo=interp(a[r*D+d-1],best,a[r*D+d+1]);
+ return ro===null||vo===null?null:{r:(r+ro+.5)*dr,v:(d+vo-9.5)*dv,key:r*D+d};
+}
+function calibration(a,time){
+ const obs=refs.map(j=>{const p=peak(a,j-1,j+1);return p&&{r:p.r-(j+.5)*dr,v:p.v}});
+ const agrees=(p,q)=>p&&q&&Math.abs(p.r-q.r)<=.14&&Math.abs(p.v-q.v)<=.045;
+ const pairs=[[0,1],[0,2],[1,2]].filter(([i,j])=>agrees(obs[i],obs[j]));
+ const selected=pairs.length===3?obs:pairs.length===1?pairs[0].map(i=>obs[i]):null;
+ if(!selected)return null;
+ const mean=k=>selected.reduce((s,p)=>s+p[k],0)/selected.length;
+ const v=mean("v"),r=mean("r"),spread=Math.max(...selected.map(p=>Math.abs(p.v-v)));
+ return {v,r,spread,n:selected.length,time};
+}
+function geom(p,i){const a=sub(p,sensors[i]),r=Math.hypot(...a,0.2);return{r,u:a.map(x=>x/r)}}
+function truthAt(mode,t,rep){
+ if(mode==="emptyClutter")return [];
+ if(mode==="stationary")return [{id:1,p:[3.7+.13*(rep%4),5.5],v:[0,0]}];
+ if(mode==="equalRange")return [{id:1,p:[3.8,3+.35*t],v:[0,.35]},{id:2,p:[6.2,7-.35*t],v:[0,-.35]}];
+ if(mode==="parallel")return [{id:1,p:[2.1+.44*t,4.4],v:[.44,0]},{id:2,p:[2.1+.44*t,5.25],v:[.44,0]}];
+ const y=4.8+.08*(rep%4);
+ return [{id:1,p:[2.1+.48*t,y],v:[.48,0]},{id:2,p:[7.9-.48*t,y+.35+(rep%3)*.14],v:[-.48,0]}];
+}
+function assign(a,b,cost,gate){
+ let best={n:-1,c:Infinity,pairs:[]};
+ function walk(i,mask,n,c,pairs){
+  if(i===a.length){if(n>best.n||n===best.n&&c<best.c)best={n,c,pairs:pairs.slice()};return}
+  walk(i+1,mask,n,c,pairs);
+  for(let j=0;j<b.length;j++)if(!(mask&(1<<j))){const z=cost(a[i],b[j]);if(z<=gate){pairs.push([i,j]);walk(i+1,mask|1<<j,n+1,c+z,pairs);pairs.pop()}}
+ }
+ walk(0,0,0,0,[]);return best.pairs;
+}
+function makeTracker(mode){
+ let tracks=[],next=1,last=null,usedRadials=0,staleUsed=0;
+ function pred(a,h){return [a[0]+h*a[1],a[1],a[2]+2*h*a[3]+h*h*a[4]+.64*h**4/4,a[3]+h*a[4]+.64*h**3/2,a[4]+.64*h*h]}
+ function upd(a,z){const e=z-a[0],s=a[2]+.32**2,k=a[2]/s,l=a[3]/s;return[a[0]+k*e,a[1]+l*e,(1-k)*a[2],(1-k)*a[3],a[4]-l*a[3]]}
+ const pos=t=>t.a.map(a=>a[0]);
+ function pen(t,d,time){
+  if(mode==="position")return 0;
+  let sum=0,n=0;
+  for(const z of d.radials.filter(z=>mode!=="exclusive"||z.exclusive).filter(z=>mode!=="abstain"||z.unique)){
+   const age=z.time-z.cal.time,lag=time-z.time;
+   if(mode!=="nominal"&&(age>.26||age<0))continue;
+   const predicted=t.a.map(a=>a[0]-lag*a[1]),g=geom(predicted,z.i),v=t.a.map(a=>a[1]);
+   const e=z.v-z.cal.v-dot(g.u,v);
+   const vvar=g.u.reduce((s,u,k)=>s+u*u*t.a[k][4],0);
+   // Heuristic conservative floor, not inferred probability. Within-receiver
+   // reference agreement cannot exclude common contamination.
+   const extra=mode!=="nominal"?.16**2+z.cal.spread**2+(z.cal.n===2?.12**2:0)+(.4*age)**2+(.8*lag)**2+(.32*norm(v)/Math.max(g.r,.5))**2:0;
+   sum+=Math.min(4,e*e/(.065**2+vvar+extra));n++;
+  }
+  // Average instead of accumulating independent likelihoods across receivers.
+  return n?1.5*sum/n:0;
+ }
+ return {step(ds,time,observe){
+  ck(last===null||time>last,"monotonic");const h=last===null?0:time-last;last=time;
+  tracks=tracks.filter(t=>time-t.seen<=.76);for(const t of tracks)t.a=t.a.map(a=>pred(a,h));
+  if(observe){
+   const pairs=assign(tracks,ds,(t,d)=>{const e=sub(d.p,pos(t)),v=e.reduce((s,x,i)=>s+x*x/(t.a[i][2]+.32**2),0);return norm(e)>1.5||v>9.21?Infinity:v+pen(t,d,time)},20);
+   const used=new Set();
+   for(const [i,j] of pairs){const t=tracks[i],d=ds[j];used.add(j);t.a=t.a.map((a,k)=>upd(a,d.p[k]));t.seen=time;t.hits++;
+    if(mode!=="position")for(const z of d.radials.filter(z=>mode!=="exclusive"||z.exclusive).filter(z=>mode!=="abstain"||z.unique)){const age=z.time-z.cal.time;if(mode!=="nominal"&&(age>.26||age<0))continue;usedRadials++;staleUsed+=+(age>.26)}
+   }
+   for(let j=0;j<ds.length;j++)if(!used.has(j))tracks.push({id:next++,a:ds[j].p.map(x=>[x,0,.32**2,0,1.5**2]),seen:time,hits:1});
+  }
+  for(const t of tracks)for(const a of t.a)ck(a.every(Number.isFinite)&&a[2]>=0&&a[4]>=0,"valid covariance diagonal");
+  return tracks.filter(t=>t.hits>=2).map(t=>({id:t.id,p:pos(t),v:t.a.map(a=>a[1]),coast:t.seen<time}));
+ },stats:()=>({usedRadials,staleUsed})};
+}
+const metric=()=>({tp:0,fp:0,fn:0,truth:0,stationary:0,stationaryTP:0,dropoutTruth:0,dropoutTP:0,idChanges:0,fragmentations:0,velocitySE:0,ghostCoast:0,usedRadials:0,staleUsed:0});
+const result={},seeds=[],claims={};
+for(let mi=0;mi<modes.length;mi++){
+ const mode=modes[mi];claims[mode]={total:0,sharedGroups:0,sharedClaims:0,exclusiveKept:0,abstainKept:0};result[mode]=Object.fromEntries(methods.map(m=>[m,metric()]));
+ for(let rep=0;rep<reps;rep++){
+ const seed=9385009+10007*mi+137*rep,rand=rng(seed),offsets=sensors.map(()=>.08*rand.n());seeds.push({mode,rep,seed});
+ const trackers=Object.fromEntries(methods.map(m=>[m,makeTracker(m)])),history=Object.fromEntries(methods.map(m=>[m,new Map()])),prevMatch=Object.fromEntries(methods.map(m=>[m,new Set()])),cache=Array(5).fill(null);
+ for(let f=0;f<F;f++){
+  const t=f*dt,truth=truthAt(mode,t,rep),affected=f>=18&&f<30,outage=mode==="dropout"&&affected;
+  // Position detections are a deliberately separate noisy proxy, NOT reconstructed
+  // from these tensors. Truth ID is never passed into the tracker.
+  const ds=outage?[]:truth.filter(()=>rand.u()>.09).map(q=>({p:q.p.map(x=>x+.32*rand.n()),radials:[]}));
+  if(!outage&&(rand.u()<.13||mode==="emptyClutter"&&affected))ds.push({p:[4.6+.32*rand.n(),6.2+.32*rand.n()],radials:[]});
+  if(rand.u()<.5)ds.reverse();
+  for(let i=0;i<5;i++){
+   const lag=.025+.16*rand.u(),acq=t-lag;
+   if(outage||rand.u()<.12)continue;
+   const a=Array.from({length:R*D},()=>.025*rand.n());tensors++;
+   const db=offsets[i]+.035*Math.sin(t*.4+i)+(mode==="staleStep"&&affected?.28:0),rb=.035*Math.sin(t*.6+i);
+   const hide=mode==="staleStep"&&affected;
+   if(!hide)for(let j=0;j<3;j++){
+    add(a,refs[j]+rb/dr,9.5+db/dv,.8+.4*rand.u());
+    if(affected&&(mode==="oneOverlap"&&j===0||mode==="twoOverlap"&&j<2))add(a,refs[j]+rb/dr+.2,9.5+(db+.30)/dv,2.5);
+   }
+   for(const q of truthAt(mode,acq,rep)){
+    const g=geom(q.p,i);add(a,g.r/dr-.5+rb/dr,9.5+(dot(g.u,q.v)+db)/dv,.85*(5/Math.max(3,g.r))**2*(mode==="weakCrossing"&&q.id===2?.35:1));
+   }
+   if(mode==="emptyClutter"&&affected){const g=geom([4.6,6.2],i);add(a,g.r/dr-.5+rb/dr,9.5+db/dv,.85)}
+   const c=calibration(a,acq);if(c)cache[i]=c;const cal=cache[i];
+   if(!cal||acq-cal.time>1.01)continue;
+   ck(cal.time<=acq&&acq<=t,"causal timestamps");packets++;
+   const groups=new Map();
+   for(const d of ds){
+    const g=geom(d.p,i),j=Math.round((g.r+cal.r)/dr-.5),p=peak(a,j-1,j+1);
+    if(p&&Math.abs(p.r-cal.r-g.r)<.7){
+      const z={i,time:acq,v:p.v,cal,key:p.key,error:Math.abs(p.r-cal.r-g.r),exclusive:false,unique:false};
+      d.radials.push(z);if(!groups.has(p.key))groups.set(p.key,[]);groups.get(p.key).push(z);
+    }
+   }
+   for(const group of groups.values()){
+    const c=claims[mode];c.total+=group.length;
+    if(group.length>1){c.sharedGroups++;c.sharedClaims+=group.length}
+    group.sort((a,b)=>a.error-b.error);
+    group[0].exclusive=true;
+    if(group.length===1){group[0].unique=true;c.abstainKept++}
+    c.exclusiveKept++;
+    ck(group.filter(z=>z.exclusive).length===1,"exclusive peak");
+    ck(group.filter(z=>z.unique).length===(group.length===1?1:0),"abstain shared peak");
+   }
+  }
+  for(const m of methods){
+   const q=result[mode][m],out=trackers[m].step(ds,t,!outage);
+   const pairs=assign(truth,out,(a,b)=>norm(sub(a.p,b.p)),.75);
+   q.truth+=truth.length;q.tp+=pairs.length;q.fn+=truth.length-pairs.length;q.fp+=out.length-pairs.length;
+   if(mode==="stationary"){q.stationary+=truth.length;q.stationaryTP+=pairs.length}
+   if(outage){q.dropoutTruth+=truth.length;q.dropoutTP+=pairs.length}
+   const matched=new Set(),h=history[m],po=prevMatch[m],used=new Set();
+   for(const [i,j] of pairs){let id=truth[i].id,tr=out[j];matched.add(id);used.add(j);
+    if(h.has(id)&&h.get(id)!==tr.id)q.idChanges++;
+    if(h.has(id)&&!po.has(id))q.fragmentations++;
+    h.set(id,tr.id);q.velocitySE+=norm(sub(tr.v,truth[i].v))**2;
+   }
+   q.ghostCoast+=out.filter((x,j)=>x.coast&&!used.has(j)).length;prevMatch[m]=matched;
+  }
+ }
+ for(const m of methods){const s=trackers[m].stats(),q=result[mode][m];q.usedRadials+=s.usedRadials;q.staleUsed+=s.staleUsed}
+ }
+}
+for(const by of Object.values(result))for(const q of Object.values(by)){ck(q.tp+q.fn===q.truth,"truth accounting");q.precision=q.tp+q.fp?q.tp/(q.tp+q.fp):null;q.recall=q.truth?q.tp/q.truth:null;q.f1=2*q.tp+q.fp+q.fn?2*q.tp/(2*q.tp+q.fp+q.fn):null;q.velocityRMSE=q.tp?Math.sqrt(q.velocitySE/q.tp):null}
+for(const by of Object.values(result))for(const m of ["uncertainty","exclusive","abstain"])ck(by[m].staleUsed===0,"stale excluded");
+for(const c of Object.values(claims)){ck(c.total===c.sharedClaims+c.abstainKept,"claim accounting");ck(c.exclusiveKept===c.sharedGroups+c.abstainKept,"exclusive accounting")}
+return {scope:"synthetic shared-peak candidate-level association proxy, not end-to-end tracking",parameters:{R,D,dr,dv,dt,F,reps,refs,sensors,matchRadius:.75,seedRule:"9385009+10007*modeIndex+137*rep"},scenes:seeds.length,tensors,packets,assertions,seeds,claims,result};
+}
+console.log(JSON.stringify(experiment(),null,2));

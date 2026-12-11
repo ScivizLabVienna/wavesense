@@ -1,0 +1,1467 @@
+{
+  "input_blob": "07e39518fb4ef4e8486ce3ceec16b3eef344f95c",
+  "seed": 26121107,
+  "replicates": 10000,
+  "scenes": 12,
+  "layouts": 3,
+  "rows": 480,
+  "checks": 2186,
+  "results": [
+    {
+      "condition": "clean",
+      "radius": 0.75,
+      "point": {
+        "raw": 0.045454545454545456,
+        "column": 0.18487394957983194,
+        "consistency": 0.55,
+        "soft": 0.5477707006369427,
+        "bin": 0.5605095541401274
+      },
+      "contrasts": [
+        {
+          "a": "soft",
+          "b": "consistency",
+          "delta": -0.00222929936305738,
+          "percentile95": [
+            -0.009387400710507185,
+            0
+          ],
+          "fraction_positive": 0.0158,
+          "scene_signs": [
+            0,
+            11,
+            1
+          ],
+          "leaveLayout": [
+            {
+              "omitted": 0,
+              "delta": -0.002621231979030081
+            },
+            {
+              "omitted": 1,
+              "delta": 0
+            },
+            {
+              "omitted": 2,
+              "delta": -0.004419191919191934
+            }
+          ],
+          "perLayout": [
+            {
+              "layout": 0,
+              "delta": 0
+            },
+            {
+              "layout": 1,
+              "delta": -0.007352941176470673
+            },
+            {
+              "layout": 2,
+              "delta": 0
+            }
+          ],
+          "perScene": [
+            {
+              "seed": 26126371,
+              "layout": 0,
+              "regime": "mixed",
+              "delta": 0
+            },
+            {
+              "seed": 26126550,
+              "layout": 0,
+              "regime": "stationary",
+              "delta": 0
+            },
+            {
+              "seed": 26126729,
+              "layout": 0,
+              "regime": "directional",
+              "delta": 0
+            },
+            {
+              "seed": 26126908,
+              "layout": 0,
+              "regime": "dropout",
+              "delta": 0
+            },
+            {
+              "seed": 26127368,
+              "layout": 1,
+              "regime": "mixed",
+              "delta": 0
+            },
+            {
+              "seed": 26127547,
+              "layout": 1,
+              "regime": "stationary",
+              "delta": 0
+            },
+            {
+              "seed": 26127726,
+              "layout": 1,
+              "regime": "directional",
+              "delta": -0.05555555555555558
+            },
+            {
+              "seed": 26127905,
+              "layout": 1,
+              "regime": "dropout",
+              "delta": 0
+            },
+            {
+              "seed": 26128365,
+              "layout": 2,
+              "regime": "mixed",
+              "delta": 0
+            },
+            {
+              "seed": 26128544,
+              "layout": 2,
+              "regime": "stationary",
+              "delta": 0
+            },
+            {
+              "seed": 26128723,
+              "layout": 2,
+              "regime": "directional",
+              "delta": 0
+            },
+            {
+              "seed": 26128902,
+              "layout": 2,
+              "regime": "dropout",
+              "delta": 0
+            }
+          ]
+        },
+        {
+          "a": "bin",
+          "b": "consistency",
+          "delta": 0.01050955414012733,
+          "percentile95": [
+            0,
+            0.02279202279202286
+          ],
+          "fraction_positive": 0.9333,
+          "scene_signs": [
+            2,
+            10,
+            0
+          ],
+          "leaveLayout": [
+            {
+              "omitted": 0,
+              "delta": 0.01572739187418093
+            },
+            {
+              "omitted": 1,
+              "delta": 0
+            },
+            {
+              "omitted": 2,
+              "delta": 0.016414141414141326
+            }
+          ],
+          "perLayout": [
+            {
+              "layout": 0,
+              "delta": 0
+            },
+            {
+              "layout": 1,
+              "delta": 0.03431372549019607
+            },
+            {
+              "layout": 2,
+              "delta": 0
+            }
+          ],
+          "perScene": [
+            {
+              "seed": 26126371,
+              "layout": 0,
+              "regime": "mixed",
+              "delta": 0
+            },
+            {
+              "seed": 26126550,
+              "layout": 0,
+              "regime": "stationary",
+              "delta": 0
+            },
+            {
+              "seed": 26126729,
+              "layout": 0,
+              "regime": "directional",
+              "delta": 0
+            },
+            {
+              "seed": 26126908,
+              "layout": 0,
+              "regime": "dropout",
+              "delta": 0
+            },
+            {
+              "seed": 26127368,
+              "layout": 1,
+              "regime": "mixed",
+              "delta": 0.025000000000000022
+            },
+            {
+              "seed": 26127547,
+              "layout": 1,
+              "regime": "stationary",
+              "delta": 0
+            },
+            {
+              "seed": 26127726,
+              "layout": 1,
+              "regime": "directional",
+              "delta": 0.09999999999999998
+            },
+            {
+              "seed": 26127905,
+              "layout": 1,
+              "regime": "dropout",
+              "delta": 0
+            },
+            {
+              "seed": 26128365,
+              "layout": 2,
+              "regime": "mixed",
+              "delta": 0
+            },
+            {
+              "seed": 26128544,
+              "layout": 2,
+              "regime": "stationary",
+              "delta": 0
+            },
+            {
+              "seed": 26128723,
+              "layout": 2,
+              "regime": "directional",
+              "delta": 0
+            },
+            {
+              "seed": 26128902,
+              "layout": 2,
+              "regime": "dropout",
+              "delta": 0
+            }
+          ]
+        },
+        {
+          "a": "bin",
+          "b": "soft",
+          "delta": 0.01273885350318471,
+          "percentile95": [
+            0,
+            0.030685834023106845
+          ],
+          "fraction_positive": 0.9333,
+          "scene_signs": [
+            2,
+            10,
+            0
+          ],
+          "leaveLayout": [
+            {
+              "omitted": 0,
+              "delta": 0.01834862385321101
+            },
+            {
+              "omitted": 1,
+              "delta": 0
+            },
+            {
+              "omitted": 2,
+              "delta": 0.02083333333333326
+            }
+          ],
+          "perLayout": [
+            {
+              "layout": 0,
+              "delta": 0
+            },
+            {
+              "layout": 1,
+              "delta": 0.04166666666666674
+            },
+            {
+              "layout": 2,
+              "delta": 0
+            }
+          ],
+          "perScene": [
+            {
+              "seed": 26126371,
+              "layout": 0,
+              "regime": "mixed",
+              "delta": 0
+            },
+            {
+              "seed": 26126550,
+              "layout": 0,
+              "regime": "stationary",
+              "delta": 0
+            },
+            {
+              "seed": 26126729,
+              "layout": 0,
+              "regime": "directional",
+              "delta": 0
+            },
+            {
+              "seed": 26126908,
+              "layout": 0,
+              "regime": "dropout",
+              "delta": 0
+            },
+            {
+              "seed": 26127368,
+              "layout": 1,
+              "regime": "mixed",
+              "delta": 0.025000000000000022
+            },
+            {
+              "seed": 26127547,
+              "layout": 1,
+              "regime": "stationary",
+              "delta": 0
+            },
+            {
+              "seed": 26127726,
+              "layout": 1,
+              "regime": "directional",
+              "delta": 0.15555555555555556
+            },
+            {
+              "seed": 26127905,
+              "layout": 1,
+              "regime": "dropout",
+              "delta": 0
+            },
+            {
+              "seed": 26128365,
+              "layout": 2,
+              "regime": "mixed",
+              "delta": 0
+            },
+            {
+              "seed": 26128544,
+              "layout": 2,
+              "regime": "stationary",
+              "delta": 0
+            },
+            {
+              "seed": 26128723,
+              "layout": 2,
+              "regime": "directional",
+              "delta": 0
+            },
+            {
+              "seed": 26128902,
+              "layout": 2,
+              "regime": "dropout",
+              "delta": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "condition": "clean",
+      "radius": 1.25,
+      "point": {
+        "raw": 0.14393939393939395,
+        "column": 0.3025210084033613,
+        "consistency": 0.7,
+        "soft": 0.7006369426751592,
+        "bin": 0.7133757961783439
+      },
+      "contrasts": [
+        {
+          "a": "soft",
+          "b": "consistency",
+          "delta": 0.0006369426751592355,
+          "percentile95": [
+            -0.0021527882122144015,
+            0.003526347425365617
+          ],
+          "fraction_positive": 0.476,
+          "scene_signs": [
+            0,
+            12,
+            0
+          ],
+          "leaveLayout": [
+            {
+              "omitted": 0,
+              "delta": 0.0018020969855833124
+            },
+            {
+              "omitted": 1,
+              "delta": 0
+            },
+            {
+              "omitted": 2,
+              "delta": 0.0006313131313131493
+            }
+          ],
+          "perLayout": [
+            {
+              "layout": 0,
+              "delta": 0
+            },
+            {
+              "layout": 1,
+              "delta": 0.004901960784313708
+            },
+            {
+              "layout": 2,
+              "delta": 0
+            }
+          ],
+          "perScene": [
+            {
+              "seed": 26126371,
+              "layout": 0,
+              "regime": "mixed",
+              "delta": 0
+            },
+            {
+              "seed": 26126550,
+              "layout": 0,
+              "regime": "stationary",
+              "delta": 0
+            },
+            {
+              "seed": 26126729,
+              "layout": 0,
+              "regime": "directional",
+              "delta": 0
+            },
+            {
+              "seed": 26126908,
+              "layout": 0,
+              "regime": "dropout",
+              "delta": 0
+            },
+            {
+              "seed": 26127368,
+              "layout": 1,
+              "regime": "mixed",
+              "delta": 0
+            },
+            {
+              "seed": 26127547,
+              "layout": 1,
+              "regime": "stationary",
+              "delta": 0
+            },
+            {
+              "seed": 26127726,
+              "layout": 1,
+              "regime": "directional",
+              "delta": 0
+            },
+            {
+              "seed": 26127905,
+              "layout": 1,
+              "regime": "dropout",
+              "delta": 0
+            },
+            {
+              "seed": 26128365,
+              "layout": 2,
+              "regime": "mixed",
+              "delta": 0
+            },
+            {
+              "seed": 26128544,
+              "layout": 2,
+              "regime": "stationary",
+              "delta": 0
+            },
+            {
+              "seed": 26128723,
+              "layout": 2,
+              "regime": "directional",
+              "delta": 0
+            },
+            {
+              "seed": 26128902,
+              "layout": 2,
+              "regime": "dropout",
+              "delta": 0
+            }
+          ]
+        },
+        {
+          "a": "bin",
+          "b": "consistency",
+          "delta": 0.013375796178343946,
+          "percentile95": [
+            0,
+            0.02898550724637683
+          ],
+          "fraction_positive": 0.9333,
+          "scene_signs": [
+            2,
+            10,
+            0
+          ],
+          "leaveLayout": [
+            {
+              "omitted": 0,
+              "delta": 0.020150720838794323
+            },
+            {
+              "omitted": 1,
+              "delta": 0
+            },
+            {
+              "omitted": 2,
+              "delta": 0.02146464646464652
+            }
+          ],
+          "perLayout": [
+            {
+              "layout": 0,
+              "delta": 0
+            },
+            {
+              "layout": 1,
+              "delta": 0.04656862745098034
+            },
+            {
+              "layout": 2,
+              "delta": 0
+            }
+          ],
+          "perScene": [
+            {
+              "seed": 26126371,
+              "layout": 0,
+              "regime": "mixed",
+              "delta": 0
+            },
+            {
+              "seed": 26126550,
+              "layout": 0,
+              "regime": "stationary",
+              "delta": 0
+            },
+            {
+              "seed": 26126729,
+              "layout": 0,
+              "regime": "directional",
+              "delta": 0
+            },
+            {
+              "seed": 26126908,
+              "layout": 0,
+              "regime": "dropout",
+              "delta": 0
+            },
+            {
+              "seed": 26127368,
+              "layout": 1,
+              "regime": "mixed",
+              "delta": 0.050000000000000044
+            },
+            {
+              "seed": 26127547,
+              "layout": 1,
+              "regime": "stationary",
+              "delta": 0
+            },
+            {
+              "seed": 26127726,
+              "layout": 1,
+              "regime": "directional",
+              "delta": 0.13333333333333341
+            },
+            {
+              "seed": 26127905,
+              "layout": 1,
+              "regime": "dropout",
+              "delta": 0
+            },
+            {
+              "seed": 26128365,
+              "layout": 2,
+              "regime": "mixed",
+              "delta": 0
+            },
+            {
+              "seed": 26128544,
+              "layout": 2,
+              "regime": "stationary",
+              "delta": 0
+            },
+            {
+              "seed": 26128723,
+              "layout": 2,
+              "regime": "directional",
+              "delta": 0
+            },
+            {
+              "seed": 26128902,
+              "layout": 2,
+              "regime": "dropout",
+              "delta": 0
+            }
+          ]
+        },
+        {
+          "a": "bin",
+          "b": "soft",
+          "delta": 0.01273885350318471,
+          "percentile95": [
+            0,
+            0.02817263813572262
+          ],
+          "fraction_positive": 0.9333,
+          "scene_signs": [
+            2,
+            10,
+            0
+          ],
+          "leaveLayout": [
+            {
+              "omitted": 0,
+              "delta": 0.01834862385321101
+            },
+            {
+              "omitted": 1,
+              "delta": 0
+            },
+            {
+              "omitted": 2,
+              "delta": 0.02083333333333337
+            }
+          ],
+          "perLayout": [
+            {
+              "layout": 0,
+              "delta": 0
+            },
+            {
+              "layout": 1,
+              "delta": 0.04166666666666663
+            },
+            {
+              "layout": 2,
+              "delta": 0
+            }
+          ],
+          "perScene": [
+            {
+              "seed": 26126371,
+              "layout": 0,
+              "regime": "mixed",
+              "delta": 0
+            },
+            {
+              "seed": 26126550,
+              "layout": 0,
+              "regime": "stationary",
+              "delta": 0
+            },
+            {
+              "seed": 26126729,
+              "layout": 0,
+              "regime": "directional",
+              "delta": 0
+            },
+            {
+              "seed": 26126908,
+              "layout": 0,
+              "regime": "dropout",
+              "delta": 0
+            },
+            {
+              "seed": 26127368,
+              "layout": 1,
+              "regime": "mixed",
+              "delta": 0.050000000000000044
+            },
+            {
+              "seed": 26127547,
+              "layout": 1,
+              "regime": "stationary",
+              "delta": 0
+            },
+            {
+              "seed": 26127726,
+              "layout": 1,
+              "regime": "directional",
+              "delta": 0.13333333333333341
+            },
+            {
+              "seed": 26127905,
+              "layout": 1,
+              "regime": "dropout",
+              "delta": 0
+            },
+            {
+              "seed": 26128365,
+              "layout": 2,
+              "regime": "mixed",
+              "delta": 0
+            },
+            {
+              "seed": 26128544,
+              "layout": 2,
+              "regime": "stationary",
+              "delta": 0
+            },
+            {
+              "seed": 26128723,
+              "layout": 2,
+              "regime": "directional",
+              "delta": 0
+            },
+            {
+              "seed": 26128902,
+              "layout": 2,
+              "regime": "dropout",
+              "delta": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "condition": "fault",
+      "radius": 0.75,
+      "point": {
+        "raw": 0.06060606060606061,
+        "column": 0.18032786885245902,
+        "consistency": 0.5512820512820513,
+        "soft": 0.5256410256410257,
+        "bin": 0.5695364238410596
+      },
+      "contrasts": [
+        {
+          "a": "soft",
+          "b": "consistency",
+          "delta": -0.02564102564102566,
+          "percentile95": [
+            -0.07412655573009957,
+            0.005350338495479818
+          ],
+          "fraction_positive": 0.0871,
+          "scene_signs": [
+            0,
+            8,
+            4
+          ],
+          "leaveLayout": [
+            {
+              "omitted": 0,
+              "delta": -0.002645502645502673
+            },
+            {
+              "omitted": 1,
+              "delta": -0.0393184796854521
+            },
+            {
+              "omitted": 2,
+              "delta": -0.035662749948464245
+            }
+          ],
+          "perLayout": [
+            {
+              "layout": 0,
+              "delta": -0.06862745098039214
+            },
+            {
+              "layout": 1,
+              "delta": 0.0008343763037129692
+            },
+            {
+              "layout": 2,
+              "delta": -0.010889292196007205
+            }
+          ],
+          "perScene": [
+            {
+              "seed": 26126371,
+              "layout": 0,
+              "regime": "mixed",
+              "delta": -0.29870129870129875
+            },
+            {
+              "seed": 26126550,
+              "layout": 0,
+              "regime": "stationary",
+              "delta": 0
+            },
+            {
+              "seed": 26126729,
+              "layout": 0,
+              "regime": "directional",
+              "delta": 0
+            },
+            {
+              "seed": 26126908,
+              "layout": 0,
+              "regime": "dropout",
+              "delta": 0
+            },
+            {
+              "seed": 26127368,
+              "layout": 1,
+              "regime": "mixed",
+              "delta": 0
+            },
+            {
+              "seed": 26127547,
+              "layout": 1,
+              "regime": "stationary",
+              "delta": 0
+            },
+            {
+              "seed": 26127726,
+              "layout": 1,
+              "regime": "directional",
+              "delta": -0.06349206349206349
+            },
+            {
+              "seed": 26127905,
+              "layout": 1,
+              "regime": "dropout",
+              "delta": -0.05555555555555558
+            },
+            {
+              "seed": 26128365,
+              "layout": 2,
+              "regime": "mixed",
+              "delta": 0
+            },
+            {
+              "seed": 26128544,
+              "layout": 2,
+              "regime": "stationary",
+              "delta": -0.032967032967033016
+            },
+            {
+              "seed": 26128723,
+              "layout": 2,
+              "regime": "directional",
+              "delta": 0
+            },
+            {
+              "seed": 26128902,
+              "layout": 2,
+              "regime": "dropout",
+              "delta": 0
+            }
+          ]
+        },
+        {
+          "a": "bin",
+          "b": "consistency",
+          "delta": 0.018254372559008303,
+          "percentile95": [
+            -0.016011864808769597,
+            0.05675955988455989
+          ],
+          "fraction_positive": 0.8092,
+          "scene_signs": [
+            3,
+            6,
+            3
+          ],
+          "leaveLayout": [
+            {
+              "omitted": 0,
+              "delta": 0.03376906318082784
+            },
+            {
+              "omitted": 1,
+              "delta": -0.005390835579514808
+            },
+            {
+              "omitted": 2,
+              "delta": 0.026864388566516184
+            }
+          ],
+          "perLayout": [
+            {
+              "layout": 0,
+              "delta": -0.010204081632653073
+            },
+            {
+              "layout": 1,
+              "delta": 0.06797385620915031
+            },
+            {
+              "layout": 2,
+              "delta": 0
+            }
+          ],
+          "perScene": [
+            {
+              "seed": 26126371,
+              "layout": 0,
+              "regime": "mixed",
+              "delta": 0
+            },
+            {
+              "seed": 26126550,
+              "layout": 0,
+              "regime": "stationary",
+              "delta": -0.038461538461538436
+            },
+            {
+              "seed": 26126729,
+              "layout": 0,
+              "regime": "directional",
+              "delta": 0
+            },
+            {
+              "seed": 26126908,
+              "layout": 0,
+              "regime": "dropout",
+              "delta": 0
+            },
+            {
+              "seed": 26127368,
+              "layout": 1,
+              "regime": "mixed",
+              "delta": 0.028571428571428525
+            },
+            {
+              "seed": 26127547,
+              "layout": 1,
+              "regime": "stationary",
+              "delta": 0
+            },
+            {
+              "seed": 26127726,
+              "layout": 1,
+              "regime": "directional",
+              "delta": 0.15873015873015872
+            },
+            {
+              "seed": 26127905,
+              "layout": 1,
+              "regime": "dropout",
+              "delta": 0
+            },
+            {
+              "seed": 26128365,
+              "layout": 2,
+              "regime": "mixed",
+              "delta": 0.10476190476190478
+            },
+            {
+              "seed": 26128544,
+              "layout": 2,
+              "regime": "stationary",
+              "delta": -0.032967032967033016
+            },
+            {
+              "seed": 26128723,
+              "layout": 2,
+              "regime": "directional",
+              "delta": -0.03921568627450989
+            },
+            {
+              "seed": 26128902,
+              "layout": 2,
+              "regime": "dropout",
+              "delta": 0
+            }
+          ]
+        },
+        {
+          "a": "bin",
+          "b": "soft",
+          "delta": 0.043895398200033964,
+          "percentile95": [
+            -0.0016951460483855773,
+            0.10203096659190075
+          ],
+          "fraction_positive": 0.9636,
+          "scene_signs": [
+            5,
+            5,
+            2
+          ],
+          "leaveLayout": [
+            {
+              "omitted": 0,
+              "delta": 0.036414565826330514
+            },
+            {
+              "omitted": 1,
+              "delta": 0.033927644105937294
+            },
+            {
+              "omitted": 2,
+              "delta": 0.06252713851498043
+            }
+          ],
+          "perLayout": [
+            {
+              "layout": 0,
+              "delta": 0.05842336934773906
+            },
+            {
+              "layout": 1,
+              "delta": 0.06713947990543734
+            },
+            {
+              "layout": 2,
+              "delta": 0.010889292196007205
+            }
+          ],
+          "perScene": [
+            {
+              "seed": 26126371,
+              "layout": 0,
+              "regime": "mixed",
+              "delta": 0.29870129870129875
+            },
+            {
+              "seed": 26126550,
+              "layout": 0,
+              "regime": "stationary",
+              "delta": -0.038461538461538436
+            },
+            {
+              "seed": 26126729,
+              "layout": 0,
+              "regime": "directional",
+              "delta": 0
+            },
+            {
+              "seed": 26126908,
+              "layout": 0,
+              "regime": "dropout",
+              "delta": 0
+            },
+            {
+              "seed": 26127368,
+              "layout": 1,
+              "regime": "mixed",
+              "delta": 0.028571428571428525
+            },
+            {
+              "seed": 26127547,
+              "layout": 1,
+              "regime": "stationary",
+              "delta": 0
+            },
+            {
+              "seed": 26127726,
+              "layout": 1,
+              "regime": "directional",
+              "delta": 0.2222222222222222
+            },
+            {
+              "seed": 26127905,
+              "layout": 1,
+              "regime": "dropout",
+              "delta": 0.05555555555555558
+            },
+            {
+              "seed": 26128365,
+              "layout": 2,
+              "regime": "mixed",
+              "delta": 0.10476190476190478
+            },
+            {
+              "seed": 26128544,
+              "layout": 2,
+              "regime": "stationary",
+              "delta": 0
+            },
+            {
+              "seed": 26128723,
+              "layout": 2,
+              "regime": "directional",
+              "delta": -0.03921568627450989
+            },
+            {
+              "seed": 26128902,
+              "layout": 2,
+              "regime": "dropout",
+              "delta": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "condition": "fault",
+      "radius": 1.25,
+      "point": {
+        "raw": 0.1590909090909091,
+        "column": 0.29508196721311475,
+        "consistency": 0.6666666666666666,
+        "soft": 0.7051282051282052,
+        "bin": 0.7019867549668874
+      },
+      "contrasts": [
+        {
+          "a": "soft",
+          "b": "consistency",
+          "delta": 0.03846153846153855,
+          "percentile95": [
+            0.007026405437488624,
+            0.07645805487262117
+          ],
+          "fraction_positive": 0.9935,
+          "scene_signs": [
+            4,
+            7,
+            1
+          ],
+          "leaveLayout": [
+            {
+              "omitted": 0,
+              "delta": 0.03968253968253965
+            },
+            {
+              "omitted": 1,
+              "delta": 0.030581039755351758
+            },
+            {
+              "omitted": 2,
+              "delta": 0.04700061842918979
+            }
+          ],
+          "perLayout": [
+            {
+              "layout": 0,
+              "delta": 0.04656862745098045
+            },
+            {
+              "layout": 1,
+              "delta": 0.05673758865248235
+            },
+            {
+              "layout": 2,
+              "delta": 0.021173623714458634
+            }
+          ],
+          "perScene": [
+            {
+              "seed": 26126371,
+              "layout": 0,
+              "regime": "mixed",
+              "delta": -0.012987012987012991
+            },
+            {
+              "seed": 26126550,
+              "layout": 0,
+              "regime": "stationary",
+              "delta": 0
+            },
+            {
+              "seed": 26126729,
+              "layout": 0,
+              "regime": "directional",
+              "delta": 0.2222222222222222
+            },
+            {
+              "seed": 26126908,
+              "layout": 0,
+              "regime": "dropout",
+              "delta": 0
+            },
+            {
+              "seed": 26127368,
+              "layout": 1,
+              "regime": "mixed",
+              "delta": 0
+            },
+            {
+              "seed": 26127547,
+              "layout": 1,
+              "regime": "stationary",
+              "delta": 0
+            },
+            {
+              "seed": 26127726,
+              "layout": 1,
+              "regime": "directional",
+              "delta": 0.015873015873015872
+            },
+            {
+              "seed": 26127905,
+              "layout": 1,
+              "regime": "dropout",
+              "delta": 0.16666666666666663
+            },
+            {
+              "seed": 26128365,
+              "layout": 2,
+              "regime": "mixed",
+              "delta": 0
+            },
+            {
+              "seed": 26128544,
+              "layout": 2,
+              "regime": "stationary",
+              "delta": 0.08791208791208782
+            },
+            {
+              "seed": 26128723,
+              "layout": 2,
+              "regime": "directional",
+              "delta": 0
+            },
+            {
+              "seed": 26128902,
+              "layout": 2,
+              "regime": "dropout",
+              "delta": 0
+            }
+          ]
+        },
+        {
+          "a": "bin",
+          "b": "consistency",
+          "delta": 0.03532008830022082,
+          "percentile95": [
+            -0.004575375604787354,
+            0.08093379261239564
+          ],
+          "fraction_positive": 0.9446,
+          "scene_signs": [
+            4,
+            6,
+            2
+          ],
+          "leaveLayout": [
+            {
+              "omitted": 0,
+              "delta": 0.042483660130718914
+            },
+            {
+              "omitted": 1,
+              "delta": 0.012578616352201255
+            },
+            {
+              "omitted": 2,
+              "delta": 0.05351386202450026
+            }
+          ],
+          "perLayout": [
+            {
+              "layout": 0,
+              "delta": 0.029761904761904767
+            },
+            {
+              "layout": 1,
+              "delta": 0.0888888888888889
+            },
+            {
+              "layout": 2,
+              "delta": 0
+            }
+          ],
+          "perScene": [
+            {
+              "seed": 26126371,
+              "layout": 0,
+              "regime": "mixed",
+              "delta": 0
+            },
+            {
+              "seed": 26126550,
+              "layout": 0,
+              "regime": "stationary",
+              "delta": 0.11538461538461542
+            },
+            {
+              "seed": 26126729,
+              "layout": 0,
+              "regime": "directional",
+              "delta": 0
+            },
+            {
+              "seed": 26126908,
+              "layout": 0,
+              "regime": "dropout",
+              "delta": 0
+            },
+            {
+              "seed": 26127368,
+              "layout": 1,
+              "regime": "mixed",
+              "delta": 0.05714285714285705
+            },
+            {
+              "seed": 26127547,
+              "layout": 1,
+              "regime": "stationary",
+              "delta": 0
+            },
+            {
+              "seed": 26127726,
+              "layout": 1,
+              "regime": "directional",
+              "delta": 0.23809523809523808
+            },
+            {
+              "seed": 26127905,
+              "layout": 1,
+              "regime": "dropout",
+              "delta": 0
+            },
+            {
+              "seed": 26128365,
+              "layout": 2,
+              "regime": "mixed",
+              "delta": 0.08571428571428574
+            },
+            {
+              "seed": 26128544,
+              "layout": 2,
+              "regime": "stationary",
+              "delta": -0.05494505494505497
+            },
+            {
+              "seed": 26128723,
+              "layout": 2,
+              "regime": "directional",
+              "delta": -0.03921568627450989
+            },
+            {
+              "seed": 26128902,
+              "layout": 2,
+              "regime": "dropout",
+              "delta": 0
+            }
+          ]
+        },
+        {
+          "a": "bin",
+          "b": "soft",
+          "delta": -0.003141450161317727,
+          "percentile95": [
+            -0.060768671123148765,
+            0.04770457225952581
+          ],
+          "fraction_positive": 0.4496,
+          "scene_signs": [
+            5,
+            3,
+            4
+          ],
+          "leaveLayout": [
+            {
+              "omitted": 0,
+              "delta": 0.0028011204481792618
+            },
+            {
+              "omitted": 1,
+              "delta": -0.018002423403150503
+            },
+            {
+              "omitted": 2,
+              "delta": 0.0065132435953104695
+            }
+          ],
+          "perLayout": [
+            {
+              "layout": 0,
+              "delta": -0.01680672268907568
+            },
+            {
+              "layout": 1,
+              "delta": 0.032151300236406555
+            },
+            {
+              "layout": 2,
+              "delta": -0.021173623714458634
+            }
+          ],
+          "perScene": [
+            {
+              "seed": 26126371,
+              "layout": 0,
+              "regime": "mixed",
+              "delta": 0.012987012987012991
+            },
+            {
+              "seed": 26126550,
+              "layout": 0,
+              "regime": "stationary",
+              "delta": 0.11538461538461542
+            },
+            {
+              "seed": 26126729,
+              "layout": 0,
+              "regime": "directional",
+              "delta": -0.2222222222222222
+            },
+            {
+              "seed": 26126908,
+              "layout": 0,
+              "regime": "dropout",
+              "delta": 0
+            },
+            {
+              "seed": 26127368,
+              "layout": 1,
+              "regime": "mixed",
+              "delta": 0.05714285714285705
+            },
+            {
+              "seed": 26127547,
+              "layout": 1,
+              "regime": "stationary",
+              "delta": 0
+            },
+            {
+              "seed": 26127726,
+              "layout": 1,
+              "regime": "directional",
+              "delta": 0.2222222222222222
+            },
+            {
+              "seed": 26127905,
+              "layout": 1,
+              "regime": "dropout",
+              "delta": -0.16666666666666663
+            },
+            {
+              "seed": 26128365,
+              "layout": 2,
+              "regime": "mixed",
+              "delta": 0.08571428571428574
+            },
+            {
+              "seed": 26128544,
+              "layout": 2,
+              "regime": "stationary",
+              "delta": -0.1428571428571428
+            },
+            {
+              "seed": 26128723,
+              "layout": 2,
+              "regime": "directional",
+              "delta": -0.03921568627450989
+            },
+            {
+              "seed": 26128902,
+              "layout": 2,
+              "regime": "dropout",
+              "delta": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

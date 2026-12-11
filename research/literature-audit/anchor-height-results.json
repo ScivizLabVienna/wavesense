@@ -1,0 +1,163 @@
+{
+  "seed": 2026121012,
+  "gate_m": 0.7,
+  "assumed_prequantization_noise_m": 0.12,
+  "plane_m": 1.5,
+  "layouts": [
+    [
+      [
+        0,
+        0
+      ],
+      [
+        10,
+        0
+      ],
+      [
+        10,
+        10
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        2
+      ],
+      [
+        8,
+        0
+      ],
+      [
+        10,
+        7
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        10,
+        3
+      ]
+    ]
+  ],
+  "trials_per_layout": 40,
+  "receiver_calibrations": 400,
+  "grid_size": 247,
+  "assertions": 22406,
+  "results": [
+    {
+      "layout": 1,
+      "arm": "plane12",
+      "receiver_calibrations": 200,
+      "heldout_observations": 2400,
+      "height_mae_m": 0.528,
+      "bias_mae_m": 0.049774,
+      "heldout_nll": 0.375879,
+      "mean_true_side_mass": 0.5,
+      "sign_brier": 0.25,
+      "confident_side_decisions": 0,
+      "wrong_confident_side_decisions": 0
+    },
+    {
+      "layout": 1,
+      "arm": "plane48",
+      "receiver_calibrations": 200,
+      "heldout_observations": 2400,
+      "height_mae_m": 0.528,
+      "bias_mae_m": 0.028861,
+      "heldout_nll": 0.345634,
+      "mean_true_side_mass": 0.5,
+      "sign_brier": 0.25,
+      "confident_side_decisions": 0,
+      "wrong_confident_side_decisions": 0
+    },
+    {
+      "layout": 1,
+      "arm": "mixed12",
+      "receiver_calibrations": 200,
+      "heldout_observations": 2400,
+      "height_mae_m": 0.208946,
+      "bias_mae_m": 0.043675,
+      "heldout_nll": 0.332894,
+      "mean_true_side_mass": 0.838975,
+      "sign_brier": 0.059405,
+      "confident_side_decisions": 107,
+      "wrong_confident_side_decisions": 0
+    },
+    {
+      "layout": 1,
+      "arm": "mixed48",
+      "receiver_calibrations": 200,
+      "heldout_observations": 2400,
+      "height_mae_m": 0.119157,
+      "bias_mae_m": 0.025034,
+      "heldout_nll": 0.302133,
+      "mean_true_side_mass": 0.935981,
+      "sign_brier": 0.026101,
+      "confident_side_decisions": 166,
+      "wrong_confident_side_decisions": 1
+    },
+    {
+      "layout": 2,
+      "arm": "plane12",
+      "receiver_calibrations": 200,
+      "heldout_observations": 2400,
+      "height_mae_m": 0.5305,
+      "bias_mae_m": 0.048975,
+      "heldout_nll": 0.416534,
+      "mean_true_side_mass": 0.5,
+      "sign_brier": 0.25,
+      "confident_side_decisions": 0,
+      "wrong_confident_side_decisions": 0
+    },
+    {
+      "layout": 2,
+      "arm": "plane48",
+      "receiver_calibrations": 200,
+      "heldout_observations": 2400,
+      "height_mae_m": 0.5305,
+      "bias_mae_m": 0.029545,
+      "heldout_nll": 0.394206,
+      "mean_true_side_mass": 0.5,
+      "sign_brier": 0.25,
+      "confident_side_decisions": 0,
+      "wrong_confident_side_decisions": 0
+    },
+    {
+      "layout": 2,
+      "arm": "mixed12",
+      "receiver_calibrations": 200,
+      "heldout_observations": 2400,
+      "height_mae_m": 0.181342,
+      "bias_mae_m": 0.051555,
+      "heldout_nll": 0.361922,
+      "mean_true_side_mass": 0.863312,
+      "sign_brier": 0.061931,
+      "confident_side_decisions": 135,
+      "wrong_confident_side_decisions": 1
+    },
+    {
+      "layout": 2,
+      "arm": "mixed48",
+      "receiver_calibrations": 200,
+      "heldout_observations": 2400,
+      "height_mae_m": 0.103032,
+      "bias_mae_m": 0.024661,
+      "heldout_nll": 0.327658,
+      "mean_true_side_mass": 0.956746,
+      "sign_brier": 0.014948,
+      "confident_side_decisions": 171,
+      "wrong_confident_side_decisions": 0
+    }
+  ],
+  "notes": "Synthetic scalar peak-bin observations with known receiver xy and known surveyed reflector positions, no angle, FoV, clutter, power tensor or SDR. Bin 16 is right-censored, bin 0 left-censored. All priors and noise chosen, on-grid height/bias truth, exact matched likelihood except CDF approximation and probability floor. 48 observations repeat the same 12 locations with independent noise. Arms share truth, first 12 standardized errors and heldout observations. Calibration observations are not runtime target labels. No physical or throughput claim."
+}

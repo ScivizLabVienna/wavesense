@@ -1,0 +1,58 @@
+{
+  "seed": 2026121104,
+  "assertions": 81956,
+  "frames": 8,
+  "cap": 20000,
+  "originalCapRejected": 0,
+  "highPowerControlRejected": 8,
+  "bitFlipsByByteLSBFirst": [
+    {
+      "cases": 20480,
+      "accepted": 20480,
+      "peakChanged": 0,
+      "capRejected": 0,
+      "capRejectedPeakChanged": 0
+    },
+    {
+      "cases": 20480,
+      "accepted": 20480,
+      "peakChanged": 5104,
+      "capRejected": 2568,
+      "capRejectedPeakChanged": 2552
+    },
+    {
+      "cases": 20480,
+      "accepted": 20480,
+      "peakChanged": 20416,
+      "capRejected": 20480,
+      "capRejectedPeakChanged": 20416
+    },
+    {
+      "cases": 20480,
+      "accepted": 20480,
+      "peakChanged": 20416,
+      "capRejected": 20480,
+      "capRejectedPeakChanged": 20416
+    }
+  ],
+  "total": {
+    "cases": 81920,
+    "accepted": 81920,
+    "peakChanged": 45936,
+    "capRejected": 43528,
+    "capRejectedPeakChanged": 43384
+  },
+  "slip": {
+    "cases": 20480,
+    "correctNextRecovered": 20480,
+    "malformedAccepted": 0
+  },
+  "wire": {
+    "bytes": 1288,
+    "baud": 115200,
+    "bitsPerByte": 10,
+    "seconds": 0.11180555555555556,
+    "maxFramesPerSecond": 8.944099378881987
+  },
+  "notes": "Synthetic payload faults, not measured error rates; cap is arbitrary. No physical data or throughput."
+}

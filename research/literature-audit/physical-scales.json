@@ -1,0 +1,119 @@
+{
+  "notes": "Analytical scales only. FFT spacing is not an absolute estimation limit; sub-bin frequency estimation may be possible at sufficient SNR. Delay scales require usable known waveform bandwidth, not ADC sample rate. The static rank bound assumes separable fixed Doppler response in each sensor and a linear single-amplitude-per-voxel model; it does not apply universally. Signed Doppler follows positive path-length derivative; receiver convention may differ.",
+  "lambda_m": 0.1249135,
+  "snapshots": [
+    {
+      "sample_rate_hz": 16000000,
+      "max_samples": 16380,
+      "max_snapshot_ms": 1.02375,
+      "fft_bin_spacing_hz": 976.801
+    },
+    {
+      "sample_rate_hz": 40000000,
+      "max_samples": 16380,
+      "max_snapshot_ms": 0.4095,
+      "fft_bin_spacing_hz": 2442.002
+    },
+    {
+      "sample_rate_hz": 80000000,
+      "max_samples": 16380,
+      "max_snapshot_ms": 0.20475,
+      "fft_bin_spacing_hz": 4884.005
+    }
+  ],
+  "bandwidths": [
+    {
+      "assumed_usable_known_waveform_bandwidth_hz": 250000,
+      "nominal_excess_path_resolution_m": 1199.17,
+      "nominal_monostatic_range_resolution_m": 599.5849
+    },
+    {
+      "assumed_usable_known_waveform_bandwidth_hz": 20000000,
+      "nominal_excess_path_resolution_m": 14.98962,
+      "nominal_monostatic_range_resolution_m": 7.494811
+    },
+    {
+      "assumed_usable_known_waveform_bandwidth_hz": 40000000,
+      "nominal_excess_path_resolution_m": 7.494811,
+      "nominal_monostatic_range_resolution_m": 3.747406
+    },
+    {
+      "assumed_usable_known_waveform_bandwidth_hz": 80000000,
+      "nominal_excess_path_resolution_m": 3.747406,
+      "nominal_monostatic_range_resolution_m": 1.873703
+    }
+  ],
+  "speeds": [
+    {
+      "target_speed_mps": 0.1,
+      "max_abs_bistatic_doppler_hz": 1.601108,
+      "nominal_fourier_window_s_for_one_bin_at_that_frequency": 0.6245676
+    },
+    {
+      "target_speed_mps": 0.2,
+      "max_abs_bistatic_doppler_hz": 3.202215,
+      "nominal_fourier_window_s_for_one_bin_at_that_frequency": 0.3122838
+    },
+    {
+      "target_speed_mps": 1,
+      "max_abs_bistatic_doppler_hz": 16.01108,
+      "nominal_fourier_window_s_for_one_bin_at_that_frequency": 0.06245676
+    }
+  ],
+  "offsets": [
+    {
+      "differential_frequency_error_hz": 1,
+      "equivalent_path_rate_error_mps": 0.1249135
+    },
+    {
+      "differential_frequency_error_hz": 5,
+      "equivalent_path_rate_error_mps": 0.6245676
+    },
+    {
+      "differential_frequency_error_hz": 19000,
+      "equivalent_path_rate_error_mps": 2373.357
+    },
+    {
+      "differential_frequency_error_hz": 21000,
+      "equivalent_path_rate_error_mps": 2623.184
+    }
+  ],
+  "geometry": [
+    {
+      "receiver": [
+        0,
+        5,
+        1.1
+      ],
+      "case": "co-located ideal",
+      "signed_path_doppler_hz": 16.01108
+    },
+    {
+      "receiver": [
+        10,
+        5,
+        1.1
+      ],
+      "case": "opposite ends, target on direct line",
+      "signed_path_doppler_hz": 0
+    },
+    {
+      "receiver": [
+        5,
+        0,
+        1.1
+      ],
+      "case": "orthogonal",
+      "signed_path_doppler_hz": 8.005538
+    }
+  ],
+  "radar": {
+    "nodes": 5,
+    "range_bins": 16,
+    "doppler_bins": 20,
+    "nominal_scalar_power_samples_per_joint_frame": 1600,
+    "grid_cells": 6728,
+    "linear_single_amplitude_per_cell_nullspace_dimension_lower_bound": 5128,
+    "conditional_static_linear_rank_upper_bound": 80
+  }
+}

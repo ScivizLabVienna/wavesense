@@ -1,0 +1,101 @@
+{
+  "fixture_blob": "8a03bd6b014538c235569bf6def768bba82a9123",
+  "seed": 561577,
+  "policy": {
+    "publication_us": 300000,
+    "evidence_us": 300000,
+    "prediction_us": 800000
+  },
+  "frames": 16,
+  "checks": 28,
+  "nominal_visible_instances": {
+    "candidates": 39,
+    "updated": 32,
+    "prediction": 10
+  },
+  "cases": [
+    {
+      "name": "nominal",
+      "publication": "fresh",
+      "evidence": "fresh",
+      "receipt_age_us": 0,
+      "candidates": 3,
+      "updated": 2,
+      "prediction": 1
+    },
+    {
+      "name": "one expired possible input",
+      "publication": "fresh",
+      "evidence": "expired",
+      "receipt_age_us": 0,
+      "candidates": 0,
+      "updated": 0,
+      "prediction": 1
+    },
+    {
+      "name": "uncertainty straddles expiry",
+      "publication": "fresh",
+      "evidence": "ambiguous",
+      "receipt_age_us": 0,
+      "candidates": 0,
+      "updated": 0,
+      "prediction": 1
+    },
+    {
+      "name": "one unmapped clock",
+      "publication": "fresh",
+      "evidence": "unknown_clock",
+      "receipt_age_us": 0,
+      "candidates": 0,
+      "updated": 0,
+      "prediction": 1
+    },
+    {
+      "name": "delayed packet received just now",
+      "publication": "expired",
+      "evidence": "expired",
+      "receipt_age_us": 0,
+      "candidates": 0,
+      "updated": 0,
+      "prediction": 0
+    },
+    {
+      "name": "fresh current inputs but unknown prediction origin",
+      "publication": "fresh",
+      "evidence": "fresh",
+      "receipt_age_us": 0,
+      "candidates": 3,
+      "updated": 2,
+      "prediction": 0
+    }
+  ],
+  "dropout": [
+    {
+      "seq": 7,
+      "evidence": "no_observations",
+      "candidates": 0,
+      "updated": 0,
+      "prediction": 3
+    },
+    {
+      "seq": 8,
+      "evidence": "no_observations",
+      "candidates": 0,
+      "updated": 0,
+      "prediction": 3
+    },
+    {
+      "seq": 9,
+      "evidence": "no_observations",
+      "candidates": 0,
+      "updated": 0,
+      "prediction": 3
+    }
+  ],
+  "benchmark": {
+    "scope": "validated in-memory visibility policy only; no JSON, I/O, acquisition, inference or rendering",
+    "views": 32000,
+    "elapsed_ms": 585,
+    "mean_ms": 0.01828125
+  }
+}

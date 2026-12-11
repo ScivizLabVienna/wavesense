@@ -1,0 +1,124 @@
+{
+  "seed": 521026,
+  "receivers": [
+    [
+      0,
+      0
+    ],
+    [
+      10,
+      0
+    ],
+    [
+      10,
+      10
+    ],
+    [
+      0,
+      10
+    ],
+    [
+      5,
+      10
+    ]
+  ],
+  "sources": [
+    [
+      5,
+      5
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      0,
+      5
+    ]
+  ],
+  "width_m": 0.45,
+  "grid_spacing_m": 0.5,
+  "trials_per_configuration": 600,
+  "noise_sd_db": 0.2,
+  "source_offset_sd_db": 2,
+  "sign_flip_probability": 0.2,
+  "notes": "Hypothetical known separated transmitter signals, additive dB perturbations and known positive attenuation sensitivity except mismatch test; independent receiver gain drift absent. Single target, no radar or real RF. Candidate existence not a detection test.",
+  "out": [
+    {
+      "sources": 1,
+      "scalar_channels": 5,
+      "rank_upper_after_projection": 4,
+      "grid_points": 400,
+      "weak_signature_cells": 100,
+      "far_near_collinear_cells": 342,
+      "metrics": {
+        "ideal_reference": {
+          "trials": 600,
+          "no_candidate": 5,
+          "within_1m": 0.22333333333333333,
+          "median_error_m": 2.3378692133378682,
+          "p90_error_m": 4.636496994706943
+        },
+        "ignore_drift": {
+          "trials": 600,
+          "no_candidate": 145,
+          "within_1m": 0.085,
+          "median_error_m": 2.820295173906032,
+          "p90_error_m": 4.961270430056079
+        },
+        "project_common_mode": {
+          "trials": 600,
+          "no_candidate": 0,
+          "within_1m": 0.22,
+          "median_error_m": 2.224932372452358,
+          "p90_error_m": 4.695787731110665
+        },
+        "project_with_sign_mismatch": {
+          "trials": 600,
+          "no_candidate": 0,
+          "within_1m": 0.15166666666666667,
+          "median_error_m": 2.768328541348354,
+          "p90_error_m": 5.458298552623642
+        }
+      }
+    },
+    {
+      "sources": 3,
+      "scalar_channels": 15,
+      "rank_upper_after_projection": 12,
+      "grid_points": 400,
+      "weak_signature_cells": 7,
+      "far_near_collinear_cells": 37,
+      "metrics": {
+        "ideal_reference": {
+          "trials": 600,
+          "no_candidate": 0,
+          "within_1m": 0.8683333333333333,
+          "median_error_m": 0.31174682606707604,
+          "p90_error_m": 1.2776685653497195
+        },
+        "ignore_drift": {
+          "trials": 600,
+          "no_candidate": 13,
+          "within_1m": 0.23833333333333334,
+          "median_error_m": 2.4543558256705786,
+          "p90_error_m": 7.3502814389634725
+        },
+        "project_common_mode": {
+          "trials": 600,
+          "no_candidate": 0,
+          "within_1m": 0.8466666666666667,
+          "median_error_m": 0.34341383604170933,
+          "p90_error_m": 1.318077155490558
+        },
+        "project_with_sign_mismatch": {
+          "trials": 600,
+          "no_candidate": 0,
+          "within_1m": 0.5083333333333333,
+          "median_error_m": 0.9579173610200601,
+          "p90_error_m": 4.46986329741187
+        }
+      }
+    }
+  ]
+}

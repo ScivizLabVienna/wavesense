@@ -1,0 +1,27 @@
+# Increment 4 — observation freshness independent of packet receipt (2026-12-10)
+
+Read main README, research/acquisition-calibration/experiment-log docs, room10m experiment and placement results; read the existing v1 stream/adapter and v2 provenance replay implementation, README, report and exact fixture. This is a new **synthetic-only policy experiment**, not a change to any existing packet format, tracker or network service. Source: committed provenance-replay.ndjson Git blob 8a03bd6b014538c235569bf6def768bba82a9123 (16 frames, upstream seed 561577; original reconstruction and tracking outputs unchanged). No new physical observations, SDR data, participant data or paper-derived model.
+
+## Time contract
+
+For an acquisition interval [lo, hi] already expressed in the common clock domain, the possible evidence age at render time t is [t-hi, t-lo]. Fresh means the entire interval lies within the configured age budget; expired means even the youngest possible age exceeds it; otherwise ambiguous. Missing clock mapping is unknown, never fresh. Observation time, publication time, receipt time and render time are distinct. Receipt age of zero does not establish evidence age of zero. This also applies to a packet that has waited in a buffer.
+
+The fixture contains only synchronous simulated frames, not per-sensor acquisition timestamps. To exercise the contract, inject hypothetical intervals ending 40 ms minus 7 ms times sensor index after the original frame timestamp, with width 10 ms; publication is 60 ms after that timestamp and nominal receipt 10 ms later. This deliberately shifts observation events relative to the original simulation clock solely for testing the display gate; it does not simulate asynchronous target motion or re-run the estimator. No clock fit or synchronization accuracy is claimed. All timestamps in this overlay are synthetic common-domain integer microseconds. The 300 ms publication and evidence age limits and 800 ms prediction evidence horizon are illustrative policy choices, not calibrated requirements.
+
+The candidate/updated-track gate conservatively requires all **available** inputs in its associated inference frame to be fresh, because the current upstream packet has no per-candidate contribution IDs. This can unnecessarily hide valid geometry; it must not be interpreted as each sensor having contributed. Predictions refer to the original update frame by track ID and timestamp, keep their distinct prediction-only style, and expire according to the original evidence interval, not the current publication. A fresh packet with no available observations is labeled no_observations, not empty room. A fresh packet with no candidates is also not a valid negative occupancy measurement. No cross-clock comparison is attempted for unmapped sensors.
+
+## Reproduce
+
+From repository root, Node.js (no dependencies):
+```sh
+node research/scene-visualization/evidence-freshness.mjs
+```
+The CLI checks the fixture Git blob hash and prints JSON. The identical pure JavaScript policy and experiment functions were executed against the exact fetched fixture in the JS execution environment; the Node file-I/O/hash wrapper itself was not executed in this run. The deterministic fault overlay adds no random seed. See evidence-freshness-results.json for exact recorded outputs.
+
+28 assertions passed. Nominal replay preserves all 39 candidate instances, 32 updated-track instances and 10 prediction-only instances, including 9 predictions through frames 7–9 of full radar dropout. On frame 14, one prediction coexists with two updated tracks and three candidates. A single expired, ambiguous or unmapped possible current input hides all three candidates and both updated tracks, but retains the prediction if its original update evidence remains within budget. A 400 ms injected delivery delay hides all geometry despite receipt age zero. An unknown clock on the prediction's historical update hides that prediction even when all current inputs are fresh. A sufficiently old origin suppresses all three predictions at frame 9 despite the fresh publication. Also tested render-time expiry, boundary cases, missing/duplicate sensors, future intervals, incompatible clock domains and invalid receipt order.
+
+32,000 in-memory view calls took 585 ms (0.01828125 ms/view, coarse Date.now clock). This includes lookups and policy evaluation on already validated data only; excludes serialization, transport, acquisition, clock fitting, inference, rendering and TouchDesigner. Not a real-time throughput claim.
+
+## Limits and next step
+
+No live stream integration, actual timing intervals, calibrated covariance, cross-clock alignment, source-level per-candidate attribution or hardware protocol verification. This code is a replay diagnostic, not a hardened validator or live receiver: it assumes full ordered fixture history and validated overlays; it does not implement transport session/sequence authentication or bounded historical state. A future live adapter must carry the acquisition interval and immutable evidence IDs in each full snapshot, maintain bounded state, validate timestamp arithmetic and clock mapping, and make freshness a render-time property. Do not refresh evidence time on duplicate or republished content. The all-possible-input rule sacrifices availability; test per-candidate evidence tracing once the inversion code supplies actual contribution metadata. No changes outside this research directory.

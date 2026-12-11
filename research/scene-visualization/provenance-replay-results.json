@@ -1,0 +1,41 @@
+{
+  "source_blob": "e593aebc6a5dc6c43706bbbe85ce9c852f98cc65",
+  "seed": 561577,
+  "frames": 16,
+  "candidates": 39,
+  "tracks": 42,
+  "dropout_frames": 3,
+  "dropout_candidates": 0,
+  "dropout_prediction_tracks": 9,
+  "recovery_frame": 10,
+  "recovery_candidates": 3,
+  "recovery_confirmed_tracks": 0,
+  "reconfirmed_frame": 11,
+  "new_track_ids": [
+    4,
+    5,
+    6
+  ],
+  "reconfirmation_delay_s": 0.181922,
+  "rejected": [
+    "measured claim",
+    "fake acquisition",
+    "fake SDR",
+    "invalid mask",
+    "candidate during dropout",
+    "update during dropout",
+    "refresh coast timestamp",
+    "rewrite coast history",
+    "sequence rollback",
+    "negative model variance"
+  ],
+  "packet_bytes_min": 672,
+  "packet_bytes_max": 1439,
+  "benchmark": {
+    "scope": "JSON serialize/parse + sequence validation of 16-frame arrays; Date.now; no I/O, rendering, acquisition or inference",
+    "sequences": 2000,
+    "packets": 32000,
+    "elapsed_ms": 397,
+    "mean_ms_per_frame": 0.01240625
+  }
+}

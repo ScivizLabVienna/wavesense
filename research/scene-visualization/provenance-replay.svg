@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="730" viewBox="0 0 1040 730">
+<rect width="1040" height="730" fill="#101820"/>
+<g fill="#e1e9ee" font-family="sans-serif">
+<text x="24" y="34" font-size="21">Wavesense | inferred synthetic candidates and tracks (XY)</text>
+<text x="24" y="58" font-size="14">No measured geometry. Full radar dropout: frames 7–9. No SDR.</text>
+<text x="30" y="90" font-size="14">Frame 6 | radar mask 11101</text>
+<rect x="30" y="100" width="180" height="180" fill="#16232d" stroke="#68818f"/>
+<path d="M48 100v180 M30 118h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M66 100v180 M30 136h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M84 100v180 M30 154h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M102 100v180 M30 172h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M120 100v180 M30 190h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M138 100v180 M30 208h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M156 100v180 M30 226h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M174 100v180 M30 244h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M192 100v180 M30 262h180" stroke="#31444f" stroke-width=".5"/>
+<circle cx="152.84999999999997" cy="163.45000000000005" r="3" fill="#5ed5de"/>
+<circle cx="108.75" cy="213.85" r="3" fill="#5ed5de"/>
+<circle cx="127.64999999999998" cy="163.45000000000005" r="3" fill="#5ed5de"/>
+<ellipse cx="152.84999999999997" cy="157.9949213642451" rx="6.456600803851842" ry="6.456600803851842" fill="none" stroke="#a0e48c"/>
+<path d="M148.84999999999997 157.9949213642451h8 M152.84999999999997 153.9949213642451v8" stroke="#a0e48c" stroke-width="2"/><text x="158.84999999999997" y="152.9949213642451" font-size="11" fill="#a0e48c">1</text>
+<ellipse cx="108.22480002726243" cy="217.57077240867375" rx="6.456600803851842" ry="6.456600803851842" fill="none" stroke="#a0e48c"/>
+<path d="M104.22480002726243 217.57077240867375h8 M108.22480002726243 213.57077240867375v8" stroke="#a0e48c" stroke-width="2"/><text x="114.22480002726243" y="212.57077240867375" font-size="11" fill="#a0e48c">2</text>
+<ellipse cx="128.88051166265734" cy="168.7560187892895" rx="6.456600803851842" ry="6.456600803851842" fill="none" stroke="#a0e48c"/>
+<path d="M124.88051166265734 168.7560187892895h8 M128.88051166265734 164.7560187892895v8" stroke="#a0e48c" stroke-width="2"/><text x="134.88051166265734" y="163.7560187892895" font-size="11" fill="#a0e48c">3</text>
+<text x="30" y="302" font-size="13">3 candidates / 3 tracks</text>
+<text x="30" y="320" font-size="13">0 prediction-only tracks</text>
+<text x="370" y="90" font-size="14">Frame 7 | radar mask 00000</text>
+<rect x="370" y="100" width="180" height="180" fill="#16232d" stroke="#68818f"/>
+<path d="M388 100v180 M370 118h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M406 100v180 M370 136h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M424 100v180 M370 154h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M442 100v180 M370 172h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M460 100v180 M370 190h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M478 100v180 M370 208h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M496 100v180 M370 226h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M514 100v180 M370 244h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M532 100v180 M370 262h180" stroke="#31444f" stroke-width=".5"/>
+<ellipse cx="492.84999999999997" cy="159.52192198586866" rx="8.586709506714444" ry="8.586709506714444" fill="none" stroke="#ffb35a" stroke-dasharray="4 3"/>
+<path d="M488.84999999999997 159.52192198586866h8 M492.84999999999997 155.52192198586866v8" stroke="#ffb35a" stroke-width="2"/><text x="498.84999999999997" y="154.52192198586866" font-size="11" fill="#ffb35a">1</text>
+<ellipse cx="451.31459651351196" cy="217.86669876014972" rx="8.586709506714444" ry="8.586709506714444" fill="none" stroke="#ffb35a" stroke-dasharray="4 3"/>
+<path d="M447.31459651351196 217.86669876014972h8 M451.31459651351196 213.86669876014972v8" stroke="#ffb35a" stroke-width="2"/><text x="457.31459651351196" y="212.86669876014972" font-size="11" fill="#ffb35a">2</text>
+<ellipse cx="466.4251765009311" cy="167.86259306618757" rx="8.586709506714444" ry="8.586709506714444" fill="none" stroke="#ffb35a" stroke-dasharray="4 3"/>
+<path d="M462.4251765009311 167.86259306618757h8 M466.4251765009311 163.86259306618757v8" stroke="#ffb35a" stroke-width="2"/><text x="472.4251765009311" y="162.86259306618757" font-size="11" fill="#ffb35a">3</text>
+<text x="370" y="302" font-size="13">0 candidates / 3 tracks</text>
+<text x="370" y="320" font-size="13">3 prediction-only tracks</text>
+<text x="710" y="90" font-size="14">Frame 9 | radar mask 00000</text>
+<rect x="710" y="100" width="180" height="180" fill="#16232d" stroke="#68818f"/>
+<path d="M728 100v180 M710 118h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M746 100v180 M710 136h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M764 100v180 M710 154h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M782 100v180 M710 172h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M800 100v180 M710 190h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M818 100v180 M710 208h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M836 100v180 M710 226h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M854 100v180 M710 244h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M872 100v180 M710 262h180" stroke="#31444f" stroke-width=".5"/>
+<ellipse cx="832.8499999999999" cy="162.32457207982043" rx="13.37586681618907" ry="13.37586681618907" fill="none" stroke="#ffb35a" stroke-dasharray="4 3"/>
+<path d="M828.8499999999999 162.32457207982043h8 M832.8499999999999 158.32457207982043v8" stroke="#ffb35a" stroke-width="2"/><text x="838.8499999999999" y="157.32457207982043" font-size="11" fill="#ffb35a">1</text>
+<ellipse cx="796.9855951299185" cy="218.4098406587333" rx="13.37586681618907" ry="13.37586681618907" fill="none" stroke="#ffb35a" stroke-dasharray="4 3"/>
+<path d="M792.9855951299185 218.4098406587333h8 M796.9855951299185 214.4098406587333v8" stroke="#ffb35a" stroke-width="2"/><text x="802.9855951299185" y="213.4098406587333" font-size="11" fill="#ffb35a">2</text>
+<ellipse cx="801.9186653546695" cy="166.22280350007185" rx="13.37586681618907" ry="13.37586681618907" fill="none" stroke="#ffb35a" stroke-dasharray="4 3"/>
+<path d="M797.9186653546695 166.22280350007185h8 M801.9186653546695 162.22280350007185v8" stroke="#ffb35a" stroke-width="2"/><text x="807.9186653546695" y="161.22280350007185" font-size="11" fill="#ffb35a">3</text>
+<text x="710" y="302" font-size="13">0 candidates / 3 tracks</text>
+<text x="710" y="320" font-size="13">3 prediction-only tracks</text>
+<text x="30" y="360" font-size="14">Frame 10 | radar mask 11110</text>
+<rect x="30" y="370" width="180" height="180" fill="#16232d" stroke="#68818f"/>
+<path d="M48 370v180 M30 388h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M66 370v180 M30 406h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M84 370v180 M30 424h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M102 370v180 M30 442h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M120 370v180 M30 460h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M138 370v180 M30 478h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M156 370v180 M30 496h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M174 370v180 M30 514h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M192 370v180 M30 532h180" stroke="#31444f" stroke-width=".5"/>
+<circle cx="121.35" cy="483.85" r="3" fill="#5ed5de"/>
+<circle cx="140.24999999999997" cy="427.15000000000003" r="3" fill="#5ed5de"/>
+<circle cx="133.95" cy="452.35" r="3" fill="#5ed5de"/>
+<text x="30" y="572" font-size="13">3 candidates / 0 tracks</text>
+<text x="30" y="590" font-size="13">0 prediction-only tracks</text>
+<text x="370" y="360" font-size="14">Frame 11 | radar mask 11101</text>
+<rect x="370" y="370" width="180" height="180" fill="#16232d" stroke="#68818f"/>
+<path d="M388 370v180 M370 388h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M406 370v180 M370 406h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M424 370v180 M370 424h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M442 370v180 M370 442h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M460 370v180 M370 460h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M478 370v180 M370 478h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M496 370v180 M370 496h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M514 370v180 M370 514h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M532 370v180 M370 532h180" stroke="#31444f" stroke-width=".5"/>
+<circle cx="461.35" cy="483.85" r="3" fill="#5ed5de"/>
+<circle cx="480.25" cy="427.15000000000003" r="3" fill="#5ed5de"/>
+<circle cx="455.05" cy="433.45000000000005" r="3" fill="#5ed5de"/>
+<ellipse cx="461.35" cy="483.85" rx="7.375701940731204" ry="7.375701940731204" fill="none" stroke="#a0e48c"/>
+<path d="M457.35 483.85h8 M461.35 479.85v8" stroke="#a0e48c" stroke-width="2"/><text x="467.35" y="478.85" font-size="11" fill="#a0e48c">4</text>
+<ellipse cx="480.25" cy="427.15000000000003" rx="7.375701940731204" ry="7.375701940731204" fill="none" stroke="#a0e48c"/>
+<path d="M476.25 427.15000000000003h8 M480.25 423.15000000000003v8" stroke="#a0e48c" stroke-width="2"/><text x="486.25" y="422.15000000000003" font-size="11" fill="#a0e48c">5</text>
+<ellipse cx="463.459453062547" cy="441.8594530625471" rx="7.375701940731204" ry="7.375701940731204" fill="none" stroke="#a0e48c"/>
+<path d="M459.459453062547 441.8594530625471h8 M463.459453062547 437.8594530625471v8" stroke="#a0e48c" stroke-width="2"/><text x="469.459453062547" y="436.8594530625471" font-size="11" fill="#a0e48c">6</text>
+<text x="370" y="572" font-size="13">3 candidates / 3 tracks</text>
+<text x="370" y="590" font-size="13">0 prediction-only tracks</text>
+<text x="710" y="360" font-size="14">Frame 14 | radar mask 01111</text>
+<rect x="710" y="370" width="180" height="180" fill="#16232d" stroke="#68818f"/>
+<path d="M728 370v180 M710 388h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M746 370v180 M710 406h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M764 370v180 M710 424h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M782 370v180 M710 442h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M800 370v180 M710 460h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M818 370v180 M710 478h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M836 370v180 M710 496h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M854 370v180 M710 514h180" stroke="#31444f" stroke-width=".5"/>
+<path d="M872 370v180 M710 532h180" stroke="#31444f" stroke-width=".5"/>
+<circle cx="839.15" cy="452.35" r="3" fill="#5ed5de"/>
+<circle cx="776.15" cy="452.35" r="3" fill="#5ed5de"/>
+<circle cx="813.9499999999999" cy="458.65" r="3" fill="#5ed5de"/>
+<ellipse cx="806.0330728588967" cy="488.53307285889673" rx="10.645137793073964" ry="10.645137793073964" fill="none" stroke="#ffb35a" stroke-dasharray="4 3"/>
+<path d="M802.0330728588967 488.53307285889673h8 M806.0330728588967 484.53307285889673v8" stroke="#ffb35a" stroke-width="2"/><text x="812.0330728588967" y="483.53307285889673" font-size="11" fill="#ffb35a">4</text>
+<ellipse cx="835.0949636610984" cy="446.27582608976047" rx="7.2494819943216005" ry="7.2494819943216005" fill="none" stroke="#a0e48c"/>
+<path d="M831.0949636610984 446.27582608976047h8 M835.0949636610984 442.27582608976047v8" stroke="#a0e48c" stroke-width="2"/><text x="841.0949636610984" y="441.27582608976047" font-size="11" fill="#a0e48c">5</text>
+<ellipse cx="784.1692314951454" cy="443.7410454528226" rx="7.2494819943216005" ry="7.2494819943216005" fill="none" stroke="#a0e48c"/>
+<path d="M780.1692314951454 443.7410454528226h8 M784.1692314951454 439.7410454528226v8" stroke="#a0e48c" stroke-width="2"/><text x="790.1692314951454" y="438.7410454528226" font-size="11" fill="#a0e48c">6</text>
+<text x="710" y="572" font-size="13">3 candidates / 3 tracks</text>
+<text x="710" y="590" font-size="13">1 prediction-only tracks</text>
+<circle cx="34" cy="635" r="4" fill="#5ed5de"/><text x="49" y="640" font-size="14">Inferred candidate</text><text x="250" y="640" font-size="14" fill="#a0e48c">+ Updated track</text><text x="460" y="640" font-size="14" fill="#ffb35a">+ Prediction-only track</text>
+<text x="24" y="668" font-size="14">Ellipses: tracker model standard deviations in X/Y, not calibrated spatial uncertainty.</text>
+<text x="24" y="692" font-size="14">Each panel: 10 × 10 m. Mask = available inputs, not per-target contributing sensors. Missing = unknown.</text>
+</g></svg>

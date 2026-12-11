@@ -1,0 +1,223 @@
+{
+  "seed": 26121113,
+  "sessions_per_condition": 4000,
+  "conditions": 6,
+  "total_sessions": 24000,
+  "raw_scalar_observations": 7680000,
+  "channels": 5,
+  "raw_samples_per_channel": 64,
+  "raw_sigma": 0.4,
+  "assertions": 24024,
+  "output": [
+    {
+      "window": 1,
+      "hop": 1,
+      "windows_per_channel": 64,
+      "nonoverlap_windows": 64,
+      "biasSD": 0,
+      "effective_independent_windows": 64,
+      "metrics": {
+        "independent": {
+          "rmse": 0.022103,
+          "reported_sd": 0.022361,
+          "coverage95": 0.95225
+        },
+        "render6x": {
+          "rmse": 0.022103,
+          "reported_sd": 0.009129,
+          "coverage95": 0.57425
+        },
+        "overlapAware": {
+          "rmse": 0.022103,
+          "reported_sd": 0.022361,
+          "coverage95": 0.95225
+        },
+        "disjoint": {
+          "rmse": 0.022103,
+          "reported_sd": 0.022361,
+          "coverage95": 0.95225
+        },
+        "oracleBiasAware": {
+          "rmse": 0.022103,
+          "reported_sd": 0.022361,
+          "coverage95": 0.95225
+        }
+      }
+    },
+    {
+      "window": 1,
+      "hop": 1,
+      "windows_per_channel": 64,
+      "nonoverlap_windows": 64,
+      "biasSD": 0.3,
+      "effective_independent_windows": 64,
+      "metrics": {
+        "independent": {
+          "rmse": 0.136897,
+          "reported_sd": 0.022361,
+          "coverage95": 0.24975
+        },
+        "render6x": {
+          "rmse": 0.136897,
+          "reported_sd": 0.009129,
+          "coverage95": 0.1025
+        },
+        "overlapAware": {
+          "rmse": 0.136897,
+          "reported_sd": 0.022361,
+          "coverage95": 0.24975
+        },
+        "disjoint": {
+          "rmse": 0.136897,
+          "reported_sd": 0.022361,
+          "coverage95": 0.24975
+        },
+        "oracleBiasAware": {
+          "rmse": 0.136897,
+          "reported_sd": 0.136015,
+          "coverage95": 0.949
+        }
+      }
+    },
+    {
+      "window": 4,
+      "hop": 1,
+      "windows_per_channel": 61,
+      "nonoverlap_windows": 16,
+      "biasSD": 0,
+      "effective_independent_windows": 15.569038,
+      "metrics": {
+        "independent": {
+          "rmse": 0.022753,
+          "reported_sd": 0.011452,
+          "coverage95": 0.67125
+        },
+        "render6x": {
+          "rmse": 0.022753,
+          "reported_sd": 0.004675,
+          "coverage95": 0.3025
+        },
+        "overlapAware": {
+          "rmse": 0.022753,
+          "reported_sd": 0.022668,
+          "coverage95": 0.94975
+        },
+        "disjoint": {
+          "rmse": 0.022357,
+          "reported_sd": 0.022361,
+          "coverage95": 0.9505
+        },
+        "oracleBiasAware": {
+          "rmse": 0.022357,
+          "reported_sd": 0.022361,
+          "coverage95": 0.9505
+        }
+      }
+    },
+    {
+      "window": 4,
+      "hop": 1,
+      "windows_per_channel": 61,
+      "nonoverlap_windows": 16,
+      "biasSD": 0.3,
+      "effective_independent_windows": 15.569038,
+      "metrics": {
+        "independent": {
+          "rmse": 0.1356,
+          "reported_sd": 0.011452,
+          "coverage95": 0.13275
+        },
+        "render6x": {
+          "rmse": 0.1356,
+          "reported_sd": 0.004675,
+          "coverage95": 0.0545
+        },
+        "overlapAware": {
+          "rmse": 0.1356,
+          "reported_sd": 0.022668,
+          "coverage95": 0.2555
+        },
+        "disjoint": {
+          "rmse": 0.135457,
+          "reported_sd": 0.022361,
+          "coverage95": 0.254
+        },
+        "oracleBiasAware": {
+          "rmse": 0.135457,
+          "reported_sd": 0.136015,
+          "coverage95": 0.95025
+        }
+      }
+    },
+    {
+      "window": 8,
+      "hop": 1,
+      "windows_per_channel": 57,
+      "nonoverlap_windows": 8,
+      "biasSD": 0,
+      "effective_independent_windows": 7.468966,
+      "metrics": {
+        "independent": {
+          "rmse": 0.023623,
+          "reported_sd": 0.008377,
+          "coverage95": 0.5215
+        },
+        "render6x": {
+          "rmse": 0.023623,
+          "reported_sd": 0.00342,
+          "coverage95": 0.22825
+        },
+        "overlapAware": {
+          "rmse": 0.023623,
+          "reported_sd": 0.023142,
+          "coverage95": 0.94575
+        },
+        "disjoint": {
+          "rmse": 0.022703,
+          "reported_sd": 0.022361,
+          "coverage95": 0.945
+        },
+        "oracleBiasAware": {
+          "rmse": 0.022703,
+          "reported_sd": 0.022361,
+          "coverage95": 0.945
+        }
+      }
+    },
+    {
+      "window": 8,
+      "hop": 1,
+      "windows_per_channel": 57,
+      "nonoverlap_windows": 8,
+      "biasSD": 0.3,
+      "effective_independent_windows": 7.468966,
+      "metrics": {
+        "independent": {
+          "rmse": 0.136017,
+          "reported_sd": 0.008377,
+          "coverage95": 0.092
+        },
+        "render6x": {
+          "rmse": 0.136017,
+          "reported_sd": 0.00342,
+          "coverage95": 0.04175
+        },
+        "overlapAware": {
+          "rmse": 0.136017,
+          "reported_sd": 0.023142,
+          "coverage95": 0.2575
+        },
+        "disjoint": {
+          "rmse": 0.135817,
+          "reported_sd": 0.022361,
+          "coverage95": 0.2505
+        },
+        "oracleBiasAware": {
+          "rmse": 0.135817,
+          "reported_sd": 0.136015,
+          "coverage95": 0.94775
+        }
+      }
+    }
+  ]
+}

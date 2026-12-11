@@ -1,0 +1,102 @@
+{
+  "checks": 4868,
+  "alpha_per_endpoint": 0.0016666666666666668,
+  "familywise_confidence": 0.95,
+  "coverage_grid": {
+    "n_max": 40,
+    "p_step": 0.01,
+    "max_miss": 0.001665663
+  },
+  "planning": [
+    {
+      "target": 0.1,
+      "episodes_per_receiver_condition": 61,
+      "upper_zero": 0.099556356,
+      "receiver_episodes": 915,
+      "serial_hours": 3.05,
+      "parallel_five_hours_conditional": 0.61
+    },
+    {
+      "target": 0.05,
+      "episodes_per_receiver_condition": 125,
+      "upper_zero": 0.049888029,
+      "receiver_episodes": 1875,
+      "serial_hours": 6.25,
+      "parallel_five_hours_conditional": 1.25
+    },
+    {
+      "target": 0.02,
+      "episodes_per_receiver_condition": 317,
+      "upper_zero": 0.019977344,
+      "receiver_episodes": 4755,
+      "serial_hours": 15.85,
+      "parallel_five_hours_conditional": 3.17
+    },
+    {
+      "target": 0.01,
+      "episodes_per_receiver_condition": 637,
+      "upper_zero": 0.00999202,
+      "receiver_episodes": 9555,
+      "serial_hours": 31.85,
+      "parallel_five_hours_conditional": 6.37
+    },
+    {
+      "target": 0.005,
+      "episodes_per_receiver_condition": 1277,
+      "upper_zero": 0.004996816,
+      "receiver_episodes": 19155,
+      "serial_hours": 63.85,
+      "parallel_five_hours_conditional": 12.77
+    }
+  ],
+  "old_fixture": {
+    "sessions_per_cell": 2,
+    "tiles_per_cell": 200,
+    "zero_wrong_episode_upper": 0.959175171,
+    "invalid_iid_tile_upper": 0.03147855
+  },
+  "correlated_counterexample": {
+    "seed": 6121112,
+    "trials": 100000,
+    "episodes": 7,
+    "tiles_per_episode": 100,
+    "true_bad_episode_probability": 0.05,
+    "zero_bad_trials": 70010,
+    "observed_zero_fraction": 0.7001,
+    "exact_zero_fraction": 0.698337296,
+    "invalid_tile_upper": 0.009096842,
+    "episode_upper": 0.599021349,
+    "valid_episode_upper_with_one_bad": 0.74037592
+  },
+  "examples": [
+    {
+      "correct": 85,
+      "wrong": 0,
+      "expected": 100,
+      "wrong_episode": false,
+      "quality_failure": false
+    },
+    {
+      "correct": 79,
+      "wrong": 0,
+      "expected": 100,
+      "wrong_episode": false,
+      "quality_failure": true
+    },
+    {
+      "correct": 99,
+      "wrong": 1,
+      "expected": 100,
+      "wrong_episode": true,
+      "quality_failure": true
+    },
+    {
+      "correct": 0,
+      "wrong": 0,
+      "expected": 100,
+      "wrong_episode": false,
+      "quality_failure": true
+    }
+  ],
+  "notes": "Synthetic independent episodes with perfectly correlated tiles within each episode. No physical independence established. Duration assumes 2 s observation + 10 s guard per episode, excludes setup, fit, retuning and verification; guard is illustrative, not sufficient proof of independence. Fusion disabled."
+}

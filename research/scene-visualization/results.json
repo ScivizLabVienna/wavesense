@@ -1,0 +1,33 @@
+{
+  "source_voxels": 500,
+  "columns": 87,
+  "room_grid_cells": 6728,
+  "absent_unknown_cells": 6228,
+  "multilayer_columns": 74,
+  "noncontiguous_columns": 5,
+  "median_display_sigma_z_m": 0.8048451762102965,
+  "max_display_sigma_z_m": 1.1077478872769269,
+  "bytes_ascii": {
+    "object_json": 23176,
+    "flat_integer_json": 6983,
+    "masked_columns_json": 3215
+  },
+  "payload_at_10_frames_per_second_Bps": 32150,
+  "tests": {
+    "roundtrip": "pass",
+    "fragmentation": "pass",
+    "invalid_cases_rejected": 6,
+    "repeat_rejected": true,
+    "oversize_rejected": true,
+    "unicode_rejected": true,
+    "truth_not_serialized": true
+  },
+  "benchmark": {
+    "iterations_per_stage": 500,
+    "clock": "Date.now",
+    "environment": "runtime-specific JS execution; not TouchDesigner",
+    "encode_and_json_ms": 0.828,
+    "parse_and_decode_ms": 0.192,
+    "column_moments_ms": 0.168
+  }
+}

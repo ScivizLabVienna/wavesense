@@ -1,0 +1,226 @@
+{
+  "scope": "synthetic heuristic weights, shared convex clipper; workload counters not runtime",
+  "fixture_blob": "7616ec27b85c8f5e34aa94b3acbbf8057332ead0",
+  "clipper_source_blob": "8a658678d15781a8c9449b7032c505141f275e4c",
+  "inherited_seed": 93261,
+  "cells": 500,
+  "checks": 381841,
+  "metrics": [
+    {
+      "camera": "overhead",
+      "resolution": 96,
+      "visible_weight": 340.92499999999995,
+      "excluded_weight": 2.8421709430404007e-13,
+      "candidate_pixel_pairs": 11912,
+      "positive_pairs": 4037,
+      "transposed_cells": 90,
+      "direct": {
+        "calls": 47648,
+        "distances": 1506540,
+        "intersections": 111856
+      },
+      "reuse": {
+        "calls": 18390,
+        "distances": 737798,
+        "intersections": 55008
+      },
+      "clip_call_reduction": 0.6140446608462056,
+      "distance_evaluation_reduction": 0.5102698899464999,
+      "intersection_reduction": 0.5082248605349735,
+      "per_cell_pixel_l1_relative": 1.5594124607592117e-16,
+      "aggregate_pixel_l1_relative": 9.527443485411807e-17,
+      "max_cell_pixel_l1": 2.9329837170077866e-15,
+      "missing_positive_pairs": 0,
+      "extra_positive_pairs": 0
+    },
+    {
+      "camera": "oblique-near",
+      "resolution": 96,
+      "visible_weight": 340.92500000000035,
+      "excluded_weight": -1.1368683772161603e-13,
+      "candidate_pixel_pairs": 12522,
+      "positive_pairs": 4279,
+      "transposed_cells": 95,
+      "direct": {
+        "calls": 50088,
+        "distances": 1674264,
+        "intersections": 127188
+      },
+      "reuse": {
+        "calls": 19336,
+        "distances": 798444,
+        "intersections": 60472
+      },
+      "clip_call_reduction": 0.6139594314007347,
+      "distance_evaluation_reduction": 0.5231074669227792,
+      "intersection_reduction": 0.5245463408497657,
+      "per_cell_pixel_l1_relative": 4.40664048338191e-16,
+      "aggregate_pixel_l1_relative": 2.7378094226183645e-16,
+      "max_cell_pixel_l1": 1.3550350281394362e-15,
+      "missing_positive_pairs": 0,
+      "extra_positive_pairs": 0
+    },
+    {
+      "camera": "oblique-far",
+      "resolution": 96,
+      "visible_weight": 340.9249999999998,
+      "excluded_weight": 4.547473508864641e-13,
+      "candidate_pixel_pairs": 6288,
+      "positive_pairs": 1182,
+      "transposed_cells": 144,
+      "direct": {
+        "calls": 25152,
+        "distances": 499302,
+        "intersections": 21404
+      },
+      "reuse": {
+        "calls": 8292,
+        "distances": 237078,
+        "intersections": 10920
+      },
+      "clip_call_reduction": 0.670324427480916,
+      "distance_evaluation_reduction": 0.5251811528894337,
+      "intersection_reduction": 0.4898149878527378,
+      "per_cell_pixel_l1_relative": 8.226153917734164e-17,
+      "aggregate_pixel_l1_relative": 5.5319831724924424e-17,
+      "max_cell_pixel_l1": 2.020085487774992e-15,
+      "missing_positive_pairs": 0,
+      "extra_positive_pairs": 0
+    },
+    {
+      "camera": "cropped",
+      "resolution": 96,
+      "visible_weight": 202.72053204357786,
+      "excluded_weight": 138.20446795642238,
+      "candidate_pixel_pairs": 46560,
+      "positive_pairs": 31933,
+      "transposed_cells": 255,
+      "direct": {
+        "calls": 186240,
+        "distances": 10349676,
+        "intersections": 1028248
+      },
+      "reuse": {
+        "calls": 85476,
+        "distances": 5098710,
+        "intersections": 506284
+      },
+      "clip_call_reduction": 0.5410438144329897,
+      "distance_evaluation_reduction": 0.5073555925808693,
+      "intersection_reduction": 0.5076246197415409,
+      "per_cell_pixel_l1_relative": 3.7473454710730785e-16,
+      "aggregate_pixel_l1_relative": 2.909674466851285e-16,
+      "max_cell_pixel_l1": 2.1498381338471908e-15,
+      "missing_positive_pairs": 0,
+      "extra_positive_pairs": 0
+    },
+    {
+      "camera": "inside-near-plane",
+      "resolution": 96,
+      "visible_weight": 167.04682193877562,
+      "excluded_weight": 173.87817806122462,
+      "candidate_pixel_pairs": 35471,
+      "positive_pairs": 23288,
+      "transposed_cells": 127,
+      "direct": {
+        "calls": 141884,
+        "distances": 7547254,
+        "intersections": 728920
+      },
+      "reuse": {
+        "calls": 63266,
+        "distances": 3624314,
+        "intersections": 353872
+      },
+      "clip_call_reduction": 0.5541005328296355,
+      "distance_evaluation_reduction": 0.5197837518122486,
+      "intersection_reduction": 0.5145255995170938,
+      "per_cell_pixel_l1_relative": 2.3135678191655435e-16,
+      "aggregate_pixel_l1_relative": 1.6355954040650754e-16,
+      "max_cell_pixel_l1": 1.138869678901297e-15,
+      "missing_positive_pairs": 0,
+      "extra_positive_pairs": 0
+    },
+    {
+      "camera": "oblique-far",
+      "resolution": 192,
+      "visible_weight": 340.9249999999998,
+      "excluded_weight": 4.547473508864641e-13,
+      "candidate_pixel_pairs": 8509,
+      "positive_pairs": 2217,
+      "transposed_cells": 122,
+      "direct": {
+        "calls": 34036,
+        "distances": 869352,
+        "intersections": 54048
+      },
+      "reuse": {
+        "calls": 12466,
+        "distances": 432186,
+        "intersections": 27480
+      },
+      "clip_call_reduction": 0.6337407450934305,
+      "distance_evaluation_reduction": 0.5028642023024046,
+      "intersection_reduction": 0.4915630550621669,
+      "per_cell_pixel_l1_relative": 2.683790103726589e-16,
+      "aggregate_pixel_l1_relative": 1.8867033858471291e-16,
+      "max_cell_pixel_l1": 2.79810896675059e-15,
+      "missing_positive_pairs": 0,
+      "extra_positive_pairs": 0
+    },
+    {
+      "camera": "cropped",
+      "resolution": 192,
+      "visible_weight": 202.72053204357786,
+      "excluded_weight": 138.20446795642238,
+      "candidate_pixel_pairs": 146036,
+      "positive_pairs": 115862,
+      "transposed_cells": 272,
+      "direct": {
+        "calls": 584144,
+        "distances": 36487242,
+        "intersections": 3788092
+      },
+      "reuse": {
+        "calls": 278232,
+        "distances": 17878092,
+        "intersections": 1849624
+      },
+      "clip_call_reduction": 0.5236927880796516,
+      "distance_evaluation_reduction": 0.5100179947829435,
+      "intersection_reduction": 0.5117267479248129,
+      "per_cell_pixel_l1_relative": 5.444595476434139e-16,
+      "aggregate_pixel_l1_relative": 4.1725242353961216e-16,
+      "max_cell_pixel_l1": 4.103820384183285e-15,
+      "missing_positive_pairs": 0,
+      "extra_positive_pairs": 0
+    },
+    {
+      "camera": "inside-near-plane",
+      "resolution": 192,
+      "visible_weight": 167.04682193877562,
+      "excluded_weight": 173.87817806122462,
+      "candidate_pixel_pairs": 110693,
+      "positive_pairs": 86058,
+      "transposed_cells": 128,
+      "direct": {
+        "calls": 442772,
+        "distances": 26897694,
+        "intersections": 2765588
+      },
+      "reuse": {
+        "calls": 207424,
+        "distances": 13018256,
+        "intersections": 1344288
+      },
+      "clip_call_reduction": 0.5315331592783645,
+      "distance_evaluation_reduction": 0.5160084726965813,
+      "intersection_reduction": 0.5139232597190905,
+      "per_cell_pixel_l1_relative": 4.472238950547938e-16,
+      "aggregate_pixel_l1_relative": 3.053114084693442e-16,
+      "max_cell_pixel_l1": 2.1083030692590208e-15,
+      "missing_positive_pairs": 0,
+      "extra_positive_pairs": 0
+    }
+  ]
+}

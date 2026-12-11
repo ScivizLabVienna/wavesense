@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700"><rect width="1000" height="700" fill="#121c25"/><g fill="#e1e9ee" font-family="sans-serif"><text x="25" y="35" font-size="21">Fresh-subset reconstruction | synthetic replay</text><text x="25" y="60" font-size="14">Actual computed candidates; no anatomical shapes, no measured geometry.</text>
+<text x="35" y="93" font-size="14">Frame 0 | fresh mask 11111</text><rect x="35" y="105" width="200" height="200" fill="#192b36" stroke="#718a98"/>
+<path d="M55 105v200 M35 125h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M75 105v200 M35 145h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M95 105v200 M35 165h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M115 105v200 M35 185h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M135 105v200 M35 205h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M155 105v200 M35 225h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M175 105v200 M35 245h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M195 105v200 M35 265h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M215 105v200 M35 285h200" stroke="#344b57" stroke-width=".5"/>
+<circle cx="87.5" cy="238.5" r="4" fill="#65d5df"/>
+<circle cx="143.49999999999997" cy="203.5" r="4" fill="#65d5df"/>
+<text x="35" y="323" font-size="12">inferred candidates</text><text x="35" y="341" font-size="13">2 reissued / 2 age-ignored reference</text>
+<text x="360" y="93" font-size="14">Frame 1 | fresh mask 11110</text><rect x="360" y="105" width="200" height="200" fill="#192b36" stroke="#718a98"/>
+<path d="M380 105v200 M360 125h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M400 105v200 M360 145h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M420 105v200 M360 165h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M440 105v200 M360 185h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M460 105v200 M360 205h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M480 105v200 M360 225h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M500 105v200 M360 245h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M520 105v200 M360 265h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M540 105v200 M360 285h200" stroke="#344b57" stroke-width=".5"/>
+<circle cx="433.5" cy="231.5" r="4" fill="#65d5df"/>
+<circle cx="461.5" cy="203.5" r="4" fill="#65d5df"/>
+<text x="360" y="323" font-size="12">inferred candidates</text><text x="360" y="341" font-size="13">2 reissued / 3 age-ignored reference</text>
+<text x="685" y="93" font-size="14">Frame 3 | fresh mask 11001</text><rect x="685" y="105" width="200" height="200" fill="#192b36" stroke="#718a98"/>
+<path d="M705 105v200 M685 125h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M725 105v200 M685 145h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M745 105v200 M685 165h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M765 105v200 M685 185h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M785 105v200 M685 205h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M805 105v200 M685 225h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M825 105v200 M685 245h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M845 105v200 M685 265h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M865 105v200 M685 285h200" stroke="#344b57" stroke-width=".5"/>
+<circle cx="758.5" cy="238.5" r="4" fill="#65d5df"/>
+<circle cx="779.5" cy="203.5" r="4" fill="#65d5df"/>
+<circle cx="772.5" cy="273.5" r="4" fill="#65d5df"/>
+<text x="685" y="323" font-size="12">inferred candidates</text><text x="685" y="341" font-size="13">3 reissued / 3 age-ignored reference</text>
+<text x="35" y="373" font-size="14">Frame 4 | fresh mask 00111</text><rect x="35" y="385" width="200" height="200" fill="#192b36" stroke="#718a98"/>
+<path d="M55 385v200 M35 405h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M75 385v200 M35 425h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M95 385v200 M35 445h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M115 385v200 M35 465h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M135 385v200 M35 485h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M155 385v200 M35 505h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M175 385v200 M35 525h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M195 385v200 M35 545h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M215 385v200 M35 565h200" stroke="#344b57" stroke-width=".5"/>
+<circle cx="101.5" cy="518.5" r="4" fill="#65d5df"/>
+<circle cx="136.5" cy="490.5" r="4" fill="#65d5df"/>
+<text x="35" y="603" font-size="12">inferred candidates</text><text x="35" y="621" font-size="13">2 reissued / 2 age-ignored reference</text>
+<text x="360" y="373" font-size="14">Frame 5 | fresh mask 00011</text><rect x="360" y="385" width="200" height="200" fill="#192b36" stroke="#718a98"/>
+<path d="M380 385v200 M360 405h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M400 385v200 M360 425h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M420 385v200 M360 445h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M440 385v200 M360 465h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M460 385v200 M360 485h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M480 385v200 M360 505h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M500 385v200 M360 525h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M520 385v200 M360 545h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M540 385v200 M360 565h200" stroke="#344b57" stroke-width=".5"/>
+<text x="360" y="603" font-size="12">unavailable insufficient fresh nodes</text><text x="360" y="621" font-size="13">0 reissued / 2 age-ignored reference</text>
+<text x="685" y="373" font-size="14">Frame 6 | fresh mask 00000</text><rect x="685" y="385" width="200" height="200" fill="#192b36" stroke="#718a98"/>
+<path d="M705 385v200 M685 405h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M725 385v200 M685 425h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M745 385v200 M685 445h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M765 385v200 M685 465h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M785 385v200 M685 485h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M805 385v200 M685 505h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M825 385v200 M685 525h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M845 385v200 M685 545h200" stroke="#344b57" stroke-width=".5"/>
+<path d="M865 385v200 M685 565h200" stroke="#344b57" stroke-width=".5"/>
+<text x="685" y="603" font-size="12">unavailable insufficient fresh nodes</text><text x="685" y="621" font-size="13">0 reissued / 2 age-ignored reference</text>
+<text x="25" y="675" font-size="13">XY panels: 10 × 10 m. Unavailable is unknown, not empty. Dots are inferred positions.</text></g></svg>

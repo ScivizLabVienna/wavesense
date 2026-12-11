@@ -1,0 +1,327 @@
+{
+  "grid_points": 500,
+  "unordered_two_target_scenes": 115200,
+  "range_bin_m": 0.7,
+  "far_threshold_m": 1.25,
+  "notes": "Exhaustive deterministic grid, no RNG. Stationary equally bright point returns, hard range bins, isotropic visibility within 10 m, count per bin, absent sentinel 16, exact known two-target count, no angular/amplitude/sub-bin information, noise, clutter or SDR. Not a hardware ambiguity estimate.",
+  "results": [
+    {
+      "layout": "A",
+      "four": {
+        "sensors": [
+          [
+            0,
+            0,
+            1.1
+          ],
+          [
+            10,
+            0,
+            1.1
+          ],
+          [
+            10,
+            10,
+            1.1
+          ],
+          [
+            0,
+            10,
+            1.1
+          ]
+        ],
+        "distinct_signatures": 11572,
+        "ambiguous": 114006,
+        "far_3d": 90604,
+        "far_xy": 4136,
+        "max_group": 50,
+        "example": {
+          "a": [
+            [
+              0.5,
+              1.5,
+              0.5
+            ],
+            [
+              9.5,
+              8.5,
+              2.5
+            ]
+          ],
+          "b": [
+            [
+              1.5,
+              0.5,
+              0.5
+            ],
+            [
+              8.5,
+              9.5,
+              2.5
+            ]
+          ],
+          "signature": "50,217,67,217",
+          "match_m": 1.4142135623730951,
+          "match_xy_m": 1.4142135623730951
+        }
+      },
+      "low": {
+        "sensors": [
+          [
+            0,
+            0,
+            1.1
+          ],
+          [
+            10,
+            0,
+            1.1
+          ],
+          [
+            10,
+            10,
+            1.1
+          ],
+          [
+            0,
+            10,
+            1.1
+          ],
+          [
+            5,
+            0,
+            1.1
+          ]
+        ],
+        "distinct_signatures": 13008,
+        "ambiguous": 113536,
+        "far_3d": 86060,
+        "far_xy": 0,
+        "max_group": 25,
+        "example": null
+      },
+      "high": {
+        "sensors": [
+          [
+            0,
+            0,
+            1.1
+          ],
+          [
+            10,
+            0,
+            1.1
+          ],
+          [
+            10,
+            10,
+            1.1
+          ],
+          [
+            0,
+            10,
+            1.1
+          ],
+          [
+            5,
+            0,
+            2.7
+          ]
+        ],
+        "distinct_signatures": 20230,
+        "ambiguous": 111641,
+        "far_3d": 63694,
+        "far_xy": 66,
+        "max_group": 25,
+        "example": {
+          "a": [
+            [
+              0.5,
+              4.5,
+              0.5
+            ],
+            [
+              5.5,
+              1.5,
+              2.5
+            ]
+          ],
+          "b": [
+            [
+              1.5,
+              5.5,
+              2.5
+            ],
+            [
+              4.5,
+              0.5,
+              1
+            ]
+          ],
+          "signature": "110,135,237,135,43",
+          "match_m": 2.449489742783178,
+          "match_xy_m": 1.4142135623730951
+        }
+      }
+    },
+    {
+      "layout": "B",
+      "four": {
+        "sensors": [
+          [
+            0,
+            1,
+            1.1
+          ],
+          [
+            9,
+            0,
+            1.1
+          ],
+          [
+            10,
+            9,
+            1.1
+          ],
+          [
+            1,
+            10,
+            1.1
+          ]
+        ],
+        "distinct_signatures": 13530,
+        "ambiguous": 113114,
+        "far_3d": 86396,
+        "far_xy": 1024,
+        "max_group": 50,
+        "example": {
+          "a": [
+            [
+              0.5,
+              2.5,
+              0.5
+            ],
+            [
+              9.5,
+              7.5,
+              0.5
+            ]
+          ],
+          "b": [
+            [
+              1.5,
+              1.5,
+              0.5
+            ],
+            [
+              8.5,
+              8.5,
+              0.5
+            ]
+          ],
+          "signature": "50,182,50,182",
+          "match_m": 1.4142135623730951,
+          "match_xy_m": 1.4142135623730951
+        }
+      },
+      "low": {
+        "sensors": [
+          [
+            0,
+            1,
+            1.1
+          ],
+          [
+            9,
+            0,
+            1.1
+          ],
+          [
+            10,
+            9,
+            1.1
+          ],
+          [
+            1,
+            10,
+            1.1
+          ],
+          [
+            10,
+            5,
+            1.1
+          ]
+        ],
+        "distinct_signatures": 15243,
+        "ambiguous": 112692,
+        "far_3d": 79262,
+        "far_xy": 0,
+        "max_group": 25,
+        "example": null
+      },
+      "high": {
+        "sensors": [
+          [
+            0,
+            1,
+            1.1
+          ],
+          [
+            9,
+            0,
+            1.1
+          ],
+          [
+            10,
+            9,
+            1.1
+          ],
+          [
+            1,
+            10,
+            1.1
+          ],
+          [
+            10,
+            5,
+            2.7
+          ]
+        ],
+        "distinct_signatures": 23397,
+        "ambiguous": 110371,
+        "far_3d": 53539,
+        "far_xy": 6,
+        "max_group": 25,
+        "example": {
+          "a": [
+            [
+              3.5,
+              3.5,
+              1
+            ],
+            [
+              5.5,
+              3.5,
+              0.5
+            ]
+          ],
+          "b": [
+            [
+              4.5,
+              2.5,
+              0.5
+            ],
+            [
+              4.5,
+              4.5,
+              2
+            ]
+          ],
+          "signature": "110,128,182,164,128",
+          "match_m": 1.7320508075688772,
+          "match_xy_m": 1.4142135623730951
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "scope": "synthetic perspective projection; integrated heuristic weight, not opacity or occupancy",
+  "fixture_blob": "7616ec27b85c8f5e34aa94b3acbbf8057332ead0",
+  "inherited_seed": 93261,
+  "cells": 500,
+  "columns": 87,
+  "pixels": 9216,
+  "subsamples": [
+    4,
+    8,
+    16
+  ],
+  "cameras": [
+    {
+      "name": "overhead",
+      "eye": [
+        5,
+        5,
+        12
+      ],
+      "aim": [
+        5,
+        5,
+        1.4
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "extent": 1
+    },
+    {
+      "name": "oblique-near",
+      "eye": [
+        5,
+        -2,
+        4.5
+      ],
+      "aim": [
+        5,
+        5,
+        1.4
+      ],
+      "up": [
+        0,
+        0,
+        1
+      ],
+      "extent": 1.6
+    },
+    {
+      "name": "oblique-far",
+      "eye": [
+        5,
+        -16,
+        10.7
+      ],
+      "aim": [
+        5,
+        5,
+        1.4
+      ],
+      "up": [
+        0,
+        0,
+        1
+      ],
+      "extent": 1.6
+    }
+  ],
+  "checks": 41703,
+  "metrics": [
+    {
+      "camera": "overhead",
+      "extent": 1,
+      "source_total": 340.92500000000024,
+      "reference_total": 340.9372406071304,
+      "reference_relative_mass_error": 0.00003590410539015445,
+      "reference_per_cell_l1_over_total": 0.002455011487756818,
+      "coarse4_pixel_l1_vs16_over_total": 0.0035111569629493397,
+      "fine8_pixel_l1_vs16_over_total": 0.0010330677445925765,
+      "line_global_normalized_pixel_l1_over_total": 0.0810609768176256,
+      "line_global_normalized_cell_l1_over_total": 0.14098843152768606,
+      "line_cell_relative_error_min": -0.24202598745742065,
+      "line_cell_relative_error_max": 0.4023324616177746,
+      "center_depth_squared_pixel_l1_over_total": 0.0009563828969218534,
+      "center_depth_squared_cell_l1_over_total": 0.0024417904594306087,
+      "support_pixels": 442
+    },
+    {
+      "camera": "oblique-near",
+      "extent": 1.6,
+      "source_total": 340.92500000000024,
+      "reference_total": 340.9333462827267,
+      "reference_relative_mass_error": 0.00002448128687086534,
+      "reference_per_cell_l1_over_total": 0.0026634097005710424,
+      "coarse4_pixel_l1_vs16_over_total": 0.00454986556507866,
+      "fine8_pixel_l1_vs16_over_total": 0.0012628678969498618,
+      "line_global_normalized_pixel_l1_over_total": 0.4823999396861853,
+      "line_global_normalized_cell_l1_over_total": 0.4872307338028127,
+      "line_cell_relative_error_min": -0.5640456040845048,
+      "line_cell_relative_error_max": 1.9178682056178769,
+      "center_depth_squared_pixel_l1_over_total": 0.002145849189106911,
+      "center_depth_squared_cell_l1_over_total": 0.0027306548164785106,
+      "support_pixels": 676
+    },
+    {
+      "camera": "oblique-far",
+      "extent": 1.6,
+      "source_total": 340.92500000000024,
+      "reference_total": 341.04930727601294,
+      "reference_relative_mass_error": 0.0003646176608130837,
+      "reference_per_cell_l1_over_total": 0.023622884693518843,
+      "coarse4_pixel_l1_vs16_over_total": 0.03329976891890759,
+      "fine8_pixel_l1_vs16_over_total": 0.010315160597462323,
+      "line_global_normalized_pixel_l1_over_total": 0.1464979087301035,
+      "line_global_normalized_cell_l1_over_total": 0.14630920594832142,
+      "line_cell_relative_error_min": -0.26915938319076793,
+      "line_cell_relative_error_max": 0.3571187803002711,
+      "center_depth_squared_pixel_l1_over_total": 0.00014231085835732222,
+      "center_depth_squared_cell_l1_over_total": 0.023555822039196435,
+      "support_pixels": 67
+    }
+  ]
+}

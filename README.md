@@ -4,6 +4,10 @@ Research prototype for real-time, non-wearable dual-frequency RF motion reconstr
 
 > **Continuing the research with physical hardware?** Start with the [complete agent handover prompt](HANDOVER.md), including all five research branches, live acquisition and calibration, validation gates, and TouchDesigner integration.
 
+## Parallel research — consolidated snapshot (2026-12-11)
+
+See the [research index](research/README.md) for all five research tracks, reproducible experiments, numerical results and promotion gates. These are experimental and not enabled in the baseline. The [hardware-validation draft](https://github.com/ScivizLabVienna/wavesense/pull/1) remains separate.
+
 ## Current reconstruction — synthetic baseline
 
 ![Numerical 10 m room voxel evidence visualization](assets/room10m-reconstruction.svg)
