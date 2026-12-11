@@ -22,7 +22,7 @@ function transform(src){
  // Exact confounding in the log-power observation model: target-induced attenuation
  // is observationally identical to an opposite node-specific gain change.
  const atten=[.2,.4,1.1,.7,.1],g=[.1,.3,-.4,.8,-.2];
- for(let i=0;i<5;i++)ok(Math.abs((g[i]-atten[i])-(g[i]-atten[i]-0))<1e-12,'gain ambiguity');
+ for(let i=0;i<5;i++){const occupied=10**(g[i]/10)*10**(-atten[i]/10), emptyWithChangedGain=10**((g[i]-atten[i])/10);ok(Math.abs(occupied-emptyWithChangedGain)<1e-12,'gain ambiguity');}
  `);
  const start=src.indexOf('function makeLinks('),end=src.indexOf('// SDR-only greedy',start);
  if(start<0||end<0)throw Error('bounds');
