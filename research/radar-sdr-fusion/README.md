@@ -44,3 +44,8 @@ See [results](noncoherent-fusion-results.json). Always retain radar-only fallbac
 ## Increment 10 — aggregate mixed-IQ spatial fingerprints
 
 [Audit](aggregate-fingerprint.md) · [code](aggregate-fingerprint.mjs) · [results](aggregate-fingerprint-results.json). Same probe budget for point and area fingerprints; five receive-only mixed complex observations, no separate source channels. Radar F1 93.09%, point 81.13%, area 88.92%, guarded exact radar after conservative tuning. Center-only improvement fails off-grid transfer. Fixed height and synthetic stable surveyed maps; production geometry disabled.
+
+
+## Count-conditioned covariance and pair residuals (2026-12-11)
+
+[Audit](covariance-pair.md), [code](covariance-pair.mjs), [results](covariance-pair-results.json). Independent residual probes model correlated mixed-IQ features and count/separation-dependent pair errors; tuning selects guard weight 0. Synthetic only; production geometry disabled.
