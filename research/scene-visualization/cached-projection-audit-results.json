@@ -1,0 +1,168 @@
+{
+  "deterministic": {
+    "scope": "synthetic heuristic weights, fixed-camera lazy coefficient cache; no measured geometry",
+    "fixture_blob": "7616ec27b85c8f5e34aa94b3acbbf8057332ead0",
+    "helper_blob": "41ccaa1e42f8df2e4dff1525aa7110a911e4d536",
+    "inherited_seed": 93261,
+    "score_stress_seed": 529173,
+    "checks": 256538,
+    "metrics": [
+      {
+        "camera": "overhead",
+        "resolution": 96,
+        "source_cells": 500,
+        "variants": [
+          "half",
+          "full",
+          "removed",
+          "rescored",
+          "reordered",
+          "empty",
+          "restored"
+        ],
+        "cache_misses": [
+          250,
+          250,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "coefficients": 4037,
+        "typed_array_bytes": 48444,
+        "dense_float64_bytes": 36864000,
+        "max_frame_pixel_l1": 4.1510103188958924e-14,
+        "max_frame_partition_abs": 1.7053025658242404e-13,
+        "max_coefficient_abs_error": 2.7755575615628914e-15,
+        "positive_pixel_disagreements": 0,
+        "camera_changes_rejected": 6,
+        "output_json_ascii_bytes": 26345
+      },
+      {
+        "camera": "cropped",
+        "resolution": 96,
+        "source_cells": 500,
+        "variants": [
+          "half",
+          "full",
+          "removed",
+          "rescored",
+          "reordered",
+          "empty",
+          "restored"
+        ],
+        "cache_misses": [
+          250,
+          250,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "coefficients": 31935,
+        "typed_array_bytes": 383220,
+        "dense_float64_bytes": 36864000,
+        "max_frame_pixel_l1": 2.0161417717233984e-13,
+        "max_frame_partition_abs": 3.410605131648481e-13,
+        "max_coefficient_abs_error": 3.122502256758253e-16,
+        "positive_pixel_disagreements": 0,
+        "camera_changes_rejected": 6,
+        "output_json_ascii_bytes": 138634
+      },
+      {
+        "camera": "inside",
+        "resolution": 96,
+        "source_cells": 500,
+        "variants": [
+          "half",
+          "full",
+          "removed",
+          "rescored",
+          "reordered",
+          "empty",
+          "restored"
+        ],
+        "cache_misses": [
+          250,
+          250,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "coefficients": 23288,
+        "typed_array_bytes": 279456,
+        "dense_float64_bytes": 36864000,
+        "max_frame_pixel_l1": 4.8906114516477934e-14,
+        "max_frame_partition_abs": 2.4442670110147446e-12,
+        "max_coefficient_abs_error": 2.983724378680108e-16,
+        "positive_pixel_disagreements": 0,
+        "camera_changes_rejected": 6,
+        "output_json_ascii_bytes": 112782
+      }
+    ]
+  },
+  "connector_v8_date_now_timings": [
+    [
+      {
+        "camera": "overhead",
+        "direct_coefficient_build_ms": 1081,
+        "cold_lazy_render_ms": 610,
+        "iterations": 300,
+        "warm_render_and_checksum_total_ms": 223,
+        "json_serialization_total_ms": 38,
+        "clock": "caller clock; includes validation/allocation/checksum for warm render; serialization excludes array conversion"
+      },
+      {
+        "camera": "cropped",
+        "direct_coefficient_build_ms": 8708,
+        "cold_lazy_render_ms": 4495,
+        "iterations": 300,
+        "warm_render_and_checksum_total_ms": 1015,
+        "json_serialization_total_ms": 84,
+        "clock": "caller clock; includes validation/allocation/checksum for warm render; serialization excludes array conversion"
+      },
+      {
+        "camera": "inside",
+        "direct_coefficient_build_ms": 6323,
+        "cold_lazy_render_ms": 3202,
+        "iterations": 300,
+        "warm_render_and_checksum_total_ms": 735,
+        "json_serialization_total_ms": 69,
+        "clock": "caller clock; includes validation/allocation/checksum for warm render; serialization excludes array conversion"
+      }
+    ],
+    [
+      {
+        "camera": "overhead",
+        "direct_coefficient_build_ms": 1113,
+        "cold_lazy_render_ms": 601,
+        "iterations": 300,
+        "warm_render_and_checksum_total_ms": 217,
+        "json_serialization_total_ms": 22,
+        "clock": "caller clock; includes validation/allocation/checksum for warm render; serialization excludes array conversion"
+      },
+      {
+        "camera": "cropped",
+        "direct_coefficient_build_ms": 8181,
+        "cold_lazy_render_ms": 4464,
+        "iterations": 300,
+        "warm_render_and_checksum_total_ms": 917,
+        "json_serialization_total_ms": 86,
+        "clock": "caller clock; includes validation/allocation/checksum for warm render; serialization excludes array conversion"
+      },
+      {
+        "camera": "inside",
+        "direct_coefficient_build_ms": 6112,
+        "cold_lazy_render_ms": 3213,
+        "iterations": 300,
+        "warm_render_and_checksum_total_ms": 685,
+        "json_serialization_total_ms": 66,
+        "clock": "caller clock; includes validation/allocation/checksum for warm render; serialization excludes array conversion"
+      }
+    ]
+  ]
+}
