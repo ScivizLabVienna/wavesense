@@ -1,0 +1,32 @@
+# Mixed-IQ motion contrast and nuisance training — 2026-12-11
+
+## Reproduce
+```sh
+node research/temporal-fusion/mixed-iq-motion-contrast-audit.mjs > /tmp/contrast.json
+diff -u research/temporal-fusion/mixed-iq-motion-contrast-audit-results.json /tmp/contrast.json
+```
+[Final code](https://github.com/ScivizLabVienna/wavesense/commit/1d927253ff6285ca81e2a5b0ef60636a1ad34578), [final results](https://github.com/ScivizLabVienna/wavesense/commit/79bedbe4fd8925b2d34720b83888478d1fc7dfef). Two executions in V8 plus one execution of fetched committed source (blob ff5e99eed2f449f5a26a23055653b558648efce3) exactly reproduced JSON (blob 800ed8fa9344ff47723ba983657dbc11e042edef). Standalone Node command not independently executed. Initial commits used smaller clean fitting bank and a cyclic envelope wrap; final revision equalizes sample counts and removes wrap. This is a revised exploratory audit, not a preregistered confirmatory study.
+
+Reviewed main README, unified-sensing/acquisition-calibration/research docs, noncoherent fusion and SDR reference source, temporal branch head 9aa1035c4a8646121f512f03c0c0d349d0a7b61b, factorial report and source, prior motion confirmation report, shared issue #3, and draft hardware PR #1 (head 7ac3018f6c530c7a40ba7816f737bf7574bdbf8d). Adapted room-motion code from parallel fusion commit 592950b962c289e5f95d0bc0880105b0e6c07734; no other track modified. Primary sources rechecked: [Wilson and Patwari author preprint](https://arxiv.org/abs/0909.5417) motivates link-power variance, not a validated single-mixture ambient sensing method; [Waveshare HMMD vendor wiki](https://www.waveshare.com/wiki/HMMD_mmWave_Sensor#Debug_Mode) documents 20 x 16 x 4-byte squared-amplitude payload, 0.7m nominal gates, 115200 baud. Actual board firmware, velocity bin map, and concurrent UART/SDR remain unverified.
+
+## Method
+Binary **room motion only**, not occupancy or tracking. Five paired nodes, synthetic radar tensors and single mixed-channel CS16 I/Q per node with two hypothetical emitters, independent symbols across nodes, correlated source envelope. Prior simple radar feature (off-zero background-subtracted energy) held constant across arms; it is not the strongest radar tracker. Compare within-node log-power variance, cross-node median-subtracted contrast, or both, with logistic fitting and separate Brier-based blend tuning. Clean train/tune contain clean, weak radar, slow and two-target regimes. Nuisance banks contain the same four plus common burst and hidden gain; equal 216 sessions per fit/tune bank, different proportions of clean observations and independent seeds. Radar comparator trained on clean only; this design tests replacement of training composition, not nuisance training against an equivalently nuisance-trained radar-only classifier. Test 816 independent seeded sessions (17 regimes x 3 labels x 16 repetitions), two correlated windows each. All five banks have distinct seed IDs, seed 261211947. Async common and async clean shift sample tile times by j%3 times 50 ms; use continuous shared burst envelope, no wrap. No supplied known offset to classifier; deliberately assume index alignment in median contrast and nominal validity flags, to test unflagged misalignment. Not actual clock recovery. Full window must be acquired before classifying; radar snapshot is at window start, labels constant; synthetic nominal metadata does not establish physical causal delivery/age. Window guard is inherited fixture metadata, not a measured estimator. No source separation, geometric map, phase coherence, SDR-only localization or transmission.
+
+16,176 observation tensors + 8,400 empty-calibration tensors, 12,791,808 complex samples across all partitions per execution. 88,288 counted assertions, 4,992 fallback checks (13 predictors on 384 windows, not 4,992 independent windows). All blends tuned to 1. Paired radar-available coverage 1,536 windows, 512 positive, 1,024 negative. Metrics below are descriptive, no uncertainty intervals; class balance artificial and repeated windows not independent.
+
+| Arm | TP/FP/FN | F1 | Brier |
+|---|---:|---:|---:|
+| radar | 242/72/270 | 0.5860 | 0.1648 |
+| clean_variance | 459/392/53 | 0.6735 | 0.2855 |
+| clean_contrast | 452/310/60 | 0.7096 | 0.2261 |
+| clean_both | 458/392/54 | 0.6725 | 0.2819 |
+| nuisance_variance | 268/96/244 | 0.6119 | 0.1602 |
+| nuisance_contrast | 337/244/175 | 0.6167 | 0.1927 |
+| nuisance_both | 337/244/175 | 0.6167 | 0.1928 |
+
+Clean contrast suppresses synchronous common-burst false motion (0/64 vs radar 3/64), but unflagged 0–100 ms tile offsets cause 64/64 negative windows to falsely indicate motion. Nuisance contrast still 64/64 there; hidden source movement 54/64, multipath 64/64. Nuisance variance is the only arm with lower pooled Brier than radar (.1602 vs .1648), but FP rises 72 -> 96; no reliable gain established. Clean variance and clean contrast improve F1 by inducing many false positives. Even nuisance variance adds false alarms under common burst and timing shifts. Held-out nuisance families include independent burst, moving source, multipath and asynchronous timing; common burst and hidden gain test new sessions of training families. Unknown radar windows remain unknown; invalid SDR returns exact radar score. Negative labels include stationary targets and empty rooms. No stationary occupancy recall, crossing identity, target-specific velocity or geometric accuracy evaluated in this narrower experiment.
+
+## Decision and next
+Keep radar-only tracking default; no SDR geometry or room-motion classifier promotion. Median cancellation requires demonstrably overlapping acquisition intervals and bounded uncertainty; mere paired-node clocks or matching tile indices are not sufficient. Next compare timestamp-overlap-aware contrast against variance with conservative abstention and an equivalently nuisance-trained radar comparator, use session-level uncertainty intervals; then test any robust diagnostic as separate non-geometric provenance alongside unchanged tracker, not as occupancy suppression.
+
+Hardware request in #3: sanitized per-tile acquisition interval, sample index, timing uncertainty, gain/config/boot epoch, clipping/gap/overflow and queue counters; controlled common burst with known relative start offsets, plus empty, stationary and moving sessions. Hardware PR still verifies USB bridge diagnostics only, no radar UART activity or concurrent SDR verified. No raw captures, identifiers or TX. No physical accuracy or timing/throughput claims.
