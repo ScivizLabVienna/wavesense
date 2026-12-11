@@ -1,0 +1,145 @@
+{
+  "deterministic": {
+    "scope": "synthetic heuristic weights, shared clipper; CPU emulation of float32 gather, not GPU",
+    "fixture_blob": "7616ec27b85c8f5e34aa94b3acbbf8057332ead0",
+    "helper_blob": "2124b0077315a2e76a3bd798e072d0861f2a7935",
+    "inherited_seed": 93261,
+    "stress_seed": 751904,
+    "checks": 2842078,
+    "metrics": [
+      {
+        "camera": "overhead",
+        "resolution": 96,
+        "variants": 50,
+        "coefficients": 4037,
+        "float32_csr_bytes": 61090,
+        "quantized_csr_bytes": 53016,
+        "prepared_input_bytes": 33640,
+        "float32_max_relative_l1": 7.312253174980291e-8,
+        "float32_max_l1": 0.00002535912694940422,
+        "float32_max_pixel_abs": 6.889449966074324e-7,
+        "float32_max_mass_abs": 0.000001331220857991866,
+        "float32_coefficient_zeros": 0,
+        "float32_missing_above_1e_12": 0,
+        "float32_extra_above_1e_12": 0,
+        "float32_exact_positive_losses": 0,
+        "quantized_coefficient_zeros": 25,
+        "quantized_max_relative_l1": 0.000037091522823699144,
+        "quantized_max_pixel_abs": 0.000058618712903690806,
+        "quantized_max_mass_abs": 0.0005187988278976263,
+        "quantized_missing_above_1e_12": 21,
+        "quantized_extra_above_1e_12": 0,
+        "quantized_exact_positive_losses": 21,
+        "max_reference_partition_abs": 2.8421709430404007e-13,
+        "binary_image_bytes": 36864
+      },
+      {
+        "camera": "cropped",
+        "resolution": 96,
+        "variants": 50,
+        "coefficients": 31935,
+        "float32_csr_bytes": 228478,
+        "quantized_csr_bytes": 164608,
+        "prepared_input_bytes": 33640,
+        "float32_max_relative_l1": 6.609286467395199e-8,
+        "float32_max_l1": 0.000010262771128782473,
+        "float32_max_pixel_abs": 1.2051703843218853e-8,
+        "float32_max_mass_abs": 3.905711594143213e-7,
+        "float32_coefficient_zeros": 0,
+        "float32_missing_above_1e_12": 0,
+        "float32_extra_above_1e_12": 0,
+        "float32_exact_positive_losses": 0,
+        "quantized_coefficient_zeros": 618,
+        "quantized_max_relative_l1": 0.0008031180293336312,
+        "quantized_max_pixel_abs": 0.00004245815139277548,
+        "quantized_max_mass_abs": 0.0009752647390257607,
+        "quantized_missing_above_1e_12": 1343,
+        "quantized_extra_above_1e_12": 0,
+        "quantized_exact_positive_losses": 1359,
+        "max_reference_partition_abs": 1.4779288903810084e-12,
+        "binary_image_bytes": 36864
+      },
+      {
+        "camera": "inside",
+        "resolution": 96,
+        "variants": 50,
+        "coefficients": 23288,
+        "float32_csr_bytes": 176596,
+        "quantized_csr_bytes": 130020,
+        "prepared_input_bytes": 33640,
+        "float32_max_relative_l1": 6.048539455623226e-8,
+        "float32_max_l1": 0.000006317076355934979,
+        "float32_max_pixel_abs": 1.1102278749119954e-8,
+        "float32_max_mass_abs": 0.0000015563363433557242,
+        "float32_coefficient_zeros": 0,
+        "float32_missing_above_1e_12": 0,
+        "float32_extra_above_1e_12": 0,
+        "float32_exact_positive_losses": 0,
+        "quantized_coefficient_zeros": 300,
+        "quantized_max_relative_l1": 0.0008439214827785851,
+        "quantized_max_pixel_abs": 0.00004352232732700301,
+        "quantized_max_mass_abs": 0.006954703409149943,
+        "quantized_missing_above_1e_12": 463,
+        "quantized_extra_above_1e_12": 0,
+        "quantized_exact_positive_losses": 463,
+        "max_reference_partition_abs": 9.094947017729282e-12,
+        "binary_image_bytes": 36864
+      }
+    ]
+  },
+  "timing_batches": [
+    [
+      {
+        "camera": "overhead",
+        "build_ms": 622,
+        "iterations": 1000,
+        "prepare_gather_checksum_total_ms": 1018,
+        "binary_materialize_checksum_total_ms": 539,
+        "clock": "caller clock"
+      },
+      {
+        "camera": "cropped",
+        "build_ms": 4353,
+        "iterations": 1000,
+        "prepare_gather_checksum_total_ms": 3371,
+        "binary_materialize_checksum_total_ms": 486,
+        "clock": "caller clock"
+      },
+      {
+        "camera": "inside",
+        "build_ms": 3193,
+        "iterations": 1000,
+        "prepare_gather_checksum_total_ms": 2632,
+        "binary_materialize_checksum_total_ms": 513,
+        "clock": "caller clock"
+      }
+    ],
+    [
+      {
+        "camera": "overhead",
+        "build_ms": 592,
+        "iterations": 1000,
+        "prepare_gather_checksum_total_ms": 1005,
+        "binary_materialize_checksum_total_ms": 539,
+        "clock": "caller clock"
+      },
+      {
+        "camera": "cropped",
+        "build_ms": 4620,
+        "iterations": 1000,
+        "prepare_gather_checksum_total_ms": 3384,
+        "binary_materialize_checksum_total_ms": 489,
+        "clock": "caller clock"
+      },
+      {
+        "camera": "inside",
+        "build_ms": 3035,
+        "iterations": 1000,
+        "prepare_gather_checksum_total_ms": 2530,
+        "binary_materialize_checksum_total_ms": 503,
+        "clock": "caller clock"
+      }
+    ]
+  ],
+  "execution": "Exact core twice in V8 connector runtime with Date.now; CLI wrapper not executed locally"
+}
