@@ -1,0 +1,84 @@
+{
+  "scope": "synthetic logical receiver, reference slot rejoin with monotonic incarnation counters; no physical validation or presentation timing",
+  "seed": 61211123,
+  "step_us": 10000,
+  "permutations": 720,
+  "checks": 1245414,
+  "churn_cycles": 10000,
+  "churn_final_watermarks": [
+    5001,
+    5001
+  ],
+  "cases": [
+    {
+      "ttl_us": 300000,
+      "pairs": 10,
+      "eligible_rejoin_orders": 20,
+      "old_lease_alive_at_zero": 0,
+      "totals": {
+        "slotReuse": {
+          "schedules": 14400,
+          "invalid_schedules": 0,
+          "invalid_intervals": 0,
+          "valid_rejoin_intervals": 29400,
+          "valid_radar_intervals": 2520,
+          "withheld_intervals": 35280,
+          "gen2_intervals": 67200
+        },
+        "permanentBan": {
+          "schedules": 14400,
+          "invalid_schedules": 0,
+          "invalid_intervals": 0,
+          "valid_rejoin_intervals": 0,
+          "valid_radar_intervals": 25200,
+          "withheld_intervals": 42000,
+          "gen2_intervals": 67200
+        },
+        "incarnation": {
+          "schedules": 14400,
+          "invalid_schedules": 0,
+          "invalid_intervals": 0,
+          "valid_rejoin_intervals": 50400,
+          "valid_radar_intervals": 4200,
+          "withheld_intervals": 12600,
+          "gen2_intervals": 67200
+        }
+      }
+    },
+    {
+      "ttl_us": 600000,
+      "pairs": 10,
+      "eligible_rejoin_orders": 20,
+      "old_lease_alive_at_zero": 20,
+      "totals": {
+        "slotReuse": {
+          "schedules": 14400,
+          "invalid_schedules": 9600,
+          "invalid_intervals": 25200,
+          "valid_rejoin_intervals": 29400,
+          "valid_radar_intervals": 2520,
+          "withheld_intervals": 10080,
+          "gen2_intervals": 67200
+        },
+        "permanentBan": {
+          "schedules": 14400,
+          "invalid_schedules": 0,
+          "invalid_intervals": 0,
+          "valid_rejoin_intervals": 0,
+          "valid_radar_intervals": 25200,
+          "withheld_intervals": 42000,
+          "gen2_intervals": 67200
+        },
+        "incarnation": {
+          "schedules": 14400,
+          "invalid_schedules": 0,
+          "invalid_intervals": 0,
+          "valid_rejoin_intervals": 50400,
+          "valid_radar_intervals": 4200,
+          "withheld_intervals": 12600,
+          "gen2_intervals": 67200
+        }
+      }
+    }
+  ]
+}
