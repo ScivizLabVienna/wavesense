@@ -1,0 +1,165 @@
+{
+  "seed": 26121110,
+  "checks": 400403,
+  "fixture": {
+    "vertical_delta": -0.6562202374203346,
+    "residual_before": 7.850462293418876e-17,
+    "residual_after": 7.850462293418876e-17
+  },
+  "results": {
+    "one_elevated": {
+      "signErrors": 0,
+      "metrics": {
+        "stable/nominal": {
+          "n": 8000,
+          "rmse": 2.6397389810203733,
+          "vertical_rmse": 2.4651297987282708,
+          "bad": 0.921625,
+          "flag": 0.833125,
+          "bad_unflagged": 0.127875
+        },
+        "stable/zero_only": {
+          "n": 8000,
+          "rmse": 2.6155718582608785,
+          "vertical_rmse": 2.4405855103761582,
+          "bad": 0.913875,
+          "flag": 0.822625,
+          "bad_unflagged": 0.126125
+        },
+        "stable/signed_affine": {
+          "n": 8000,
+          "rmse": 0.3774051998926396,
+          "vertical_rmse": 0.36712473419051594,
+          "bad": 0.16775,
+          "flag": 0.016625,
+          "bad_unflagged": 0.164625
+        },
+        "fifth_offset/nominal": {
+          "n": 8000,
+          "rmse": 2.715690038571591,
+          "vertical_rmse": 2.546399918041745,
+          "bad": 0.9315,
+          "flag": 0.834625,
+          "bad_unflagged": 0.13475
+        },
+        "fifth_offset/zero_only": {
+          "n": 8000,
+          "rmse": 2.7138816582587215,
+          "vertical_rmse": 2.545761224283029,
+          "bad": 0.944,
+          "flag": 0.82225,
+          "bad_unflagged": 0.157375
+        },
+        "fifth_offset/signed_affine": {
+          "n": 8000,
+          "rmse": 0.8268823088061149,
+          "vertical_rmse": 0.8221406546834829,
+          "bad": 0.6585,
+          "flag": 0.0145,
+          "bad_unflagged": 0.649125
+        },
+        "fifth_sign_flip/nominal": {
+          "n": 8000,
+          "rmse": 2.4816531850285637,
+          "vertical_rmse": 2.2955716043502505,
+          "bad": 0.930375,
+          "flag": 0.83275,
+          "bad_unflagged": 0.13675
+        },
+        "fifth_sign_flip/zero_only": {
+          "n": 8000,
+          "rmse": 2.4454449379771197,
+          "vertical_rmse": 2.2578480456218246,
+          "bad": 0.924375,
+          "flag": 0.82175,
+          "bad_unflagged": 0.142
+        },
+        "fifth_sign_flip/signed_affine": {
+          "n": 8000,
+          "rmse": 3.9381390771013236,
+          "vertical_rmse": 3.9371715428115692,
+          "bad": 0.925375,
+          "flag": 0.017,
+          "bad_unflagged": 0.90925
+        }
+      }
+    },
+    "two_elevated": {
+      "signErrors": 0,
+      "metrics": {
+        "stable/nominal": {
+          "n": 8000,
+          "rmse": 1.8590614605894422,
+          "vertical_rmse": 1.596397561302977,
+          "bad": 0.884375,
+          "flag": 0.847875,
+          "bad_unflagged": 0.11375
+        },
+        "stable/zero_only": {
+          "n": 8000,
+          "rmse": 1.8387908521689897,
+          "vertical_rmse": 1.5746102886336582,
+          "bad": 0.869875,
+          "flag": 0.834375,
+          "bad_unflagged": 0.11875
+        },
+        "stable/signed_affine": {
+          "n": 8000,
+          "rmse": 0.27373816250988703,
+          "vertical_rmse": 0.25997117827174804,
+          "bad": 0.060875,
+          "flag": 0.011375,
+          "bad_unflagged": 0.060125
+        },
+        "fifth_offset/nominal": {
+          "n": 8000,
+          "rmse": 1.9163471616641607,
+          "vertical_rmse": 1.6619477318809137,
+          "bad": 0.8965,
+          "flag": 0.85175,
+          "bad_unflagged": 0.11575
+        },
+        "fifth_offset/zero_only": {
+          "n": 8000,
+          "rmse": 1.900748040344694,
+          "vertical_rmse": 1.645376804747746,
+          "bad": 0.896875,
+          "flag": 0.836,
+          "bad_unflagged": 0.127875
+        },
+        "fifth_offset/signed_affine": {
+          "n": 8000,
+          "rmse": 0.5074155537644558,
+          "vertical_rmse": 0.4967919392294105,
+          "bad": 0.3625,
+          "flag": 0.052125,
+          "bad_unflagged": 0.343125
+        },
+        "fifth_sign_flip/nominal": {
+          "n": 8000,
+          "rmse": 2.0396735792910032,
+          "vertical_rmse": 1.8048638450460688,
+          "bad": 0.888875,
+          "flag": 0.825,
+          "bad_unflagged": 0.118875
+        },
+        "fifth_sign_flip/zero_only": {
+          "n": 8000,
+          "rmse": 2.0251719128969516,
+          "vertical_rmse": 1.7901643894385257,
+          "bad": 0.87725,
+          "flag": 0.81525,
+          "bad_unflagged": 0.118625
+        },
+        "fifth_sign_flip/signed_affine": {
+          "n": 8000,
+          "rmse": 2.3124773437950856,
+          "vertical_rmse": 2.288482637454561,
+          "bad": 0.86525,
+          "flag": 0.62275,
+          "bad_unflagged": 0.2505
+        }
+      }
+    }
+  }
+}
