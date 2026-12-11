@@ -9,13 +9,14 @@ function modify(source){
  rep('let blocks=0,samples=0,checks=0;','let blocks=0,samples=0,checks=0,negative=0,acceptedLinks=0,fitLinks=0,validationSquared=0,validationCount=0;');
  rep('  let clipped=false;',`  let clipped=false;
   // Per-link stationary reflected component. No coherent combination across receivers.
-  const paths=src.map(()=>sensors.map(()=>({rho:.25+.65*cal(),phi:2*Math.PI*cal(),w:.45+.5*cal()})));
+  const paths=src.map(()=>sensors.map(()=>({rho:.45+1.05*cal(),phi:2*Math.PI*cal(),w:.45+.5*cal()})));
   const kernel=(points,a,b,w)=>points.reduce((sum,q)=>sum+Math.exp(-Math.max(0,dist(q.p,a)+dist(q.p,b)-dist(a,b))/w),0);
   const channel=(points,j,i,isLive)=>{
    const {rho,phi,w}=paths[j][i],phase=phi+(isLive&&["phase_drift","flagged_drift"].includes(condition)&&i%2===0?1.1:0);
    const d=10**(-1.8*kernel(points,src[j],sensors[i],w)/20);
    return -10*Math.log10(Math.max(.0001,d*d+rho*rho+2*d*rho*Math.cos(phase)));
   };`);
+ rep('const amp=shifts.map((v,j)=>.22*10**','const amp=shifts.map((v,j)=>.13*10**');
  rep('   const a=pred(points,sensors,.65);','   const a=src.map((_,j)=>sensors.map((_,i)=>channel(points,j,i,isLive)));');
  rep('  const empty=observe(cal,[],8,false),obs=observe(live,truth,2,true);',`  const empty=observe(cal,[],8,false),obs=observe(live,truth,2,true);
   // Positions independent of occupied test truth: jittered near-link points and random points.
