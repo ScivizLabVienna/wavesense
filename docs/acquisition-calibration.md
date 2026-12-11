@@ -1,6 +1,6 @@
 # Acquisition and calibration gates
 
-Status: protocol proposal; no physical captures or live-device tests yet. The radar and SDR have different data and independent clocks. Do not silently substitute synthetic calibrated range or coherent phase for measured RF features.
+Updated paired-node topology: each radar debug UART attaches to its associated ESP32-S3 operating in SDR mode. See [unified sensing architecture](unified-sensing.md) for concurrent acquisition, local timestamping, ambient reference management and coordination. Status: protocol proposal; no physical captures or live-device tests yet. The radar and SDR have different data and independent clocks. Do not silently substitute synthetic calibrated range or coherent phase for measured RF features.
 
 ## Capture contracts
 

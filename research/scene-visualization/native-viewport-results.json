@@ -1,0 +1,567 @@
+{
+  "deterministic": {
+    "fixture_blob": "7616ec27b85c8f5e34aa94b3acbbf8057332ead0",
+    "inherited_seed": 93261,
+    "stress_seed": 821411,
+    "cases": 600,
+    "checks": 3668417,
+    "maxError": 4.440892098500626e-15,
+    "maxTotal": 9.094947017729282e-13,
+    "positiveMismatch": 0,
+    "floatLost": 0,
+    "findings": [
+      {
+        "view": "top",
+        "window": 0,
+        "reference_mass": 340.925,
+        "native": {
+          "relative_l1": 1.2758873992848409e-16,
+          "unsupported_pixels": 0,
+          "missing_pixels": 0,
+          "unsupported_mass": 0,
+          "total_mass": 340.925,
+          "max_coverage_error": 8.881784197001252e-16,
+          "domain_l1": 2.930988785010413e-14
+        },
+        "coarse_2x": {
+          "relative_l1": 0.3564360063288672,
+          "unsupported_pixels": 158,
+          "missing_pixels": 0,
+          "unsupported_mass": 27.231212092989598,
+          "total_mass": 340.9250000000003,
+          "max_coverage_error": 0.7162499999999996,
+          "domain_l1": 2.933764342571976e-14
+        },
+        "coarse_4x": {
+          "relative_l1": 1.062397300149055,
+          "unsupported_pixels": 513,
+          "missing_pixels": 0,
+          "unsupported_mass": 143.18114016257795,
+          "total_mass": 340.9249999999995,
+          "max_coverage_error": 0.9290624999999997,
+          "domain_l1": 2.8449465006019636e-14
+        }
+      },
+      {
+        "view": "top",
+        "window": 1,
+        "reference_mass": 340.92499999999984,
+        "native": {
+          "relative_l1": 1.3263123010870858e-16,
+          "unsupported_pixels": 0,
+          "missing_pixels": 0,
+          "unsupported_mass": 0,
+          "total_mass": 340.92499999999984,
+          "max_coverage_error": 7.771561172376096e-16,
+          "domain_l1": 3.1030733538273125e-14
+        },
+        "coarse_2x": {
+          "relative_l1": 0.3499300683226528,
+          "unsupported_pixels": 128,
+          "missing_pixels": 0,
+          "unsupported_mass": 29.02162448857595,
+          "total_mass": 340.9250000000001,
+          "max_coverage_error": 0.71875,
+          "domain_l1": 3.284872374109682e-14
+        },
+        "coarse_4x": {
+          "relative_l1": 1.0652814855778712,
+          "unsupported_pixels": 433,
+          "missing_pixels": 0,
+          "unsupported_mass": 143.57246455928333,
+          "total_mass": 340.9249999999998,
+          "max_coverage_error": 0.8988644289974986,
+          "domain_l1": 3.35009797680641e-14
+        }
+      },
+      {
+        "view": "top",
+        "window": 2,
+        "reference_mass": 317.24962857142884,
+        "native": {
+          "relative_l1": 1.2876381127145734e-16,
+          "unsupported_pixels": 0,
+          "missing_pixels": 0,
+          "unsupported_mass": 0,
+          "total_mass": 317.2496285714289,
+          "max_coverage_error": 9.992007221626409e-16,
+          "domain_l1": 1.3447576385772209e-14
+        },
+        "coarse_2x": {
+          "relative_l1": 0.3341869177302166,
+          "unsupported_pixels": 148,
+          "missing_pixels": 0,
+          "unsupported_mass": 24.851812707393897,
+          "total_mass": 314.81908571428573,
+          "max_coverage_error": 0.75,
+          "domain_l1": 1.1921019726912618e-14
+        },
+        "coarse_4x": {
+          "relative_l1": 1.0452482757461705,
+          "unsupported_pixels": 487,
+          "missing_pixels": 0,
+          "unsupported_mass": 124.5342723759141,
+          "total_mass": 309.0327428571434,
+          "max_coverage_error": 0.9367709533410135,
+          "domain_l1": 1.0311196341206141e-14
+        }
+      },
+      {
+        "view": "top",
+        "window": 3,
+        "reference_mass": 2.1986530612244897,
+        "native": {
+          "relative_l1": 1.395532656900931e-16,
+          "unsupported_pixels": 0,
+          "missing_pixels": 0,
+          "unsupported_mass": 0,
+          "total_mass": 2.19865306122449,
+          "max_coverage_error": 2.220446049250313e-16,
+          "domain_l1": 1.938553484404082e-16
+        },
+        "coarse_2x": {
+          "relative_l1": 0.26901698500073296,
+          "unsupported_pixels": 0,
+          "missing_pixels": 0,
+          "unsupported_mass": 0,
+          "total_mass": 2.7357551020408137,
+          "max_coverage_error": 0.2812500000000001,
+          "domain_l1": 1.8886801844697487e-16
+        },
+        "coarse_4x": {
+          "relative_l1": 0.42896921088530326,
+          "unsupported_pixels": 0,
+          "missing_pixels": 0,
+          "unsupported_mass": 0,
+          "total_mass": 1.5171734693877545,
+          "max_coverage_error": 0.5234375,
+          "domain_l1": 1.8886801844697487e-16
+        }
+      },
+      {
+        "view": "top",
+        "window": 4,
+        "reference_mass": 0,
+        "native": {
+          "relative_l1": null,
+          "unsupported_pixels": 0,
+          "missing_pixels": 0,
+          "unsupported_mass": 0,
+          "total_mass": 0,
+          "max_coverage_error": 0,
+          "domain_l1": 4.380176776841438e-17
+        },
+        "coarse_2x": {
+          "relative_l1": null,
+          "unsupported_pixels": 0,
+          "missing_pixels": 0,
+          "unsupported_mass": 0,
+          "total_mass": 0,
+          "max_coverage_error": 0,
+          "domain_l1": 4.380176776841438e-17
+        },
+        "coarse_4x": {
+          "relative_l1": null,
+          "unsupported_pixels": 0,
+          "missing_pixels": 0,
+          "unsupported_mass": 0,
+          "total_mass": 0,
+          "max_coverage_error": 0,
+          "domain_l1": 4.380176776841438e-17
+        }
+      },
+      {
+        "view": "front",
+        "window": 0,
+        "reference_mass": 340.9250000000005,
+        "native": {
+          "relative_l1": 1.04411602924526e-16,
+          "unsupported_pixels": 0,
+          "missing_pixels": 0,
+          "unsupported_mass": 0,
+          "total_mass": 340.92500000000047,
+          "max_coverage_error": 5.551115123125783e-17,
+          "domain_l1": 2.3273050153704844e-14
+        },
+        "coarse_2x": {
+          "relative_l1": 0.2351076889825732,
+          "unsupported_pixels": 181,
+          "missing_pixels": 0,
+          "unsupported_mass": 11.19260181024114,
+          "total_mass": 340.9249999999988,
+          "max_coverage_error": 0.07000000000000002,
+          "domain_l1": 2.3120394487818885e-14
+        },
+        "coarse_4x": {
+          "relative_l1": 0.3581206862370826,
+          "unsupported_pixels": 482,
+          "missing_pixels": 0,
+          "unsupported_mass": 29.142773973036093,
+          "total_mass": 340.92500000000433,
+          "max_coverage_error": 0.08750000000000002,
+          "domain_l1": 2.3314683517128287e-14
+        }
+      },
+      {
+        "view": "front",
+        "window": 1,
+        "reference_mass": 340.9249999999997,
+        "native": {
+          "relative_l1": 1.0814894806819411e-16,
+          "unsupported_pixels": 0,
+          "missing_pixels": 0,
+          "unsupported_mass": 0,
+          "total_mass": 340.9249999999998,
+          "max_coverage_error": 8.326672684688674e-17,
+          "domain_l1": 3.4947739147028756e-14
+        },
+        "coarse_2x": {
+          "relative_l1": 0.22941181634299737,
+          "unsupported_pixels": 92,
+          "missing_pixels": 0,
+          "unsupported_mass": 7.20630202385493,
+          "total_mass": 340.9250000000003,
+          "max_coverage_error": 0.07,
+          "domain_l1": 3.365710488090201e-14
+        },
+        "coarse_4x": {
+          "relative_l1": 0.3550242618337558,
+          "unsupported_pixels": 357,
+          "missing_pixels": 0,
+          "unsupported_mass": 22.117888896196796,
+          "total_mass": 340.9250000000034,
+          "max_coverage_error": 0.08750000000000002,
+          "domain_l1": 3.37403716077489e-14
+        }
+      },
+      {
+        "view": "front",
+        "window": 2,
+        "reference_mass": 272.117434971429,
+        "native": {
+          "relative_l1": 1.0035628399941363e-16,
+          "unsupported_pixels": 0,
+          "missing_pixels": 0,
+          "unsupported_mass": 0,
+          "total_mass": 272.1174349714288,
+          "max_coverage_error": 8.326672684688674e-17,
+          "domain_l1": 1.9262369477246466e-14
+        },
+        "coarse_2x": {
+          "relative_l1": 0.23008981508944942,
+          "unsupported_pixels": 60,
+          "missing_pixels": 0,
+          "unsupported_mass": 3.495942113069904,
+          "total_mass": 271.6069931428581,
+          "max_coverage_error": 0.07,
+          "domain_l1": 1.6306400674181987e-14
+        },
+        "coarse_4x": {
+          "relative_l1": 0.30760504060041655,
+          "unsupported_pixels": 60,
+          "missing_pixels": 0,
+          "unsupported_mass": 6.250545278746782,
+          "total_mass": 268.214643285712,
+          "max_coverage_error": 0.08750000000000004,
+          "domain_l1": 1.5890067039947553e-14
+        }
+      },
+      {
+        "view": "front",
+        "window": 3,
+        "reference_mass": 1.3153542857142897,
+        "native": {
+          "relative_l1": 1.0814373479070106e-16,
+          "unsupported_pixels": 0,
+          "missing_pixels": 0,
+          "unsupported_mass": 0,
+          "total_mass": 1.3153542857142897,
+          "max_coverage_error": 2.7755575615628914e-17,
+          "domain_l1": 1.6588293239028218e-16
+        },
+        "coarse_2x": {
+          "relative_l1": 0.5104723410713599,
+          "unsupported_pixels": 0,
+          "missing_pixels": 0,
+          "unsupported_mass": 0,
+          "total_mass": 1.8440228571428505,
+          "max_coverage_error": 0.03500000000000002,
+          "domain_l1": 1.715207836872068e-16
+        },
+        "coarse_4x": {
+          "relative_l1": 0.7860202581435496,
+          "unsupported_pixels": 0,
+          "missing_pixels": 0,
+          "unsupported_mass": 0,
+          "total_mass": 2.3017028571428346,
+          "max_coverage_error": 0.05468750000000003,
+          "domain_l1": 1.715207836872068e-16
+        }
+      },
+      {
+        "view": "front",
+        "window": 4,
+        "reference_mass": 1.217632653061226,
+        "native": {
+          "relative_l1": 2.375635532538462e-16,
+          "unsupported_pixels": 0,
+          "missing_pixels": 0,
+          "unsupported_mass": 0,
+          "total_mass": 1.2176326530612265,
+          "max_coverage_error": 1.3877787807814457e-17,
+          "domain_l1": 1.1470858984896637e-16
+        },
+        "coarse_2x": {
+          "relative_l1": 0.2779062751407885,
+          "unsupported_pixels": 0,
+          "missing_pixels": 0,
+          "unsupported_mass": 0,
+          "total_mass": 0.8792448979591823,
+          "max_coverage_error": 0.01750000000000001,
+          "domain_l1": 1.1470858984896637e-16
+        },
+        "coarse_4x": {
+          "relative_l1": 0.5939084962747907,
+          "unsupported_pixels": 0,
+          "missing_pixels": 0,
+          "unsupported_mass": 0,
+          "total_mass": 0.6264489795918374,
+          "max_coverage_error": 0.04375,
+          "domain_l1": 1.1470858984896637e-16
+        }
+      },
+      {
+        "view": "side",
+        "window": 0,
+        "reference_mass": 340.92500000000047,
+        "native": {
+          "relative_l1": 1.1556766722335757e-16,
+          "unsupported_pixels": 0,
+          "missing_pixels": 0,
+          "unsupported_mass": 0,
+          "total_mass": 340.9250000000005,
+          "max_coverage_error": 2.220446049250313e-16,
+          "domain_l1": 2.3273050153704844e-14
+        },
+        "coarse_2x": {
+          "relative_l1": 0.21163407248265573,
+          "unsupported_pixels": 76,
+          "missing_pixels": 0,
+          "unsupported_mass": 4.632867839736694,
+          "total_mass": 340.92499999999774,
+          "max_coverage_error": 0.12,
+          "domain_l1": 2.3120394487818885e-14
+        },
+        "coarse_4x": {
+          "relative_l1": 0.7678549966843246,
+          "unsupported_pixels": 625,
+          "missing_pixels": 0,
+          "unsupported_mass": 113.99051319703842,
+          "total_mass": 340.9249999999977,
+          "max_coverage_error": 0.26781250000000006,
+          "domain_l1": 2.3314683517128287e-14
+        }
+      },
+      {
+        "view": "side",
+        "window": 1,
+        "reference_mass": 340.92499999999967,
+        "native": {
+          "relative_l1": 1.2671101081033213e-16,
+          "unsupported_pixels": 0,
+          "missing_pixels": 0,
+          "unsupported_mass": 0,
+          "total_mass": 340.9249999999997,
+          "max_coverage_error": 2.7755575615628914e-16,
+          "domain_l1": 3.4947739147028756e-14
+        },
+        "coarse_2x": {
+          "relative_l1": 0.20481076739116943,
+          "unsupported_pixels": 66,
+          "missing_pixels": 0,
+          "unsupported_mass": 4.793388421448766,
+          "total_mass": 340.9250000000002,
+          "max_coverage_error": 0.11999999999999988,
+          "domain_l1": 3.365710488090201e-14
+        },
+        "coarse_4x": {
+          "relative_l1": 0.7586747683865436,
+          "unsupported_pixels": 450,
+          "missing_pixels": 0,
+          "unsupported_mass": 102.47743561561663,
+          "total_mass": 340.9250000000012,
+          "max_coverage_error": 0.2678125,
+          "domain_l1": 3.37403716077489e-14
+        }
+      },
+      {
+        "view": "side",
+        "window": 2,
+        "reference_mass": 292.9865200000001,
+        "native": {
+          "relative_l1": 1.1137081864081573e-16,
+          "unsupported_pixels": 0,
+          "missing_pixels": 0,
+          "unsupported_mass": 0,
+          "total_mass": 292.9865200000001,
+          "max_coverage_error": 2.220446049250313e-16,
+          "domain_l1": 1.9262369477246466e-14
+        },
+        "coarse_2x": {
+          "relative_l1": 0.21425380527039406,
+          "unsupported_pixels": 60,
+          "missing_pixels": 0,
+          "unsupported_mass": 2.859735138555058,
+          "total_mass": 294.04222719999814,
+          "max_coverage_error": 0.11999999999999997,
+          "domain_l1": 1.6306400674181987e-14
+        },
+        "coarse_4x": {
+          "relative_l1": 0.731786732857169,
+          "unsupported_pixels": 550,
+          "missing_pixels": 0,
+          "unsupported_mass": 88.3263772901564,
+          "total_mass": 286.475569800001,
+          "max_coverage_error": 0.2678125,
+          "domain_l1": 1.5890067039947553e-14
+        }
+      },
+      {
+        "view": "side",
+        "window": 3,
+        "reference_mass": 1.9101028571428706,
+        "native": {
+          "relative_l1": 1.1675831280304028e-16,
+          "unsupported_pixels": 0,
+          "missing_pixels": 0,
+          "unsupported_mass": 0,
+          "total_mass": 1.9101028571428706,
+          "max_coverage_error": 2.7755575615628914e-17,
+          "domain_l1": 1.6588293239028218e-16
+        },
+        "coarse_2x": {
+          "relative_l1": 0.344969479772265,
+          "unsupported_pixels": 15,
+          "missing_pixels": 0,
+          "unsupported_mass": 0.018283171778166046,
+          "total_mass": 1.3762742857142998,
+          "max_coverage_error": 0.06125000000000001,
+          "domain_l1": 1.715207836872068e-16
+        },
+        "coarse_4x": {
+          "relative_l1": 0.5466503847571784,
+          "unsupported_pixels": 15,
+          "missing_pixels": 0,
+          "unsupported_mass": 0.008431272842841172,
+          "total_mass": 0.8841028571428546,
+          "max_coverage_error": 0.0765625,
+          "domain_l1": 1.715207836872068e-16
+        }
+      },
+      {
+        "view": "side",
+        "window": 4,
+        "reference_mass": 0,
+        "native": {
+          "relative_l1": null,
+          "unsupported_pixels": 0,
+          "missing_pixels": 0,
+          "unsupported_mass": 0,
+          "total_mass": 0,
+          "max_coverage_error": 0,
+          "domain_l1": 1.1470858984896637e-16
+        },
+        "coarse_2x": {
+          "relative_l1": null,
+          "unsupported_pixels": 0,
+          "missing_pixels": 0,
+          "unsupported_mass": 0,
+          "total_mass": 0,
+          "max_coverage_error": 0,
+          "domain_l1": 1.1470858984896637e-16
+        },
+        "coarse_4x": {
+          "relative_l1": null,
+          "unsupported_pixels": 0,
+          "missing_pixels": 0,
+          "unsupported_mass": 0,
+          "total_mass": 0,
+          "max_coverage_error": 0,
+          "domain_l1": 1.1470858984896637e-16
+        }
+      }
+    ]
+  },
+  "timings_runs": [
+    [
+      {
+        "view": "top",
+        "loops": 120,
+        "native_slab_ms": 30,
+        "rebin_ms": 1068,
+        "direct_ms": 4641,
+        "pack_ms": 339,
+        "bytes": 147456,
+        "native_channel_bytes": 26912,
+        "checksum": 17776542
+      },
+      {
+        "view": "front",
+        "loops": 120,
+        "native_slab_ms": 23,
+        "rebin_ms": 809,
+        "direct_ms": 10384,
+        "pack_ms": 329,
+        "bytes": 147456,
+        "native_channel_bytes": 7424,
+        "checksum": 17776542
+      },
+      {
+        "view": "side",
+        "loops": 120,
+        "native_slab_ms": 23,
+        "rebin_ms": 832,
+        "direct_ms": 10348,
+        "pack_ms": 335,
+        "bytes": 147456,
+        "native_channel_bytes": 7424,
+        "checksum": 17776542
+      }
+    ],
+    [
+      {
+        "view": "top",
+        "loops": 120,
+        "native_slab_ms": 29,
+        "rebin_ms": 1047,
+        "direct_ms": 4586,
+        "pack_ms": 326,
+        "bytes": 147456,
+        "native_channel_bytes": 26912,
+        "checksum": 17776542
+      },
+      {
+        "view": "front",
+        "loops": 120,
+        "native_slab_ms": 22,
+        "rebin_ms": 777,
+        "direct_ms": 10385,
+        "pack_ms": 328,
+        "bytes": 147456,
+        "native_channel_bytes": 7424,
+        "checksum": 17776542
+      },
+      {
+        "view": "side",
+        "loops": 120,
+        "native_slab_ms": 23,
+        "rebin_ms": 779,
+        "direct_ms": 10471,
+        "pack_ms": 327,
+        "bytes": 147456,
+        "native_channel_bytes": 7424,
+        "checksum": 17776542
+      }
+    ]
+  ]
+}

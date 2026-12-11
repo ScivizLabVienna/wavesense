@@ -1,0 +1,117 @@
+{
+  "seed": 6121106,
+  "trials_per_scenario": 240,
+  "grid_cells": 2400,
+  "assertions": 5040,
+  "metrics": {
+    "matched": {
+      "accepted_fraction": 1,
+      "radar": {
+        "rmse_m": 0.9772616415926201,
+        "p90_m": 1.7769956783972043,
+        "fraction_worse_than_radar": 0
+      },
+      "ungated": {
+        "rmse_m": 0.6717488767491318,
+        "p90_m": 1.0365880751662173,
+        "fraction_worse_than_radar": 0.1625
+      },
+      "gated": {
+        "rmse_m": 0.7623440562735023,
+        "p90_m": 1.224364922204303,
+        "fraction_worse_than_radar": 0.10416666666666667
+      }
+    },
+    "dropout": {
+      "accepted_fraction": 0.4970833333333333,
+      "radar": {
+        "rmse_m": 0.9772616415926201,
+        "p90_m": 1.7769956783972043,
+        "fraction_worse_than_radar": 0
+      },
+      "ungated": {
+        "rmse_m": 0.8910469872730481,
+        "p90_m": 1.6099275211939672,
+        "fraction_worse_than_radar": 0.17916666666666667
+      },
+      "gated": {
+        "rmse_m": 0.885937358658245,
+        "p90_m": 1.6099275211939672,
+        "fraction_worse_than_radar": 0.09583333333333334
+      }
+    },
+    "common_mode": {
+      "accepted_fraction": 0,
+      "radar": {
+        "rmse_m": 0.9772616415926201,
+        "p90_m": 1.7769956783972043,
+        "fraction_worse_than_radar": 0
+      },
+      "ungated": {
+        "rmse_m": 1.0763874020919815,
+        "p90_m": 1.6389531855412853,
+        "fraction_worse_than_radar": 0.5208333333333334
+      },
+      "gated": {
+        "rmse_m": 0.9772616415926201,
+        "p90_m": 1.7769956783972043,
+        "fraction_worse_than_radar": 0
+      }
+    },
+    "unflagged_mismatch": {
+      "accepted_fraction": 1,
+      "radar": {
+        "rmse_m": 0.9772616415926201,
+        "p90_m": 1.7769956783972043,
+        "fraction_worse_than_radar": 0
+      },
+      "ungated": {
+        "rmse_m": 0.7638103867605136,
+        "p90_m": 1.1059671004674718,
+        "fraction_worse_than_radar": 0.37916666666666665
+      },
+      "gated": {
+        "rmse_m": 0.7923973605913044,
+        "p90_m": 1.2173991119661685,
+        "fraction_worse_than_radar": 0.21666666666666667
+      }
+    },
+    "invalid_calibration": {
+      "accepted_fraction": 0,
+      "radar": {
+        "rmse_m": 0.9772616415926201,
+        "p90_m": 1.7769956783972043,
+        "fraction_worse_than_radar": 0
+      },
+      "ungated": {
+        "rmse_m": 0.7638103867605136,
+        "p90_m": 1.1059671004674718,
+        "fraction_worse_than_radar": 0.37916666666666665
+      },
+      "gated": {
+        "rmse_m": 0.9772616415926201,
+        "p90_m": 1.7769956783972043,
+        "fraction_worse_than_radar": 0
+      }
+    },
+    "no_reference": {
+      "accepted_fraction": 0,
+      "radar": {
+        "rmse_m": 0.9772616415926201,
+        "p90_m": 1.7769956783972043,
+        "fraction_worse_than_radar": 0
+      },
+      "ungated": {
+        "rmse_m": 0.6717488767491318,
+        "p90_m": 1.0365880751662173,
+        "fraction_worse_than_radar": 0.1625
+      },
+      "gated": {
+        "rmse_m": 0.9772616415926201,
+        "p90_m": 1.7769956783972043,
+        "fraction_worse_than_radar": 0
+      }
+    }
+  },
+  "notes": "Synthetic single target, known separable fixed transmitters, surveyed links, assumed attenuation map and quality metadata. No measured hardware, multipath, real I/Q extraction, actual detection, tracking or 3D resolution claim. Gated likelihood cap and weight are heuristic. Common-mode failure flagged by assumed independent metadata; no detector validated. Unflagged mismatch tests remaining failure. Radar-only uses simulated quantized range observations, not debug tensors."
+}
