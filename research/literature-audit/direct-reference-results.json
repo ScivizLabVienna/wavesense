@@ -1,0 +1,412 @@
+{
+  "seed": 2026121154,
+  "S": 32,
+  "T": 48,
+  "N": 128,
+  "period": 6,
+  "threshold": 1.35,
+  "windows": 12288,
+  "tensors": 61440,
+  "iqSamples": 25825280,
+  "calibrationSessions": 256,
+  "referenceBlocks": 63840,
+  "probeBlocks": 40640,
+  "referenceMissing": 32,
+  "probeMissing": 64,
+  "checks": 132271,
+  "outcomes": {
+    "stable": {
+      "eligible": 30,
+      "refRevoked": 18,
+      "surveyRevoked": 8,
+      "refStableFalse": 18,
+      "surveyStableFalse": 8,
+      "methods": {
+        "radar": {
+          "rmse": 1.2836548660158495,
+          "ready": 0,
+          "worse": 0,
+          "unsafe": 0,
+          "unsafeReady": 0,
+          "unsafeWorse": 0
+        },
+        "initial_only": {
+          "rmse": 1.118617236162302,
+          "ready": 1282,
+          "worse": 338,
+          "unsafe": 0,
+          "unsafeReady": 0,
+          "unsafeWorse": 0
+        },
+        "reference": {
+          "rmse": 1.1948440466189243,
+          "ready": 742,
+          "worse": 212,
+          "unsafe": 0,
+          "unsafeReady": 0,
+          "unsafeWorse": 0
+        },
+        "survey": {
+          "rmse": 1.1558465238377986,
+          "ready": 1035,
+          "worse": 278,
+          "unsafe": 0,
+          "unsafeReady": 0,
+          "unsafeWorse": 0
+        },
+        "dual": {
+          "rmse": 1.2194987087977398,
+          "ready": 580,
+          "worse": 168,
+          "unsafe": 0,
+          "unsafeReady": 0,
+          "unsafeWorse": 0
+        }
+      }
+    },
+    "gain_step": {
+      "eligible": 30,
+      "refRevoked": 32,
+      "surveyRevoked": 32,
+      "refStableFalse": 10,
+      "surveyStableFalse": 5,
+      "methods": {
+        "radar": {
+          "rmse": 1.2836548660158495,
+          "ready": 0,
+          "worse": 0,
+          "unsafe": 1094,
+          "unsafeReady": 0,
+          "unsafeWorse": 0
+        },
+        "initial_only": {
+          "rmse": 1.443765824185102,
+          "ready": 1282,
+          "worse": 771,
+          "unsafe": 1094,
+          "unsafeReady": 916,
+          "unsafeWorse": 662
+        },
+        "reference": {
+          "rmse": 1.2519338944904994,
+          "ready": 286,
+          "worse": 87,
+          "unsafe": 1094,
+          "unsafeReady": 0,
+          "unsafeWorse": 0
+        },
+        "survey": {
+          "rmse": 1.2638381890879142,
+          "ready": 382,
+          "worse": 138,
+          "unsafe": 1094,
+          "unsafeReady": 58,
+          "unsafeWorse": 41
+        },
+        "dual": {
+          "rmse": 1.2528925244264677,
+          "ready": 257,
+          "worse": 78,
+          "unsafe": 1094,
+          "unsafeReady": 0,
+          "unsafeWorse": 0
+        }
+      }
+    },
+    "target_only": {
+      "eligible": 30,
+      "refRevoked": 18,
+      "surveyRevoked": 32,
+      "refStableFalse": 10,
+      "surveyStableFalse": 5,
+      "methods": {
+        "radar": {
+          "rmse": 1.2836548660158495,
+          "ready": 0,
+          "worse": 0,
+          "unsafe": 1094,
+          "unsafeReady": 0,
+          "unsafeWorse": 0
+        },
+        "initial_only": {
+          "rmse": 1.443765824185102,
+          "ready": 1282,
+          "worse": 771,
+          "unsafe": 1094,
+          "unsafeReady": 916,
+          "unsafeWorse": 662
+        },
+        "reference": {
+          "rmse": 1.3616674099913455,
+          "ready": 742,
+          "worse": 427,
+          "unsafe": 1094,
+          "unsafeReady": 456,
+          "unsafeWorse": 340
+        },
+        "survey": {
+          "rmse": 1.2638381890879142,
+          "ready": 382,
+          "worse": 138,
+          "unsafe": 1094,
+          "unsafeReady": 58,
+          "unsafeWorse": 41
+        },
+        "dual": {
+          "rmse": 1.2645922001161938,
+          "ready": 293,
+          "worse": 104,
+          "unsafe": 1094,
+          "unsafeReady": 36,
+          "unsafeWorse": 26
+        }
+      }
+    },
+    "reference_only": {
+      "eligible": 30,
+      "refRevoked": 32,
+      "surveyRevoked": 8,
+      "refStableFalse": 10,
+      "surveyStableFalse": 5,
+      "methods": {
+        "radar": {
+          "rmse": 1.2836548660158495,
+          "ready": 0,
+          "worse": 0,
+          "unsafe": 0,
+          "unsafeReady": 0,
+          "unsafeWorse": 0
+        },
+        "initial_only": {
+          "rmse": 1.118617236162302,
+          "ready": 1282,
+          "worse": 338,
+          "unsafe": 0,
+          "unsafeReady": 0,
+          "unsafeWorse": 0
+        },
+        "reference": {
+          "rmse": 1.2519338944904994,
+          "ready": 286,
+          "worse": 87,
+          "unsafe": 0,
+          "unsafeReady": 0,
+          "unsafeWorse": 0
+        },
+        "survey": {
+          "rmse": 1.1558465238377986,
+          "ready": 1035,
+          "worse": 278,
+          "unsafe": 0,
+          "unsafeReady": 0,
+          "unsafeWorse": 0
+        },
+        "dual": {
+          "rmse": 1.2528925244264677,
+          "ready": 257,
+          "worse": 78,
+          "unsafe": 0,
+          "unsafeReady": 0,
+          "unsafeWorse": 0
+        }
+      }
+    },
+    "target_local": {
+      "eligible": 30,
+      "refRevoked": 18,
+      "surveyRevoked": 29,
+      "refStableFalse": 10,
+      "surveyStableFalse": 5,
+      "methods": {
+        "radar": {
+          "rmse": 1.2836548660158495,
+          "ready": 0,
+          "worse": 0,
+          "unsafe": 165,
+          "unsafeReady": 0,
+          "unsafeWorse": 0
+        },
+        "initial_only": {
+          "rmse": 1.185358241516838,
+          "ready": 1282,
+          "worse": 421,
+          "unsafe": 165,
+          "unsafeReady": 141,
+          "unsafeWorse": 110
+        },
+        "reference": {
+          "rmse": 1.2361859401950652,
+          "ready": 742,
+          "worse": 253,
+          "unsafe": 165,
+          "unsafeReady": 78,
+          "unsafeWorse": 65
+        },
+        "survey": {
+          "rmse": 1.2393922387637,
+          "ready": 642,
+          "worse": 211,
+          "unsafe": 165,
+          "unsafeReady": 72,
+          "unsafeWorse": 57
+        },
+        "dual": {
+          "rmse": 1.2551395413818767,
+          "ready": 431,
+          "worse": 140,
+          "unsafe": 165,
+          "unsafeReady": 43,
+          "unsafeWorse": 36
+        }
+      }
+    },
+    "shared_transient": {
+      "eligible": 30,
+      "refRevoked": 32,
+      "surveyRevoked": 23,
+      "refStableFalse": 10,
+      "surveyStableFalse": 5,
+      "methods": {
+        "radar": {
+          "rmse": 1.2836548660158495,
+          "ready": 0,
+          "worse": 0,
+          "unsafe": 128,
+          "unsafeReady": 0,
+          "unsafeWorse": 0
+        },
+        "initial_only": {
+          "rmse": 1.1721316213806507,
+          "ready": 1282,
+          "worse": 396,
+          "unsafe": 128,
+          "unsafeReady": 110,
+          "unsafeWorse": 81
+        },
+        "reference": {
+          "rmse": 1.2519338944904994,
+          "ready": 286,
+          "worse": 87,
+          "unsafe": 128,
+          "unsafeReady": 0,
+          "unsafeWorse": 0
+        },
+        "survey": {
+          "rmse": 1.2297274009349055,
+          "ready": 616,
+          "worse": 202,
+          "unsafe": 128,
+          "unsafeReady": 55,
+          "unsafeWorse": 38
+        },
+        "dual": {
+          "rmse": 1.2528925244264677,
+          "ready": 257,
+          "worse": 78,
+          "unsafe": 128,
+          "unsafeReady": 0,
+          "unsafeWorse": 0
+        }
+      }
+    },
+    "missing_reference": {
+      "eligible": 30,
+      "refRevoked": 18,
+      "surveyRevoked": 8,
+      "refStableFalse": 10,
+      "surveyStableFalse": 5,
+      "methods": {
+        "radar": {
+          "rmse": 1.2836548660158495,
+          "ready": 0,
+          "worse": 0,
+          "unsafe": 0,
+          "unsafeReady": 0,
+          "unsafeWorse": 0
+        },
+        "initial_only": {
+          "rmse": 1.118617236162302,
+          "ready": 1282,
+          "worse": 338,
+          "unsafe": 0,
+          "unsafeReady": 0,
+          "unsafeWorse": 0
+        },
+        "reference": {
+          "rmse": 1.1972604562726232,
+          "ready": 726,
+          "worse": 207,
+          "unsafe": 0,
+          "unsafeReady": 0,
+          "unsafeWorse": 0
+        },
+        "survey": {
+          "rmse": 1.1558465238377986,
+          "ready": 1035,
+          "worse": 278,
+          "unsafe": 0,
+          "unsafeReady": 0,
+          "unsafeWorse": 0
+        },
+        "dual": {
+          "rmse": 1.220527398540191,
+          "ready": 570,
+          "worse": 165,
+          "unsafe": 0,
+          "unsafeReady": 0,
+          "unsafeWorse": 0
+        }
+      }
+    },
+    "missing_probe": {
+      "eligible": 30,
+      "refRevoked": 18,
+      "surveyRevoked": 8,
+      "refStableFalse": 10,
+      "surveyStableFalse": 5,
+      "methods": {
+        "radar": {
+          "rmse": 1.2836548660158495,
+          "ready": 0,
+          "worse": 0,
+          "unsafe": 0,
+          "unsafeReady": 0,
+          "unsafeWorse": 0
+        },
+        "initial_only": {
+          "rmse": 1.118617236162302,
+          "ready": 1282,
+          "worse": 338,
+          "unsafe": 0,
+          "unsafeReady": 0,
+          "unsafeWorse": 0
+        },
+        "reference": {
+          "rmse": 1.1948440466189243,
+          "ready": 742,
+          "worse": 212,
+          "unsafe": 0,
+          "unsafeReady": 0,
+          "unsafeWorse": 0
+        },
+        "survey": {
+          "rmse": 1.1680310741220519,
+          "ready": 913,
+          "worse": 244,
+          "unsafe": 0,
+          "unsafeReady": 0,
+          "unsafeWorse": 0
+        },
+        "dual": {
+          "rmse": 1.2221396124926396,
+          "ready": 528,
+          "worse": 149,
+          "unsafe": 0,
+          "unsafeReady": 0,
+          "unsafeWorse": 0
+        }
+      }
+    }
+  },
+  "notes": "Synthetic independent direct reference proxy and target-sensitive aggregate Gaussian IQ power, no actual reference extraction. Each paired policy shares generated observations; direct per-window uses more blocks than rotating surveys, not equal costs. Fixed height, known velocity, two dropped radar measurements per target, hypothetical calibrated power map. Temporal shift in dB is equivalent to scaling block. Window is not seconds. Revocation permanent for model epoch, missing reference expires immediately, missing survey after six windows. No RF coherence, hardware or physical accuracy."
+}
