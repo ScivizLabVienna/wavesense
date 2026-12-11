@@ -1,0 +1,35 @@
+# Pair-probe nonlinear SDR fusion — 2026-12-11
+
+## Design
+Read main README, unified sensing/research docs, initial fusion README, room10m model, own wire/independent-scene README, previous signed fade-probe code/audit, issue #3 latest comments and hardware PR #1. Main README blob unchanged on readback (3fea35d4df8085c29905cfbd8c5ad6ed4c1a15d9); no main or other-track writes. PR #1 still reports bench USB diagnostics only, no verified radar UART activity or concurrent SDR acquisition. Guessed docs/acquisition.md and docs/calibration.md paths returned 404; no reliance on their contents.
+
+Fresh seeds 261271993+997*layout+179*regime_index+7919*replicate (replicate=0), three independent layouts, four regimes (mixed, stationary, dropout, empty_drift), 12 new scenes with two frames each; four paired conditions nominal, hidden 1.1 rad reflected phase drift on even-indexed receiver links, externally flagged drift, invalid. Same synthetic radar forward model and sparse candidate baseline, per-band quantized 64-complex-sample IQ blocks, same two-path channel as prior experiment. No physical data; no SDR phase combination between devices; known/separable emitters and source positions are optimistic synthetic assumptions.
+
+For each scene, fit the old signed single-probe response and two new models on an identical combined training set (20 single and 20 double-target probe draws). Use 20 independently generated pair probes to select a common link mask for both new models; 20 additional triple probes are diagnostic only. Pair probes alternate two jittered points near the same link and two near different links; not guaranteed physically feasible, nonoverlapping, or confined to room. For each model independently choose width .45/.65/.95 by training MSE. Fit attenuation in dB as c1*x or c1*x+c2*x^2 (x=sum of exponential excess-path kernels); ridge diagonal 1e-6 and .01 for quadratic coefficient. Common mask requires both pair RMS <= .65 dB and at least one fitted response magnitude >= .45 (heuristic slope criterion); require >=3 links per band. Same loss and radar stopping criteria, weight 1 as prior iteration. Center per-band residuals over enabled links, no known target count in reconstruction. No bound on extrapolation, no independent link-specific epoch check, no uncertainty certificate. The quadratic permits a cross-term in the summed kernel, not arbitrary multi-target electromagnetic scattering.
+
+Compare raw radar, original height-column, sparse radar, single-probe signed fade model, paired-probe linear and quadratic. The model-order comparison uses same training data and link mask; comparison to single-probe fit also changes training budget and gating. Separate probe RNG, no occupied truth in inference. The 960 link calibrations are repeated computations on 120 underlying scene-links, not independent samples. Pair/triple probe draws and empty baseline are repeated across paired conditions and frames. Triple probe RMS is diagnostic conditional on the same simulated propagation, not a held-out room or physical validation.
+
+## Reproduce
+```sh
+node research/radar-inversion/pair-probe-fusion.mjs > /tmp/pair-probe.json
+node -e 'const fs=require("fs");if(JSON.stringify(JSON.parse(fs.readFileSync("/tmp/pair-probe.json")))!==JSON.stringify(JSON.parse(fs.readFileSync("research/radar-inversion/pair-probe-fusion-results.json"))))throw Error("mismatch")'
+```
+Pinned parent blobs e5d32614377fdba5c99b7a053a0769935a7c1643 and 9b5e75f0da6c90d0b9698b32cd4a3e64b6e2a7a6. Duplicate V8 executions and committed-source/results readback produced identical full JSON. Independent Node CLI and file hash verification path not executed. Initial source transform failed on a duplicated seed marker; corrected before execution/commit. 96 paired frame-conditions, 100800 simulated IQ blocks, 6451200 complex samples, 1152 metric rows, 1907 inherited counted assertions per run (positive ridge determinant checks are additional uncounted checks). No measured latency/throughput.
+
+## Results
+Pooled detection F1 at 1.25m and .75m (nominal / hidden drift):
+| Method | 1.25m nominal | 1.25m drift | .75m nominal | .75m drift |
+|---|---:|---:|---:|---:|
+| Raw | .17886 | .17886 | .08130 | .08130 |
+| Column | .25150 | .25150 | .22754 | .22754 |
+| Radar | .76033 | .76033 | .57851 | .57851 |
+| Single fade | .77311 | .75000 | .60504 | .60000 |
+| Pair linear | .76667 | .75000 | .63333 | .60000 |
+| Pair quadratic | .74380 | .73950 | .61157 | .60504 |
+
+Pair probe RMS .15869 -> .13729 dB (13.5% lower); triple diagnostic .35776 -> .28392 dB (20.6% lower), pooled over all links including disabled. Exact synthetic pair superposition defect RMS .14349 dB (computed from true noiseless channel, oracle diagnostic only, never input to inversion). 952/960 repeated link fits enabled. Nominal changes nine candidate sets for each model, hidden drift 13 linear / 15 quadratic / 11 single. All 48 flagged/invalid frame conditions exact radar-only fallback. Better RF response fit does not imply better geometry: quadratic loses to pair-linear at both nominal tolerances and coarse F1 under drift. Fine F1 improvement over radar in this small suite is descriptive, not a statistically established result. No confidence intervals, only 12 distinct synthetic scenes. The simulator still imposes one fixed reflected phasor per link, no target-induced extra paths or real hardware response. Do not select model order on these localization results and claim independent performance. Keep radar spatial default, SDR diagnostic only.
+
+Next increment: test whether spatial discrimination of *competing radar hypotheses* (rather than aggregate probe fit error) predicts SDR utility. Predeclare ambiguity/margin tests, validate on separate layouts and hidden drift, allow abstention. Physical gate: independently repeated surveyed feasible single/pair/triple probes and ambiguous candidate configurations, different room epochs, occupancy controls, band-power noise/floor/clipping, anonymous reference/gain/config/boot/incarnation and acquisition interval/overflow metadata under concurrent UART+RX. No raw private recordings, payload decoding, identifiers, or RF transmission.
+
+## Verified sources
+Author preprint https://arxiv.org/abs/1302.5914 (Kaltiokallio, Bocca, Patwari 2013): link-dependent fade/direction-sensitive RSS spatial model for static surveyed wireless nodes; motivates testing signed responses, not this quadratic or arbitrary ambient source localization. Vendor https://www.waveshare.com/wiki/HMMD_mmWave_Sensor documents 20 Doppler × 16 range × 4-byte amplitude-squared words, nominal 70 cm gates and 115200 baud. 1288 bytes at assumed 8N1 -> ideal 8.94 frames/s ceiling, not actual firmware or throughput. Actual board protocol, range/velocity mapping, simultaneous UART+RX unverified.
