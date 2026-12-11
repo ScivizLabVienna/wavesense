@@ -98,7 +98,7 @@ function run(){
             }
             if(bad&&!q.dead){q.dead=true;q.first=t;a.rejected++}
             if(!missing&&!bad&&!q.dead)q.last=t;
-            // Do not renew a stale or revoked spatial model just because a later sentinel passes.
+            // A missed report expires the lease; a later pass may renew it only if never revoked.
           }
         }
         state=seed+2000000+s*10000+t;
@@ -114,6 +114,8 @@ function run(){
           const fresh=q&&!q.dead&&t-q.last<ttl;
           const ready=m!=="radar"&&spatial&&(m==="initial_only"||fresh);
           if(q&&spatial&&!q.dead&&!fresh)a.expiry++;
+          if(q&&q.dead)check(!ready,'revoked model cannot renew');
+          if(q&&kind==='missing_probe'&&t>=24&&t<30)check(!ready,'no future report used during missing interval');
           const id=ready?fused:rid,e=dist(grid[id],p);
           check(Number.isFinite(e)&&support.includes(id),"finite radar support");
           if(!ready)check(id===rid,"exact radar fallback");
@@ -133,6 +135,6 @@ function run(){
     for(const m of policies)check(totals[m].unsafeReady<=totals[m].unsafe&&totals[m].unsafeWorse<=totals[m].unsafeReady,"unsafe accounting");
   }
   for(const kind of cases)check(outcomes[kind].radar.rmse===outcomes.stable.radar.rmse,"paired radar identical");
-  return {seed,S,T,period,ttl,threshold,calibrationSessions,monitoredWindows,tensors,iqSamples,baselineProbes,probeAttempts:probes,checks,outcomes,notes:"Illustrative single-target fixed-height known-velocity peak RD and Gaussian IQ power, spatial drift added in dB (equivalent to scaling block), surveyed calibration interventions. Period/TTL in abstract windows, not seconds. Fixed and rotating policy share initial surveys; missing probe cannot renew lease; detected mismatch permanently revokes this model. No requalification, physical data or throughput."};
+  return {seed,S,T,period,ttl,threshold,calibrationSessions,monitoredWindows,tensors,iqSamples,baselineProbes,probeAttempts:probes,checks,outcomes,notes:"Illustrative single-target fixed-height known-velocity peak RD and Gaussian IQ power, spatial drift added in dB (equivalent to scaling block), surveyed calibration interventions. Period/TTL in abstract windows, not seconds. Fixed and rotating policy share initial surveys; missing probe cannot renew lease; detected mismatch permanently revokes this model. No requalification after explicit mismatch; later valid report may renew expired-but-not-revoked lease. No physical data or throughput."};
 }
 console.log(JSON.stringify(run(),null,2));
