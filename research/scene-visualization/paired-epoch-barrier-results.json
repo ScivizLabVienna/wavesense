@@ -1,0 +1,54 @@
+{
+  "scope": "synthetic event ordering, no live acquisition or physical scanout",
+  "fixture_seed": 61211123,
+  "ttl_ms": 300,
+  "assumed_radar_oldest_ms": -50,
+  "revocation_ms": 30,
+  "tick_ms": 5,
+  "cases": 16992,
+  "changedCases": 1728,
+  "events": 148680,
+  "ticks": 1121472,
+  "checks": 4967051,
+  "packetCount": 1062,
+  "packetBytes": 103238,
+  "maxPacketBytes": 142,
+  "totals": {
+    "sequence_only": {
+      "cases": 16992,
+      "revoked_ticks": 202464,
+      "revoked_after_signal_ticks": 104859,
+      "revoked_before_signal_ticks": 97605,
+      "expired_ticks": 0,
+      "correct_reissue_ticks": 38784,
+      "pre_revocation_ticks": 91008,
+      "withheld_after_revocation_ticks": 778272,
+      "unsafe_cases": 15168,
+      "unsafe_after_signal_cases": 10342
+    },
+    "control_only": {
+      "cases": 16992,
+      "revoked_ticks": 134516,
+      "revoked_after_signal_ticks": 36911,
+      "revoked_before_signal_ticks": 97605,
+      "expired_ticks": 0,
+      "correct_reissue_ticks": 31640,
+      "pre_revocation_ticks": 91008,
+      "withheld_after_revocation_ticks": 853364,
+      "unsafe_cases": 13568,
+      "unsafe_after_signal_cases": 5806
+    },
+    "epoch_barrier": {
+      "cases": 16992,
+      "revoked_ticks": 97605,
+      "revoked_after_signal_ticks": 0,
+      "revoked_before_signal_ticks": 97605,
+      "expired_ticks": 0,
+      "correct_reissue_ticks": 22486,
+      "pre_revocation_ticks": 91008,
+      "withheld_after_revocation_ticks": 899429,
+      "unsafe_cases": 11376,
+      "unsafe_after_signal_cases": 0
+    }
+  }
+}

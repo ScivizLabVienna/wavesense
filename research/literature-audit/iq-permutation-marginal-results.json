@@ -1,0 +1,230 @@
+{
+  "seed": 2026121127,
+  "trialsPerRegime": 160,
+  "gridCells": 361,
+  "radarTensors": 4000,
+  "complexSamples": 2048000,
+  "assertions": 1031201,
+  "results": {
+    "nominal": {
+      "actual": [
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "globalMAPAssignmentConfidenceOver95": 0.99375,
+      "wrongConfidentGlobalAssignment": 0.00625,
+      "invarianceWindows": 160,
+      "methods": {
+        "radar": {
+          "rmse": 1.5117361084474488,
+          "over2m": 0.05625,
+          "within1m": 0.75625
+        },
+        "fixed": {
+          "rmse": 0.8112047021682377,
+          "over2m": 0.01875,
+          "within1m": 0.975
+        },
+        "global_marginal": {
+          "rmse": 0.9077136026585267,
+          "over2m": 0.01875,
+          "within1m": 0.975
+        },
+        "local_marginal": {
+          "rmse": 0.9128287907134465,
+          "over2m": 0.01875,
+          "within1m": 0.95625
+        },
+        "aggregate": {
+          "rmse": 0.9474610159081402,
+          "over2m": 0.01875,
+          "within1m": 0.93125
+        },
+        "oracle": {
+          "rmse": 0.8112047021682377,
+          "over2m": 0.01875,
+          "within1m": 0.975
+        }
+      }
+    },
+    "global_swap": {
+      "actual": [
+        0.9,
+        0.9,
+        0.9,
+        0.9,
+        0.9
+      ],
+      "globalMAPAssignmentConfidenceOver95": 0.99375,
+      "wrongConfidentGlobalAssignment": 0.0125,
+      "invarianceWindows": 160,
+      "methods": {
+        "radar": {
+          "rmse": 1.5117361084474488,
+          "over2m": 0.05625,
+          "within1m": 0.75625
+        },
+        "fixed": {
+          "rmse": 4.2860898992107295,
+          "over2m": 0.7,
+          "within1m": 0.0875
+        },
+        "global_marginal": {
+          "rmse": 0.9041665349570198,
+          "over2m": 0.01875,
+          "within1m": 0.96875
+        },
+        "local_marginal": {
+          "rmse": 0.931873751427083,
+          "over2m": 0.025,
+          "within1m": 0.9375
+        },
+        "aggregate": {
+          "rmse": 0.9524148173334758,
+          "over2m": 0.01875,
+          "within1m": 0.93125
+        },
+        "oracle": {
+          "rmse": 0.8051564530344436,
+          "over2m": 0.01875,
+          "within1m": 0.96875
+        }
+      }
+    },
+    "one_local_swap": {
+      "actual": [
+        0.9,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "globalMAPAssignmentConfidenceOver95": 0.9875,
+      "wrongConfidentGlobalAssignment": null,
+      "invarianceWindows": 160,
+      "methods": {
+        "radar": {
+          "rmse": 1.5117361084474488,
+          "over2m": 0.05625,
+          "within1m": 0.75625
+        },
+        "fixed": {
+          "rmse": 1.639498846560393,
+          "over2m": 0.15625,
+          "within1m": 0.73125
+        },
+        "global_marginal": {
+          "rmse": 1.8827011468710377,
+          "over2m": 0.18125,
+          "within1m": 0.73125
+        },
+        "local_marginal": {
+          "rmse": 0.9075754894087971,
+          "over2m": 0.01875,
+          "within1m": 0.9625
+        },
+        "aggregate": {
+          "rmse": 0.944191797460238,
+          "over2m": 0.01875,
+          "within1m": 0.9375
+        },
+        "oracle": {
+          "rmse": 0.8516546907395859,
+          "over2m": 0.01875,
+          "within1m": 0.98125
+        }
+      }
+    },
+    "mixed_swaps": {
+      "actual": [
+        0.9,
+        0.1,
+        0.9,
+        0.1,
+        0.9
+      ],
+      "globalMAPAssignmentConfidenceOver95": 0.99375,
+      "wrongConfidentGlobalAssignment": null,
+      "invarianceWindows": 160,
+      "methods": {
+        "radar": {
+          "rmse": 1.5117361084474488,
+          "over2m": 0.05625,
+          "within1m": 0.75625
+        },
+        "fixed": {
+          "rmse": 3.1404939919372024,
+          "over2m": 0.48125,
+          "within1m": 0.275
+        },
+        "global_marginal": {
+          "rmse": 2.569853979780283,
+          "over2m": 0.4375,
+          "within1m": 0.35625
+        },
+        "local_marginal": {
+          "rmse": 0.8992883754472828,
+          "over2m": 0.01875,
+          "within1m": 0.95625
+        },
+        "aggregate": {
+          "rmse": 0.9464700787238597,
+          "over2m": 0.025,
+          "within1m": 0.9375
+        },
+        "oracle": {
+          "rmse": 0.7047877173718938,
+          "over2m": 0.0125,
+          "within1m": 0.9875
+        }
+      }
+    },
+    "identical_masks": {
+      "actual": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "globalMAPAssignmentConfidenceOver95": 0.85625,
+      "wrongConfidentGlobalAssignment": null,
+      "invarianceWindows": 160,
+      "methods": {
+        "radar": {
+          "rmse": 1.5117361084474488,
+          "over2m": 0.05625,
+          "within1m": 0.75625
+        },
+        "fixed": {
+          "rmse": 1.8445669701578464,
+          "over2m": 0.26875,
+          "within1m": 0.3625
+        },
+        "global_marginal": {
+          "rmse": 1.7096400367601334,
+          "over2m": 0.21875,
+          "within1m": 0.375
+        },
+        "local_marginal": {
+          "rmse": 1.7450031775054964,
+          "over2m": 0.23125,
+          "within1m": 0.4
+        },
+        "aggregate": {
+          "rmse": 0.9392655715295802,
+          "over2m": 0.01875,
+          "within1m": 0.9375
+        },
+        "oracle": {
+          "rmse": 0.9392655715295802,
+          "over2m": 0.01875,
+          "within1m": 0.9375
+        }
+      }
+    }
+  }
+}

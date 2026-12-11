@@ -1,0 +1,2151 @@
+{
+  "seed": 261211901,
+  "grid_cells": 300,
+  "calibration_frames": 54,
+  "heldout_frames": 352,
+  "heldout_sessions": 88,
+  "temps": {
+    "radar": 2,
+    "sdr": 0.5,
+    "naive": 0.5,
+    "guarded": 2
+  },
+  "tensors": 6199,
+  "iqBlocks": 28960,
+  "hypotheses": 238335,
+  "fallback": 195,
+  "revoked": 16,
+  "checks": 212,
+  "metrics": {
+    "all": {
+      "radar": {
+        "tp": 485,
+        "fp": 110,
+        "fn": 147,
+        "f1": 0.7905460472697636,
+        "matched_mean_m": 0.6640656954681861,
+        "empty_frames": 32,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 0.001496211528826137,
+        "cell_brier_zero_fill_diagnostic": 0.004321340387305154,
+        "truth_outside_shortlist": 0.05063291139240506,
+        "reliability_bins": [
+          {
+            "n": 32,
+            "mean_p": 0.0042896664614289655,
+            "frequency": 0
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 1,
+            "mean_p": 0.5969888845161293,
+            "frequency": 1
+          },
+          {
+            "n": 3,
+            "mean_p": 0.6866502912354154,
+            "frequency": 1
+          },
+          {
+            "n": 316,
+            "mean_p": 0.9971173491491852,
+            "frequency": 1
+          }
+        ]
+      },
+      "sdr": {
+        "tp": 148,
+        "fp": 219,
+        "fn": 484,
+        "f1": 0.2962962962962963,
+        "matched_mean_m": 0.8603435638836421,
+        "empty_frames": 32,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 0.027299039155950777,
+        "cell_brier_zero_fill_diagnostic": 0.0061832200411318355,
+        "truth_outside_shortlist": 0.6867088607594937,
+        "reliability_bins": [
+          {
+            "n": 38,
+            "mean_p": 0.05050134781083918,
+            "frequency": 0.21052631578947367
+          },
+          {
+            "n": 5,
+            "mean_p": 0.26466049992038554,
+            "frequency": 0.6
+          },
+          {
+            "n": 1,
+            "mean_p": 0.49934917841340865,
+            "frequency": 1
+          },
+          {
+            "n": 4,
+            "mean_p": 0.7173172472395855,
+            "frequency": 1
+          },
+          {
+            "n": 304,
+            "mean_p": 0.9925680402308386,
+            "frequency": 1
+          }
+        ]
+      },
+      "naive": {
+        "tp": 503,
+        "fp": 97,
+        "fn": 129,
+        "f1": 0.8165584415584416,
+        "matched_mean_m": 0.6474767003501258,
+        "empty_frames": 32,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 1.7830636041814858e-7,
+        "cell_brier_zero_fill_diagnostic": 0.004747193002767471,
+        "truth_outside_shortlist": 0.05063291139240506,
+        "reliability_bins": [
+          {
+            "n": 32,
+            "mean_p": 3.600592046737461e-14,
+            "frequency": 0
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 320,
+            "mean_p": 0.9999719799757953,
+            "frequency": 1
+          }
+        ]
+      },
+      "guarded": {
+        "tp": 489,
+        "fp": 107,
+        "fn": 143,
+        "f1": 0.7964169381107492,
+        "matched_mean_m": 0.6595864768377705,
+        "empty_frames": 32,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 0.0006300311127874187,
+        "cell_brier_zero_fill_diagnostic": 0.0042991276587148915,
+        "truth_outside_shortlist": 0.05063291139240506,
+        "reliability_bins": [
+          {
+            "n": 32,
+            "mean_p": 0.003767697396936911,
+            "frequency": 0
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 2,
+            "mean_p": 0.7522064237907375,
+            "frequency": 1
+          },
+          {
+            "n": 318,
+            "mean_p": 0.9968685144152594,
+            "frequency": 1
+          }
+        ]
+      }
+    },
+    "nominal": {
+      "radar": {
+        "tp": 50,
+        "fp": 6,
+        "fn": 6,
+        "f1": 0.8928571428571429,
+        "matched_mean_m": 0.6768257214010959,
+        "empty_frames": 0,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 8.880040958726234e-8,
+        "cell_brier_zero_fill_diagnostic": 0.0038514214777305997,
+        "truth_outside_shortlist": 0,
+        "reliability_bins": [
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 32,
+            "mean_p": 0.9998826420215812,
+            "frequency": 1
+          }
+        ]
+      },
+      "sdr": {
+        "tp": 16,
+        "fp": 14,
+        "fn": 40,
+        "f1": 0.37209302325581395,
+        "matched_mean_m": 0.8103404585868142,
+        "empty_frames": 0,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 0.029574160012110374,
+        "cell_brier_zero_fill_diagnostic": 0.005702839491676446,
+        "truth_outside_shortlist": 0.5892857142857143,
+        "reliability_bins": [
+          {
+            "n": 1,
+            "mean_p": 0.1778927261490899,
+            "frequency": 1
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 1,
+            "mean_p": 0.49934917841340865,
+            "frequency": 1
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 30,
+            "mean_p": 0.988468222297364,
+            "frequency": 1
+          }
+        ]
+      },
+      "naive": {
+        "tp": 49,
+        "fp": 7,
+        "fn": 7,
+        "f1": 0.875,
+        "matched_mean_m": 0.6600166945264005,
+        "empty_frames": 0,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 1.1073157095302152e-25,
+        "cell_brier_zero_fill_diagnostic": 0.0036994800999532334,
+        "truth_outside_shortlist": 0,
+        "reliability_bins": [
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 32,
+            "mean_p": 0.9999999999999387,
+            "frequency": 1
+          }
+        ]
+      },
+      "guarded": {
+        "tp": 49,
+        "fp": 7,
+        "fn": 7,
+        "f1": 0.875,
+        "matched_mean_m": 0.6710057816808023,
+        "empty_frames": 0,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 8.478072484923031e-8,
+        "cell_brier_zero_fill_diagnostic": 0.0038242267837308628,
+        "truth_outside_shortlist": 0,
+        "reliability_bins": [
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 32,
+            "mean_p": 0.9998858578258973,
+            "frequency": 1
+          }
+        ]
+      }
+    },
+    "empty": {
+      "radar": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "f1": 0,
+        "matched_mean_m": null,
+        "empty_frames": 32,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 0.00001991424124233012,
+        "cell_brier_zero_fill_diagnostic": 4.033673270843813e-9,
+        "truth_outside_shortlist": null,
+        "reliability_bins": [
+          {
+            "n": 32,
+            "mean_p": 0.0042896664614289655,
+            "frequency": 0
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          }
+        ]
+      },
+      "sdr": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "f1": 0,
+        "matched_mean_m": null,
+        "empty_frames": 32,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 0.006829449718496883,
+        "cell_brier_zero_fill_diagnostic": 0.0000014310285845562091,
+        "truth_outside_shortlist": null,
+        "reliability_bins": [
+          {
+            "n": 30,
+            "mean_p": 0.047235173358171643,
+            "frequency": 0
+          },
+          {
+            "n": 2,
+            "mean_p": 0.23360960058377844,
+            "frequency": 0
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          }
+        ]
+      },
+      "naive": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "f1": 0,
+        "matched_mean_m": null,
+        "empty_frames": 32,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 5.87114196868209e-27,
+        "cell_brier_zero_fill_diagnostic": 3.91152049394073e-30,
+        "truth_outside_shortlist": null,
+        "reliability_bins": [
+          {
+            "n": 32,
+            "mean_p": 3.600592046737461e-14,
+            "frequency": 0
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          }
+        ]
+      },
+      "guarded": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "f1": 0,
+        "matched_mean_m": null,
+        "empty_frames": 32,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 0.000015625431690059046,
+        "cell_brier_zero_fill_diagnostic": 3.2558485192437614e-9,
+        "truth_outside_shortlist": null,
+        "reliability_bins": [
+          {
+            "n": 32,
+            "mean_p": 0.003767697396936911,
+            "frequency": 0
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          }
+        ]
+      }
+    },
+    "stationary": {
+      "radar": {
+        "tp": 24,
+        "fp": 3,
+        "fn": 40,
+        "f1": 0.5274725274725275,
+        "matched_mean_m": 0.7311683018485585,
+        "empty_frames": 0,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 0.016438323732459823,
+        "cell_brier_zero_fill_diagnostic": 0.005738472297885506,
+        "truth_outside_shortlist": 0.09375,
+        "reliability_bins": [
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 1,
+            "mean_p": 0.5969888845161293,
+            "frequency": 1
+          },
+          {
+            "n": 3,
+            "mean_p": 0.6866502912354154,
+            "frequency": 1
+          },
+          {
+            "n": 28,
+            "mean_p": 0.9676047666864702,
+            "frequency": 1
+          }
+        ]
+      },
+      "sdr": {
+        "tp": 21,
+        "fp": 15,
+        "fn": 43,
+        "f1": 0.42,
+        "matched_mean_m": 0.7845716766115568,
+        "empty_frames": 0,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 0.00005659891249836336,
+        "cell_brier_zero_fill_diagnostic": 0.0064733801121158365,
+        "truth_outside_shortlist": 0.546875,
+        "reliability_bins": [
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 32,
+            "mean_p": 0.9982029516629437,
+            "frequency": 1
+          }
+        ]
+      },
+      "naive": {
+        "tp": 30,
+        "fp": 2,
+        "fn": 34,
+        "f1": 0.625,
+        "matched_mean_m": 0.6510816935600222,
+        "empty_frames": 0,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 0.0000019613699645996344,
+        "cell_brier_zero_fill_diagnostic": 0.00598619977395419,
+        "truth_outside_shortlist": 0.09375,
+        "reliability_bins": [
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 32,
+            "mean_p": 0.9997197997580138,
+            "frequency": 1
+          }
+        ]
+      },
+      "guarded": {
+        "tp": 26,
+        "fp": 2,
+        "fn": 38,
+        "f1": 0.5652173913043478,
+        "matched_mean_m": 0.7120605508556449,
+        "empty_frames": 0,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 0.006914632005535073,
+        "cell_brier_zero_fill_diagnostic": 0.005710317528169242,
+        "truth_outside_shortlist": 0.09375,
+        "reliability_bins": [
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 2,
+            "mean_p": 0.7522064237907375,
+            "frequency": 1
+          },
+          {
+            "n": 30,
+            "mean_p": 0.9669302764739979,
+            "frequency": 1
+          }
+        ]
+      }
+    },
+    "multipath": {
+      "radar": {
+        "tp": 46,
+        "fp": 18,
+        "fn": 18,
+        "f1": 0.71875,
+        "matched_mean_m": 0.745080453547948,
+        "empty_frames": 0,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 2.649812613734576e-24,
+        "cell_brier_zero_fill_diagnostic": 0.005034273690085513,
+        "truth_outside_shortlist": 0.0625,
+        "reliability_bins": [
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 32,
+            "mean_p": 0.999999999999605,
+            "frequency": 1
+          }
+        ]
+      },
+      "sdr": {
+        "tp": 15,
+        "fp": 39,
+        "fn": 49,
+        "f1": 0.2542372881355932,
+        "matched_mean_m": 0.8411738835665777,
+        "empty_frames": 0,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 0.00024258164387223858,
+        "cell_brier_zero_fill_diagnostic": 0.007438270652382511,
+        "truth_outside_shortlist": 0.78125,
+        "reliability_bins": [
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 32,
+            "mean_p": 0.9959304168065194,
+            "frequency": 1
+          }
+        ]
+      },
+      "naive": {
+        "tp": 48,
+        "fp": 16,
+        "fn": 16,
+        "f1": 0.75,
+        "matched_mean_m": 0.7323488523453162,
+        "empty_frames": 0,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 0,
+        "cell_brier_zero_fill_diagnostic": 0.00656942988457948,
+        "truth_outside_shortlist": 0.0625,
+        "reliability_bins": [
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 32,
+            "mean_p": 1,
+            "frequency": 1
+          }
+        ]
+      },
+      "guarded": {
+        "tp": 49,
+        "fp": 15,
+        "fn": 15,
+        "f1": 0.765625,
+        "matched_mean_m": 0.7267963628643174,
+        "empty_frames": 0,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 2.4518050606205742e-24,
+        "cell_brier_zero_fill_diagnostic": 0.004976001491878602,
+        "truth_outside_shortlist": 0.0625,
+        "reliability_bins": [
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 32,
+            "mean_p": 0.9999999999996312,
+            "frequency": 1
+          }
+        ]
+      }
+    },
+    "common": {
+      "radar": {
+        "tp": 54,
+        "fp": 10,
+        "fn": 10,
+        "f1": 0.84375,
+        "matched_mean_m": 0.6164095567768115,
+        "empty_frames": 0,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 3.62858305255515e-14,
+        "cell_brier_zero_fill_diagnostic": 0.004610530962996536,
+        "truth_outside_shortlist": 0.015625,
+        "reliability_bins": [
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 32,
+            "mean_p": 0.9999999175190248,
+            "frequency": 1
+          }
+        ]
+      },
+      "sdr": {
+        "tp": 3,
+        "fp": 42,
+        "fn": 61,
+        "f1": 0.05504587155963303,
+        "matched_mean_m": 1.0011228880998815,
+        "empty_frames": 0,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 0.15528002444274872,
+        "cell_brier_zero_fill_diagnostic": 0.008602687603217111,
+        "truth_outside_shortlist": 0.890625,
+        "reliability_bins": [
+          {
+            "n": 5,
+            "mean_p": 0.012671172956587795,
+            "frequency": 1
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 1,
+            "mean_p": 0.7785847543569313,
+            "frequency": 1
+          },
+          {
+            "n": 26,
+            "mean_p": 0.9869529773665435,
+            "frequency": 1
+          }
+        ]
+      },
+      "naive": {
+        "tp": 54,
+        "fp": 10,
+        "fn": 10,
+        "f1": 0.84375,
+        "matched_mean_m": 0.6708579189352799,
+        "empty_frames": 0,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 4.1661716556984686e-30,
+        "cell_brier_zero_fill_diagnostic": 0.006221563980597013,
+        "truth_outside_shortlist": 0.015625,
+        "reliability_bins": [
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 32,
+            "mean_p": 0.9999999999999997,
+            "frequency": 1
+          }
+        ]
+      },
+      "guarded": {
+        "tp": 54,
+        "fp": 10,
+        "fn": 10,
+        "f1": 0.84375,
+        "matched_mean_m": 0.6164095567768115,
+        "empty_frames": 0,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 2.160060897974947e-14,
+        "cell_brier_zero_fill_diagnostic": 0.004602220915451142,
+        "truth_outside_shortlist": 0.015625,
+        "reliability_bins": [
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 32,
+            "mean_p": 0.9999999383436303,
+            "frequency": 1
+          }
+        ]
+      }
+    },
+    "dropout": {
+      "radar": {
+        "tp": 44,
+        "fp": 20,
+        "fn": 20,
+        "f1": 0.6875,
+        "matched_mean_m": 0.7578453924804357,
+        "empty_frames": 0,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 4.290112391338872e-11,
+        "cell_brier_zero_fill_diagnostic": 0.005569423674411724,
+        "truth_outside_shortlist": 0.171875,
+        "reliability_bins": [
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 32,
+            "mean_p": 0.9999971939948996,
+            "frequency": 1
+          }
+        ]
+      },
+      "sdr": {
+        "tp": 10,
+        "fp": 17,
+        "fn": 54,
+        "f1": 0.21978021978021978,
+        "matched_mean_m": 0.9290378230812217,
+        "empty_frames": 0,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 0.06875066199964039,
+        "cell_brier_zero_fill_diagnostic": 0.006838154112066601,
+        "truth_outside_shortlist": 0.78125,
+        "reliability_bins": [
+          {
+            "n": 1,
+            "mean_p": 0.08399751618511342,
+            "frequency": 1
+          },
+          {
+            "n": 2,
+            "mean_p": 0.2672711080787914,
+            "frequency": 1
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 2,
+            "mean_p": 0.6612521933981649,
+            "frequency": 1
+          },
+          {
+            "n": 27,
+            "mean_p": 0.9846451691649684,
+            "frequency": 1
+          }
+        ]
+      },
+      "naive": {
+        "tp": 49,
+        "fp": 15,
+        "fn": 15,
+        "f1": 0.765625,
+        "matched_mean_m": 0.7477176474059368,
+        "empty_frames": 0,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 1.3866695599588098e-32,
+        "cell_brier_zero_fill_diagnostic": 0.0063636661660245765,
+        "truth_outside_shortlist": 0.171875,
+        "reliability_bins": [
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 32,
+            "mean_p": 1,
+            "frequency": 1
+          }
+        ]
+      },
+      "guarded": {
+        "tp": 45,
+        "fp": 19,
+        "fn": 19,
+        "f1": 0.703125,
+        "matched_mean_m": 0.7645392673416198,
+        "empty_frames": 0,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 2.267881418551006e-11,
+        "cell_brier_zero_fill_diagnostic": 0.0055570238700624695,
+        "truth_outside_shortlist": 0.171875,
+        "reliability_bins": [
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 32,
+            "mean_p": 0.9999979849682938,
+            "frequency": 1
+          }
+        ]
+      }
+    },
+    "clock": {
+      "radar": {
+        "tp": 47,
+        "fp": 17,
+        "fn": 17,
+        "f1": 0.734375,
+        "matched_mean_m": 0.5993661012153312,
+        "empty_frames": 0,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 2.2712005039649358e-14,
+        "cell_brier_zero_fill_diagnostic": 0.004639876304508592,
+        "truth_outside_shortlist": 0.03125,
+        "reliability_bins": [
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 32,
+            "mean_p": 0.9999999355857465,
+            "frequency": 1
+          }
+        ]
+      },
+      "sdr": {
+        "tp": 18,
+        "fp": 17,
+        "fn": 46,
+        "f1": 0.36363636363636365,
+        "matched_mean_m": 0.8746571781277722,
+        "empty_frames": 0,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 0.0001260799804443877,
+        "cell_brier_zero_fill_diagnostic": 0.006731984658149797,
+        "truth_outside_shortlist": 0.671875,
+        "reliability_bins": [
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 32,
+            "mean_p": 0.9967977751966847,
+            "frequency": 1
+          }
+        ]
+      },
+      "naive": {
+        "tp": 49,
+        "fp": 15,
+        "fn": 15,
+        "f1": 0.765625,
+        "matched_mean_m": 0.5564201042542445,
+        "empty_frames": 0,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 0,
+        "cell_brier_zero_fill_diagnostic": 0.004903111972879649,
+        "truth_outside_shortlist": 0.03125,
+        "reliability_bins": [
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 32,
+            "mean_p": 1,
+            "frequency": 1
+          }
+        ]
+      },
+      "guarded": {
+        "tp": 47,
+        "fp": 17,
+        "fn": 17,
+        "f1": 0.734375,
+        "matched_mean_m": 0.586821997333654,
+        "empty_frames": 0,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 8.480416031200976e-15,
+        "cell_brier_zero_fill_diagnostic": 0.004608304164935019,
+        "truth_outside_shortlist": 0.03125,
+        "reliability_bins": [
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 32,
+            "mean_p": 0.9999999652476156,
+            "frequency": 1
+          }
+        ]
+      }
+    },
+    "expiry": {
+      "radar": {
+        "tp": 53,
+        "fp": 11,
+        "fn": 11,
+        "f1": 0.828125,
+        "matched_mean_m": 0.6353665390496903,
+        "empty_frames": 0,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 2.128229814329098e-17,
+        "cell_brier_zero_fill_diagnostic": 0.004838962509601212,
+        "truth_outside_shortlist": 0.09375,
+        "reliability_bins": [
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 32,
+            "mean_p": 0.9999999983680888,
+            "frequency": 1
+          }
+        ]
+      },
+      "sdr": {
+        "tp": 9,
+        "fp": 25,
+        "fn": 55,
+        "f1": 0.1836734693877551,
+        "matched_mean_m": 0.9722066556717929,
+        "empty_frames": 0,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 0.0016895394627199044,
+        "cell_brier_zero_fill_diagnostic": 0.006835301536267418,
+        "truth_outside_shortlist": 0.84375,
+        "reliability_bins": [
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 1,
+            "mean_p": 0.7681798478050806,
+            "frequency": 1
+          },
+          {
+            "n": 31,
+            "mean_p": 0.9982599774231338,
+            "frequency": 1
+          }
+        ]
+      },
+      "naive": {
+        "tp": 55,
+        "fp": 9,
+        "fn": 9,
+        "f1": 0.859375,
+        "matched_mean_m": 0.6172455792381702,
+        "empty_frames": 0,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 0,
+        "cell_brier_zero_fill_diagnostic": 0.005022968861284439,
+        "truth_outside_shortlist": 0.09375,
+        "reliability_bins": [
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 32,
+            "mean_p": 1,
+            "frequency": 1
+          }
+        ]
+      },
+      "guarded": {
+        "tp": 53,
+        "fp": 11,
+        "fn": 11,
+        "f1": 0.828125,
+        "matched_mean_m": 0.6353665390496903,
+        "empty_frames": 0,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 2.1114025178865892e-17,
+        "cell_brier_zero_fill_diagnostic": 0.004828917591649876,
+        "truth_outside_shortlist": 0.09375,
+        "reliability_bins": [
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 32,
+            "mean_p": 0.9999999984088845,
+            "frequency": 1
+          }
+        ]
+      }
+    },
+    "revocation": {
+      "radar": {
+        "tp": 58,
+        "fp": 6,
+        "fn": 6,
+        "f1": 0.90625,
+        "matched_mean_m": 0.5817563345648308,
+        "empty_frames": 0,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 1.0425420676899633e-20,
+        "cell_brier_zero_fill_diagnostic": 0.004366963431239107,
+        "truth_outside_shortlist": 0,
+        "reliability_bins": [
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 32,
+            "mean_p": 0.999999999966799,
+            "frequency": 1
+          }
+        ]
+      },
+      "sdr": {
+        "tp": 22,
+        "fp": 11,
+        "fn": 42,
+        "f1": 0.4536082474226804,
+        "matched_mean_m": 0.8273233972739752,
+        "empty_frames": 0,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 0.00019951279514348366,
+        "cell_brier_zero_fill_diagnostic": 0.006330515940214773,
+        "truth_outside_shortlist": 0.515625,
+        "reliability_bins": [
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 32,
+            "mean_p": 0.9969215445736405,
+            "frequency": 1
+          }
+        ]
+      },
+      "naive": {
+        "tp": 59,
+        "fp": 5,
+        "fn": 5,
+        "f1": 0.921875,
+        "matched_mean_m": 0.561924355839365,
+        "empty_frames": 0,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 0,
+        "cell_brier_zero_fill_diagnostic": 0.003492058943604016,
+        "truth_outside_shortlist": 0,
+        "reliability_bins": [
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 32,
+            "mean_p": 1,
+            "frequency": 1
+          }
+        ]
+      },
+      "guarded": {
+        "tp": 59,
+        "fp": 5,
+        "fn": 5,
+        "f1": 0.921875,
+        "matched_mean_m": 0.5828911234297465,
+        "empty_frames": 0,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 9.083647852674415e-21,
+        "cell_brier_zero_fill_diagnostic": 0.004346147854888642,
+        "truth_outside_shortlist": 0,
+        "reliability_bins": [
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 32,
+            "mean_p": 0.999999999974421,
+            "frequency": 1
+          }
+        ]
+      }
+    },
+    "hidden_move": {
+      "radar": {
+        "tp": 49,
+        "fp": 15,
+        "fn": 15,
+        "f1": 0.765625,
+        "matched_mean_m": 0.7341518944692087,
+        "empty_frames": 0,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 4.178253666887781e-17,
+        "cell_brier_zero_fill_diagnostic": 0.004631266766806432,
+        "truth_outside_shortlist": 0,
+        "reliability_bins": [
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 32,
+            "mean_p": 0.9999999977366263,
+            "frequency": 1
+          }
+        ]
+      },
+      "sdr": {
+        "tp": 20,
+        "fp": 21,
+        "fn": 44,
+        "f1": 0.38095238095238093,
+        "matched_mean_m": 0.8592173302902036,
+        "empty_frames": 0,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 0.0005351343021561461,
+        "cell_brier_zero_fill_diagnostic": 0.006387281790976237,
+        "truth_outside_shortlist": 0.546875,
+        "reliability_bins": [
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 32,
+            "mean_p": 0.9921858280330487,
+            "frequency": 1
+          }
+        ]
+      },
+      "naive": {
+        "tp": 47,
+        "fp": 17,
+        "fn": 17,
+        "f1": 0.734375,
+        "matched_mean_m": 0.6753677893644661,
+        "empty_frames": 0,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 0,
+        "cell_brier_zero_fill_diagnostic": 0.005543346067097438,
+        "truth_outside_shortlist": 0,
+        "reliability_bins": [
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 32,
+            "mean_p": 1,
+            "frequency": 1
+          }
+        ]
+      },
+      "guarded": {
+        "tp": 46,
+        "fp": 18,
+        "fn": 18,
+        "f1": 0.71875,
+        "matched_mean_m": 0.7122167216041078,
+        "empty_frames": 0,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 2.1507019669679748e-18,
+        "cell_brier_zero_fill_diagnostic": 0.004620094762678321,
+        "truth_outside_shortlist": 0,
+        "reliability_bins": [
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 32,
+            "mean_p": 0.9999999995170961,
+            "frequency": 1
+          }
+        ]
+      }
+    },
+    "switch": {
+      "radar": {
+        "tp": 60,
+        "fp": 4,
+        "fn": 4,
+        "f1": 0.9375,
+        "matched_mean_m": 0.6369596538141967,
+        "empty_frames": 0,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 1.5605697097657122e-14,
+        "cell_brier_zero_fill_diagnostic": 0.004253549111417983,
+        "truth_outside_shortlist": 0.03125,
+        "reliability_bins": [
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 32,
+            "mean_p": 0.9999999668051648,
+            "frequency": 1
+          }
+        ]
+      },
+      "sdr": {
+        "tp": 14,
+        "fp": 18,
+        "fn": 50,
+        "f1": 0.2916666666666667,
+        "matched_mean_m": 0.9356349504828009,
+        "empty_frames": 0,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 0.037005687445627294,
+        "cell_brier_zero_fill_diagnostic": 0.006673573526798969,
+        "truth_outside_shortlist": 0.6875,
+        "reliability_bins": [
+          {
+            "n": 1,
+            "mean_p": 0.17674990894959686,
+            "frequency": 1
+          },
+          {
+            "n": 1,
+            "mean_p": 0.3215410822767879,
+            "frequency": 1
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 30,
+            "mean_p": 0.9844382920473922,
+            "frequency": 1
+          }
+        ]
+      },
+      "naive": {
+        "tp": 63,
+        "fp": 1,
+        "fn": 1,
+        "f1": 0.984375,
+        "matched_mean_m": 0.6298628431482212,
+        "empty_frames": 0,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 0,
+        "cell_brier_zero_fill_diagnostic": 0.004417297280468276,
+        "truth_outside_shortlist": 0.03125,
+        "reliability_bins": [
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 32,
+            "mean_p": 1,
+            "frequency": 1
+          }
+        ]
+      },
+      "guarded": {
+        "tp": 61,
+        "fp": 3,
+        "fn": 3,
+        "f1": 0.953125,
+        "matched_mean_m": 0.6464576844579017,
+        "empty_frames": 0,
+        "empty_false_alarm_frames": 0,
+        "unknown": 0,
+        "any_brier": 2.7081526298111467e-15,
+        "cell_brier_zero_fill_diagnostic": 0.004217146026570914,
+        "truth_outside_shortlist": 0.03125,
+        "reliability_bins": [
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 0,
+            "mean_p": null,
+            "frequency": null
+          },
+          {
+            "n": 32,
+            "mean_p": 0.9999999835217858,
+            "frequency": 1
+          }
+        ]
+      }
+    }
+  },
+  "replay": {
+    "schema": "synthetic-fusion-diagnostic-v1",
+    "synthetic": true,
+    "session": 1000,
+    "acquisition_end_ms": 600,
+    "radar_nodes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "reference_links": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "lease_until_ms": 800,
+    "reference_epoch": "synthetic-frame-only",
+    "cells": [
+      {
+        "xyz": [
+          1.5,
+          1.5,
+          2.5
+        ],
+        "conditional_hypothesis_probability": 0.30079753848936547
+      },
+      {
+        "xyz": [
+          2.5,
+          6.5,
+          1.5
+        ],
+        "conditional_hypothesis_probability": 0.33550651656192043
+      },
+      {
+        "xyz": [
+          2.5,
+          6.5,
+          0.5
+        ],
+        "conditional_hypothesis_probability": 0.3259493744321326
+      },
+      {
+        "xyz": [
+          2.5,
+          6.5,
+          2.5
+        ],
+        "conditional_hypothesis_probability": 0.25997194253392764
+      },
+      {
+        "xyz": [
+          1.5,
+          1.5,
+          1.5
+        ],
+        "conditional_hypothesis_probability": 0.25972510555176803
+      },
+      {
+        "xyz": [
+          3.5,
+          6.5,
+          0.5
+        ],
+        "conditional_hypothesis_probability": 0.03079231328403476
+      },
+      {
+        "xyz": [
+          1.5,
+          1.5,
+          0.5
+        ],
+        "conditional_hypothesis_probability": 0.12188118915795601
+      },
+      {
+        "xyz": [
+          3.5,
+          6.5,
+          1.5
+        ],
+        "conditional_hypothesis_probability": 0.022371960173340855
+      },
+      {
+        "xyz": [
+          3.5,
+          6.5,
+          2.5
+        ],
+        "conditional_hypothesis_probability": 0.016269525356572095
+      },
+      {
+        "xyz": [
+          0.5,
+          1.5,
+          2.5
+        ],
+        "conditional_hypothesis_probability": 0.0040044172971147865
+      },
+      {
+        "xyz": [
+          2.5,
+          1.5,
+          0.5
+        ],
+        "conditional_hypothesis_probability": 0.14838236099530558
+      },
+      {
+        "xyz": [
+          1.5,
+          0.5,
+          2.5
+        ],
+        "conditional_hypothesis_probability": 0.046572588194552504
+      },
+      {
+        "xyz": [
+          2.5,
+          1.5,
+          1.5
+        ],
+        "conditional_hypothesis_probability": 0.07451981186582794
+      },
+      {
+        "xyz": [
+          1.5,
+          0.5,
+          1.5
+        ],
+        "conditional_hypothesis_probability": 0.0249341979356124
+      },
+      {
+        "xyz": [
+          1.5,
+          0.5,
+          0.5
+        ],
+        "conditional_hypothesis_probability": 0.017693878738500868
+      },
+      {
+        "xyz": [
+          0.5,
+          1.5,
+          1.5
+        ],
+        "conditional_hypothesis_probability": 0.0008623401151048606
+      },
+      {
+        "xyz": [
+          0.5,
+          1.5,
+          0.5
+        ],
+        "conditional_hypothesis_probability": 0.0005522814549460962
+      },
+      {
+        "xyz": [
+          3.5,
+          7.5,
+          2.5
+        ],
+        "conditional_hypothesis_probability": 0.00900244840503359
+      }
+    ],
+    "outside_support": "unknown",
+    "physical_validated": false
+  },
+  "notes": "Independent session seeds, fixed scenario families. Doppler-major synthetic debug tensors projected to range profile; 128-sample CS16 Gaussian blocks with hypothetical separated monitor, no actual source discovery. Temperature selected on calibration presence Brier only, not calibrated spatial probabilities. Unknown outside shortlist; zero-filled cell Brier is diagnostic only. Count prior heuristic and model mismatch. No hardware."
+}

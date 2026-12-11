@@ -1,0 +1,19 @@
+# Mixed-IQ empty-window contrast — 2026-12-11
+
+Synthetic only. Main 1e5fa283c39feeabce64c2c5ec58ac41b2f42ff8 README, unified sensing/acquisition/research/experiment log, baseline results and fusion README read; branch parent e77ffc2990556a64d8c867b354c8f3b1075faca6 common-offset audit/source reviewed. Hardware PR #1 remains USB bridge only, no verified radar UART activity. Issue #3 reports negative mixed-IQ fusion, source ambiguity and calibration-probe limitations from other tracks.
+
+Run `node research/radar-inversion/mixed-iq-empty-contrast.mjs > /tmp/mixed-iq-empty-contrast.json`. Transformed numerical body executed twice in JS runtime, exact JSON equality. Node CLI wrapper not independently verified. Parent blobs pinned. 2755 counted checks, 2016 metric rows, 12 new scenes, three layouts, 24 radar frames reused across six SDR conditions, 144 paired evaluations. Seed formula 261220731+997*layout+179*regime_index. Eight synthetic empty windows per receiver, reused across two frames of each scene, not independent environmental sessions. No independent live source monitor; two equal-power orthogonal tones, mixed into one block, 64 samples, additive noise. Geometry and equal mixture known by simulation assumption (not learned from empty data); positive attenuation and stable source spectrum optimistic. No independent source identity, CFO, throughput or delay inference. Fixed weight 1; subtract mean residual before clipping (heuristic). Naive arm weight 4; guarded arm weight 1 without centering. Persistent gain offset is present both during empty calibration and occupancy; hidden gain arises only after calibration. Common gain is post-calibration; mix shift raises one component 3 dB after calibration. Declared invalid references produce exact radar fallback; no implemented detector of hidden changes. Calibration is empty mean power only, not a gain estimator. Per-node gain and attenuation are algebraically confounded: log power = gain - attenuation + illumination. No single snapshot or empty historical average resolves arbitrary future gain change. Common profiling cannot remove differential gain.
+
+F1 percentages (1.25 m / 0.75 m):
+| Condition | Raw | Column | Radar | Naive | Guarded | Contrast | SDR |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| nominal | 10.57/3.25 | 20.81/11.56 | 71.93/50.88 | 77.97/59.32 | 76.92/58.12 | 74.78/53.91 | 10.00/2.50 |
+| persistent_gain | 10.57/3.25 | 20.81/11.56 | 71.93/50.88 | 77.97/59.32 | 76.92/58.12 | 74.78/53.91 | 12.50/5.00 |
+| hidden_gain | 10.57/3.25 | 20.81/11.56 | 71.93/50.88 | 76.92/58.12 | 74.78/53.91 | 75.44/54.39 | 12.50/2.50 |
+| common_bias | 10.57/3.25 | 20.81/11.56 | 71.93/50.88 | 72.07/48.65 | 71.93/49.12 | 74.78/53.91 | 0.00/0.00 |
+| mix_shift | 10.57/3.25 | 20.81/11.56 | 71.93/50.88 | 70.80/47.79 | 72.57/49.56 | 72.41/51.72 | 0.00/0.00 |
+| invalid | 10.57/3.25 | 20.81/11.56 | 71.93/50.88 | 71.93/50.88 | 71.93/50.88 | 71.93/50.88 | 0.00/0.00 |
+
+No population inference; small scene count, model-matched mixture, no real measurements. Keep radar-only default. Do not select thresholds on these held-out comparisons. The fixed two-source kernel is a conditional stress test, not a deployable geometry model. Next use independent occupied spatial calibration probes and test source-mixture changes on held-out layouts, with no geometry when provenance is unavailable.
+
+Primary sources: [Wilson & Patwari, Radio Tomographic Imaging with Wireless Networks, author lab listing](https://span.ece.utah.edu/papers.html), 2010, DOI 10.1109/TMC.2009.174; known link RSS measurements, not arbitrary ambient mixtures. [Vendor protocol](https://www.waveshare.com/wiki/HMMD_mmWave_Sensor), rechecked: 20x16 squared-amplitude bins, 0.7m nominal gates; 1288 bytes at assumed 115200 baud 8N1 -> 111.8ms wire floor, not actual cadence. No raw records, payload decoding, identifiers or TX.

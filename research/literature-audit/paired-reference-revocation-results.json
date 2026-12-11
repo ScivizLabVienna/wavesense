@@ -1,0 +1,138 @@
+{
+  "seed": 2026121125,
+  "sessionsPerCase": 100,
+  "epochs": 16,
+  "gridCells": 361,
+  "windows": 6400,
+  "assertions": 46410,
+  "results": {
+    "stable": {
+      "methods": {
+        "radar": {
+          "n": 1600,
+          "rmse": 0.8743335745650178,
+          "within1m": 0.780625,
+          "over2m": 0.021875
+        },
+        "naive": {
+          "n": 1600,
+          "rmse": 0.5778993501103286,
+          "within1m": 0.93125,
+          "over2m": 0.00125
+        },
+        "guarded": {
+          "n": 1600,
+          "rmse": 0.5899524590848054,
+          "within1m": 0.933125,
+          "over2m": 0.0025
+        }
+      },
+      "fallbacks": 0,
+      "staleRejected": 0,
+      "aliasSuppressed": 1600,
+      "hiddenAccepted": 0,
+      "selectedCounts": [
+        1600,
+        0,
+        1600
+      ],
+      "switches": 0
+    },
+    "declared_switch": {
+      "methods": {
+        "radar": {
+          "n": 1600,
+          "rmse": 0.8743335745650178,
+          "within1m": 0.780625,
+          "over2m": 0.021875
+        },
+        "naive": {
+          "n": 1600,
+          "rmse": 2.099789916886162,
+          "within1m": 0.460625,
+          "over2m": 0.3225
+        },
+        "guarded": {
+          "n": 1600,
+          "rmse": 0.6572639614936999,
+          "within1m": 0.895625,
+          "over2m": 0.00375
+        }
+      },
+      "fallbacks": 0,
+      "staleRejected": 1000,
+      "aliasSuppressed": 600,
+      "hiddenAccepted": 0,
+      "selectedCounts": [
+        600,
+        0,
+        1600
+      ],
+      "switches": 100
+    },
+    "hidden_switch": {
+      "methods": {
+        "radar": {
+          "n": 1600,
+          "rmse": 0.8743335745650178,
+          "within1m": 0.780625,
+          "over2m": 0.021875
+        },
+        "naive": {
+          "n": 1600,
+          "rmse": 2.099789916886162,
+          "within1m": 0.460625,
+          "over2m": 0.3225
+        },
+        "guarded": {
+          "n": 1600,
+          "rmse": 1.0560255021181646,
+          "within1m": 0.77875,
+          "over2m": 0.0525
+        }
+      },
+      "fallbacks": 0,
+      "staleRejected": 0,
+      "aliasSuppressed": 1600,
+      "hiddenAccepted": 1000,
+      "selectedCounts": [
+        1600,
+        0,
+        1600
+      ],
+      "switches": 0
+    },
+    "outage": {
+      "methods": {
+        "radar": {
+          "n": 1600,
+          "rmse": 0.8743335745650178,
+          "within1m": 0.780625,
+          "over2m": 0.021875
+        },
+        "naive": {
+          "n": 1600,
+          "rmse": 0.5946714244898414,
+          "within1m": 0.930625,
+          "over2m": 0.003125
+        },
+        "guarded": {
+          "n": 1600,
+          "rmse": 0.7409627985086347,
+          "within1m": 0.8525,
+          "over2m": 0.01
+        }
+      },
+      "fallbacks": 600,
+      "staleRejected": 0,
+      "aliasSuppressed": 600,
+      "hiddenAccepted": 0,
+      "selectedCounts": [
+        600,
+        0,
+        1000
+      ],
+      "switches": 200
+    }
+  }
+}

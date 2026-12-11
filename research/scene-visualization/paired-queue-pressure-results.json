@@ -1,0 +1,230 @@
+{
+  "scope": "synthetic application queue + ideal nonpreemptive serial payload model; no physical network or sensor timing",
+  "seed": 61211123,
+  "cases_per_policy": 6372,
+  "checks": 809925,
+  "rates_bps": [
+    8000,
+    32000,
+    128000
+  ],
+  "burst_packets": [
+    0,
+    4,
+    16
+  ],
+  "control_enqueue_us": [
+    30000,
+    70000
+  ],
+  "reissue_enqueue_us": [
+    45000,
+    85000
+  ],
+  "revocation_us": 30000,
+  "tick_us": 5000,
+  "horizon_us": 330000,
+  "ttl_us": 300000,
+  "totals": {
+    "fifo": {
+      "cases": 6372,
+      "valid_reissue_ticks": 8123,
+      "revoked_before_signal_ticks": 70115,
+      "revoked_after_signal_ticks": 0,
+      "withheld_ticks": 304082,
+      "control_delivered": 4071,
+      "any_signal_delivered": 4248,
+      "signal_lag_sum_us": 327967759,
+      "max_signal_lag_us": 293000,
+      "max_pending": 20,
+      "max_pending_bytes": 3094,
+      "discarded_scene_packets": 0,
+      "wire_bytes_started": 6578964,
+      "cases_with_reissue": 1059
+    },
+    "controlPriority": {
+      "cases": 6372,
+      "valid_reissue_ticks": 8104,
+      "revoked_before_signal_ticks": 55996,
+      "revoked_after_signal_ticks": 0,
+      "withheld_ticks": 318220,
+      "control_delivered": 6201,
+      "any_signal_delivered": 6372,
+      "signal_lag_sum_us": 474706176,
+      "max_signal_lag_us": 293000,
+      "max_pending": 20,
+      "max_pending_bytes": 3094,
+      "discarded_scene_packets": 0,
+      "wire_bytes_started": 6623902,
+      "cases_with_reissue": 1057
+    },
+    "boundedLatest": {
+      "cases": 6372,
+      "valid_reissue_ticks": 12849,
+      "revoked_before_signal_ticks": 54049,
+      "revoked_after_signal_ticks": 0,
+      "withheld_ticks": 315422,
+      "control_delivered": 6201,
+      "any_signal_delivered": 6372,
+      "signal_lag_sum_us": 444645248,
+      "max_signal_lag_us": 293000,
+      "max_pending": 2,
+      "max_pending_bytes": 342,
+      "discarded_scene_packets": 49708,
+      "wire_bytes_started": 3864082,
+      "cases_with_reissue": 1676
+    }
+  },
+  "byRate": {
+    "8000": {
+      "fifo": {
+        "cases": 2124,
+        "valid_reissue_ticks": 0,
+        "revoked_before_signal_ticks": 29088,
+        "revoked_after_signal_ticks": 0,
+        "withheld_ticks": 98352,
+        "control_delivered": 531,
+        "any_signal_delivered": 708,
+        "signal_lag_sum_us": 104806000,
+        "max_signal_lag_us": 293000,
+        "max_pending": 20,
+        "max_pending_bytes": 3094,
+        "discarded_scene_packets": 0,
+        "wire_bytes_started": 802140,
+        "cases_with_reissue": 0
+      },
+      "controlPriority": {
+        "cases": 2124,
+        "valid_reissue_ticks": 0,
+        "revoked_before_signal_ticks": 29088,
+        "revoked_after_signal_ticks": 0,
+        "withheld_ticks": 98352,
+        "control_delivered": 1953,
+        "any_signal_delivered": 2124,
+        "signal_lag_sum_us": 324998000,
+        "max_signal_lag_us": 293000,
+        "max_pending": 20,
+        "max_pending_bytes": 3094,
+        "discarded_scene_packets": 0,
+        "wire_bytes_started": 832286,
+        "cases_with_reissue": 0
+      },
+      "boundedLatest": {
+        "cases": 2124,
+        "valid_reissue_ticks": 0,
+        "revoked_before_signal_ticks": 28984,
+        "revoked_after_signal_ticks": 0,
+        "withheld_ticks": 98456,
+        "control_delivered": 1953,
+        "any_signal_delivered": 2124,
+        "signal_lag_sum_us": 307629000,
+        "max_signal_lag_us": 293000,
+        "max_pending": 2,
+        "max_pending_bytes": 342,
+        "discarded_scene_packets": 18408,
+        "wire_bytes_started": 838614,
+        "cases_with_reissue": 0
+      }
+    },
+    "32000": {
+      "fifo": {
+        "cases": 2124,
+        "valid_reissue_ticks": 686,
+        "revoked_before_signal_ticks": 25424,
+        "revoked_after_signal_ticks": 0,
+        "withheld_ticks": 101330,
+        "control_delivered": 1416,
+        "any_signal_delivered": 1416,
+        "signal_lag_sum_us": 120728500,
+        "max_signal_lag_us": 189500,
+        "max_pending": 17,
+        "max_pending_bytes": 2659,
+        "discarded_scene_packets": 0,
+        "wire_bytes_started": 2419664,
+        "cases_with_reissue": 119
+      },
+      "controlPriority": {
+        "cases": 2124,
+        "valid_reissue_ticks": 686,
+        "revoked_before_signal_ticks": 17100,
+        "revoked_after_signal_ticks": 0,
+        "withheld_ticks": 109654,
+        "control_delivered": 2124,
+        "any_signal_delivered": 2124,
+        "signal_lag_sum_us": 99753750,
+        "max_signal_lag_us": 84500,
+        "max_pending": 17,
+        "max_pending_bytes": 2606,
+        "discarded_scene_packets": 0,
+        "wire_bytes_started": 2434456,
+        "cases_with_reissue": 119
+      },
+      "boundedLatest": {
+        "cases": 2124,
+        "valid_reissue_ticks": 2037,
+        "revoked_before_signal_ticks": 16381,
+        "revoked_after_signal_ticks": 0,
+        "withheld_ticks": 109022,
+        "control_delivered": 2124,
+        "any_signal_delivered": 2124,
+        "signal_lag_sum_us": 92567000,
+        "max_signal_lag_us": 84500,
+        "max_pending": 2,
+        "max_pending_bytes": 302,
+        "discarded_scene_packets": 16848,
+        "wire_bytes_started": 1371676,
+        "cases_with_reissue": 362
+      }
+    },
+    "128000": {
+      "fifo": {
+        "cases": 2124,
+        "valid_reissue_ticks": 7437,
+        "revoked_before_signal_ticks": 15603,
+        "revoked_after_signal_ticks": 0,
+        "withheld_ticks": 104400,
+        "control_delivered": 2124,
+        "any_signal_delivered": 2124,
+        "signal_lag_sum_us": 102433259,
+        "max_signal_lag_us": 137817,
+        "max_pending": 14,
+        "max_pending_bytes": 2090,
+        "discarded_scene_packets": 0,
+        "wire_bytes_started": 3357160,
+        "cases_with_reissue": 940
+      },
+      "controlPriority": {
+        "cases": 2124,
+        "valid_reissue_ticks": 7418,
+        "revoked_before_signal_ticks": 9808,
+        "revoked_after_signal_ticks": 0,
+        "withheld_ticks": 110214,
+        "control_delivered": 2124,
+        "any_signal_delivered": 2124,
+        "signal_lag_sum_us": 49954426,
+        "max_signal_lag_us": 51504,
+        "max_pending": 14,
+        "max_pending_bytes": 2037,
+        "discarded_scene_packets": 0,
+        "wire_bytes_started": 3357160,
+        "cases_with_reissue": 938
+      },
+      "boundedLatest": {
+        "cases": 2124,
+        "valid_reissue_ticks": 10812,
+        "revoked_before_signal_ticks": 8684,
+        "revoked_after_signal_ticks": 0,
+        "withheld_ticks": 107944,
+        "control_delivered": 2124,
+        "any_signal_delivered": 2124,
+        "signal_lag_sum_us": 44449248,
+        "max_signal_lag_us": 44125,
+        "max_pending": 1,
+        "max_pending_bytes": 278,
+        "discarded_scene_packets": 14452,
+        "wire_bytes_started": 1653792,
+        "cases_with_reissue": 1314
+      }
+    }
+  }
+}
