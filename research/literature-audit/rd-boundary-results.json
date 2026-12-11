@@ -1,0 +1,330 @@
+{
+  "seed": 26121114,
+  "checks": 58007,
+  "centerLost": 35,
+  "centerTotal": 320,
+  "quarterLost": 560,
+  "quarterTotal": 5120,
+  "results": {
+    "interior/matched": {
+      "legacy": {
+        "mean": 0.695259,
+        "rmse": 0.324032,
+        "aboveThreshold": 772,
+        "n": 1000
+      },
+      "bounded": {
+        "mean": 0.695259,
+        "rmse": 0.324032,
+        "aboveThreshold": 772,
+        "n": 1000
+      },
+      "fit": {
+        "mean": 1.001053,
+        "rmse": 0.044736,
+        "aboveThreshold": 1000,
+        "n": 1000
+      }
+    },
+    "interior/narrow": {
+      "legacy": {
+        "mean": 0.451557,
+        "rmse": 0.579653,
+        "aboveThreshold": 207,
+        "n": 1000
+      },
+      "bounded": {
+        "mean": 0.451557,
+        "rmse": 0.579653,
+        "aboveThreshold": 207,
+        "n": 1000
+      },
+      "fit": {
+        "mean": 0.541261,
+        "rmse": 0.474498,
+        "aboveThreshold": 355,
+        "n": 1000
+      }
+    },
+    "interior/broad": {
+      "legacy": {
+        "mean": 0.861297,
+        "rmse": 0.150189,
+        "aboveThreshold": 1000,
+        "n": 1000
+      },
+      "bounded": {
+        "mean": 0.861297,
+        "rmse": 0.150189,
+        "aboveThreshold": 1000,
+        "n": 1000
+      },
+      "fit": {
+        "mean": 1.444927,
+        "rmse": 0.4543,
+        "aboveThreshold": 1000,
+        "n": 1000
+      }
+    },
+    "interior/absent": {
+      "legacy": {
+        "mean": -0.001255,
+        "rmse": 0.033498,
+        "aboveThreshold": 0,
+        "n": 1000
+      },
+      "bounded": {
+        "mean": -0.001255,
+        "rmse": 0.033498,
+        "aboveThreshold": 0,
+        "n": 1000
+      },
+      "fit": {
+        "mean": -0.001523,
+        "rmse": 0.044883,
+        "aboveThreshold": 0,
+        "n": 1000
+      }
+    },
+    "range-edge/matched": {
+      "legacy": {
+        "mean": 0,
+        "rmse": 1,
+        "aboveThreshold": 0,
+        "n": 1000
+      },
+      "bounded": {
+        "mean": 0.770521,
+        "rmse": 0.25692,
+        "aboveThreshold": 919,
+        "n": 1000
+      },
+      "fit": {
+        "mean": 0.999505,
+        "rmse": 0.050201,
+        "aboveThreshold": 1000,
+        "n": 1000
+      }
+    },
+    "range-edge/narrow": {
+      "legacy": {
+        "mean": 0,
+        "rmse": 1,
+        "aboveThreshold": 0,
+        "n": 1000
+      },
+      "bounded": {
+        "mean": 0.544089,
+        "rmse": 0.49568,
+        "aboveThreshold": 368,
+        "n": 1000
+      },
+      "fit": {
+        "mean": 0.599762,
+        "rmse": 0.417578,
+        "aboveThreshold": 538,
+        "n": 1000
+      }
+    },
+    "range-edge/broad": {
+      "legacy": {
+        "mean": 0,
+        "rmse": 1,
+        "aboveThreshold": 0,
+        "n": 1000
+      },
+      "bounded": {
+        "mean": 0.89601,
+        "rmse": 0.121434,
+        "aboveThreshold": 1000,
+        "n": 1000
+      },
+      "fit": {
+        "mean": 1.341428,
+        "rmse": 0.356474,
+        "aboveThreshold": 1000,
+        "n": 1000
+      }
+    },
+    "range-edge/absent": {
+      "legacy": {
+        "mean": 0,
+        "rmse": 0,
+        "aboveThreshold": 0,
+        "n": 1000
+      },
+      "bounded": {
+        "mean": -0.000696,
+        "rmse": 0.041919,
+        "aboveThreshold": 0,
+        "n": 1000
+      },
+      "fit": {
+        "mean": 0.000399,
+        "rmse": 0.052215,
+        "aboveThreshold": 0,
+        "n": 1000
+      }
+    },
+    "doppler-edge/matched": {
+      "legacy": {
+        "mean": 0,
+        "rmse": 1,
+        "aboveThreshold": 0,
+        "n": 1000
+      },
+      "bounded": {
+        "mean": 0.741782,
+        "rmse": 0.28308,
+        "aboveThreshold": 890,
+        "n": 1000
+      },
+      "fit": {
+        "mean": 1.00235,
+        "rmse": 0.053175,
+        "aboveThreshold": 1000,
+        "n": 1000
+      }
+    },
+    "doppler-edge/narrow": {
+      "legacy": {
+        "mean": 0,
+        "rmse": 1,
+        "aboveThreshold": 0,
+        "n": 1000
+      },
+      "bounded": {
+        "mean": 0.518616,
+        "rmse": 0.519873,
+        "aboveThreshold": 323,
+        "n": 1000
+      },
+      "fit": {
+        "mean": 0.61558,
+        "rmse": 0.407824,
+        "aboveThreshold": 537,
+        "n": 1000
+      }
+    },
+    "doppler-edge/broad": {
+      "legacy": {
+        "mean": 0,
+        "rmse": 1,
+        "aboveThreshold": 0,
+        "n": 1000
+      },
+      "bounded": {
+        "mean": 0.883569,
+        "rmse": 0.131947,
+        "aboveThreshold": 1000,
+        "n": 1000
+      },
+      "fit": {
+        "mean": 1.368282,
+        "rmse": 0.381678,
+        "aboveThreshold": 1000,
+        "n": 1000
+      }
+    },
+    "doppler-edge/absent": {
+      "legacy": {
+        "mean": 0,
+        "rmse": 0,
+        "aboveThreshold": 0,
+        "n": 1000
+      },
+      "bounded": {
+        "mean": 0.001016,
+        "rmse": 0.041195,
+        "aboveThreshold": 0,
+        "n": 1000
+      },
+      "fit": {
+        "mean": 0.00258,
+        "rmse": 0.052693,
+        "aboveThreshold": 0,
+        "n": 1000
+      }
+    },
+    "corner/matched": {
+      "legacy": {
+        "mean": 0,
+        "rmse": 1,
+        "aboveThreshold": 0,
+        "n": 1000
+      },
+      "bounded": {
+        "mean": 0.813998,
+        "rmse": 0.221312,
+        "aboveThreshold": 950,
+        "n": 1000
+      },
+      "fit": {
+        "mean": 1.001974,
+        "rmse": 0.059835,
+        "aboveThreshold": 1000,
+        "n": 1000
+      }
+    },
+    "corner/narrow": {
+      "legacy": {
+        "mean": 0,
+        "rmse": 1,
+        "aboveThreshold": 0,
+        "n": 1000
+      },
+      "bounded": {
+        "mean": 0.610285,
+        "rmse": 0.441151,
+        "aboveThreshold": 500,
+        "n": 1000
+      },
+      "fit": {
+        "mean": 0.67371,
+        "rmse": 0.355246,
+        "aboveThreshold": 690,
+        "n": 1000
+      }
+    },
+    "corner/broad": {
+      "legacy": {
+        "mean": 0,
+        "rmse": 1,
+        "aboveThreshold": 0,
+        "n": 1000
+      },
+      "bounded": {
+        "mean": 0.920636,
+        "rmse": 0.107174,
+        "aboveThreshold": 1000,
+        "n": 1000
+      },
+      "fit": {
+        "mean": 1.274782,
+        "rmse": 0.295808,
+        "aboveThreshold": 1000,
+        "n": 1000
+      }
+    },
+    "corner/absent": {
+      "legacy": {
+        "mean": 0,
+        "rmse": 0,
+        "aboveThreshold": 0,
+        "n": 1000
+      },
+      "bounded": {
+        "mean": 0.000599,
+        "rmse": 0.048695,
+        "aboveThreshold": 0,
+        "n": 1000
+      },
+      "fit": {
+        "mean": -0.000325,
+        "rmse": 0.059548,
+        "aboveThreshold": 0,
+        "n": 1000
+      }
+    }
+  }
+}
