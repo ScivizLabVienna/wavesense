@@ -1,6 +1,6 @@
 # Wavesense — autonomous hardware research handover
 
-**Snapshot: 2026-12-10.** This is an executable research brief for an engineering agent with physical access to the boards, acquisition host, room and TouchDesigner workstation. Treat the entire document as the continuation prompt. The source of truth is the versioned repository, not previous chat summaries. The five research branches contain original experiments and reports; they have not been merged into a production pipeline. This handover indexes them rather than duplicating their contents.
+**Updated topology: 2026-12-11.** Read [unified sensing architecture](docs/unified-sensing.md) and [coordination issue #3](https://github.com/ScivizLabVienna/wavesense/issues/3) first; they supersede older independent-device assumptions and define dynamic RF references and isolated TX research. Each radar debug UART is connected directly to its paired ESP32-S3 SDR board. Validate simultaneous UART and SDR acquisition on that board. This is an executable research brief for an engineering agent with physical access to the boards, acquisition host, room and TouchDesigner workstation. Treat the entire document as the continuation prompt. The source of truth is the versioned repository, not previous chat summaries. The six research tracks are consolidated in main as research artifacts; they have not been activated in a production pipeline. This handover indexes them rather than duplicating their contents.
 
 ## 1. Mission
 

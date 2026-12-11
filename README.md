@@ -2,17 +2,17 @@
 
 Research prototype for real-time, non-wearable dual-frequency RF motion reconstruction: distributed 24 GHz S3KM1110 radar debug spectra and 2.4 GHz ESP32-S3 software-defined receivers. No Wi-Fi CSI dependency.
 
-> **Continuing the research with physical hardware?** Start with the [complete agent handover prompt](HANDOVER.md), including all five research branches, live acquisition and calibration, validation gates, and TouchDesigner integration.
+> **Continuing the research with physical hardware?** Start with the [complete agent handover prompt](HANDOVER.md), including the unified paired-node architecture and research branches, live acquisition and calibration, validation gates, and TouchDesigner integration.
 
-## Parallel research — consolidated snapshot (2026-12-11)
+## Unified paired-node architecture
 
-See the [research index](research/README.md) for all five research tracks, reproducible experiments, numerical results and promotion gates. These are experimental and not enabled in the baseline. The [hardware-validation draft](https://github.com/ScivizLabVienna/wavesense/pull/1) remains separate.
+Each mmWave debug-mode module connects via UART to its associated ESP32-S3 operating in SDR mode. The nominal five paired nodes feed one fusion pipeline with dynamic ambient RF references. See [unified architecture](docs/unified-sensing.md), [research index](research/README.md), [first synthetic fusion experiment](research/radar-sdr-fusion/README.md) and [hardware coordination](https://github.com/ScivizLabVienna/wavesense/issues/3). These are experimental and not enabled in the baseline. The [hardware-validation draft](https://github.com/ScivizLabVienna/wavesense/pull/1) remains separate.
 
 ## Current reconstruction — synthetic baseline
 
-![Numerical 10 m room voxel evidence visualization](assets/room10m-reconstruction.svg)
+![Conservative numerical radar reconstruction and planned paired ESP SDR topology](assets/room10m-paired-sensing.svg)
 
-**Not measured hardware data.** Five simulated 24 GHz radars, no SDR fusion. The image shows the 500 highest-scoring cells on a 35 cm grid, not a 35 cm measurement resolution. Colors encode heuristic evidence, not calibrated probabilities. Vertical columns and false clusters are retained; reference markers identify true person/furniture centers, not reconstructed geometry. The top view uses the maximum score over height. [Source data](experiments/room10m-cloud.json).
+**Not measured hardware data.** Five simulated 24 GHz radars with proposed co-located ESP SDR nodes. No SDR contribution is shown in this multi-target room reconstruction; the SDR fusion experiment is separate. The node/illumination diagram is conceptual. The image shows the 500 highest-scoring cells on a 35 cm grid, not a 35 cm measurement resolution. Colors encode heuristic evidence, not calibrated probabilities. Vertical columns and false clusters are retained; reference markers identify true person/furniture centers, not reconstructed geometry. The top view uses the maximum score over height. [Source data](experiments/room10m-cloud.json).
 
 ## Research question
 Does calibrated SDR-derived motion evidence improve 3D localization, velocity estimation and uncertainty over low-cost FMCW radar alone, on held-out recordings? The intended output is a persistent probabilistic dynamic field rendered in TouchDesigner. Dense geometry must be labeled as inferred, not measured.
@@ -29,6 +29,8 @@ node experiments/threshold-diagnostic.mjs
 node experiments/temporal-diagnostic.mjs
 node experiments/sdr-reference.mjs
 node experiments/render-room10m.mjs
+node experiments/render-room10m-paired.mjs
+node research/radar-sdr-fusion/noncoherent-fusion.mjs
 ```
 See [research plan](docs/research.md), [single-target results](experiments/results.json), [multi-target results](experiments/room10m-results.json), and [threshold diagnostic](experiments/threshold-results.json).
 
