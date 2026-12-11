@@ -1,0 +1,141 @@
+{
+  "seed": 26121111,
+  "paired_geometries": 400,
+  "worlds_per_condition": 800,
+  "sigma": 0.22,
+  "threshold": 0.9,
+  "checks": 12821,
+  "notes": "Synthetic equal-strength point scatterers; idealized signed residuals with independent Gaussian noise. Range/Doppler bins and exact templates assumed. Paired worlds share noise; no hardware data. Prior_95 uses likelihood plus fixed 95% prior. Equal_prior ignores data. Late frames deliberately interpreted as midpoint.",
+  "out": {
+    "gap": {
+      "force_pass": {
+        "n": 800,
+        "emitted": 800,
+        "wrong": 400,
+        "brier": 0.5
+      },
+      "prior_95": {
+        "n": 800,
+        "emitted": 800,
+        "wrong": 400,
+        "brier": 0.45249999999999635
+      },
+      "equal_prior": {
+        "n": 800,
+        "emitted": 0,
+        "wrong": 0,
+        "brier": 0.25
+      },
+      "known_template": {
+        "n": 800,
+        "emitted": 0,
+        "wrong": 0,
+        "brier": 0.25
+      }
+    },
+    "one_mid": {
+      "force_pass": {
+        "n": 800,
+        "emitted": 800,
+        "wrong": 400,
+        "brier": 0.5
+      },
+      "prior_95": {
+        "n": 800,
+        "emitted": 799,
+        "wrong": 1,
+        "brier": 0.0011324559887388494
+      },
+      "equal_prior": {
+        "n": 800,
+        "emitted": 0,
+        "wrong": 0,
+        "brier": 0.25
+      },
+      "known_template": {
+        "n": 800,
+        "emitted": 799,
+        "wrong": 0,
+        "brier": 0.0002184025026336641
+      }
+    },
+    "five_mid": {
+      "force_pass": {
+        "n": 800,
+        "emitted": 800,
+        "wrong": 400,
+        "brier": 0.5
+      },
+      "prior_95": {
+        "n": 800,
+        "emitted": 800,
+        "wrong": 0,
+        "brier": 2.1119233925663362e-94
+      },
+      "equal_prior": {
+        "n": 800,
+        "emitted": 0,
+        "wrong": 0,
+        "brier": 0.25
+      },
+      "known_template": {
+        "n": 800,
+        "emitted": 800,
+        "wrong": 0,
+        "brier": 5.85020330350792e-97
+      }
+    },
+    "one_late_as_mid": {
+      "force_pass": {
+        "n": 800,
+        "emitted": 800,
+        "wrong": 400,
+        "brier": 0.5
+      },
+      "prior_95": {
+        "n": 800,
+        "emitted": 742,
+        "wrong": 289,
+        "brier": 0.3743517511722578
+      },
+      "equal_prior": {
+        "n": 800,
+        "emitted": 0,
+        "wrong": 0,
+        "brier": 0.25
+      },
+      "known_template": {
+        "n": 800,
+        "emitted": 754,
+        "wrong": 277,
+        "brier": 0.3618282389119617
+      }
+    },
+    "five_late_as_mid": {
+      "force_pass": {
+        "n": 800,
+        "emitted": 800,
+        "wrong": 400,
+        "brier": 0.5
+      },
+      "prior_95": {
+        "n": 800,
+        "emitted": 775,
+        "wrong": 264,
+        "brier": 0.33823775271303674
+      },
+      "equal_prior": {
+        "n": 800,
+        "emitted": 0,
+        "wrong": 0,
+        "brier": 0.25
+      },
+      "known_template": {
+        "n": 800,
+        "emitted": 766,
+        "wrong": 256,
+        "brier": 0.33218757446304453
+      }
+    }
+  }
+}
