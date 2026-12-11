@@ -1,0 +1,144 @@
+{
+  "seed": 2026121128,
+  "calibrationSeed": 2026121129,
+  "calibrationSessions": 400,
+  "trialsPerRegime": 200,
+  "iqSamples": 11264000,
+  "radarTensors": 4000,
+  "gridCells": 361,
+  "thresholdDb": [
+    0.5036811333424568,
+    0.5812717034180265
+  ],
+  "checks": 5458,
+  "results": {
+    "nominal": {
+      "acceptEmpty": 0.955,
+      "acceptAnchor": 0.98,
+      "fallbacks": 13,
+      "methods": {
+        "radar": {
+          "rmse": 1.36369052751476,
+          "worseThanRadar": 0,
+          "over2m": 0.04
+        },
+        "always": {
+          "rmse": 0.8298727110298013,
+          "worseThanRadar": 0.105,
+          "over2m": 0.01
+        },
+        "empty_gate": {
+          "rmse": 0.8636197292455962,
+          "worseThanRadar": 0.1,
+          "over2m": 0.015
+        },
+        "anchor_gate": {
+          "rmse": 0.8428249682870205,
+          "worseThanRadar": 0.1,
+          "over2m": 0.01
+        },
+        "missing_probe": {
+          "rmse": 1.36369052751476,
+          "worseThanRadar": 0,
+          "over2m": 0.04
+        }
+      }
+    },
+    "gain_shift": {
+      "acceptEmpty": 0,
+      "acceptAnchor": 0,
+      "fallbacks": 400,
+      "methods": {
+        "radar": {
+          "rmse": 1.36369052751476,
+          "worseThanRadar": 0,
+          "over2m": 0.04
+        },
+        "always": {
+          "rmse": 1.916386334777774,
+          "worseThanRadar": 0.785,
+          "over2m": 0.26
+        },
+        "empty_gate": {
+          "rmse": 1.36369052751476,
+          "worseThanRadar": 0,
+          "over2m": 0.04
+        },
+        "anchor_gate": {
+          "rmse": 1.36369052751476,
+          "worseThanRadar": 0,
+          "over2m": 0.04
+        },
+        "missing_probe": {
+          "rmse": 1.36369052751476,
+          "worseThanRadar": 0,
+          "over2m": 0.04
+        }
+      }
+    },
+    "relocated": {
+      "acceptEmpty": 0.955,
+      "acceptAnchor": 0,
+      "fallbacks": 209,
+      "methods": {
+        "radar": {
+          "rmse": 1.36369052751476,
+          "worseThanRadar": 0,
+          "over2m": 0.04
+        },
+        "always": {
+          "rmse": 2.600256636956526,
+          "worseThanRadar": 0.85,
+          "over2m": 0.51
+        },
+        "empty_gate": {
+          "rmse": 2.5439180940747113,
+          "worseThanRadar": 0.82,
+          "over2m": 0.49
+        },
+        "anchor_gate": {
+          "rmse": 1.36369052751476,
+          "worseThanRadar": 0,
+          "over2m": 0.04
+        },
+        "missing_probe": {
+          "rmse": 1.36369052751476,
+          "worseThanRadar": 0,
+          "over2m": 0.04
+        }
+      }
+    },
+    "anchor_blind_warp": {
+      "acceptEmpty": 0.955,
+      "acceptAnchor": 0.98,
+      "fallbacks": 13,
+      "methods": {
+        "radar": {
+          "rmse": 1.36369052751476,
+          "worseThanRadar": 0,
+          "over2m": 0.04
+        },
+        "always": {
+          "rmse": 1.2834029081277145,
+          "worseThanRadar": 0.425,
+          "over2m": 0.07
+        },
+        "empty_gate": {
+          "rmse": 1.2749881869439883,
+          "worseThanRadar": 0.405,
+          "over2m": 0.065
+        },
+        "anchor_gate": {
+          "rmse": 1.284141143134194,
+          "worseThanRadar": 0.415,
+          "over2m": 0.07
+        },
+        "missing_probe": {
+          "rmse": 1.36369052751476,
+          "worseThanRadar": 0,
+          "over2m": 0.04
+        }
+      }
+    }
+  }
+}
