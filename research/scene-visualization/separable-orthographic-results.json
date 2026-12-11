@@ -1,0 +1,238 @@
+{
+  "deterministic": {
+    "scope": "synthetic candidate projection, exact axis-aligned orthographic only; not occupancy or resolution",
+    "fixture_blob": "7616ec27b85c8f5e34aa94b3acbbf8057332ead0",
+    "inherited_seed": 93261,
+    "stress_seed": 521913,
+    "checks": 1119601,
+    "metrics": [
+      {
+        "view": "top_full",
+        "dimensions": [
+          96,
+          96
+        ],
+        "grid_cells": 6728,
+        "variants": 14,
+        "table_bytes": 2700,
+        "fixture_visible_weight": 340.9250000000003,
+        "fixture_supported_pixels": 1123,
+        "fixture_total": 340.925,
+        "max_relative_l1": 1.0054283609474262e-16,
+        "max_abs_mass_error": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 0,
+        "positive_without_support": 0,
+        "fixture_float32_positive_losses": 0,
+        "wire_image_bytes": 55296
+      },
+      {
+        "view": "front_full",
+        "dimensions": [
+          96,
+          64
+        ],
+        "grid_cells": 6728,
+        "variants": 14,
+        "table_bytes": 2026,
+        "fixture_visible_weight": 340.9250000000024,
+        "fixture_supported_pixels": 4792,
+        "fixture_total": 340.925,
+        "max_relative_l1": 2.7111876921533794e-16,
+        "max_abs_mass_error": 3.5925040720030665e-11,
+        "missing": 0,
+        "extra": 0,
+        "positive_without_support": 0,
+        "fixture_float32_positive_losses": 0,
+        "wire_image_bytes": 36864
+      },
+      {
+        "view": "side_padded",
+        "dimensions": [
+          97,
+          61
+        ],
+        "grid_cells": 6728,
+        "variants": 14,
+        "table_bytes": 1986,
+        "fixture_visible_weight": 340.9250000000005,
+        "fixture_supported_pixels": 2264,
+        "fixture_total": 340.925,
+        "max_relative_l1": 1.2942803993587527e-16,
+        "max_abs_mass_error": 4.501998773775995e-11,
+        "missing": 0,
+        "extra": 0,
+        "positive_without_support": 0,
+        "fixture_float32_positive_losses": 0,
+        "wire_image_bytes": 35502
+      },
+      {
+        "view": "top_crop",
+        "dimensions": [
+          127,
+          89
+        ],
+        "grid_cells": 6728,
+        "variants": 14,
+        "table_bytes": 2750,
+        "fixture_visible_weight": 257.4386971428592,
+        "fixture_supported_pixels": 2657,
+        "fixture_total": 340.925,
+        "max_relative_l1": 1.1215804794221613e-16,
+        "max_abs_mass_error": 4.774847184307873e-12,
+        "missing": 0,
+        "extra": 0,
+        "positive_without_support": 0,
+        "fixture_float32_positive_losses": 0,
+        "wire_image_bytes": 67818
+      },
+      {
+        "view": "edge_zoom",
+        "dimensions": [
+          101,
+          73
+        ],
+        "grid_cells": 6728,
+        "variants": 14,
+        "table_bytes": 1746,
+        "fixture_visible_weight": 1.3342857142855513,
+        "fixture_supported_pixels": 6205,
+        "fixture_total": 340.925,
+        "max_relative_l1": 2.3592274725790696e-16,
+        "max_abs_mass_error": 2.035704937952687e-12,
+        "missing": 0,
+        "extra": 0,
+        "positive_without_support": 0,
+        "fixture_float32_positive_losses": 0,
+        "wire_image_bytes": 44238
+      }
+    ]
+  },
+  "timing_batches": [
+    [
+      {
+        "view": "top_full",
+        "first_build_ms": 2,
+        "loops": 500,
+        "build_total_ms": 244,
+        "project_total_ms": 287,
+        "serialize_total_ms": 554,
+        "checksums": [
+          293462.4999999995,
+          1000
+        ]
+      },
+      {
+        "view": "front_full",
+        "first_build_ms": 0,
+        "loops": 500,
+        "build_total_ms": 147,
+        "project_total_ms": 575,
+        "serialize_total_ms": 364,
+        "checksums": [
+          263962.49999999977,
+          500
+        ]
+      },
+      {
+        "view": "side_padded",
+        "first_build_ms": 1,
+        "loops": 500,
+        "build_total_ms": 145,
+        "project_total_ms": 364,
+        "serialize_total_ms": 350,
+        "checksums": [
+          261962.4999999995,
+          500
+        ]
+      },
+      {
+        "view": "top_crop",
+        "first_build_ms": 1,
+        "loops": 500,
+        "build_total_ms": 279,
+        "project_total_ms": 433,
+        "serialize_total_ms": 683,
+        "checksums": [
+          254219.34857143025,
+          1000
+        ]
+      },
+      {
+        "view": "edge_zoom",
+        "first_build_ms": 0,
+        "loops": 500,
+        "build_total_ms": 164,
+        "project_total_ms": 663,
+        "serialize_total_ms": 456,
+        "checksums": [
+          80167.14285714278,
+          500
+        ]
+      }
+    ],
+    [
+      {
+        "view": "top_full",
+        "first_build_ms": 1,
+        "loops": 500,
+        "build_total_ms": 248,
+        "project_total_ms": 326,
+        "serialize_total_ms": 556,
+        "checksums": [
+          293462.4999999995,
+          1000
+        ]
+      },
+      {
+        "view": "front_full",
+        "first_build_ms": 0,
+        "loops": 500,
+        "build_total_ms": 152,
+        "project_total_ms": 590,
+        "serialize_total_ms": 404,
+        "checksums": [
+          263962.49999999977,
+          500
+        ]
+      },
+      {
+        "view": "side_padded",
+        "first_build_ms": 1,
+        "loops": 500,
+        "build_total_ms": 151,
+        "project_total_ms": 393,
+        "serialize_total_ms": 385,
+        "checksums": [
+          261962.4999999995,
+          500
+        ]
+      },
+      {
+        "view": "top_crop",
+        "first_build_ms": 0,
+        "loops": 500,
+        "build_total_ms": 274,
+        "project_total_ms": 429,
+        "serialize_total_ms": 662,
+        "checksums": [
+          254219.34857143025,
+          1000
+        ]
+      },
+      {
+        "view": "edge_zoom",
+        "first_build_ms": 0,
+        "loops": 500,
+        "build_total_ms": 157,
+        "project_total_ms": 640,
+        "serialize_total_ms": 439,
+        "checksums": [
+          80167.14285714278,
+          500
+        ]
+      }
+    ]
+  ],
+  "execution": "Exact core twice in connector V8, Date.now, CLI not independently run"
+}
