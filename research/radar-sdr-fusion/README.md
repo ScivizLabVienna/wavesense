@@ -49,3 +49,7 @@ See [results](noncoherent-fusion-results.json). Always retain radar-only fallbac
 ## Count-conditioned covariance and pair residuals (2026-12-11)
 
 [Audit](covariance-pair.md), [code](covariance-pair.mjs), [results](covariance-pair-results.json). Independent residual probes model correlated mixed-IQ features and count/separation-dependent pair errors; tuning selects guard weight 0. Synthetic only; production geometry disabled.
+
+## Gain nuisance and mixed-IQ shape audit (2026-12-11)
+
+[Audit](gain-shape-audit.md) · [code](gain-shape-audit.mjs) · [results](gain-shape-audit-results.json). Constant scalar gain invariance does not establish source or spatial identifiability. New hidden gain-step, source-shape and noise-shift controls. Synthetic only, no production activation.
