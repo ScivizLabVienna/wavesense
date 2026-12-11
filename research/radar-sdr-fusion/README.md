@@ -15,3 +15,7 @@ See [results](noncoherent-fusion-results.json). Always retain radar-only fallbac
 ## Increment 3 — reference-assisted Doppler
 
 [Audit](reference-doppler.md) · [code](reference-doppler.mjs) · [results](reference-doppler-results.json). Conditional velocity experiment at fixed radar-derived locations; no standalone SDR localization or physical reference access established. Radar RMSE 0.1650 m/s, calibrated guarded 0.1650 m/s (selected weight 0); fixed guarded 0.1785 m/s. Corrected epoch timing and explicit missing-link withholding. Production geometry remains disabled.
+
+## Increment 4 — reference-free mixed-IQ motion diagnostic
+
+[Audit](mixed-iq-motion.md) · [code](mixed-iq-motion.mjs) · [results](mixed-iq-motion-results.json). Room-motion only, not geometry. Guarded Brier .2737 vs radar .1683 on paired held-out frames; hidden gain and illumination create many false alarms. No production promotion.
