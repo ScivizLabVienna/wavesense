@@ -1,0 +1,46 @@
+{
+  "scope": "synthetic logical receiver, two reference-group revocations in one immutable epoch; no network or presentation timing",
+  "seed": 61211123,
+  "fixture_rows_with_two_groups": 83,
+  "orders": 720,
+  "revocation_orders": 2,
+  "cases_per_policy": 119520,
+  "checks": 3928981,
+  "step_us": 10000,
+  "ttl_us": 300000,
+  "totals": {
+    "deltaReplace": {
+      "schedules": 119520,
+      "schedules_invalid_after_gen2": 71040,
+      "invalid_after_gen2_intervals": 186480,
+      "valid_after_gen2_intervals": 217560,
+      "withheld_after_gen2_intervals": 153720,
+      "gen2_intervals": 557760,
+      "final_invalid": 71040,
+      "final_valid": 35520,
+      "final_withheld": 12960
+    },
+    "deltaUnion": {
+      "schedules": 119520,
+      "schedules_invalid_after_gen2": 42624,
+      "invalid_after_gen2_intervals": 124320,
+      "valid_after_gen2_intervals": 269360,
+      "withheld_after_gen2_intervals": 164080,
+      "gen2_intervals": 557760,
+      "final_invalid": 42624,
+      "final_valid": 63936,
+      "final_withheld": 12960
+    },
+    "cumulative": {
+      "schedules": 119520,
+      "schedules_invalid_after_gen2": 0,
+      "invalid_after_gen2_intervals": 0,
+      "valid_after_gen2_intervals": 372960,
+      "withheld_after_gen2_intervals": 184800,
+      "gen2_intervals": 557760,
+      "final_invalid": 0,
+      "final_valid": 106560,
+      "final_withheld": 12960
+    }
+  }
+}
