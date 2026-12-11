@@ -1,0 +1,42 @@
+# Joint noncoherent hypothesis calibration — 2026-12-11
+
+## Decision
+Keep production SDR geometry disabled. This replaces the first experiment's oracle quantized range and attenuation observations with a synthetic paired-node tensor + quantized I/Q power pipeline. The modest guarded gain does not establish a robust spatial advantage.
+
+Run from repository root:
+```sh
+node research/radar-sdr-fusion/joint-hypothesis-calibration.mjs > joint-local.json
+diff -u research/radar-sdr-fusion/joint-hypothesis-calibration-results.json joint-local.json
+```
+Seed 261211901. Two executions of the exact source function in a JS isolate returned identical JSON (first full execution ~16.2 s, includes generation, calibration, all comparators, evaluation and diagnostics; not live throughput or per-frame latency). Node CLI not independently run. 212 explicit checks, 6,199 synthetic radar tensors including calibration backgrounds, 28,960 synthetic 128-complex-sample blocks including pilot/monitor/calibration, 238,335 evaluated hypotheses, 195 exact raw hypothesis/cost fallback checks across calibration/test; 16 revocation checks. 18 disjoint calibration session seeds (54 frames), 88 held-out synthetic session seeds (352 frames), eight per regime. Related simulation families, not unseen physical scenes. Room 10 × 10 × 3 m, five co-located radar/SDR nodes, 300 one-metre candidate cells; no claim of one-metre resolution.
+
+## Observation and inference model
+Radar: Doppler-major 20 × 16 nonnegative synthetic power arrays with fixed scene clutter, random noise, extended Gaussian peaks, nominal 0.7 m gates and assumed 0.2 m/s Doppler bins. Eight separate empty reference tensors per node. Sum background-subtracted tensor over Doppler to a range profile, preserving signed residuals; stationary amplitude reduced, multipath adds shifted peaks and background drift. This is a reduced tensor model, not raw wire decoding or full Doppler inversion. No actual antenna pattern, range calibration or phase.
+
+SDR: two pre-enumerated anonymous, surveyed hypothetical source positions; per link synthetic complex Gaussian signal and noise quantized to CS16, power computed from quantized samples (samples generated and consumed online, not captured from a radio). Scene vs hypothetical independently separated reference monitor log power ratio, six independent empty calibration blocks per link for ratio baseline. Separate pilot blocks estimate gain drift, reference level and clipping provide quality checks; independent clock-bound metadata is injected rather than estimated. Shared source fluctuation, correlated gain drift, multipath mismatch, dropout, source switch, declared expiry/revocation and hidden source movement included. No raw zsdr block header or demonstrated separation of source/reference in single ESP receiver. Link attenuation map uses exponential excess path length (not SDR delay or range); same forward-map family used in inference and simulator except mismatch regimes. Calibrated ratio offsets do not imply measured geometric fingerprints. Grouped source cost bounded and averaged, one selected source, minimum three usable links, hysteresis and switch warmup. No discovery from mixed real RF, no RF TX, no payload decoding.
+
+All methods enumerate empty, single and separated two-target hypotheses on 18 shortlisted cells (radar shortlist for joint methods, SDR shortlist for SDR-only). Fixed count penalty 3, assumed residual scales, heuristic clipped costs. Softmax temperature chosen by presence Brier on disjoint calibration frames. Resulting probabilities are **conditional on the hypothesis set and model**; presence calibration is not spatial calibration. Unknown outside shortlist, not free. MAP spatial detection at 1.25 m one-to-one matching. Presence Brier ignores missed additional targets; cell Brier zero-fill is an explicitly diagnostic score, not a valid assertion about unobserved cells. Unknown frames count missed targets. Independent synthetic calibration and held-out seeds do not validate real probabilities.
+
+## Held-out results
+| Method | F1 | False detections | Missed targets | Matched mean error (m) | Presence Brier |
+|---|---:|---:|---:|---:|---:|
+| Radar | 79.05% | 110 | 147 | .664 | .001496 |
+| SDR only | 29.63% | 219 | 484 | .860 | .027299 |
+| Naive fusion | 81.66% | 97 | 129 | .647 | .000000178 |
+| Guarded fusion | 79.64% | 107 | 143 | .660 | .000630 |
+
+All methods had zero false alarms in 32 nominal empty frames; no disturbed-empty stress test yet. Guarded vs radar F1 stationary 56.52 vs 52.75%, multipath 76.56 vs 71.88%, nominal 87.50 vs 89.29%, hidden-source movement 71.88 vs 76.56%. Naive improves aggregate more than guarded; common-mode matched error worsens from .616 to .671 m for naive while guarded equals radar. No claim of statistical significance (no session-level interval yet). Radar and guarded omit 5.06% of nearest truth cells from shortlist; SDR-only omits 68.67%. Near-perfect presence Brier is mostly an easy empty-vs-occupied distinction, not evidence of spatial reliability. Selected temperatures radar/guarded 2, SDR/naive .5 (lower search boundary). No learned model, physical measurements or live performance claim.
+
+## Replay and limitations
+The results JSON includes an illustrative immutable synthetic support snapshot with node and anonymous source-link provenance, acquisition end, proposed lease and unknown-outside-support semantics. Not the production TouchDesigner protocol; reference epoch is a placeholder, not a real revocation event ordering. Raw hypothesis and cost equality asserted when SDR invalid (radar and guarded fitted temperatures also happen to match); future implementations must enforce complete posterior equality with radar calibration when all links are invalid. Expiry/revocation are fixture gates at predefined frame indices, not a general absolute deadline validator; the declared 400 ms lease is not enforced at exact equality here. No actual stale cache or time-shifted signal, no full radar outage, count >2, empty multipath or reference-assisted Doppler yet. No independent calibration of link covariance. Fixed 18-cell shortlist can discard truth. Next: reference-assisted differential Doppler with independently measured synthetic CFO residual and separation limitations; add calibrated spatial scores with explicit unknown mass, session-cluster bootstrap, perturbed empty scenes, full dropout, true expiry/revocation reissue and same-timeline counterfactual. Adopt pinned temporal/SDR/visualization contracts only after paired regression.
+
+## Cross-track and hardware checkpoint
+Main snapshot 1e5fa283c39feeabce64c2c5ec58ac41b2f42ff8 reviewed with README, HANDOVER, research index and unified architecture. Latest isolated heads inspected:
+- radar-inversion a9b878e5d8406c710cf5e4d331e7dde3beb72c8d: no meaningful spatial refinement gain.
+- sdr-sensing ea18ad533f53019e4e514d345a2a291c38176313: causal switching with warmup, exact fallback.
+- temporal-fusion 0006f82bf48aedc0a19346c5adb94313605abe6e: guarded tracking F1 +0.72 pp, identity changes increase.
+- scene-visualization bcb28fed91c3c1cf4f48c747d507a152106386b4: 18/177 synthetic revocations changed candidate sets; recompute before reissue.
+- literature-audit 6d3bfc14fa71201c7407e66de732e0ab2c0f82c2: hidden source movement harms guarded localization; validity metadata is not inferred.
+- hardware PR #1 head 8039a60eb99b1ad1f7921cd130b538fab8922e0f: USB bridge diagnostics tested, radar UART activity not verified; physical wiring/supply and concurrent SDR + UART remain open. Issue #3 reviewed. No changes to those branches or main this increment; cross-track snapshot promotion deferred pending combined regression.
+
+Sources: [vendor HMMD debug format](https://www.waveshare.com/wiki/HMMD_mmWave_Sensor#Debug_Mode) rechecked 20×16 squared amplitude, Doppler-major, 1288 bytes incl framing, nominal 70 cm gates, default 115200 baud. [Wilson & Patwari RTI](https://doi.org/10.1109/TMC.2009.174) abstract verified: inverse attenuation model, ill-posed geometry, 28-node deployed experiment; not evidence that these passive links reconstruct similarly. [zsdr pinned protocol](https://github.com/cyber-murmel/zsdr/blob/25f7c167bd8878c2453559e6fe7dffbefbfb4339/include/zsdr/zsdr_proto.h) via SDR track; no hardware tested. Reference monitor remains an optimistic assumption, not an available second channel. No raw personal data.

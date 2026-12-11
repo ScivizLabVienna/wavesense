@@ -7,3 +7,32 @@ Run from repository root: `node research/radar-sdr-fusion/noncoherent-fusion.mjs
 Assumptions: two known, separable authorized illuminators and five surveyed receive-only SDR nodes; five radars, one elevated; simulated 0.7 m quantized range, occasional radar dropout. Each SDR feature is a synthetic attenuation proxy in dB using an exponential of excess path length, NOT a measured delay; real RF links can increase/decrease in power and require calibrated maps. No coherent combination across receivers or bands. No transmitter firmware or raw personal data. Model mismatch, missing links and common-mode offset explicitly tested. Validity flags are assumed inputs from independent calibration/reference metadata, not oracle position; the common-mode flag is injected, not estimated by an implemented detector. Robust clipped score and fixed weight are provisional, not calibrated probabilities. Unflagged mismatch deliberately stays eligible.
 
 See [results](noncoherent-fusion-results.json). Always retain radar-only fallback. Next: use actual synthetic radar power tensors from temporal fusion, raw-I/Q-derived features or calibrated proxy with independent reference availability, multi-target scenarios, stationary and empty-room controls, asynchronous clock intervals and stale/revoked evidence. Train calibration only on separate sessions; test on held-out geometry and multipath. Evaluate incremental gain and failure modes versus radar-only; no physical accuracy or live throughput claims. Keep geometric SDR fusion disabled in production until real captures validate the model. 
+
+## Increment 2 — joint multi-target hypothesis calibration
+
+[Audit and reproduction](joint-hypothesis-calibration.md) · [code](joint-hypothesis-calibration.mjs) · [results and diagnostic replay](joint-hypothesis-calibration-results.json). First tensor + synthetic quantized I/Q comparison on this branch. Guarded F1 79.64% versus radar 79.05%, naive 81.66%; hidden emitter movement harms guarded detection. Conditional hypothesis weights are not calibrated occupancy, keep production geometry disabled.
+
+## Increment 3 — reference-assisted Doppler
+
+[Audit](reference-doppler.md) · [code](reference-doppler.mjs) · [results](reference-doppler-results.json). Conditional velocity experiment at fixed radar-derived locations; no standalone SDR localization or physical reference access established. Radar RMSE 0.1650 m/s, calibrated guarded 0.1650 m/s (selected weight 0); fixed guarded 0.1785 m/s. Corrected epoch timing and explicit missing-link withholding. Production geometry remains disabled.
+
+## Increment 4 — reference-free mixed-IQ motion diagnostic
+
+[Audit](mixed-iq-motion.md) · [code](mixed-iq-motion.mjs) · [results](mixed-iq-motion-results.json). Room-motion only, not geometry. Guarded Brier .2737 vs radar .1683 on paired held-out frames; hidden gain and illumination create many false alarms. No production promotion.
+
+## Increment 5 — timestamp-aware mixed-IQ contrast
+
+[Audit](overlap-motion.md) · [code](overlap-motion.mjs) · [results](overlap-motion-results.json). Known timing improves common-burst suppression, but hidden offsets trigger 96/96 negative-window false positives; pooled guarded Brier .1904 vs nuisance-trained radar .1631. No promotion.
+
+
+## Increment 6 — asymmetric motion suppression
+
+[Audit](robust-motion.md) · [code](robust-motion.mjs) · [results](robust-motion-results.json). Nominal synthetic gains do not establish weak-echo safety.
+
+## Increment 7 — paired weak-reflection falsification
+
+[Audit](weak-reflection-audit.md) · [code](weak-reflection-audit.mjs) · [results](weak-reflection-audit-results.json). Global negative corrections introduce missed motion at weak echo strength. Worst-group tuning selects zero SDR weight.
+
+## Increment 8 — regional sensitivity and specificity audit
+
+[Audit](regional-sensitivity.md) · [code](regional-sensitivity.mjs) · [results](regional-sensitivity-results.json). 960 synthetic calibration sessions, 1056 distinct held-out IDs and 1152 windows including paired weak echoes. Two nominal regions pass fixed probe bounds; none pass all three tested conditions. Nominal regional suppression trades four false positives for four new misses on pooled radar-available windows; all-condition policy is exact radar fallback. Heuristic radar possible-region sets omit truth in 52/352 available motion windows. Multipath can satisfy sensitivity without specificity. No spatial reconstruction or production promotion.

@@ -1,0 +1,1588 @@
+{
+  "seed": 261211902,
+  "Fs": 64,
+  "N": 96,
+  "window_s": 1.5,
+  "grid_cells": 300,
+  "velocity_candidates": 25,
+  "cal_sessions": 32,
+  "heldout_sessions": 170,
+  "frames": 680,
+  "fit": {
+    "naive": {
+      "candidates": [
+        {
+          "w": 0,
+          "mse": 0.07368494870392824
+        },
+        {
+          "w": 0.125,
+          "mse": 0.07059295644761193
+        },
+        {
+          "w": 0.25,
+          "mse": 0.06762653191740925
+        },
+        {
+          "w": 0.5,
+          "mse": 0.07711884588762825
+        },
+        {
+          "w": 1,
+          "mse": 0.08330393135900904
+        },
+        {
+          "w": 2,
+          "mse": 0.11735657080277508
+        }
+      ],
+      "selected": 0.25
+    },
+    "guarded": {
+      "candidates": [
+        {
+          "w": 0,
+          "mse": 0.07368494870392824
+        },
+        {
+          "w": 0.125,
+          "mse": 0.07372778591731444
+        },
+        {
+          "w": 0.25,
+          "mse": 0.07393210187636703
+        },
+        {
+          "w": 0.5,
+          "mse": 0.11107558333820626
+        },
+        {
+          "w": 1,
+          "mse": 0.1413596900344002
+        },
+        {
+          "w": 2,
+          "mse": 0.15245923243951778
+        }
+      ],
+      "selected": 0
+    }
+  },
+  "checks": 1604,
+  "iqPairs": 1551360,
+  "tensors": 3770,
+  "comparisons": 137416,
+  "fall": 756,
+  "metrics": {
+    "all": {
+      "radar": {
+        "tp": 565,
+        "fp": 146,
+        "fn": 555,
+        "unknown": 40,
+        "empty_false_frames": 0,
+        "matched": 565,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.16504573718571508,
+        "error_gt_0_5": 0,
+        "stationary_matched": 27,
+        "stationary_false_motion": 0
+      },
+      "sdr_conditional": {
+        "tp": 565,
+        "fp": 146,
+        "fn": 555,
+        "unknown": 40,
+        "empty_false_frames": 0,
+        "matched": 524,
+        "velocity_withheld": 41,
+        "velocity_rmse": 0.6532400744169052,
+        "error_gt_0_5": 199,
+        "stationary_matched": 27,
+        "stationary_false_motion": 27
+      },
+      "naive": {
+        "tp": 565,
+        "fp": 146,
+        "fn": 555,
+        "unknown": 40,
+        "empty_false_frames": 0,
+        "matched": 565,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.1753680729441054,
+        "error_gt_0_5": 1,
+        "stationary_matched": 27,
+        "stationary_false_motion": 0
+      },
+      "naive_fixed": {
+        "tp": 565,
+        "fp": 146,
+        "fn": 555,
+        "unknown": 40,
+        "empty_false_frames": 0,
+        "matched": 565,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.18191221854087714,
+        "error_gt_0_5": 1,
+        "stationary_matched": 27,
+        "stationary_false_motion": 0
+      },
+      "guarded": {
+        "tp": 565,
+        "fp": 146,
+        "fn": 555,
+        "unknown": 40,
+        "empty_false_frames": 0,
+        "matched": 565,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.16504573718571508,
+        "error_gt_0_5": 0,
+        "stationary_matched": 27,
+        "stationary_false_motion": 0
+      },
+      "guarded_fixed": {
+        "tp": 565,
+        "fp": 146,
+        "fn": 555,
+        "unknown": 40,
+        "empty_false_frames": 0,
+        "matched": 565,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.17846485489361383,
+        "error_gt_0_5": 1,
+        "stationary_matched": 27,
+        "stationary_false_motion": 0
+      }
+    },
+    "nominal": {
+      "radar": {
+        "tp": 30,
+        "fp": 2,
+        "fn": 10,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 30,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.19000924710081205,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "sdr_conditional": {
+        "tp": 30,
+        "fp": 2,
+        "fn": 10,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 30,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.362616213659767,
+        "error_gt_0_5": 3,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "naive": {
+        "tp": 30,
+        "fp": 2,
+        "fn": 10,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 30,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.18843363555482914,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "naive_fixed": {
+        "tp": 30,
+        "fp": 2,
+        "fn": 10,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 30,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.19038495982660048,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "guarded": {
+        "tp": 30,
+        "fp": 2,
+        "fn": 10,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 30,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.19000924710081205,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "guarded_fixed": {
+        "tp": 30,
+        "fp": 2,
+        "fn": 10,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 30,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.18917249960087845,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      }
+    },
+    "two": {
+      "radar": {
+        "tp": 43,
+        "fp": 8,
+        "fn": 37,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 43,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.1517600303344627,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "sdr_conditional": {
+        "tp": 43,
+        "fp": 8,
+        "fn": 37,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 43,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.5212111256974102,
+        "error_gt_0_5": 10,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "naive": {
+        "tp": 43,
+        "fp": 8,
+        "fn": 37,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 43,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.1655149199717085,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "naive_fixed": {
+        "tp": 43,
+        "fp": 8,
+        "fn": 37,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 43,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.1722005287540769,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "guarded": {
+        "tp": 43,
+        "fp": 8,
+        "fn": 37,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 43,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.1517600303344627,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "guarded_fixed": {
+        "tp": 43,
+        "fp": 8,
+        "fn": 37,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 43,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.17299599278995867,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      }
+    },
+    "stationary": {
+      "radar": {
+        "tp": 27,
+        "fp": 5,
+        "fn": 13,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 27,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0,
+        "error_gt_0_5": 0,
+        "stationary_matched": 27,
+        "stationary_false_motion": 0
+      },
+      "sdr_conditional": {
+        "tp": 27,
+        "fp": 5,
+        "fn": 13,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 27,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.8502722875426221,
+        "error_gt_0_5": 26,
+        "stationary_matched": 27,
+        "stationary_false_motion": 27
+      },
+      "naive": {
+        "tp": 27,
+        "fp": 5,
+        "fn": 13,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 27,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0,
+        "error_gt_0_5": 0,
+        "stationary_matched": 27,
+        "stationary_false_motion": 0
+      },
+      "naive_fixed": {
+        "tp": 27,
+        "fp": 5,
+        "fn": 13,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 27,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0,
+        "error_gt_0_5": 0,
+        "stationary_matched": 27,
+        "stationary_false_motion": 0
+      },
+      "guarded": {
+        "tp": 27,
+        "fp": 5,
+        "fn": 13,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 27,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0,
+        "error_gt_0_5": 0,
+        "stationary_matched": 27,
+        "stationary_false_motion": 0
+      },
+      "guarded_fixed": {
+        "tp": 27,
+        "fp": 5,
+        "fn": 13,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 27,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0,
+        "error_gt_0_5": 0,
+        "stationary_matched": 27,
+        "stationary_false_motion": 0
+      }
+    },
+    "empty": {
+      "radar": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 0,
+        "velocity_withheld": 0,
+        "velocity_rmse": null,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "sdr_conditional": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 0,
+        "velocity_withheld": 0,
+        "velocity_rmse": null,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "naive": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 0,
+        "velocity_withheld": 0,
+        "velocity_rmse": null,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "naive_fixed": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 0,
+        "velocity_withheld": 0,
+        "velocity_rmse": null,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "guarded": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 0,
+        "velocity_withheld": 0,
+        "velocity_rmse": null,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "guarded_fixed": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 0,
+        "velocity_withheld": 0,
+        "velocity_rmse": null,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      }
+    },
+    "empty_disturbed": {
+      "radar": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 0,
+        "velocity_withheld": 0,
+        "velocity_rmse": null,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "sdr_conditional": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 0,
+        "velocity_withheld": 0,
+        "velocity_rmse": null,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "naive": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 0,
+        "velocity_withheld": 0,
+        "velocity_rmse": null,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "naive_fixed": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 0,
+        "velocity_withheld": 0,
+        "velocity_rmse": null,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "guarded": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 0,
+        "velocity_withheld": 0,
+        "velocity_rmse": null,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "guarded_fixed": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 0,
+        "velocity_withheld": 0,
+        "velocity_rmse": null,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      }
+    },
+    "multipath": {
+      "radar": {
+        "tp": 54,
+        "fp": 26,
+        "fn": 26,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 54,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.18656721794808379,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "sdr_conditional": {
+        "tp": 54,
+        "fp": 26,
+        "fn": 26,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 54,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.5430667590941108,
+        "error_gt_0_5": 17,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "naive": {
+        "tp": 54,
+        "fp": 26,
+        "fn": 26,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 54,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.18779119777730865,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "naive_fixed": {
+        "tp": 54,
+        "fp": 26,
+        "fn": 26,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 54,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.18768431168543925,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "guarded": {
+        "tp": 54,
+        "fp": 26,
+        "fn": 26,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 54,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.18656721794808379,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "guarded_fixed": {
+        "tp": 54,
+        "fp": 26,
+        "fn": 26,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 54,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.18534611156958167,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      }
+    },
+    "dropout": {
+      "radar": {
+        "tp": 26,
+        "fp": 11,
+        "fn": 54,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 26,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.17541264872726986,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "sdr_conditional": {
+        "tp": 26,
+        "fp": 11,
+        "fn": 54,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 26,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.690322753081323,
+        "error_gt_0_5": 9,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "naive": {
+        "tp": 26,
+        "fp": 11,
+        "fn": 54,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 26,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.15825230579833147,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "naive_fixed": {
+        "tp": 26,
+        "fp": 11,
+        "fn": 54,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 26,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.16359424786847673,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "guarded": {
+        "tp": 26,
+        "fp": 11,
+        "fn": 54,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 26,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.17541264872726986,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "guarded_fixed": {
+        "tp": 26,
+        "fp": 11,
+        "fn": 54,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 26,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.1793394502048248,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      }
+    },
+    "full_radar_outage": {
+      "radar": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 80,
+        "unknown": 40,
+        "empty_false_frames": 0,
+        "matched": 0,
+        "velocity_withheld": 0,
+        "velocity_rmse": null,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "sdr_conditional": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 80,
+        "unknown": 40,
+        "empty_false_frames": 0,
+        "matched": 0,
+        "velocity_withheld": 0,
+        "velocity_rmse": null,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "naive": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 80,
+        "unknown": 40,
+        "empty_false_frames": 0,
+        "matched": 0,
+        "velocity_withheld": 0,
+        "velocity_rmse": null,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "naive_fixed": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 80,
+        "unknown": 40,
+        "empty_false_frames": 0,
+        "matched": 0,
+        "velocity_withheld": 0,
+        "velocity_rmse": null,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "guarded": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 80,
+        "unknown": 40,
+        "empty_false_frames": 0,
+        "matched": 0,
+        "velocity_withheld": 0,
+        "velocity_rmse": null,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "guarded_fixed": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 80,
+        "unknown": 40,
+        "empty_false_frames": 0,
+        "matched": 0,
+        "velocity_withheld": 0,
+        "velocity_rmse": null,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      }
+    },
+    "clock": {
+      "radar": {
+        "tp": 52,
+        "fp": 5,
+        "fn": 28,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 52,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.14464130652240742,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "sdr_conditional": {
+        "tp": 52,
+        "fp": 5,
+        "fn": 28,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 52,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.5968673924223798,
+        "error_gt_0_5": 11,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "naive": {
+        "tp": 52,
+        "fp": 5,
+        "fn": 28,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 52,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.14344188606691474,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "naive_fixed": {
+        "tp": 52,
+        "fp": 5,
+        "fn": 28,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 52,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.14614445362406422,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "guarded": {
+        "tp": 52,
+        "fp": 5,
+        "fn": 28,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 52,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.14464130652240742,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "guarded_fixed": {
+        "tp": 52,
+        "fp": 5,
+        "fn": 28,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 52,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.14464130652240742,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      }
+    },
+    "expiry": {
+      "radar": {
+        "tp": 45,
+        "fp": 9,
+        "fn": 35,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 45,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.17788295217444033,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "sdr_conditional": {
+        "tp": 45,
+        "fp": 9,
+        "fn": 35,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 45,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.7387839470629395,
+        "error_gt_0_5": 23,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "naive": {
+        "tp": 45,
+        "fp": 9,
+        "fn": 35,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 45,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.1754274086563415,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "naive_fixed": {
+        "tp": 45,
+        "fp": 9,
+        "fn": 35,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 45,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.17893269219228997,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "guarded": {
+        "tp": 45,
+        "fp": 9,
+        "fn": 35,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 45,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.17788295217444033,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "guarded_fixed": {
+        "tp": 45,
+        "fp": 9,
+        "fn": 35,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 45,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.17739162513294235,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      }
+    },
+    "revocation": {
+      "radar": {
+        "tp": 39,
+        "fp": 14,
+        "fn": 41,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 39,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.17088461484868367,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "sdr_conditional": {
+        "tp": 39,
+        "fp": 14,
+        "fn": 41,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 39,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.737669512476792,
+        "error_gt_0_5": 11,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "naive": {
+        "tp": 39,
+        "fp": 14,
+        "fn": 41,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 39,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.172890468222222,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "naive_fixed": {
+        "tp": 39,
+        "fp": 14,
+        "fn": 41,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 39,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.18287522606588508,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "guarded": {
+        "tp": 39,
+        "fp": 14,
+        "fn": 41,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 39,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.17088461484868367,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "guarded_fixed": {
+        "tp": 39,
+        "fp": 14,
+        "fn": 41,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 39,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.17867888387855682,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      }
+    },
+    "switch": {
+      "radar": {
+        "tp": 38,
+        "fp": 13,
+        "fn": 42,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 38,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.16172340269999946,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "sdr_conditional": {
+        "tp": 38,
+        "fp": 13,
+        "fn": 42,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 38,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.715029161646578,
+        "error_gt_0_5": 14,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "naive": {
+        "tp": 38,
+        "fp": 13,
+        "fn": 42,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 38,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.28404345889417065,
+        "error_gt_0_5": 1,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "naive_fixed": {
+        "tp": 38,
+        "fp": 13,
+        "fn": 42,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 38,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.28404345889417065,
+        "error_gt_0_5": 1,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "guarded": {
+        "tp": 38,
+        "fp": 13,
+        "fn": 42,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 38,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.16172340269999946,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "guarded_fixed": {
+        "tp": 38,
+        "fp": 13,
+        "fn": 42,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 38,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.28367166008164457,
+        "error_gt_0_5": 1,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      }
+    },
+    "hidden_move": {
+      "radar": {
+        "tp": 41,
+        "fp": 12,
+        "fn": 39,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 41,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.1921989068863791,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "sdr_conditional": {
+        "tp": 41,
+        "fp": 12,
+        "fn": 39,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 41,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.6693578265003034,
+        "error_gt_0_5": 17,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "naive": {
+        "tp": 41,
+        "fp": 12,
+        "fn": 39,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 41,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.1810438938742004,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "naive_fixed": {
+        "tp": 41,
+        "fp": 12,
+        "fn": 39,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 41,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.18842646950905428,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "guarded": {
+        "tp": 41,
+        "fp": 12,
+        "fn": 39,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 41,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.1921989068863791,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "guarded_fixed": {
+        "tp": 41,
+        "fp": 12,
+        "fn": 39,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 41,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.18490696107475116,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      }
+    },
+    "hidden_cfo": {
+      "radar": {
+        "tp": 42,
+        "fp": 13,
+        "fn": 38,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 42,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.14962493289721945,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "sdr_conditional": {
+        "tp": 42,
+        "fp": 13,
+        "fn": 38,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 42,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.8849506994243052,
+        "error_gt_0_5": 28,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "naive": {
+        "tp": 42,
+        "fp": 13,
+        "fn": 38,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 42,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.15754624797058794,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "naive_fixed": {
+        "tp": 42,
+        "fp": 13,
+        "fn": 38,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 42,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.2003302282553496,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "guarded": {
+        "tp": 42,
+        "fp": 13,
+        "fn": 38,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 42,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.14962493289721945,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "guarded_fixed": {
+        "tp": 42,
+        "fp": 13,
+        "fn": 38,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 42,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.16877330576306318,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      }
+    },
+    "burst": {
+      "radar": {
+        "tp": 44,
+        "fp": 8,
+        "fn": 36,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 44,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.18046673581651884,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "sdr_conditional": {
+        "tp": 44,
+        "fp": 8,
+        "fn": 36,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 44,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.5571788425177036,
+        "error_gt_0_5": 20,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "naive": {
+        "tp": 44,
+        "fp": 8,
+        "fn": 36,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 44,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.17864822488830845,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "naive_fixed": {
+        "tp": 44,
+        "fp": 8,
+        "fn": 36,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 44,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.18253371001224555,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "guarded": {
+        "tp": 44,
+        "fp": 8,
+        "fn": 36,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 44,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.18046673581651884,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "guarded_fixed": {
+        "tp": 44,
+        "fp": 8,
+        "fn": 36,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 44,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.18046673581651884,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      }
+    },
+    "common_gain": {
+      "radar": {
+        "tp": 43,
+        "fp": 7,
+        "fn": 37,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 43,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.15710093439931602,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "sdr_conditional": {
+        "tp": 43,
+        "fp": 7,
+        "fn": 37,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 43,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.5167669367808571,
+        "error_gt_0_5": 10,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "naive": {
+        "tp": 43,
+        "fp": 7,
+        "fn": 37,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 43,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.1567347289898245,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "naive_fixed": {
+        "tp": 43,
+        "fp": 7,
+        "fn": 37,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 43,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.1645123456042007,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "guarded": {
+        "tp": 43,
+        "fp": 7,
+        "fn": 37,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 43,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.15710093439931602,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "guarded_fixed": {
+        "tp": 43,
+        "fp": 7,
+        "fn": 37,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 43,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.15710093439931602,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      }
+    },
+    "no_reference": {
+      "radar": {
+        "tp": 41,
+        "fp": 13,
+        "fn": 39,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 41,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.1595697281054758,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "sdr_conditional": {
+        "tp": 41,
+        "fp": 13,
+        "fn": 39,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 0,
+        "velocity_withheld": 41,
+        "velocity_rmse": null,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "naive": {
+        "tp": 41,
+        "fp": 13,
+        "fn": 39,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 41,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.1595697281054758,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "naive_fixed": {
+        "tp": 41,
+        "fp": 13,
+        "fn": 39,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 41,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.1595697281054758,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "guarded": {
+        "tp": 41,
+        "fp": 13,
+        "fn": 39,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 41,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.1595697281054758,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      },
+      "guarded_fixed": {
+        "tp": 41,
+        "fp": 13,
+        "fn": 39,
+        "unknown": 0,
+        "empty_false_frames": 0,
+        "matched": 41,
+        "velocity_withheld": 0,
+        "velocity_rmse": 0.1595697281054758,
+        "error_gt_0_5": 0,
+        "stationary_matched": 0,
+        "stationary_false_motion": 0
+      }
+    }
+  },
+  "guarded_minus_radar_velocity_rmse_bootstrap95": [
+    0,
+    0
+  ],
+  "replay": {
+    "synthetic": true,
+    "physical_validated": false,
+    "schema": "conditional-velocity-diagnostic-v1",
+    "session": 1000,
+    "frame": 1,
+    "acquisition_center_ms": 750,
+    "acquisition_end_ms": 1500,
+    "radar_nodes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "reference_links": [
+      {
+        "source": 0,
+        "node": 0,
+        "expires": 100000,
+        "clock_bound_ms": 35
+      },
+      {
+        "source": 0,
+        "node": 1,
+        "expires": 100000,
+        "clock_bound_ms": 35
+      },
+      {
+        "source": 0,
+        "node": 2,
+        "expires": 100000,
+        "clock_bound_ms": 35
+      },
+      {
+        "source": 0,
+        "node": 3,
+        "expires": 100000,
+        "clock_bound_ms": 35
+      },
+      {
+        "source": 0,
+        "node": 4,
+        "expires": 100000,
+        "clock_bound_ms": 35
+      }
+    ],
+    "positions": [
+      [
+        1.5,
+        7.5,
+        1.5
+      ]
+    ],
+    "velocities": [
+      [
+        -0.4,
+        -0.4,
+        0
+      ]
+    ],
+    "outside_support": "unknown",
+    "dependency_generation": null,
+    "display_admissible": false
+  },
+  "notes": "Fixed radar-derived positions/count; SDR conditional comparator not standalone. Synthetic narrowband zero-delay separately accessible reference; no direct ranging or shared RF phase. Known background and simulated pilot residual CFO metadata. Scores not calibrated probabilities; no physical data. Window center at now-750ms, publication at now; independent overlapping synthetic windows, not a continuous stream. SDR conditional withholds velocity when no observed links. No production geometry."
+}
