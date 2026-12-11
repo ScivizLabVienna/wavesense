@@ -11,7 +11,7 @@
   "iqSamples": 15155200,
   "baselineProbes": 3072,
   "probeAttempts": 6144,
-  "checks": 64002,
+  "checks": 72240,
   "outcomes": {
     "stable": {
       "radar": {
@@ -362,5 +362,5 @@
       }
     }
   },
-  "notes": "Illustrative single-target fixed-height known-velocity peak RD and Gaussian IQ power, spatial drift added in dB (equivalent to scaling block), surveyed calibration interventions. Period/TTL in abstract windows, not seconds. Fixed and rotating policy share initial surveys; missing probe cannot renew lease; detected mismatch permanently revokes this model. No requalification, physical data or throughput."
+  "notes": "Illustrative single-target fixed-height known-velocity peak RD and Gaussian IQ power, spatial drift added in dB (equivalent to scaling block), surveyed calibration interventions. Period/TTL in abstract windows, not seconds. Fixed and rotating policy share initial surveys; missing probe cannot renew lease; detected mismatch permanently revokes this model. No requalification after explicit mismatch; later valid report may renew expired-but-not-revoked lease. No physical data or throughput."
 }
