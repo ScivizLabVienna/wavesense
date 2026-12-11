@@ -6,7 +6,7 @@ function audit(fixture, measure=false){
   const require=(v,m)=>{if(!v)throw Error(m)};
   const eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
   function id(p){
-    require(Array.isArray(p)&&p.length===2,"xy pair");
+    require(Array.isArray(p)&&p.length===2&&p.every(v=>typeof v==="number"&&Number.isFinite(v)),"numeric xy pair");
     const [x,y]=p.map(v=>(v-OFFSET)/SCALE);
     require([x,y].every(v=>Number.isInteger(v)&&v>=0&&v<N),"off grid");
     return y*N+x;
@@ -124,6 +124,7 @@ function audit(fixture, measure=false){
   rejects(()=>decode({...base,format:"id",payload:[[400],[],null,null],mask:3}));
   rejects(()=>decode({...base,format:"id",payload:[[],[],[],null],mask:3}));
   rejects(()=>decode({...base,format:"xy",payload:[[[.26,.25]],[],null,null],mask:3}));
+  rejects(()=>decode({...base,format:"xy",payload:[[["0.25",.25]],[],null,null],mask:3}));
   const special={...base,mask:3,payload:[]};
   check(eq(decode(special),[[],[],null,null]),"empty vs absent");
   // Distinct ordering across variants must be recoverable.

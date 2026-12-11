@@ -1,7 +1,7 @@
 {
   "scope": "Exact synthetic planar support, not a posterior or live packet",
   "fixture_seed": 61211123,
-  "checks": 507407,
+  "checks": 507408,
   "grid": {
     "shape": [
       20,
