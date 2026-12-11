@@ -53,3 +53,7 @@ See [results](noncoherent-fusion-results.json). Always retain radar-only fallbac
 ## Gain nuisance and mixed-IQ shape audit (2026-12-11)
 
 [Audit](gain-shape-audit.md) · [code](gain-shape-audit.mjs) · [results](gain-shape-audit-results.json). Constant scalar gain invariance does not establish source or spatial identifiability. New hidden gain-step, source-shape and noise-shift controls. Synthetic only, no production activation.
+
+## Frequency-selective spectral-ratio audit
+
+[Report](spectral-ratio-audit.md) · [code](spectral-ratio-audit.mjs) · [results](spectral-ratio-audit-results.json). Paired synthetic F1 radar 92.28%, fourth moment 89.39%, two-bin log ratio 81.48%; hidden frequency, overlap and filter shifts each cause 18/18 false nonempty predictions for ratio fusion. Both guards select zero. No physical or production promotion.
