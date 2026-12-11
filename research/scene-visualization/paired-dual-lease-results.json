@@ -1,0 +1,229 @@
+{
+  "scope": "Synthetic logical display lease audit, not calibrated clocks or physical geometry",
+  "fixture_seed": 61211123,
+  "clock_bound_us": 40000,
+  "offsets_us": [
+    -40000,
+    -20000,
+    0,
+    20000,
+    40000,
+    80000
+  ],
+  "arrival_ages_us": [
+    0,
+    50000,
+    150000,
+    300000,
+    450000
+  ],
+  "sample_step_us": 10000,
+  "horizon_after_arrival_us": 650000,
+  "checks": 601018,
+  "result": [
+    {
+      "ttl_us": 300000,
+      "domain": "bounded",
+      "frames": 84,
+      "totals": {
+        "receiptTTL": {
+          "schedules": 2100,
+          "intervals": 138600,
+          "invalid_fused": 55185,
+          "invalid_radar": 0,
+          "valid_fused": 7815,
+          "valid_radar": 0,
+          "withheld": 75600,
+          "invalid_schedules": 2100,
+          "expired_at_admission": 0
+        },
+        "producerClock": {
+          "schedules": 2100,
+          "intervals": 138600,
+          "invalid_fused": 1134,
+          "invalid_radar": 0,
+          "valid_fused": 6780,
+          "valid_radar": 0,
+          "withheld": 130686,
+          "invalid_schedules": 389,
+          "expired_at_admission": 1211
+        },
+        "boundedSingle": {
+          "schedules": 2100,
+          "intervals": 138600,
+          "invalid_fused": 0,
+          "invalid_radar": 0,
+          "valid_fused": 4602,
+          "valid_radar": 0,
+          "withheld": 133998,
+          "invalid_schedules": 0,
+          "expired_at_admission": 1379
+        },
+        "boundedDual": {
+          "schedules": 2100,
+          "intervals": 138600,
+          "invalid_fused": 0,
+          "invalid_radar": 0,
+          "valid_fused": 4602,
+          "valid_radar": 13458,
+          "withheld": 120540,
+          "invalid_schedules": 0,
+          "expired_at_admission": 1379
+        }
+      }
+    },
+    {
+      "ttl_us": 300000,
+      "domain": "hiddenOffset",
+      "frames": 84,
+      "totals": {
+        "receiptTTL": {
+          "schedules": 420,
+          "intervals": 27720,
+          "invalid_fused": 11037,
+          "invalid_radar": 0,
+          "valid_fused": 1563,
+          "valid_radar": 0,
+          "withheld": 15120,
+          "invalid_schedules": 420,
+          "expired_at_admission": 0
+        },
+        "producerClock": {
+          "schedules": 420,
+          "intervals": 27720,
+          "invalid_fused": 1725,
+          "invalid_radar": 0,
+          "valid_fused": 1563,
+          "valid_radar": 0,
+          "withheld": 24432,
+          "invalid_schedules": 252,
+          "expired_at_admission": 168
+        },
+        "boundedSingle": {
+          "schedules": 420,
+          "intervals": 27720,
+          "invalid_fused": 764,
+          "invalid_radar": 0,
+          "valid_fused": 1563,
+          "valid_radar": 0,
+          "withheld": 25393,
+          "invalid_schedules": 201,
+          "expired_at_admission": 219
+        },
+        "boundedDual": {
+          "schedules": 420,
+          "intervals": 27720,
+          "invalid_fused": 764,
+          "invalid_radar": 1008,
+          "valid_fused": 1563,
+          "valid_radar": 2293,
+          "withheld": 22092,
+          "invalid_schedules": 252,
+          "expired_at_admission": 219
+        }
+      }
+    },
+    {
+      "ttl_us": 600000,
+      "domain": "bounded",
+      "frames": 84,
+      "totals": {
+        "receiptTTL": {
+          "schedules": 2100,
+          "intervals": 138600,
+          "invalid_fused": 76845,
+          "invalid_radar": 0,
+          "valid_fused": 49155,
+          "valid_radar": 0,
+          "withheld": 12600,
+          "invalid_schedules": 2100,
+          "expired_at_admission": 0
+        },
+        "producerClock": {
+          "schedules": 2100,
+          "intervals": 138600,
+          "invalid_fused": 2142,
+          "invalid_radar": 0,
+          "valid_fused": 47112,
+          "valid_radar": 0,
+          "withheld": 89346,
+          "invalid_schedules": 725,
+          "expired_at_admission": 358
+        },
+        "boundedSingle": {
+          "schedules": 2100,
+          "intervals": 138600,
+          "invalid_fused": 0,
+          "invalid_radar": 0,
+          "valid_fused": 42378,
+          "valid_radar": 0,
+          "withheld": 96222,
+          "invalid_schedules": 0,
+          "expired_at_admission": 411
+        },
+        "boundedDual": {
+          "schedules": 2100,
+          "intervals": 138600,
+          "invalid_fused": 0,
+          "invalid_radar": 0,
+          "valid_fused": 42378,
+          "valid_radar": 24822,
+          "withheld": 71400,
+          "invalid_schedules": 0,
+          "expired_at_admission": 411
+        }
+      }
+    },
+    {
+      "ttl_us": 600000,
+      "domain": "hiddenOffset",
+      "frames": 84,
+      "totals": {
+        "receiptTTL": {
+          "schedules": 420,
+          "intervals": 27720,
+          "invalid_fused": 15369,
+          "invalid_radar": 0,
+          "valid_fused": 9831,
+          "valid_radar": 0,
+          "withheld": 2520,
+          "invalid_schedules": 420,
+          "expired_at_admission": 0
+        },
+        "producerClock": {
+          "schedules": 420,
+          "intervals": 27720,
+          "invalid_fused": 3069,
+          "invalid_radar": 0,
+          "valid_fused": 9831,
+          "valid_radar": 0,
+          "withheld": 14820,
+          "invalid_schedules": 420,
+          "expired_at_admission": 0
+        },
+        "boundedSingle": {
+          "schedules": 420,
+          "intervals": 27720,
+          "invalid_fused": 1436,
+          "invalid_radar": 0,
+          "valid_fused": 9831,
+          "valid_radar": 0,
+          "withheld": 16453,
+          "invalid_schedules": 369,
+          "expired_at_admission": 51
+        },
+        "boundedDual": {
+          "schedules": 420,
+          "intervals": 27720,
+          "invalid_fused": 1436,
+          "invalid_radar": 1680,
+          "valid_fused": 9831,
+          "valid_radar": 3853,
+          "withheld": 10920,
+          "invalid_schedules": 420,
+          "expired_at_admission": 51
+        }
+      }
+    }
+  ]
+}
